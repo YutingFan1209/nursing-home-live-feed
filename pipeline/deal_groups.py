@@ -212,15 +212,31 @@ def _agree(a, b) -> bool:
     return name_key(a) == name_key(b)
 
 
+def _all_ccns(d: dict) -> list:
+    """Nursing home CCNs plus hospice / rehab hospital ones (provider_ccns)."""
+    return (d.get("ccns") or []) + (d.get("provider_ccns") or [])
+
+
 def same_deal(a: dict, b: dict) -> str | None:
     """Why two records are the same deal, or None."""
     if a["deal_type"] != b["deal_type"] or a["deal_type"] not in GROUPED_TYPES:
         return None
+    shared = set(_all_ccns(a)) & set(_all_ccns(b))
+    kinds = {a.get("source_type"), b.get("source_type")}
+    # A news story linked by a person to a CMS record's home (approve_link,
+    # ccn_reviewed): the story names the parent, CMS the acquisition LLC
+    # (Lucent Health Group / LHG CHAMBERS ACQUISITION CO, 2026-11-30).
+    # Dated by when the story ran: a backfilled story is found months late
+    if shared and kinds & {"rss", "edgar"} and "chow" in kinds and len(kinds) == 2 and any(
+            shared & set(x.get("ccn_reviewed") or []) for x in (a, b)):
+        pa, pb = (_day({"acquisition_date": x.get("acquisition_date") or x.get("published_at"),
+                        "created_at": x.get("created_at")}) for x in (a, b))
+        if pa and pb and abs((pa - pb).days) <= LICENSEE_NEWS_DAYS:
+            return "same CMS facility (link checked by a person)"
     da, db = _day(a), _day(b)
     if not da or not db or abs((da - db).days) > WINDOW_DAYS:
         return None
     ba, bb = a.get("buyer"), b.get("buyer")
-    shared = set(a.get("ccns") or []) & set(b.get("ccns") or [])
     # A state record made after a sale CMS's CHOW file has: the state names a
     # holding company, CMS the operator (Iris Cove, TN, 2026-10-27)
     ratifies = shared and {a.get("source_type"), b.get("source_type")} == {"chow", "con"} and (
@@ -421,7 +437,7 @@ def group(deals: list[dict], merged: dict[str, list[dict]]) -> dict:
     # Bucket by state, buyer and CCN so this isn't all-pairs over ~950 rows
     buckets = {}
     for d in candidates:
-        keys = {f"ccn:{c}" for c in d.get("ccns") or []}
+        keys = {f"ccn:{c}" for c in _all_ccns(d)}
         if d.get("buyer"):
             keys.add("buyer:" + name_key(d["buyer"]))
         if d.get("source_type") in ("rss", "edgar", "con"):

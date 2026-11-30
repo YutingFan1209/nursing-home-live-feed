@@ -2182,3 +2182,24 @@ def test_feed_catch_up_pages_back_to_last_read(monkeypatch):
     assert fetched == [1, 2] and len(got) == 5          # back to day 20; day 30 is before the last run
     fetched.clear()
     assert len(rss.fetch_feed("https://x.test/feed/")) == 2 and fetched == [1]   # no since: last 7 days only
+
+
+def test_hospice_ccn_on_a_news_card_keeps_it_hospice():
+    from pipeline.deal_labels import facility_type
+    d = {"source_type": "rss", "source_title": "Lucent Health Group Acquires Chambers Home Health & Hospice",
+         "facility_names": ["Chambers Home Health & Hospice"], "summary": "hospice provider", "ccns": ["741684"]}
+    assert facility_type(d) == "hospice"
+    assert facility_type({**d, "ccns": ["225387"]}) == "skilled_nursing"
+
+
+def test_checked_hospice_link_groups_news_with_cms_record():
+    """2026-11-30: Lucent's Chambers story and CMS's LHG CHAMBERS ACQUISITION
+    CO record share a hospice CCN a person linked; the buyers' names differ."""
+    from pipeline.deal_groups import same_deal
+    news = {"id": "n", "deal_type": "ownership_change", "source_type": "rss", "buyer": "Lucent Health Group",
+            "acquisition_date": None, "published_at": "2026-06-10", "created_at": "2026-11-30", "states": ["TX"], "provider_ccns": ["741684"],
+            "ccn_reviewed": ["741684"]}
+    cms = {"id": "c", "deal_type": "ownership_change", "source_type": "chow", "buyer": "LHG CHAMBERS ACQUISITION CO",
+           "acquisition_date": "2026-06-05", "published_at": "2026-06-05", "states": ["TX"], "provider_ccns": ["741684"]}
+    assert same_deal(news, cms)
+    assert not same_deal({**news, "ccn_reviewed": None}, cms)    # unchecked: names must agree

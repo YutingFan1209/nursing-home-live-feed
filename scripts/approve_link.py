@@ -45,7 +45,16 @@ def main() -> None:
                    FROM cms_facilities WHERE ccn = %s""", (args.ccn,))
     home = cur.fetchone()
     if not home:
-        sys.exit(f"CCN {args.ccn} is not in cms_facilities")
+        # Hospice / rehab hospital CCNs aren't in cms_facilities (nursing
+        # homes only): take the name and state from the CMS hospice / rehab
+        # card already linked to it (scraper/pac_owner_changes.py)
+        cur.execute("""SELECT m.provider_name, NULL, NULL, NULL, m.provider_state FROM cms_matches m
+                       JOIN deals d ON d.id = m.deal_id
+                       WHERE m.ccn = %s AND d.extraction_model LIKE 'cms%%'
+                       LIMIT 1""", (args.ccn,))
+        home = cur.fetchone()
+    if not home:
+        sys.exit(f"CCN {args.ccn} is not in cms_facilities or on a CMS hospice / rehab card")
     name, legal, address, city, state = home
     cur.execute("SELECT ccn, provider_name, match_method FROM cms_matches WHERE deal_id = %s", (deal_id,))
     current = cur.fetchall()

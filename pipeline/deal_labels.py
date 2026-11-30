@@ -367,6 +367,14 @@ STATUS_OVERRIDES = {
 }
 
 
+def _is_nursing_home_ccn(ccn: str) -> bool:
+    """CMS numbers carry the provider type in their last four digits:
+    nursing homes 5000-6499, hospices 1500-1799 (a hospice CCN linked to a
+    news card made it a "nursing home" card, 2026-11-30)."""
+    tail = str(ccn or "")[2:]
+    return tail.isdigit() and 5000 <= int(tail) <= 6499
+
+
 def facility_type(d: dict) -> str:
     """skilled_nursing covers any record with a nursing home in it (a CCRC's
     SNF beds, a hospital campus with an SNF). CMS, UCC and state CON records
@@ -394,7 +402,7 @@ def facility_type(d: dict) -> str:
         return "assisted_living"
     if d.get("source_type") in ("chow", "ucc", "con"):
         return "skilled_nursing"
-    if d.get("ccns"):
+    if any(_is_nursing_home_ccn(c) for c in d.get("ccns") or []):
         # matched to a CMS-certified nursing home in the record's own state
         return "skilled_nursing"
     if looks_non_us(d):
