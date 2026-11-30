@@ -1014,6 +1014,30 @@ def test_same_sale_pairs_news_and_8k_on_seller_and_price(monkeypatch):
     assert [(x["id"], y["id"]) for x, y, _ in auto] == [("a", "b")] and not review
 
 
+
+def test_same_sale_keeps_existing_card_over_new_one(monkeypatch):
+    """2026-11-30: a new two-home news card (held for review) absorbed the two
+    approved one-home cards it matched and took them off the site. The
+    existing card is kept; a new card wider than the existing one goes to
+    review instead of being merged."""
+    import pipeline.same_sale as same_sale
+    row = lambda i, homes, filled: {"id": i, "acquiring_entity": "Infinite Care and Emerald Group",
+                                    "seller_entity": "Hagler", "operator_names": None, "facility_names": homes,
+                                    "states": ["NY"], "facility_count": len(homes), "deal_value_m": filled,
+                                    "acquisition_date": None, "stage": "detected", "ucc_confirmed": False,
+                                    "extraction_model": None, "created_at": None, "source_type": "rss", "url": ""}
+    deals = {"old": row("old", ["Beth Abraham Center"], None),
+             "new": row("new", ["Beth Abraham Center"], 89.0)}
+    monkeypatch.setattr(same_sale, "_load", lambda conn: deals)
+    merged = []
+    monkeypatch.setattr(same_sale, "merge", lambda keep, drop, conn: merged.append((keep["id"], drop["id"])) or True)
+    assert same_sale.resolve_new_deals(None, ["new"]) == (1, 0)
+    assert merged == [("old", "new")]          # the new row is the richer one, but the existing card stays
+
+    deals["new"] = row("new", ["Beth Abraham Center", "Holliswood Center"], 177.5)
+    merged.clear()
+    assert same_sale.resolve_new_deals(None, ["new"]) == (0, 1) and not merged
+
 # ── Grounding and CCN guards (audit 2026-10-21) ───────────────
 # Claude filled fields from its own knowledge (homes a notice never names, a
 # buyer from a different story); CHOW's repeat-sale suffix made CCNs that

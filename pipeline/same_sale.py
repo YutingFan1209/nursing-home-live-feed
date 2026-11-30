@@ -198,16 +198,24 @@ def merge(keep: dict, drop: dict, conn) -> bool:
     return True
 
 
-def apply_pairs(pairs: list, conn, log_path: str = None) -> int:
+def apply_pairs(pairs: list, conn, log_path: str = None, new_ids=None) -> int:
     """Merge each pair, more complete row kept. A row already merged away in
     this pass is skipped (a group of five stories collapses pair by pair).
-    log_path gets one JSON line per merge with both rows as they were."""
+    log_path gets one JSON line per merge with both rows as they were.
+    new_ids: rows a run just added. When one row is new and the other was
+    already there, the existing row is kept: it has been checked (and may
+    be on the site), the new one hasn't (2026-11-30: a held news card
+    absorbed two approved cards and took them off the site)."""
+    new_ids = set(new_ids or ())
     dismissed, merged = set(), 0
     log = open(log_path, "a") if log_path else None
     for x, y, reason in pairs:
         if x["id"] in dismissed or y["id"] in dismissed:
             continue
-        keep, drop = (x, y) if _completeness_score(x) >= _completeness_score(y) else (y, x)
+        if (x["id"] in new_ids) != (y["id"] in new_ids):
+            keep, drop = (y, x) if x["id"] in new_ids else (x, y)
+        else:
+            keep, drop = (x, y) if _completeness_score(x) >= _completeness_score(y) else (y, x)
         # Growing the kept row to the other's facility count can make it
         # identical to the other row (unique index): keep the other instead
         ok = merge(keep, drop, conn)
@@ -228,8 +236,19 @@ def resolve_new_deals(conn, deal_ids) -> tuple[int, int]:
     log the ones that need a person. Returns (merged, needs review)."""
     if not deal_ids:
         return 0, 0
-    auto, review = find_pairs(conn, only_ids=set(deal_ids))
-    merged = apply_pairs(auto, conn)
+    new_ids = set(deal_ids)
+    auto, review = find_pairs(conn, only_ids=new_ids)
+    # A new card covering more homes than the existing one it matches would
+    # stretch that card over homes it never named: a person decides
+    wider = lambda n, o: len(n["facility_names"] or []) > max(len(o["facility_names"] or []), 1)
+    keep_auto = []
+    for x, y, reason in auto:
+        n, o = (x, y) if x["id"] in new_ids else (y, x)
+        if (x["id"] in new_ids) != (y["id"] in new_ids) and wider(n, o):
+            review.append((x, y, reason + " (new card covers more homes than the existing one)"))
+        else:
+            keep_auto.append((x, y, reason))
+    merged = apply_pairs(keep_auto, conn, new_ids=new_ids)
     for x, y, reason in review:
         logger.info(f"Same sale? review: {x['acquiring_entity']!r} ({x['source_type']}) vs "
                     f"{y['acquiring_entity']!r} ({y['source_type']}) -- {reason}")
