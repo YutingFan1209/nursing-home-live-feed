@@ -114,12 +114,17 @@ def score_records(gold: list[dict], shown: dict[str, dict], fields: list[str]) -
         for f in fields:
             if f in g["unsure_fields"]:
                 continue
-            ok = same(f, cur.get(f), g["gold"].get(f))
+            got = cur.get(f)
+            if f == "ccns" and not got:
+                # hospice / rehab hospital cards keep their CMS numbers apart
+                # from nursing home links (export_deals: provider_ccns)
+                got = cur.get("provider_ccns")
+            ok = same(f, got, g["gold"].get(f))
             fld[f][0] += ok
             fld[f][1] += 1
             if not ok:
                 all_ok = False
-                misses.append((g["id"][:8], grp, f, cur.get(f), g["gold"].get(f)))
+                misses.append((g["id"][:8], grp, f, got, g["gold"].get(f)))
         rec[grp][0] += all_ok
         rec[grp][1] += 1
     return {"records": dict(rec), "fields": dict(fld), "misses": misses}
