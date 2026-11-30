@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-11-30T15:41:48.604414+00:00</updated>
+  <updated>2026-11-30T15:44:00.548093+00:00</updated>
   <entry>
     <id>urn:uuid:1a45e7e7-7b21-402c-bd08-0108bcd3202d</id>
     <title>TARPON SPRINGS OPCO, LLC acquires TRUSTWELL LIVING AT TARPON SPRINGS from ARC TARPON SPRINGS, INC (FL)</title>
@@ -111,11 +111,11 @@
     <summary>Effective 2026-10-01; Facilities: SUNSHINE LOVE ALF II LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
-    <id>urn:uuid:fcae0f63-058c-478d-b170-c089210bf7f9</id>
-    <title>JL ASSISTING LIVING LLC acquires a facility in FL (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968485-jl-assisting-living"/>
+    <id>urn:uuid:7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f</id>
+    <title>Opco (FL) Jacksonville - 5760 Timuquana Rd, LLC acquires ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968535-opco-fl-jacksonville-5760-timuquana-rd"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: JL ASSISTING LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+    <summary>Effective 2026-10-01; Facilities: ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:d1135661-679f-4e39-b573-1ec78fb6a121</id>
@@ -125,11 +125,11 @@
     <summary>Effective 2026-10-01; Facilities: PONTE VEDRA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
-    <id>urn:uuid:28e5d738-99e4-4fd1-aaaf-4a06ca119f3e</id>
-    <title>SSL CLERMONT, LLC acquires THE ADDISON OF CLERMONT (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968627-ssl-clermont"/>
+    <id>urn:uuid:fcae0f63-058c-478d-b170-c089210bf7f9</id>
+    <title>JL ASSISTING LIVING LLC acquires a facility in FL (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968485-jl-assisting-living"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: THE ADDISON OF CLERMONT; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+    <summary>Effective 2026-10-01; Facilities: JL ASSISTING LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:1f117268-af3d-4115-b97d-3eed9fe05885</id>
@@ -139,11 +139,11 @@
     <summary>Effective 2026-10-01; Facilities: SAN JOSE GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f</id>
-    <title>Opco (FL) Jacksonville - 5760 Timuquana Rd, LLC acquires ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968535-opco-fl-jacksonville-5760-timuquana-rd"/>
+    <id>urn:uuid:28e5d738-99e4-4fd1-aaaf-4a06ca119f3e</id>
+    <title>SSL CLERMONT, LLC acquires THE ADDISON OF CLERMONT (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968627-ssl-clermont"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+    <summary>Effective 2026-10-01; Facilities: THE ADDISON OF CLERMONT; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:860031ea-f38c-4696-aeb6-db7e488dcd17</id>
@@ -151,6 +151,13 @@
     <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965261-becky-golden-home"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-09-21; Facilities: BECKY GOLDEN HOME LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f6e31662-ed6e-4740-9a1e-ba99fee16c30</id>
+    <title>Palm Beach Assisted Living LLC acquires PALM BEACH ASSISTED LIVING LLC (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966133-palm-beach-assisted-living"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-09-13; Facilities: PALM BEACH ASSISTED LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:92c25be1-86d2-4166-b4e8-e2928372ba89</id>
@@ -165,13 +172,6 @@
     <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965625-tamarac-assisted-living"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-09-13; Facilities: TAMARAC ASSISTED LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f6e31662-ed6e-4740-9a1e-ba99fee16c30</id>
-    <title>Palm Beach Assisted Living LLC acquires PALM BEACH ASSISTED LIVING LLC (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966133-palm-beach-assisted-living"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-09-13; Facilities: PALM BEACH ASSISTED LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:a44fbdbe-4006-4840-9b95-a6947735329f</id>
@@ -251,18 +251,18 @@
     <summary>Effective 2026-08-04; Facilities: THE COLONNADE AT NORTHDALE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1f047b68-434a-4fe6-a8e6-9027dda04de5</id>
-    <title>WE Bradenton Opco, LLC acquires WATER'S EDGE OF BRADENTON (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969069-we-bradenton-opco"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-01; Facilities: WATER'S EDGE OF BRADENTON; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:2f2048d4-d04c-4e2e-a398-f23807fb7847</id>
     <title>WE Lake Wales OPCO, LLC acquires WATER'S EDGE OF LAKE WALES (FL)</title>
     <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967657-we-lake-wales-opco"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-08-01; Facilities: WATER'S EDGE OF LAKE WALES; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1f047b68-434a-4fe6-a8e6-9027dda04de5</id>
+    <title>WE Bradenton Opco, LLC acquires WATER'S EDGE OF BRADENTON (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969069-we-bradenton-opco"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-08-01; Facilities: WATER'S EDGE OF BRADENTON; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:0a85ce3f-5388-4d3a-b9f4-1c69fbd5e86c</id>
@@ -300,18 +300,18 @@
     <summary>Effective 2026-07-08; Facilities: KT'S ASSISTED LIVING INC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
+    <id>urn:uuid:9823f136-bcd5-43d6-9d6d-51b9e9d80249</id>
+    <title>OSL PALM COAST OPERATING LLC acquires THE OPAL AT PALM COAST (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967189-osl-palm-coast-operating"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: THE OPAL AT PALM COAST; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:d103bda5-1817-4ea8-a2f9-983852e569f3</id>
     <title>VOP ASTG Pelican Marsh, LLC acquires ASTON GARDENS AT PELICAN MARSH (FL)</title>
     <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965858-vop-astg-pelican-marsh"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-07-01; Facilities: ASTON GARDENS AT PELICAN MARSH; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c992de41-52ac-4660-b313-039a9b36aba7</id>
-    <title>HALLOWSTONE CHARLOTTE OPERATING LLC acquires HALLOWSTONE OF CHARLOTTE (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964729-hallowstone-charlotte-operating"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-07-01; Facilities: HALLOWSTONE OF CHARLOTTE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:0eaaf593-15a7-4739-942e-abb8d9c72150</id>
@@ -321,25 +321,18 @@
     <summary>Effective 2026-07-01; Facilities: ASTON GARDENS AT PELICAN POINTE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
+    <id>urn:uuid:c992de41-52ac-4660-b313-039a9b36aba7</id>
+    <title>HALLOWSTONE CHARLOTTE OPERATING LLC acquires HALLOWSTONE OF CHARLOTTE (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964729-hallowstone-charlotte-operating"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: HALLOWSTONE OF CHARLOTTE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:c775c455-ac61-40c2-bd93-b23037bfbc39</id>
     <title>OSL BOYNTON BEACH OPERATING LLC acquires THE OPAL AT BOYNTON BEACH (FL)</title>
     <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11932640-osl-boynton-beach-operating"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-07-01; Facilities: THE OPAL AT BOYNTON BEACH; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:635fde0f-409f-47ce-88e2-9fe8905f88bc</id>
-    <title>VOP ASTG COURTYARDS, LLC acquires ASTON GARDENS AT THE COURTYARDS (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964947-vop-astg-courtyards"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-07-01; Facilities: ASTON GARDENS AT THE COURTYARDS; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:53543b7f-f0be-4c27-98f3-f68e4bd90394</id>
-    <title>VOP ASTG PARKLAND COMMONS, LLC acquires ASTON GARDENS AT PARKLAND COMMONS (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966071-vop-astg-parkland-commons"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-07-01; Facilities: ASTON GARDENS AT PARKLAND COMMONS; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:03a4a6c7-2e64-45e8-ab6a-4cf236067c70</id>
@@ -349,10 +342,17 @@
     <summary>Effective 2026-07-01; Facilities: THE OPAL AT NEW PORT RICHEY; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
-    <id>urn:uuid:d5880788-57d8-4de8-87cd-1f66e753907d</id>
-    <title>Mi Casa ALF 1, LLC acquires MI CASA ALF 1, LLC (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967701-mi-casa-alf-1"/>
+    <id>urn:uuid:53543b7f-f0be-4c27-98f3-f68e4bd90394</id>
+    <title>VOP ASTG PARKLAND COMMONS, LLC acquires ASTON GARDENS AT PARKLAND COMMONS (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966071-vop-astg-parkland-commons"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-07-01; Facilities: MI CASA ALF 1, LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+    <summary>Effective 2026-07-01; Facilities: ASTON GARDENS AT PARKLAND COMMONS; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:635fde0f-409f-47ce-88e2-9fe8905f88bc</id>
+    <title>VOP ASTG COURTYARDS, LLC acquires ASTON GARDENS AT THE COURTYARDS (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964947-vop-astg-courtyards"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: ASTON GARDENS AT THE COURTYARDS; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
 </feed>
