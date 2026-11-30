@@ -2203,3 +2203,12 @@ def test_checked_hospice_link_groups_news_with_cms_record():
            "acquisition_date": "2026-06-05", "published_at": "2026-06-05", "states": ["TX"], "provider_ccns": ["741684"]}
     assert same_deal(news, cms)
     assert not same_deal({**news, "ccn_reviewed": None}, cms)    # unchecked: names must agree
+
+
+def test_rehab_kept_to_freestanding_rehab_hospital_ccns():
+    # 2026-11-30 backfill: the rehab flag also marked general hospitals
+    # with a rehab unit (19T176 East Jefferson, 450271 Medical City Decatur)
+    from scraper.pac_owner_changes import is_rehab_hospital_ccn
+    assert is_rehab_hospital_ccn("673074") and is_rehab_hospital_ccn("183029")
+    assert not is_rehab_hospital_ccn("19T176") and not is_rehab_hospital_ccn("450271")
+    assert not is_rehab_hospital_ccn("45303600") and not is_rehab_hospital_ccn(None)

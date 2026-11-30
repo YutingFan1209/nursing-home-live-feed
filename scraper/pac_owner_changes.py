@@ -10,7 +10,8 @@ Ownership file does (scraper/cms_owner_changes.py):
 
   - Hospice All Owners (quarterly) + Hospice Enrollments (CCN, address)
   - Hospital All Owners (monthly) + Hospital Enrollments, kept to enrollments
-    flagged SUBGROUP - REHABILITATION (freestanding rehab hospitals; rehab
+    flagged SUBGROUP - REHABILITATION with a rehab hospital CCN (xx3025-3099:
+    freestanding rehab hospitals; rehab
     units inside general hospitals are left out, a question for Tyler)
 
 A new 5%+ company owner (direct or indirect) whose association date is in
@@ -148,11 +149,21 @@ def _day(s: str) -> date | None:
         return None
 
 
+def is_rehab_hospital_ccn(ccn: str) -> bool:
+    """Freestanding inpatient rehab hospitals are numbered xx3025-xx3099.
+    CMS's SUBGROUP - REHABILITATION flag also marks general hospitals that
+    only have a rehab unit (CCN xxT...) or are listed under their main
+    number (Medical City Decatur 450271): those are left out, Tyler's open
+    question 4 (2026-11-30 backfill: 6 of 15 flagged hospitals)."""
+    tail = (ccn or "").strip()[2:]
+    return len(tail) == 4 and tail.isdigit() and 3025 <= int(tail) <= 3099
+
+
 def _providers(kind: str, path: Path) -> dict[str, dict]:
     """enrollment id -> {ccn, name, state, city} for the providers in scope."""
     out = {}
     for r in _rows(path):
-        if kind == "rehab" and r.get("SUBGROUP - REHABILITATION") != "Y":
+        if kind == "rehab" and (r.get("SUBGROUP - REHABILITATION") != "Y" or not is_rehab_hospital_ccn(r.get("CCN"))):
             continue
         if not r.get("CCN"):
             continue
@@ -310,7 +321,7 @@ def _enrollment_index(kind: str, path: Path) -> dict[str, dict]:
     """ccn -> {ids, legal, name, state, city} for providers in scope."""
     out: dict[str, dict] = {}
     for r in _rows(path):
-        if kind == "rehab" and r.get("SUBGROUP - REHABILITATION") != "Y":
+        if kind == "rehab" and (r.get("SUBGROUP - REHABILITATION") != "Y" or not is_rehab_hospital_ccn(r.get("CCN"))):
             continue
         c = (r.get("CCN") or "").strip()
         if not c:
