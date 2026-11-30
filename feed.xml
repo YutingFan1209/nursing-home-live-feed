@@ -4,7 +4,63 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-11-30T17:26:57.684247+00:00</updated>
+  <updated>2026-11-30T17:33:11.312070+00:00</updated>
+  <entry>
+    <id>urn:uuid:29837ff9-4a4e-4443-9bf1-bd3d27ff192a</id>
+    <title>Midwest Health acquires Homestead Assisted Living (KS)</title>
+    <link href="https://seniorhousingnews.com/2025/12/10/midwest-health-acquires-15-assisted-living-communities-in-milestone-deal/#:~:text=Homestead%20Assisted%20Living"/>
+    <updated>2026-11-30T17:23:42.558376+00:00</updated>
+    <summary>Facilities: Homestead Assisted Living; Source: Senior Housing News</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:655b0054-050f-4971-99d5-779c4204a128</id>
+    <title>Trilogy Health Services acquires 14 facilities in IN, OH (IN, OH)</title>
+    <link href="https://seniorhousingnews.com/2025/12/17/trilogy-health-services-acquires-kingston-healthcare-14-senior-living-communities/#:~:text=Trilogy%20Health%20Services"/>
+    <updated>2026-11-30T17:23:27.298393+00:00</updated>
+    <summary>Source: Senior Housing News</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:abf816ef-b58b-4a5c-85de-32a1dbe243ad</id>
+    <title>Cascade Capital Group — new owner in IL, MO, TN, LA, MS, AL, GA (IL, MO, TN, LA, MS, AL, GA)</title>
+    <link href="https://skillednursingnews.com/2025/12/7-state-skilled-nursing-portfolio-sells-for-545-million/#:~:text=Cascade%20Capital%20Group"/>
+    <updated>2026-11-30T17:21:58.525914+00:00</updated>
+    <summary>$545.00M; Source: Skilled Nursing News</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ad58284-6d94-409a-ba0a-08a7885ed72a</id>
+    <title>ReGen Healthcare to acquire 175 facilities from Genesis Healthcare</title>
+    <link href="https://skillednursingnews.com/2025/12/sale-of-nursing-home-giant-genesis-stalls-in-court-with-judge-seeking-mathematical-comparison-of-bids/#:~:text=ReGen%20Healthcare"/>
+    <updated>2026-11-30T17:21:43.375491+00:00</updated>
+    <summary>$155.00M; Source: Skilled Nursing News</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:23dd63da-5f82-4c76-b5ad-b5e06adcf850</id>
+    <title>Sale of Sandstone Spring Valley (NV)</title>
+    <link href="https://skillednursingnews.com/2025/12/skilled-nursing-dealbook-saber-expands-pennsylvania-footprint-vegas-facility-sells-for-52m/#:~:text=Sandstone%20Spring%20Valley"/>
+    <updated>2026-11-30T17:21:32.588809+00:00</updated>
+    <summary>Facilities: Sandstone Spring Valley; $52.00M; Source: Skilled Nursing News</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fc274642-a572-4181-92d0-485d4bd44c46</id>
+    <title>a facility in MI — financing (MI)</title>
+    <link href="https://skillednursingnews.com/2025/12/skilled-nursing-dealbook-saber-expands-pennsylvania-footprint-vegas-facility-sells-for-52m/#:~:text=Beacon%20Hill%20at%20Eastgate"/>
+    <updated>2026-11-30T17:21:32.588809+00:00</updated>
+    <summary>Facilities: Beacon Hill at Eastgate; $175.00M financing; Source: Skilled Nursing News</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c24c4a78-0520-4697-b114-f79f6a24c93d</id>
+    <title>Saber Healthcare Group acquires Bristol Health and Rehab Center and 3 more (PA)</title>
+    <link href="https://skillednursingnews.com/2025/12/skilled-nursing-dealbook-saber-expands-pennsylvania-footprint-vegas-facility-sells-for-52m/#:~:text=Bristol%20Health%20and%20Rehab%20Center"/>
+    <updated>2026-11-30T17:21:32.588809+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: Bristol Health and Rehab Center, Rose Meadows Health and Rehab Center, Terrace Health and Rehab Center, Perry Health and Rehab Center; Source: Skilled Nursing News</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:792a52cb-3c61-477b-bdb3-621600832c8c</id>
+    <title>CareTrust REIT acquires 13 facilities</title>
+    <link href="https://skillednursingnews.com/2025/12/biggest-nursing-home-deals-of-2025-from-insider-bids-to-global-growth/#:~:text=CareTrust%20REIT"/>
+    <updated>2026-11-30T17:21:16.082194+00:00</updated>
+    <summary>$437.00M; Source: Skilled Nursing News</summary>
+  </entry>
   <entry>
     <id>urn:uuid:4e7b93e3-01d3-439a-bb43-38a67a83fcb5</id>
     <title>Saber Healthcare acquires 4 facilities in PA (PA)</title>
@@ -13,346 +69,290 @@
     <summary>Effective 2025-12-01; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:769c5672-00b0-4737-b282-b63c004532b0</id>
-    <title>Traditions Health sells to VitalCaring Group (AL, AZ, KS, LA, MO, MS, NE, NV, OK, TX)</title>
-    <link href="https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/#:~:text=VitalCaring%20Group"/>
-    <updated>2026-11-30T16:47:18.009552+00:00</updated>
-    <summary>Source: Hospice News</summary>
+    <id>urn:uuid:1358cc0f-f553-4a5f-8cd8-c3119f1deb90</id>
+    <title>The Ensign Group acquires Portage County Health Care Center from Portage County (WI)</title>
+    <link href="https://skillednursingnews.com/2025/12/reputation-vs-affordability-inside-the-sale-of-a-county-owned-nursing-home-to-ensign-amid-protests/#:~:text=Portage%20County%20Health%20Care%20Center"/>
+    <updated>2026-11-30T17:21:04.634460+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: Portage County Health Care Center; $2.70M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e458d5f1-8d19-42b5-acdb-18891311daa5</id>
-    <title>Traditions Health sells to Mission Healthcare (CA, OR)</title>
-    <link href="https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/#:~:text=Mission%20Healthcare"/>
-    <updated>2026-11-30T16:47:18.009552+00:00</updated>
-    <summary>Source: Hospice News</summary>
+    <id>urn:uuid:5a61ad1c-5feb-45cf-a746-be94bc0bca04</id>
+    <title>Sale of Edgewater Health and Rehabilitation and 1 more to an institutional capital buyer (CO)</title>
+    <link href="https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-172-bed-denver-portfolio-sold-with-new-ensign-lease-80-bed-ny-facility-completes-sale/#:~:text=Edgewater%20Health%20and%20Rehabilitation"/>
+    <updated>2026-11-30T17:20:54.068169+00:00</updated>
+    <summary>Facilities: Edgewater Health and Rehabilitation, The Rehabilitation Center at Sandalwood; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
-    <title>Traditions Health sells to The Care Team (IL, IN, OH, VA)</title>
-    <link href="https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/"/>
-    <updated>2026-11-30T16:47:18.009552+00:00</updated>
-    <summary>Source: Hospice News</summary>
+    <id>urn:uuid:ce927c86-18d5-4a08-9382-6ceccbb989db</id>
+    <title>CLRNC Operating acquires Clinton Rehabilitation and Nursing Center from Clinton County (NY)</title>
+    <link href="https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-172-bed-denver-portfolio-sold-with-new-ensign-lease-80-bed-ny-facility-completes-sale/#:~:text=Clinton%20Rehabilitation%20and%20Nursing%20Center"/>
+    <updated>2026-11-30T17:20:54.068169+00:00</updated>
+    <summary>Facilities: Clinton Rehabilitation and Nursing Center; $5.50M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:fc4e362b-b904-48f3-9706-1a983ad7a64d</id>
-    <title>Good Samaritan Hospital sells to CommonSpirit Health at Home (IN)</title>
-    <link href="https://hospicenews.com/2025/12/22/hospice-ma-sees-strongest-quarter-since-2021/#:~:text=CommonSpirit%20Health%20at%20Home"/>
-    <updated>2026-11-30T16:46:44.552614+00:00</updated>
-    <summary>Source: Hospice News</summary>
+    <id>urn:uuid:44c22ffc-e408-4e42-b4f0-b8b429917786</id>
+    <title>a facility in KS — financing (KS)</title>
+    <link href="https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-172-bed-denver-portfolio-sold-with-new-ensign-lease-80-bed-ny-facility-completes-sale/#:~:text=Meadowlark%20Hills"/>
+    <updated>2026-11-30T17:20:54.068169+00:00</updated>
+    <summary>Facilities: Meadowlark Hills; $53.80M financing; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:bc568019-c8fd-473a-a0fa-b4256716c502</id>
-    <title>LifeCare Home Health — new owner</title>
-    <link href="https://hospicenews.com/2025/12/22/hospice-ma-sees-strongest-quarter-since-2021/#:~:text=Infinity%20Hospice%20Care"/>
-    <updated>2026-11-30T16:46:44.552614+00:00</updated>
-    <summary>Facilities: Infinity Hospice Care; Source: Hospice News</summary>
+    <id>urn:uuid:1e395d46-13d5-42e9-9c73-12ba1e1e805c</id>
+    <title>CareTrust acquires 6 facilities</title>
+    <link href="https://skillednursingnews.com/2026/01/caretrust-acquires-mid-atlantic-skilled-nursing-portfolio-for-about-142-million/"/>
+    <updated>2026-11-30T17:20:46.595944+00:00</updated>
+    <summary>Effective 2026-01-01; $142.00M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:f4c325cd-8f61-45b7-a747-d97de1a73536</id>
-    <title>Uplift Hospice — new owner in AZ (AZ)</title>
-    <link href="https://hospicenews.com/2025/12/22/hospice-ma-sees-strongest-quarter-since-2021/#:~:text=Grace%20Hospice%20%26%20Palliative%20Care"/>
-    <updated>2026-11-30T16:46:44.552614+00:00</updated>
-    <summary>Facilities: Grace Hospice &amp; Palliative Care; Source: Hospice News</summary>
+    <id>urn:uuid:ddd75eef-4102-4e4d-9a16-eb0a6341c14c</id>
+    <title>Autumn Lake acquires a facility in CT (CT)</title>
+    <link href="https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-intelycare-acquires-carerev-to-create-workforce-staffing-powerhouse-for-clinical-labor-3-snf-washington-portfolio-sold/#:~:text=Autumn%20Lake"/>
+    <updated>2026-11-30T17:20:32.773629+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2e4358d7-e7fd-4b63-aa51-5912aae980bd</id>
-    <title>UnitedHealth Group sells to The Pennant Group (TN, AL, GA)</title>
-    <link href="https://hospicenews.com/2025/12/22/hospice-ma-sees-strongest-quarter-since-2021/#:~:text=The%20Pennant%20Group"/>
-    <updated>2026-11-30T16:46:44.552614+00:00</updated>
-    <summary>$146.00M; Source: Hospice News</summary>
+    <id>urn:uuid:d85eca2d-9b8d-4214-a9af-163c83b5f904</id>
+    <title>Sale of 3 facilities in DC · Buyer not disclosed (DC)</title>
+    <link href="https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-intelycare-acquires-carerev-to-create-workforce-staffing-powerhouse-for-clinical-labor-3-snf-washington-portfolio-sold/"/>
+    <updated>2026-11-30T17:20:32.773629+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c8b8b7d2-9817-4b9e-a7d3-18426dfb713d</id>
-    <title>Control change at Cadre Hospice (Inspire Hospice and Palliative Care)</title>
-    <link href="https://hospicenews.com/2025/12/30/the-hospice-ma-locomotive-gains-momentum-in-2025/#:~:text=Cadre%20Hospice"/>
-    <updated>2026-11-30T16:46:35.881728+00:00</updated>
-    <summary>Effective 2025-12-01; Facilities: Cadre Hospice; Source: Hospice News</summary>
+    <id>urn:uuid:a009009b-99fb-4de5-bff3-19aa180ffb73</id>
+    <title>US Healthcare Group acquires Supersonic Portfolio (WA)</title>
+    <link href="https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-intelycare-acquires-carerev-to-create-workforce-staffing-powerhouse-for-clinical-labor-3-snf-washington-portfolio-sold/#:~:text=Supersonic%20Portfolio"/>
+    <updated>2026-11-30T17:20:32.773629+00:00</updated>
+    <summary>Effective 2025-12-08; Facilities: Supersonic Portfolio; $43.50M; $43.50M financing; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c6d1c9be-0c5b-4f9f-916a-277074e96d39</id>
-    <title>Andwell Health Partners acquires Gosnell Memorial Hospice House from Hospice of Southern Maine (ME)</title>
-    <link href="https://hospicenews.com/2026/01/15/andwell-health-partners-merges-with-hospice-of-southern-maine/#:~:text=Gosnell%20Memorial%20Hospice%20House"/>
-    <updated>2026-11-30T16:46:12.636628+00:00</updated>
-    <summary>Effective 2026-04-01; Facilities: Gosnell Memorial Hospice House; Source: Hospice News</summary>
+    <id>urn:uuid:e70a7e35-b860-45d7-99ea-a1b8e920ab80</id>
+    <title>Sale of 4 facilities in OH to an East Coast capital group partnered (OH)</title>
+    <link href="https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-larry-h-miller-senior-health-acquires-kissito-healthcare-4-snf-portfolio-sold/"/>
+    <updated>2026-11-30T17:20:19.397360+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:fe72eac1-22dc-4960-a3a0-9a636e520510</id>
-    <title>Control change at HomeCare &amp; Hospice of the Valley (HomeCare &amp; Hospice of the Valley) (CO)</title>
-    <link href="https://hospicenews.com/2026/01/16/homecare-hospice-of-the-valley-affiliates-with-sangre-de-cristo-community-care/#:~:text=Sangre%20de%20Cristo%20Community%20Care"/>
-    <updated>2026-11-30T16:46:03.356394+00:00</updated>
-    <summary>Facilities: HomeCare &amp; Hospice of the Valley; Source: Hospice News</summary>
+    <id>urn:uuid:9318392f-6fd7-4eb5-b33a-f1c77c3a01cf</id>
+    <title>Larry H. Miller Senior Health acquires 6 facilities in VA from Kissito Healthcare (VA)</title>
+    <link href="https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-larry-h-miller-senior-health-acquires-kissito-healthcare-4-snf-portfolio-sold/"/>
+    <updated>2026-11-30T17:20:19.397360+00:00</updated>
+    <summary>Effective 2026-01-01; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:39c361f3-d518-4553-a17f-ba9869a3b638</id>
-    <title>InvestSouth sells to Interim HealthCare (GA, SC)</title>
-    <link href="https://hospicenews.com/2026/01/16/interim-healthcare-acquires-its-second-largest-franchise/#:~:text=InvestSouth"/>
-    <updated>2026-11-30T16:45:54.833299+00:00</updated>
-    <summary>Source: Hospice News</summary>
+    <id>urn:uuid:17613bfe-337f-4d6d-a26e-3795cb179a80</id>
+    <title>PACS Group acquires 2 facilities in AK (AK)</title>
+    <link href="https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-pacs-expands-with-acquisitions-of-3-post-acute-operations-and-4-facility-properties/#:~:text=PACS%20Group"/>
+    <updated>2026-11-30T17:19:43.141725+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b9e46925-b23c-42fe-9c78-ff570298f63d</id>
-    <title>Heart to Heart Hospice acquires a facility in OK (OK)</title>
-    <link href="https://hospicenews.com/2026/01/21/heart-to-heart-hospice-acquires-oklahoma-agency/"/>
-    <updated>2026-11-30T16:45:48.217140+00:00</updated>
-    <summary>Source: Hospice News</summary>
+    <id>urn:uuid:a5ff9fe9-dedf-401f-9fc4-9965b621f9ae</id>
+    <title>PACS Group acquires Sierra Valley Rehab Center (CA)</title>
+    <link href="https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-pacs-expands-with-acquisitions-of-3-post-acute-operations-and-4-facility-properties/#:~:text=Sierra%20Valley%20Rehab%20Center"/>
+    <updated>2026-11-30T17:19:43.141725+00:00</updated>
+    <summary>Facilities: Sierra Valley Rehab Center, Apache Junction Health Center; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e17e2fe8-71fc-4adf-928b-c79e00bebb63</id>
-    <title>Superior Health Holdings acquires Pulse Home Health &amp; Hospice (LA)</title>
-    <link href="https://hospicenews.com/2026/02/04/superior-health-acquires-pulse-home-health-and-hospice/#:~:text=Pulse%20Home%20Health%20%26%20Hospice"/>
-    <updated>2026-11-30T16:45:37.657389+00:00</updated>
-    <summary>Facilities: Pulse Home Health &amp; Hospice; Source: Hospice News</summary>
+    <id>urn:uuid:c7711b19-1340-4171-9d40-aa8280ec743f</id>
+    <title>The Ensign Group acquires Agave Grove Post Acute (AZ)</title>
+    <link href="https://skillednursingnews.com/2026/02/nursing-home-giant-expands-footprint-in-arizona-texas-and-wisconsin/#:~:text=Agave%20Grove%20Post%20Acute"/>
+    <updated>2026-11-30T17:19:26.398912+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: Agave Grove Post Acute; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:231522bb-f8de-416a-8334-63e5d58667cb</id>
-    <title>Choice Health at Home acquires Alliant Home Health and 1 more from Alliant Living (CO)</title>
-    <link href="https://hospicenews.com/2026/02/17/choice-health-at-home-acquires-alliant-home-health-palliative-care-hospice/#:~:text=Alliant%20Palliative%20Care%20and%20Hospice"/>
-    <updated>2026-11-30T16:45:24.792708+00:00</updated>
-    <summary>Effective 2025-11-12; Facilities: Alliant Home Health, Alliant Palliative Care and Hospice; Source: Hospice News</summary>
+    <id>urn:uuid:2d7dae96-b65f-4025-91a2-5b7792a0eed0</id>
+    <title>The Ensign Group acquires Wylie Oaks Healthcare and Rehabilitation and 2 more (TX)</title>
+    <link href="https://skillednursingnews.com/2026/02/nursing-home-giant-expands-footprint-in-arizona-texas-and-wisconsin/#:~:text=Wylie%20Oaks%20Healthcare%20and%20Rehabilitation"/>
+    <updated>2026-11-30T17:19:26.398912+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: Wylie Oaks Healthcare and Rehabilitation, The Chateau Waco, Sunset Valley Rehabilitation and Healthcare Center; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7427c216-a972-4eef-af35-e6590ed13e36</id>
-    <title>Enhabit to sell to Kinderhook Industries</title>
-    <link href="https://hospicenews.com/2026/02/24/what-enhabits-1-1b-acquisition-means-for-the-hospice-landscape/#:~:text=Kinderhook%20Industries"/>
-    <updated>2026-11-30T16:45:11.244657+00:00</updated>
-    <summary>$1100.00M; Source: Hospice News</summary>
+    <id>urn:uuid:e99c9e93-3da8-4e51-81cf-e214c4b80440</id>
+    <title>Control change at 11 facilities in MA (Next Step Healthcare) (MA)</title>
+    <link href="https://skillednursingnews.com/2026/02/next-step-properties-placed-in-receivership-icare-tasked-with-interim-operations/"/>
+    <updated>2026-11-30T17:19:14.914146+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:731b157f-ca55-477a-a3e4-2b68e481826a</id>
-    <title>Uplift Hospice acquires Autumn View Hospice (GA)</title>
-    <link href="https://hospicenews.com/2026/02/25/uplift-hospice-purchases-autumn-view-in-georgia/"/>
-    <updated>2026-11-30T16:45:04.794484+00:00</updated>
-    <summary>Facilities: Autumn View Hospice; Source: Hospice News</summary>
+    <id>urn:uuid:f58e1e4a-aa77-46d4-948a-b20b4b84c6be</id>
+    <title>MFA acquires Kensington Place and 2 more from Lutheran Social Services (OH)</title>
+    <link href="https://skillednursingnews.com/2026/02/skilled-nursing-dealbook-arizona-nonprofit-sells-for-30m-plus-viventium-acquires-apploi/#:~:text=Kensington%20Place"/>
+    <updated>2026-11-30T17:18:56.874927+00:00</updated>
+    <summary>Facilities: Kensington Place, Lutheran Village of Ashland, The Good Shepherd Health and Rehabilitation Center; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:59322b8d-c513-4cd2-a7e2-94442b1b5b97</id>
-    <title>Visiting Nurse Association of Texas acquires Faith Presbyterian Hospice from Forefront Living (TX)</title>
-    <link href="https://hospicenews.com/2026/03/11/vna-of-texas-to-take-over-operations-of-faith-presbyterian-hospice/#:~:text=Faith%20Presbyterian%20Hospice"/>
-    <updated>2026-11-30T16:44:40.812967+00:00</updated>
-    <summary>Facilities: Faith Presbyterian Hospice; Source: Hospice News</summary>
+    <id>urn:uuid:c1a9e8e3-1e8b-4072-9eaa-eea7c5e37742</id>
+    <title>Glencroft Center for Modern Aging sells Glencroft Center for Modern Aging (AZ)</title>
+    <link href="https://skillednursingnews.com/2026/02/skilled-nursing-dealbook-arizona-nonprofit-sells-for-30m-plus-viventium-acquires-apploi/#:~:text=Glencroft%20Center%20for%20Modern%20Aging"/>
+    <updated>2026-11-30T17:18:56.874927+00:00</updated>
+    <summary>Facilities: Glencroft Center for Modern Aging; $30.15M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6005a06c-a74c-4d7a-9224-31d023096d32</id>
-    <title>Control change at Empath Trustbridge Hospice (Empath Health) (FL)</title>
-    <link href="https://hospicenews.com/2026/04/07/empath-health-trustbridge-solidify-affiliation/#:~:text=Empath%20Trustbridge%20Hospice"/>
-    <updated>2026-11-30T16:44:17.494343+00:00</updated>
-    <summary>Facilities: Empath Trustbridge Hospice; Source: Hospice News</summary>
+    <id>urn:uuid:955096fd-d957-4e52-bba5-073b59049d1c</id>
+    <title>Control change at Wartburg Mount Vernon campus (ArchCare) (NY)</title>
+    <link href="https://skillednursingnews.com/2026/02/as-medicaid-falls-short-for-nursing-homes-some-providers-turn-to-integration-over-selling-or-closing/"/>
+    <updated>2026-11-30T17:18:43.002343+00:00</updated>
+    <summary>Facilities: Wartburg Mount Vernon campus; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:d9503f51-260b-4e95-b2a8-c14f57676498</id>
-    <title>Stillwater Hospice acquires Campbell County Health Hospice from Campbell County Health (WY)</title>
-    <link href="https://hospicenews.com/2026/05/08/stillwater-to-acquire-campbell-county-health-hospice/#:~:text=Campbell%20County%20Health%20Hospice"/>
-    <updated>2026-11-30T16:44:00.458099+00:00</updated>
-    <summary>Effective 2026-06-01; Facilities: Campbell County Health Hospice; Source: Hospice News</summary>
+    <id>urn:uuid:de5aa2ac-d8eb-4125-865f-995534dcd7c1</id>
+    <title>Welltower sells facility</title>
+    <link href="https://skillednursingnews.com/2026/02/rip-the-bandaid-welltower-to-divest-1-3b-of-integra-related-nursing-home-assets-800m-sold-in-4q/"/>
+    <updated>2026-11-30T17:18:36.426643+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c66e69f7-4351-45b2-ae62-fb4febacc742</id>
-    <title>Control change at Providence Home Health &amp; Hospice (OR)</title>
-    <link href="https://hospicenews.com/2026/05/18/compassus-providence-jv-to-move-forward-in-oregon/#:~:text=Providence%20Home%20Health%20%26%20Hospice"/>
-    <updated>2026-11-30T16:43:49.561064+00:00</updated>
-    <summary>Facilities: Providence Home Health &amp; Hospice; Source: Hospice News</summary>
+    <id>urn:uuid:c64d59de-f1bf-4464-8cb6-1aefec5d36f5</id>
+    <title>Sabra Health Care sells 7 facilities · Buyer not disclosed</title>
+    <link href="https://skillednursingnews.com/2026/02/sabra-ceo-skilled-nursing-ma-remains-relationship-driven-and-limited-in-2026/#:~:text=Sabra%20Health%20Care"/>
+    <updated>2026-11-30T17:18:25.437664+00:00</updated>
+    <summary>$51.00M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:dff5a20d-9ce4-4e9b-99c7-d3bbfd406089</id>
-    <title>Lucent Health Group acquires Chambers Home Health &amp; Hospice (TX)</title>
-    <link href="https://hospicenews.com/2026/06/10/lucent-health-group-acquires-chambers-home-health-hospice/#:~:text=Chambers%20Home%20Health%20%26%20Hospice"/>
-    <updated>2026-11-30T16:43:36.393105+00:00</updated>
-    <summary>Facilities: Chambers Home Health &amp; Hospice; Source: Hospice News</summary>
+    <id>urn:uuid:9d60f524-0e78-4dd9-88ae-c5d574eddea2</id>
+    <title>Sabra Health Care REIT — new owner</title>
+    <link href="https://skillednursingnews.com/2026/02/sabra-ceo-skilled-nursing-ma-remains-relationship-driven-and-limited-in-2026/#:~:text=Sabra%20Health%20Care%20REIT"/>
+    <updated>2026-11-30T17:18:25.437664+00:00</updated>
+    <summary>$20.00M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6215f55e-754e-4291-baf9-9418a48b9cb7</id>
-    <title>Control change at facility (Gentiva)</title>
-    <link href="https://hospicenews.com/2026/06/10/humana-divests-40-stake-in-gentiva-in-900m-deal/"/>
-    <updated>2026-11-30T16:43:29.795378+00:00</updated>
-    <summary>$900.00M; Source: Hospice News</summary>
+    <id>urn:uuid:f2152b00-0862-40e9-b776-78d816cfb31d</id>
+    <title>Sabra Health Care REIT acquires 4 facilities</title>
+    <link href="https://skillednursingnews.com/2026/02/sabra-ceo-skilled-nursing-ma-remains-relationship-driven-and-limited-in-2026/#:~:text=Sabra%20Health%20Care%20REIT"/>
+    <updated>2026-11-30T17:18:25.437664+00:00</updated>
+    <summary>$150.00M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:415c8588-0b25-4999-b559-c242c664ce92</id>
-    <title>Family Hospice acquires North Georgia Community Hospice LLC from North Georgia Community Hospice (GA)</title>
-    <link href="https://hospicenews.com/2026/07/15/family-hospice-acquires-north-georgia-community-hospice/#:~:text=North%20Georgia%20Community%20Hospice%20LLC"/>
-    <updated>2026-11-30T16:43:06.737817+00:00</updated>
-    <summary>Effective 2026-07-15; Facilities: North Georgia Community Hospice LLC; Source: Hospice News</summary>
+    <id>urn:uuid:484c0149-9bf8-4b4e-8fc8-dadada411822</id>
+    <title>Sale of Sunrise Country Manor to a regional operator (NE)</title>
+    <link href="https://skillednursingnews.com/2026/02/skilled-nursing-dealbook-280-beds-realigned-in-ohio-as-80-bed-nebraska-nursing-home-changes-hands/#:~:text=Sunrise%20Country%20Manor"/>
+    <updated>2026-11-30T17:18:04.922563+00:00</updated>
+    <summary>Facilities: Sunrise Country Manor; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:51db32f0-027a-48e4-ac6b-3b6a84dbbf5e</id>
-    <title>Control change at facility (Center for Hospice Care) (IN)</title>
-    <link href="https://hospicenews.com/2026/07/31/center-for-hospice-care-vna-hospice-nwi-affiliate/"/>
-    <updated>2026-11-30T16:42:52.739408+00:00</updated>
-    <summary>Source: Hospice News</summary>
+    <id>urn:uuid:672d602a-142e-49ad-885e-2d1086366134</id>
+    <title>LTC Properties sells 2 facilities in FL · Buyer not disclosed (FL)</title>
+    <link href="https://skillednursingnews.com/2026/02/ltc-execs-cite-private-capital-stroke-of-the-pen-risk-as-drag-on-nursing-home-investment/#:~:text=LTC%20Properties"/>
+    <updated>2026-11-30T17:17:51.470806+00:00</updated>
+    <summary>$42.00M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:aa0bc5e3-eb61-49bd-be9c-c2db2c5bd0d1</id>
-    <title>Control change at facility (Housecall Providers) (OR)</title>
-    <link href="https://hospicenews.com/2026/08/05/chapters-health-finalizes-housecall-providers-affiliation/#:~:text=Chapters%20Health%20System"/>
-    <updated>2026-11-30T16:42:45.610433+00:00</updated>
-    <summary>Facilities: Housecall Providers; Source: Hospice News</summary>
+    <id>urn:uuid:f8657469-1d72-4a41-8a7d-f39100077de3</id>
+    <title>LTC Properties sells 4 facilities in VA · Buyer not disclosed (VA)</title>
+    <link href="https://skillednursingnews.com/2026/02/ltc-execs-cite-private-capital-stroke-of-the-pen-risk-as-drag-on-nursing-home-investment/#:~:text=LTC%20Properties"/>
+    <updated>2026-11-30T17:17:51.470806+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2feadb43-9e3a-466a-b0b5-773d5fea6b2a</id>
-    <title>Circle of Life to acquire Washington Regional Hospice and 1 more from Washington Regional Health System (AR)</title>
-    <link href="https://hospicenews.com/2026/09/24/circle-of-life-to-acquire-washington-regional-hospice/#:~:text=Washington%20Regional%20Hospice"/>
-    <updated>2026-11-30T16:42:00.795533+00:00</updated>
-    <summary>Facilities: Washington Regional Hospice, Willard Walker Hospice Home; Source: Hospice News</summary>
+    <id>urn:uuid:a28b37c4-277f-4167-b956-fbb36bc7dd74</id>
+    <title>Capital Funding Group finances acquisition of 4 facilities in CO, AL, AZ (CO, AL, AZ)</title>
+    <link href="https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-welltower-affiliated-nursing-homes-sell-for-82-4m-multi-state-deal-secures-51-2m-in-financing/"/>
+    <updated>2026-11-30T17:17:18.337450+00:00</updated>
+    <summary>Effective 2026-02-02; $51.20M; $51.20M financing; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3a862f05-92e1-40b2-b564-b3eae34d2bf3</id>
-    <title>ECU Health sells to Liberty Home Care and Hospice (NC)</title>
-    <link href="https://hospicenews.com/2026/11/03/liberty-home-care-and-hospice-completes-ecu-health-acquisition/#:~:text=Liberty%20Home%20Care%20and%20Hospice"/>
-    <updated>2026-11-30T16:41:41.915440+00:00</updated>
-    <summary>Source: Hospice News</summary>
+    <id>urn:uuid:eace4148-60a9-46ac-b52d-0e100aea364f</id>
+    <title>Sale of Arcadia Medical Resort of Parkside (WA)</title>
+    <link href="https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-welltower-affiliated-nursing-homes-sell-for-82-4m-multi-state-deal-secures-51-2m-in-financing/#:~:text=Arcadia%20Medical%20Resort%20of%20Parkside"/>
+    <updated>2026-11-30T17:17:18.337450+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: Arcadia Medical Resort of Parkside; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:5c2690e2-4e87-4f19-9323-0536194aa3a8</id>
-    <title>SP LCS Bellevue OpCo, LLC acquires Clarendale at Bellevue Place from Bellevue Place Operations, LLC (TN)</title>
-    <link href="https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2025.pdf#page=2"/>
-    <updated>2026-11-30T16:19:12.739405+00:00</updated>
-    <summary>Effective 2025-12-10; Facilities: Clarendale at Bellevue Place; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs)</summary>
+    <id>urn:uuid:4ee1b010-43b4-4482-8e54-2aabc4866395</id>
+    <title>Hill Valley Healthcare acquires Lakeside Health &amp; Rehabilitation and 1 more from Welltower (VA)</title>
+    <link href="https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-welltower-affiliated-nursing-homes-sell-for-82-4m-multi-state-deal-secures-51-2m-in-financing/#:~:text=Lakeside%20Health%20%26%20Rehabilitation"/>
+    <updated>2026-11-30T17:17:18.337450+00:00</updated>
+    <summary>Effective 2026-01-13; Facilities: Lakeside Health &amp; Rehabilitation, Rosedale Health &amp; Rehabilitation; $82.40M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:eeef4628-1e62-4b45-bd91-a77e059d8f30</id>
-    <title>Sale of Saint Paul Senior Living · Buyer not disclosed (TN)</title>
-    <link href="https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-February2026.pdf#page=4"/>
-    <updated>2026-11-30T16:19:12.690242+00:00</updated>
-    <summary>Effective 2026-02-25; Facilities: Saint Paul Senior Living; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs)</summary>
+    <id>urn:uuid:471e306a-a32a-4731-9336-6472a5061306</id>
+    <title>Sale of Monument Rehabilitation and Care Center to the outgoing operator (NE)</title>
+    <link href="https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-ny-nursing-home-sells-for-75m-selectis-selling-2-facilities-to-journey-for-15-7m/#:~:text=Monument%20Rehabilitation%20and%20Care%20Center"/>
+    <updated>2026-11-30T17:16:54.846128+00:00</updated>
+    <summary>Facilities: Monument Rehabilitation and Care Center; $8.00M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:0ed468fd-9247-40c7-b8ee-bb20257b963e</id>
-    <title>Sale of Canterfield of Oak Ridge · Buyer not disclosed (TN)</title>
-    <link href="https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-February2026.pdf#page=4"/>
-    <updated>2026-11-30T16:19:12.673839+00:00</updated>
-    <summary>Effective 2026-02-25; Facilities: Canterfield of Oak Ridge; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs)</summary>
+    <id>urn:uuid:97e48d34-bafb-47d5-b430-2f378fdb6597</id>
+    <title>Excelsior Group acquires Union Plaza Care Center from Marx Development Group (NY)</title>
+    <link href="https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-ny-nursing-home-sells-for-75m-selectis-selling-2-facilities-to-journey-for-15-7m/#:~:text=Union%20Plaza%20Care%20Center"/>
+    <updated>2026-11-30T17:16:54.846128+00:00</updated>
+    <summary>Facilities: Union Plaza Care Center; $75.00M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6fb1c2ac-1508-4fba-b187-06662ead4cba</id>
-    <title>NHI Opco Crossville, LLC acquires Spring Arbor Crossville from Dominion Crossville, LLC (TN)</title>
-    <link href="https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-March2026.pdf#page=2"/>
-    <updated>2026-11-30T16:19:12.658393+00:00</updated>
-    <summary>Effective 2026-03-25; Facilities: Spring Arbor Crossville; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs)</summary>
+    <id>urn:uuid:4c4fea59-77d1-4a26-b0f7-1e9209d87340</id>
+    <title>Sale of a facility in MS to the same unnamed New Jersey-based operator (MS)</title>
+    <link href="https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-nursing-homes-change-hands-in-south-carolina-florida-and-mississippi/"/>
+    <updated>2026-11-30T17:16:32.245378+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:32ed8a3c-4fa8-41d9-b824-dd0a91b6cf79</id>
-    <title>NHI OpCo Maryville TN, LLC acquires Spring Arbor of Clover Hill from Dominion Maryville, LLC (TN)</title>
-    <link href="https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-March2026.pdf#page=2"/>
-    <updated>2026-11-30T16:19:12.641671+00:00</updated>
-    <summary>Effective 2026-03-25; Facilities: Spring Arbor of Clover Hill; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs)</summary>
+    <id>urn:uuid:0443822f-a602-4520-91d1-6c86debcdf50</id>
+    <title>MONTICELLOAM finances acquisition of a facility in NY (NY)</title>
+    <link href="https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-new-york-nursing-home-receives-84m-in-financing/"/>
+    <updated>2026-11-30T17:16:21.749070+00:00</updated>
+    <summary>$84.00M financing; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7317156c-034b-49e0-bf11-6b3b682b4db8</id>
-    <title>NHI Opco Bristol, LLC acquires Spring Arbor of Bristol from Dominion Bristol, LLC (TN)</title>
-    <link href="https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-March2026.pdf#page=2"/>
-    <updated>2026-11-30T16:19:12.624153+00:00</updated>
-    <summary>Effective 2026-03-25; Facilities: Spring Arbor of Bristol; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs)</summary>
+    <id>urn:uuid:13ce5175-cc2e-425c-b00c-ab60aa2fa46e</id>
+    <title>CIBC Bank USA finances acquisition of a facility in KS (KS)</title>
+    <link href="https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>$24.00M financing; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:86bf9bd6-65fd-4137-97f3-21e621f56dea</id>
-    <title>MCP Gallatin OpCo, LLC acquires The Capstone at Station Camp Assisted Living and Memory Care from Gallatin SLP, LLC (TN)</title>
-    <link href="https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-May2026.pdf#page=4"/>
-    <updated>2026-11-30T16:19:12.581677+00:00</updated>
-    <summary>Effective 2026-05-27; Facilities: The Capstone at Station Camp Assisted Living and Memory Care; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs)</summary>
+    <id>urn:uuid:16fafe12-7012-42c3-b658-a02a7c8c13a3</id>
+    <title>Sale of 5 facilities in OK to a Northeast-based private equity firm (OK)</title>
+    <link href="https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2ad1bfa5-f769-4047-9d09-8befc77f3bd0</id>
-    <title>MFA Steadman Opco, LLC acquires Asbury Place at Steadman Hill from Spring Oak Kingsport, LLC (TN)</title>
-    <link href="https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-June2026.pdf#page=2"/>
-    <updated>2026-11-30T16:19:08.133706+00:00</updated>
-    <summary>Effective 2026-06-24; Facilities: Asbury Place at Steadman Hill; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs)</summary>
+    <id>urn:uuid:08b27059-4403-4797-adee-36456cff33eb</id>
+    <title>CIBC Bank USA finances acquisition of a facility in NV (NV)</title>
+    <link href="https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>$34.00M financing; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1a45e7e7-7b21-402c-bd08-0108bcd3202d</id>
-    <title>TARPON SPRINGS OPCO, LLC acquires TRUSTWELL LIVING AT TARPON SPRINGS from ARC TARPON SPRINGS, INC (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964456-tarpon-springs-opco"/>
-    <updated>2026-11-30T15:35:57.731127+00:00</updated>
-    <summary>Effective 2026-11-06; Facilities: TRUSTWELL LIVING AT TARPON SPRINGS; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+    <id>urn:uuid:e6cdd4d5-364a-4a59-a5e4-7d025e00050c</id>
+    <title>Sale of a facility in NY (NY)</title>
+    <link href="https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>$7.00M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:afb6bbce-ca53-4537-b853-9246ffabb304</id>
-    <title>RIVERTOWN SENIOR CARE, LLC acquires RIVERTOWN SENIOR CARE from SARAH A ROPER (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968643-rivertown-senior-care"/>
-    <updated>2026-11-30T15:35:57.699801+00:00</updated>
-    <summary>Effective 2014-05-05; Facilities: RIVERTOWN SENIOR CARE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+    <id>urn:uuid:0d57d25b-a9dc-4eb2-acd6-39738e339d5e</id>
+    <title>CIBC Bank USA finances acquisition of 4 facilities in IL (IL)</title>
+    <link href="https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>$51.50M financing; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:03a98d47-a800-4bd9-bdc7-49b9312fbe8f</id>
-    <title>Kirkhaven SNF OPCO,  LLC acquires Kirkhaven Nursing &amp; Rehab from Kirkhaven Nursing &amp; Rehab (NY)</title>
-    <link href="https://health.data.ny.gov/Health/Health-Facility-General-Information/vn5v-hh5r#licensee-335668-kirkhaven-snf-opco"/>
-    <updated>2026-11-30T15:35:52.355757+00:00</updated>
-    <summary>Facilities: Kirkhaven Nursing &amp; Rehab; Source: New York DOH Health Facility List (HFIS)</summary>
+    <id>urn:uuid:d5cf04e4-b62d-420c-b547-2680436ab4e7</id>
+    <title>New lease: facility in TN (TN)</title>
+    <link href="https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b8b744cd-52eb-48bb-93d6-f5dc0ab87c39</id>
-    <title>American Eagle LifeCare Corporation sells Timberdale Trace (MN)</title>
-    <link href="https://seniorhousingnews.com/2026/11/18/senior-living-dealbook-chicago-pacific-founders-completes-61-5m-sale-sri-assumes-management-of-64th-community/#:~:text=Timberdale%20Trace"/>
-    <updated>2026-11-25T17:27:06.092740+00:00</updated>
-    <summary>Facilities: Timberdale Trace; Source: Senior Housing News</summary>
+    <id>urn:uuid:9c686905-bf56-460c-a558-4f926de3aef9</id>
+    <title>200th Seventh SNF Realty acquires Ellicott Center from Waterfront Land Associates (NY)</title>
+    <link href="https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/#:~:text=Ellicott%20Center"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>Facilities: Ellicott Center; $21.43M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ed5f6a4c-bf88-4888-b053-acf2bede41b8</id>
-    <title>A LOVELY FAMILY HOME INC. acquires a facility in FL (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966863-a-lovely-family-home"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-11-16; Facilities: A LOVELY FAMILY HOME INC.; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+    <id>urn:uuid:3f42ea54-2cf2-424c-959c-b6beb753e6ad</id>
+    <title>Sale of a facility in WY (WY)</title>
+    <link href="https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-cfg-provides-72-4m-bridge-loan-for-9-facility-portfolio-esis-20m-record-breaking-sale-in-wyoming/"/>
+    <updated>2026-11-30T17:15:19.699114+00:00</updated>
+    <summary>$20.00M; Source: Skilled Nursing News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:52915903-1460-41d5-96c2-c27b08ddc7e1</id>
-    <title>DELLA SENIOR CARE LLC acquires SOMERBY DR. PHILLIPS (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969452-della-senior-care"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-11-10; Facilities: SOMERBY DR. PHILLIPS; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3839663e-8fd6-463e-9d00-37f4ba7354ef</id>
-    <title>WEST MELBOURNE I AL OPCO, LLC acquires TRUSTWELL LIVING AT WEST MELBOURNE (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964760-west-melbourne-i-al-opco"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-11-06; Facilities: TRUSTWELL LIVING AT WEST MELBOURNE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4b9d478f-d43d-415c-825f-91247e6215d9</id>
-    <title>CREF4 DELRAY OWNER LLC acquires THE ASTOR AT DELRAY BEACH (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969397-cref4-delray-owner"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-30; Facilities: THE ASTOR AT DELRAY BEACH; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:52192e8d-2125-4dc5-9b6b-d0f8510ddeaa</id>
-    <title>LAND O'LAKES 2200, LLC acquires CHARTER SENIOR LIVING AT TERRA BELLA (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969410-land-olakes-2200"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-16; Facilities: CHARTER SENIOR LIVING AT TERRA BELLA; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:36c15e0b-ad7b-43f1-a6d4-12cdb9ab0730</id>
-    <title>SAVIMAR SOLUTIONS INC acquires SAVIMAR SOLUTIONS (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969884-savimar-solutions"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-15; Facilities: SAVIMAR SOLUTIONS; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d51bf9cc-f2fe-41a6-b6c4-0a5c5a202299</id>
-    <title>MG LOVELY HOME LLC acquires a facility in FL (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968639-mg-lovely-home"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-14; Facilities: MG LOVELY HOME LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a6e0c976-565a-41ef-9cff-304fd1e49f7f</id>
-    <title>4900 SE Willoughby Blvd Opco LLC acquires BARCLAY HOUSE OF STUART (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969213-4900-se-willoughby-blvd-opco"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-10; Facilities: BARCLAY HOUSE OF STUART; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:202fa45f-b4ae-47c6-94ad-d2d50c2c1ed7</id>
-    <title>Bradenton Opco, LLC acquires TRUSTWELL LIVING AT BRADENTON GARDENS (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11963949-bradenton-opco"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-09; Facilities: TRUSTWELL LIVING AT BRADENTON GARDENS; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:55ce11ae-e264-429f-a52f-c2ad6f507178</id>
-    <title>MARTINEZ FAMILY HOME LLC acquires a facility in FL (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965715-martinez-family-home"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-05; Facilities: MARTINEZ FAMILY HOME LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+    <id>urn:uuid:7fbc64b1-bb03-406f-93e5-aea0255cecef</id>
+    <title>Omega Healthcare Investors acquires 2 facilities in IN (IN)</title>
+    <link href="https://skillednursingnews.com/2026/04/omegas-gourmand-sees-nursing-home-sector-investments-as-long-term-secular-plays-amid-communicare-divestments/#:~:text=Omega%20Healthcare%20Investors"/>
+    <updated>2026-11-30T17:15:01.000458+00:00</updated>
+    <summary>Source: Skilled Nursing News</summary>
   </entry>
 </feed>
