@@ -380,11 +380,11 @@ STATUS_OVERRIDES = {
                                              "the article doesn't report it closing"),
     "f611d281-d348-42a7-b0f3-ec86c324cf60": ("reported", "Reported: the Alabama SHPDA notice says the transaction "
                                              "closed November 10, 2025; not yet confirmed by CMS"),
-    "955096fd-d957-4e52-bba5-073b59049d1c": "expected",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
-    "9d60f524-0e78-4dd9-88ae-c5d574eddea2": "expected",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
-    "2b6c5462-310c-45e8-8320-430064b059a3": "reported",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
-    "70332633-3889-4c74-9aa4-04f219b39fea": "expected",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
-    "315d6cc9-4c37-469c-97e0-ad9bd80001fa": "expected",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "955096fd-d957-4e52-bba5-073b59049d1c": ("expected", "Expected: the article reports the deal as agreed, not yet closed"),  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "9d60f524-0e78-4dd9-88ae-c5d574eddea2": ("expected", "Expected: the article reports the deal as agreed, not yet closed"),  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "2b6c5462-310c-45e8-8320-430064b059a3": ("reported", "Reported: the article reports the deal; no closing record yet"),  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "70332633-3889-4c74-9aa4-04f219b39fea": ("expected", "Expected: the article reports the deal as agreed, not yet closed"),  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "315d6cc9-4c37-469c-97e0-ad9bd80001fa": ("expected", "Expected: the article reports the deal as agreed, not yet closed"),  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
 }
 
 
