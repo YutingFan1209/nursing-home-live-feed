@@ -7,6 +7,15 @@ reported by multiple sources is stored only once.
 import hashlib
 import logging
 from rapidfuzz import fuzz
+
+
+def _held_ids() -> set[str]:
+    """Cards held back from the site (evals.holds). Missing file = none."""
+    try:
+        from evals.holds import held_ids
+        return {str(i) for i in held_ids()}
+    except Exception:
+        return set()
 logger = logging.getLogger(__name__)
 
 
@@ -345,6 +354,12 @@ def find_and_resolve_fuzzy_duplicate(deal_id, conn, ccns=None) -> str:
             if _completeness_score(new_deal) >= _completeness_score(other)
             else (other, new_deal)
         )
+        # A card already on the site stays the card: a new record that is
+        # rated more complete is held until checked, so keeping it took the
+        # live card off the site (Becker's HCA -> Deaconess hospice card,
+        # absorbed by a new Hospice News closing story 2026-11-30)
+        if keep is new_deal and other["id"] not in _held_ids():
+            keep, drop = other, new_deal
         merged_states = _merge_array_union(keep["states"], drop["states"])
         merged_facility_count = _merge_higher_count(keep["facility_count"], drop["facility_count"])
         merged_deal_value = _merge_first_non_null(keep["deal_value_m"], drop["deal_value_m"])

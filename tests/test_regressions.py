@@ -2128,3 +2128,32 @@ def test_tn_agenda_entry_without_fka_names_no_buyer():
     from scraper.con_tn import agenda_parties
     p = agenda_parties("Good Samaritan Society-Fairfield Glade dba The Preserve at Fairfield Glade")
     assert p["licensee"] is None and p["seller"] is None
+
+
+def test_fuzzy_dedup_keeps_the_live_card(monkeypatch):
+    """2026-11-30: a new Hospice News closing story, rated more complete,
+    absorbed the live Becker's HCA -> Deaconess card; the new card was held,
+    so the deal left the site. A live (not held) card is kept."""
+    import pipeline.dedup as dedup
+    cols = ["id", "acquiring_entity", "states", "facility_count", "deal_value_m",
+            "acquisition_date", "operator_names", "facility_names", "created_at"]
+    rows = {"new": ("new", "Deaconess Associations", ["TX", "VA"], 31, None, None, None, None, None),
+            "live": ("live", "Deaconess Associations", [], None, None, None, None, None, None)}
+    updates = []
+
+    class Cur:
+        description = [(c,) for c in cols]
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def execute(self, sql, args=None):
+            self.sql = sql
+            if sql.lstrip().startswith("UPDATE"):
+                updates.append((sql.split()[3], args))
+        def fetchone(self): return rows["new"]
+        def fetchall(self): return [rows["live"]]
+
+    conn = type("C", (), {"cursor": lambda self: Cur()})()
+    monkeypatch.setattr(dedup, "_held_ids", lambda: set())
+    assert dedup.find_and_resolve_fuzzy_duplicate("new", conn) == "live"
+    monkeypatch.setattr(dedup, "_held_ids", lambda: {"live"})   # a held card: completeness decides
+    assert dedup.find_and_resolve_fuzzy_duplicate("new", conn) == "new"
