@@ -66,7 +66,43 @@ def _strip_tags(text: str) -> str:
     return html.unescape(re.sub(r"<[^>]+>", "", text or "")).strip()
 
 
-def fetch_feed(url: str) -> list[dict]:
+CATCH_UP_MAX_DAYS = 60     # furthest back a catch-up read goes
+CATCH_UP_MAX_PAGES = 15
+
+
+def fetch_feed(url: str, since: Optional[datetime] = None) -> list[dict]:
+    """since: when this feed was last read. A feed lists only its latest
+    items (~10), and runs aren't daily, so stories published between runs
+    scrolled past unread: 80 Skilled Nursing News deal stories in a year
+    (found 2026-11-30). Reads back to `since` (at most 60 days), paging a
+    WordPress feed's older pages (?paged=N) when the first doesn't reach it."""
+    default_cutoff = datetime.now(timezone.utc) - timedelta(days=config.max_article_age_days)
+    cutoff = default_cutoff
+    if since is not None:
+        since = since if since.tzinfo else since.replace(tzinfo=timezone.utc)
+        cutoff = min(default_cutoff, max(since - timedelta(days=1),
+                                         datetime.now(timezone.utc) - timedelta(days=CATCH_UP_MAX_DAYS)))
+    articles = _fetch_feed_page(url, cutoff)
+    pageable = url.rstrip("/").endswith("/feed") and "google.com" not in url
+    page = 2
+    while pageable and cutoff < default_cutoff and page <= CATCH_UP_MAX_PAGES and _oldest_seen.get(url, cutoff) > cutoff:
+        before = _oldest_seen.get(url)
+        articles += _fetch_feed_page(f"{url}?paged={page}", cutoff, key=url)
+        if _oldest_seen.get(url) == before:      # empty or missing page: the feed ends here
+            break
+        page += 1
+    _oldest_seen.pop(url, None)
+    logger.info(f"Found {len(articles)} acquisition-related articles in {url}"
+                + (f" (read back to {cutoff:%Y-%m-%d}, {page - 1} page(s))" if cutoff < default_cutoff else ""))
+    return articles
+
+
+# url -> oldest entry date seen on the pages read so far
+_oldest_seen: dict[str, datetime] = {}
+
+
+def _fetch_feed_page(url: str, cutoff: datetime, key: Optional[str] = None) -> list[dict]:
+    key = key or url
     logger.info(f"Fetching RSS feed: {url}")
     # Fetch with requests, not feedparser's own urllib fetch: urllib uses the
     # interpreter's CA store, which this Python install doesn't have, so every
@@ -78,19 +114,21 @@ def fetch_feed(url: str) -> list[dict]:
         feed = feedparser.parse(resp.content)
     except Exception as e:
         logger.error(f"Failed to fetch feed {url}: {e}")
-        health.source_failed(f"RSS feed {url}", e)
+        if key == url:   # an older page missing is the feed's end, not a failure
+            health.source_failed(f"RSS feed {url}", e)
         return []
     if feed.bozo and not feed.entries:
         logger.error(f"Feed {url} returned no entries: {feed.get('bozo_exception')}")
-        health.source_failed(f"RSS feed {url}", feed.get("bozo_exception"))
+        if key == url:   # an older page missing is the feed's end, not a failure
+            health.source_failed(f"RSS feed {url}", feed.get("bozo_exception"))
         return []
 
     articles = []
-    cutoff = datetime.now(timezone.utc) - timedelta(days=config.max_article_age_days)
-
     for entry in feed.entries:
         try:
             published_at = _parse_date(entry)
+            if published_at and (key not in _oldest_seen or published_at < _oldest_seen[key]):
+                _oldest_seen[key] = published_at
             if published_at and published_at < cutoff:
                 continue
             article_url = unwrap_google_redirect(entry.get("link", "").strip())
@@ -117,7 +155,6 @@ def fetch_feed(url: str) -> list[dict]:
             logger.warning(f"Skipping entry in {url}: {e}")
             continue
 
-    logger.info(f"Found {len(articles)} acquisition-related articles in {url}")
     return articles
 
 

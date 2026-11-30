@@ -2157,3 +2157,28 @@ def test_fuzzy_dedup_keeps_the_live_card(monkeypatch):
     assert dedup.find_and_resolve_fuzzy_duplicate("new", conn) == "live"
     monkeypatch.setattr(dedup, "_held_ids", lambda: {"live"})   # a held card: completeness decides
     assert dedup.find_and_resolve_fuzzy_duplicate("new", conn) == "new"
+
+
+def test_feed_catch_up_pages_back_to_last_read(monkeypatch):
+    """2026-11-30: feeds list ~10 items and runs aren't daily, so 80 Skilled
+    Nursing News deal stories in a year were never read. A feed is now read
+    back to its last run, paging older WordPress pages."""
+    from datetime import datetime, timedelta, timezone
+    import scraper.rss as rss
+    now = datetime.now(timezone.utc)
+    pages = {1: [now - timedelta(days=d) for d in (1, 5, 9)], 2: [now - timedelta(days=d) for d in (12, 20, 30)],
+             3: [now - timedelta(days=d) for d in (40, 50)]}
+    fetched = []
+
+    def fake_get(url, timeout=30):
+        n = int(url.split("paged=")[1]) if "paged=" in url else 1
+        fetched.append(n)
+        items = "".join(f"<item><title>Acme acquires home {d:%m%d}</title><link>https://x.test/{n}/{d:%m%d}</link>"
+                        f"<pubDate>{d:%a, %d %b %Y %H:%M:%S} +0000</pubDate></item>" for d in pages.get(n, []))
+        return type("R", (), {"content": f"<rss><channel>{items}</channel></rss>".encode(), "status_code": 200})()
+    monkeypatch.setattr(rss, "_http_get", fake_get)
+    monkeypatch.setattr(rss, "_is_acquisition_related", lambda t: True)
+    got = rss.fetch_feed("https://x.test/feed/", since=now - timedelta(days=25))
+    assert fetched == [1, 2] and len(got) == 5          # back to day 20; day 30 is before the last run
+    fetched.clear()
+    assert len(rss.fetch_feed("https://x.test/feed/")) == 2 and fetched == [1]   # no since: last 7 days only

@@ -447,8 +447,11 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
     if not gmail_only:
         # RSS sources
         for source in get_active_sources("rss"):
+            with conn.cursor() as cur:      # read before _ensure_source stamps it with now
+                cur.execute("SELECT last_fetched_at FROM sources WHERE url = %s", (source.url,))
+                row = cur.fetchone()
             source_id = _ensure_source(source, conn)
-            for art in fetch_feed(source.url):
+            for art in fetch_feed(source.url, since=row[0] if row else None):
                 if not _article_exists(art["url"], conn):
                     art["source_id"] = source_id
                     new_articles.append(art)

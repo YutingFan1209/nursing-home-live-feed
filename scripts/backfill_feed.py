@@ -28,7 +28,7 @@ import psycopg2
 import main
 from config import get_config
 from pipeline.same_sale import resolve_new_deals
-from scraper.rss import _http_get, _parse_date
+from scraper.rss import _http_get, _is_acquisition_related, _parse_date, _strip_tags
 
 COST_PER_ARTICLE = 0.03   # rough estimate: extraction + second read per article (judge at deploy is extra)
 
@@ -46,6 +46,9 @@ def feed_items(feed_url: str, since: datetime, max_pages: int = 40) -> list[dict
             when = _parse_date(e)
             if when and when < since:
                 return items
+            # the daily run's deal-word filter (scraper.rss.fetch_feed)
+            if not _is_acquisition_related(_strip_tags(e.get("title", "")) + " " + _strip_tags(e.get("summary", ""))):
+                continue
             items.append({"url": e.get("link", "").strip(), "title": html.unescape(e.get("title", "")).strip(),
                           "published_at": when, "raw_text": None})
         time.sleep(2)   # polite: one page every 2 s
