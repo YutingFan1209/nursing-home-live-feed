@@ -300,6 +300,16 @@ FACILITY_TYPE_OVERRIDES = {
     # the source doesn't say what kind of home it is: kept off the site (hand review 2026-11-17)
     "aadc71e0-4dfa-4609-a666-d6001055b34c": "unknown",  # Welltower $49M "120-unit" in Broward FL
     "b48265b8-8a17-46af-a4dc-2dcf98f0116d": "assisted_living",  # LTC: the 17 are the senior housing homes, not the 3 SNFs
+    "1125399b-531a-482f-ba16-b6823ac5646a": "assisted_living",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "5e26c503-a11e-4d6d-8e59-061117833499": "assisted_living",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "1f0fcf6d-8094-4da9-8b5c-2e7913ad2a96": "assisted_living",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "ecee08b2-0d9c-44a5-b0db-a8dc951f5895": "assisted_living",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "25829e15-f268-48d6-a38b-eb84d929b737": "assisted_living",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "5826eb20-2c5f-404a-9b0c-5ea4c82ecac0": "assisted_living",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "b134916a-3575-4864-ae09-21c680244c3c": "assisted_living",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "107ec775-c2bf-4265-a3bd-3e5753ff83d0": "assisted_living",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "471a4641-e5e7-416a-867b-02b974d61f13": "assisted_living",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "405fadd7-1271-4cac-ba82-6171f3e8f2eb": "assisted_living",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
 }
 
 # Audit sample of 2026-11-17, verdicts confirmed by hand review: what the
@@ -337,6 +347,12 @@ DEAL_TYPE_OVERRIDES = {
     "aa0bc5e3-eb61-49bd-be9c-c2db2c5bd0d1": "control_change",         # Chapters Health / Housecall Providers affiliation
     "51db32f0-027a-48e4-ac6b-3b6a84dbbf5e": "control_change",         # Center for Hospice Care / VNA Hospice NWI affiliation
     "c8b8b7d2-9817-4b9e-a7d3-18426dfb713d": "control_change",         # Inspire / Cadre Hospice affiliation, December 2025
+    "fc274642-a572-4181-92d0-485d4bd44c46": "financing",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "955096fd-d957-4e52-bba5-073b59049d1c": "control_change",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "d5cf04e4-b62d-420c-b547-2680436ab4e7": "lease",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "471a4641-e5e7-416a-867b-02b974d61f13": "refinancing",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "5fd09c13-3455-4366-917c-8f65fc3cce86": "financing",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "a28b37c4-277f-4167-b956-fbb36bc7dd74": "acquisition_financing",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
 }
 # CCNs the exact-name match got wrong: same name, different home
 WRONG_CCNS = {
@@ -364,6 +380,11 @@ STATUS_OVERRIDES = {
                                              "the article doesn't report it closing"),
     "f611d281-d348-42a7-b0f3-ec86c324cf60": ("reported", "Reported: the Alabama SHPDA notice says the transaction "
                                              "closed November 10, 2025; not yet confirmed by CMS"),
+    "955096fd-d957-4e52-bba5-073b59049d1c": "expected",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "9d60f524-0e78-4dd9-88ae-c5d574eddea2": "expected",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "2b6c5462-310c-45e8-8320-430064b059a3": "reported",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "70332633-3889-4c74-9aa4-04f219b39fea": "expected",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
+    "315d6cc9-4c37-469c-97e0-ad9bd80001fa": "expected",  # SNN/SHN backfill, checker fix approved by the person 2026-11-30
 }
 
 
