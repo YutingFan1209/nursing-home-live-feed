@@ -27,6 +27,11 @@ FIELD_RULES = """- acquiring_entity, seller_entity and lender hold a party's NAM
   partner the article says bought ("12 Oaks and Silver Creek Capital"); one partner alone is wrong
 - seller_entity: the party that gave up ownership (a REIT selling buildings is the seller; a tenant
   operator leaving a lease is not)
+- When the transaction itself is a new lease (deal_type lease: "executed a new lease", an operator
+  transition on a landlord's buildings), the buyer field holds the incoming operator and the seller
+  field the landlord or the departing operator; the site shows them as "Operator" and "Landlord or
+  prior operator". Buying a home's operations, even subject to a lease ("acquired the operations of
+  seven facilities ... subject to long-term triple net leases"), is a purchase, not a lease
 - An existing owner raising its stake past 50% ("from 40% to 80%") is a purchase: that owner is the
   buyer and the rationale says it acquired majority control. A reshuffle that leaves no one with a
   new majority is not a purchase (a control change: buyer null)
