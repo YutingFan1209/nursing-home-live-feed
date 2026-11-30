@@ -695,7 +695,8 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
             cur.execute("SELECT last_fetched_at FROM sources WHERE url = %s", (CON_TN_INDEX_URL,))
             row = cur.fetchone()
         tn_last = row[0] if row else None
-        tn_due = tn_last is None or (datetime.now(tn_last.tzinfo) - tn_last).days >= TN_EVERY_DAYS
+        # calendar days: read on 11-16 -> due all day on 11-30, not from the same hour
+        tn_due = tn_last is None or (datetime.now().date() - tn_last.astimezone().date()).days >= TN_EVERY_DAYS
         if not tn_due:
             logger.info(f"TN CON agendas: last read {tn_last:%Y-%m-%d}, next after {TN_EVERY_DAYS} days; skipped")
         else:
