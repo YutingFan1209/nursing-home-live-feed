@@ -813,6 +813,8 @@ def main():
             deal["lender"] = tidy_lender(deal.get("lender"))
             if deal["source_type"] in ("rss", "edgar") and is_arranger(deal["lender"], deal.get("summary")):
                 deal["lender"] = None
+        from pipeline.deal_labels import confirm_pac
+        print(f"Hospice / rehab cards confirmed by CMS: {confirm_pac(deals)}")
         counts = group(deals, merged)
         for deal in deals:
             if deal.get("group_ccns") and deal["source_type"] != "ucc":

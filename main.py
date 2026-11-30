@@ -1347,6 +1347,10 @@ def _build_known_ccn_match(deal: dict, conn) -> list[dict]:
     with conn.cursor() as cur:
         cur.execute("SELECT ccn, provider_name, provider_state FROM cms_facilities WHERE ccn = ANY(%s)", (ccns,))
         facilities = {row[0]: row[1:] for row in cur.fetchall()}
+    # Hospice / rehab hospital CCNs aren't in cms_facilities (nursing homes
+    # only): the CMS card names each one (scraper/pac_owner_changes.py)
+    for ccn, site in (deal.get("_ccn_names") or {}).items():
+        facilities.setdefault(ccn, tuple(site))
     return [{
         "ccn":                  ccn,
         "provider_name":        facilities.get(ccn, (None, None))[0],

@@ -2227,3 +2227,16 @@ def test_hospice_list_change_detection():
     d = hospice_to_deal("FL", changes[0], "101500")
     assert d["extraction_model"] == "con_hospice_licence" and d["ccns"] == ["101500"]
     assert detect_hospice_changes("FL", rows, {}, lambda u: False)[0] == []  # first read = baseline
+
+
+def test_hospice_news_confirmed_by_cms_card_on_same_ccn():
+    from pipeline.deal_labels import confirm_pac
+    cms = {"id": "c", "source_type": "chow", "facility_type": "hospice", "provider_ccns": ["191510"],
+           "acquisition_date": "2025-11-14", "buyer": "SUPERIOR HEALTH HOLDINGS INC"}
+    news = {"id": "n", "source_type": "rss", "facility_type": "hospice", "deal_type": "ownership_change",
+            "provider_ccns": ["191510"], "published_at": "2026-02-04", "status": "reported"}
+    far = {**news, "id": "f", "published_at": "2027-01-04"}
+    back = {**news, "id": "b", "seller": "Superior Health Holdings"}  # CMS buyer is this deal's seller
+    assert confirm_pac([cms, news, far, back]) == 1
+    assert news["status"] == "confirmed" and "2025-11-14" in news["status_detail"]
+    assert far["status"] == "reported" and back["status"] == "reported"

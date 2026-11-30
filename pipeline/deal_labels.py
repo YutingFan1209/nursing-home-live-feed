@@ -315,6 +315,7 @@ FACILITY_TYPE_OVERRIDES = {
 # Audit sample of 2026-11-17, verdicts confirmed by hand review: what the
 # source supports where the text rules read it wrongly
 DEAL_TYPE_OVERRIDES = {
+    "93c0f41a-86eb-40ea-bd31-e461dccb324c": "ownership_change",       # WA CN: LLC membership interest sold to Heart to Heart Hospice (2026-11-30)
     "3695f66a-e176-4d49-b095-29520ed86b9a": "financing",              # MA $11M CIBC: purpose not stated
     "d59ee023-f879-48d9-bf66-cf3d733fe3ad": "financing",              # $180M BHI: purpose not stated
     "e1831ae2-f8ae-46fc-99cf-c05d8414967a": "acquisition_financing",  # bridge loans fund 4 IN purchases (+3 VA refi)
@@ -959,3 +960,43 @@ def label(d: dict, cms, facilities: list[str], today: date | None = None,
 def is_individual_filing(d: dict) -> bool:
     from pipeline.individual_owners import STATES
     return d.get("source_type") == "ucc" and d.get("ucc_state") in STATES and is_person(d.get("ucc_debtor"))
+
+
+# ── Hospice / rehab hospital: CMS confirmation ──────────────────────────
+# Their CCNs aren't in the nursing home CMS index, so a news story or state
+# notice about a hospice sale never turned Confirmed. The CMS hospice /
+# rehab cards (scraper/pac_owner_changes.py) are the record: a card on the
+# same CCN within PAC_CONFIRM_DAYS whose buyer isn't this deal's seller
+# confirms it (2026-11-30: 23 news / state hospice cards linked to CCNs).
+PAC_CONFIRM_DAYS = 183
+
+
+def confirm_pac(deals: list[dict]) -> int:
+    index: dict = {}
+    for d in deals:
+        if d.get("source_type") == "chow" and d.get("facility_type") in PAC_FACILITY_TYPES:
+            when = _day(d.get("acquisition_date")) or _day(d.get("published_at"))
+            for c in d.get("provider_ccns") or []:
+                index.setdefault(c, []).append((when, d))
+    n = 0
+    for d in deals:
+        if (d.get("source_type") == "chow" or d.get("facility_type") not in PAC_FACILITY_TYPES
+                or d.get("deal_type") != "ownership_change" or d.get("status") == "confirmed"
+                or d.get("id") in STATUS_OVERRIDES):
+            continue
+        when = _day(d.get("acquisition_date")) or _day(d.get("published_at"))
+        if not when:
+            continue
+        hits = [(w, c) for ccn in d.get("provider_ccns") or [] for w, c in index.get(ccn, [])
+                if w and abs((w - when).days) <= PAC_CONFIRM_DAYS
+                and not same_party(c.get("buyer"), d.get("seller"))]
+        if not hits:
+            continue
+        w, c = min(hits, key=lambda h: abs((h[0] - when).days))
+        kind = "hospice" if d.get("facility_type") == "hospice" else "hospital"
+        d["status"] = "confirmed"
+        d["status_detail"] = (f"Confirmed: CMS's {kind} owner records show {c.get('buyer') or 'a new owner'} "
+                              f"as owner from {w.isoformat()}")
+        d.pop("assumed_closed", None)
+        n += 1
+    return n

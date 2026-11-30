@@ -50,11 +50,20 @@ def main() -> None:
         # card already linked to it (scraper/pac_owner_changes.py)
         cur.execute("""SELECT m.provider_name, NULL, NULL, NULL, m.provider_state FROM cms_matches m
                        JOIN deals d ON d.id = m.deal_id
-                       WHERE m.ccn = %s AND d.extraction_model LIKE 'cms%%'
+                       WHERE m.ccn = %s AND d.extraction_model LIKE 'cms%%' AND m.provider_name IS NOT NULL
                        LIMIT 1""", (args.ccn,))
         home = cur.fetchone()
+    if not home or not home[0]:
+        # Not sold since 2023 (or its CMS card row has no name): CMS's hospice enrollment file still names it
+        import csv
+        from scraper import pac_owner_changes as pac
+        with open(pac.files("hospice")["enrollments"], encoding="latin-1", newline="") as f:
+            e = next((r for r in csv.DictReader(f) if r.get("CCN") == args.ccn), None)
+        if e:
+            home = (e.get("DOING BUSINESS AS NAME") or e["ORGANIZATION NAME"], e["ORGANIZATION NAME"],
+                    e.get("ADDRESS LINE 1"), e.get("CITY"), e.get("STATE"))
     if not home:
-        sys.exit(f"CCN {args.ccn} is not in cms_facilities or on a CMS hospice / rehab card")
+        sys.exit(f"CCN {args.ccn} is not in cms_facilities, on a CMS hospice / rehab card, or in CMS's hospice list")
     name, legal, address, city, state = home
     cur.execute("SELECT ccn, provider_name, match_method FROM cms_matches WHERE deal_id = %s", (deal_id,))
     current = cur.fetchall()
