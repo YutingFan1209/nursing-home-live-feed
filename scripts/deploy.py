@@ -83,8 +83,15 @@ def main() -> None:
     ap.add_argument("--judge-max", type=float, default=5.0, metavar="USD",
                     help="most to spend checking new cards (default $5); over it, they're held unchecked")
     ap.add_argument("--accept-drop", metavar="WHY", help="deploy although the gold score went down; WHY is kept in the score history")
+    ap.add_argument("--allow", metavar="CHECK=N", help="raise one predeploy limit for this run (e.g. new_records=230), "
+                    "only when the person approved that batch; needs --why, kept in the score history")
+    ap.add_argument("--why", metavar="WHY", help="why the person approved --allow")
     ap.add_argument("-m", "--message", default="", help="what changed, added to the commit message")
     a = ap.parse_args()
+
+    if a.allow and not a.why:
+        sys.exit("--allow needs --why (what the person approved)")
+    allow = [f"--allow={a.allow}"] if a.allow else []
 
     branch = git("rev-parse", "--abbrev-ref", "HEAD")
     if branch != "main":
@@ -96,7 +103,7 @@ def main() -> None:
     run(PY, "scripts/export_deals.py", str(deals))
 
     print("\n2/5 Predeploy check...")
-    if run(PY, "scripts/predeploy_check.py", str(deals), check=False).returncode != 0:
+    if run(PY, "scripts/predeploy_check.py", str(deals), *allow, check=False).returncode != 0:
         sys.exit("\nStopped: predeploy check failed. Nothing was deployed.")
 
     print("\n3/5 Claude check of new cards...")
@@ -120,7 +127,7 @@ def main() -> None:
             H.save({**prior, **new})
             print("  Re-exporting without the held cards...")
             run(PY, "scripts/export_deals.py", str(deals))
-            if run(PY, "scripts/predeploy_check.py", str(deals), check=False).returncode != 0:
+            if run(PY, "scripts/predeploy_check.py", str(deals), *allow, check=False).returncode != 0:
                 sys.exit("\nStopped: predeploy check failed. Nothing was deployed.")
     if prior:
         print(f"  {len(prior)} card(s) still held from earlier deploys: python -m evals.holds")
@@ -163,7 +170,8 @@ def main() -> None:
         HISTORY.parent.mkdir(parents=True, exist_ok=True)
         with open(HISTORY, "a") as f:
             f.write(json.dumps({"at": f"{datetime.now():%Y-%m-%d %H:%M}", "commit": commit, "score": now,
-                                **({"accepted_drop": a.accept_drop} if a.accept_drop else {})}) + "\n")
+                                **({"accepted_drop": a.accept_drop} if a.accept_drop else {}),
+                                **({"allowed": a.allow, "allowed_why": a.why} if a.allow else {})}) + "\n")
         print(f"Deployed gh-pages {commit}. Back on main.")
 
 

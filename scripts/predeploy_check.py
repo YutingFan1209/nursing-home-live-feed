@@ -95,6 +95,14 @@ if __name__ == "__main__":
     path = next((x for x in sys.argv[1:] if not x.startswith("--")), None)
     if not path:
         sys.exit(__doc__)
+    # --allow key=N: one limit raised for this run, when the person approved
+    # a known big batch (a backfill); every other limit still applies
+    for x in sys.argv[1:]:
+        if x.startswith("--allow="):
+            k, n = x.split("=", 2)[1:]
+            if k not in LIMITS:
+                sys.exit(f"--allow: unknown check {k!r}")
+            LIMITS[k] = max(LIMITS[k], int(n))
     counts, lines = check(json.load(open(path)), load_live())
     print("\n".join(lines))
     over = [k for k, v in counts.items() if v > LIMITS[k]]
