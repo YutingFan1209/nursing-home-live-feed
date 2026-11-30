@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-11-30T18:15:37.239613+00:00</updated>
+  <updated>2026-11-30T18:32:47.665388+00:00</updated>
   <entry>
     <id>urn:uuid:4582bfed-801e-413d-b1d5-ada7d47eb3c0</id>
     <title>CONTINENTAL MEDICAL SYSTEMS LLC acquires MIDAMERICA REHABILITATION HOSPITAL from SHAWNEE MISSION MEDICAL CENTER INC (KS)</title>
@@ -62,67 +62,25 @@
     <summary>Effective 2023-03-01; Facilities: TEMPLE REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:71108781-2b38-48db-9cda-8689f9947b26</id>
-    <title>PEARL HOSPICE HOLDCO LLC acquires RIVER VALLEY HOSPICE from UNITY HOSPICE CARE OF ARKANSAS LLC (AR)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-pearl-hospice-holdco-llc-2024-04-01"/>
+    <id>urn:uuid:eb46027e-96cf-4110-997f-831bd7faeee2</id>
+    <title>CARE HOSPICE, INC. acquires HOSPICE OF CHATTANOOGA and 1 more from ALTUS HOSPICE OF BEAUMONT, LP; HOSPICE OF CHATTANOOGA (TN, TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-care-hospice-inc-2023-10-02"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: RIVER VALLEY HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: HOSPICE OF CHATTANOOGA, ALTUS HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:514a555a-7da8-4e9f-b2e2-3b6fcd0fe30e</id>
-    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires a facility in MS from UNITY HOSPICE CARE LLC. (MS)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-arden-home-health-and-hospice-llc-2025-01-01"/>
+    <id>urn:uuid:bef26d8a-a621-4ff0-b76f-aab366d9b084</id>
+    <title>CELTIC HEALTHCARE INC &amp; QUALIFIED SUBSIDIARIES acquires RESIDENTIAL HOSPICE OF E MO from COMFORT HOSPICE OF MISSOURI LLC (MO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-celtic-healthcare-inc-qualified-subsidiaries-2023-10-02"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ARDEN OF NORTH MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: RESIDENTIAL HOSPICE OF E MO; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1e81d833-6c08-42b3-9326-85d788a75bf1</id>
-    <title>THE HEALTH CARE AUTHORITY OF THE CITY OF HUNTSVILLE acquires LINCOLN MEDICAL HOME HEALTH AND HOSPICE from LINCOLN MEDICAL HOME HEALTH &amp; HOSPICE (TN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-the-health-care-authority-of-the-city-of-huntsville-2023-07-17"/>
+    <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
+    <title>EMUNAH HOSPICE LLC acquires a facility in OH from MONTEFIORE HOME (OH)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-emunah-hospice-llc-2025-04-01"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: LINCOLN MEDICAL HOME HEALTH AND HOSPICE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:91de58b1-c67f-4fcd-af4b-9288242fcde8</id>
-    <title>AZORNA HEALTHCARE LLC acquires AZORNA HOSPICE AND PALLIATIVE CARE from PCH USA, LLC (AZ)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-azorna-healthcare-llc-2023-07-17"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: AZORNA HOSPICE AND PALLIATIVE CARE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3144b576-bf50-4bf9-b12c-8d3fb121d5e6</id>
-    <title>EH OF FORT WORTH LP acquires ENHABIT HOSPICE from L S AND S S, INC (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-eh-of-fort-worth-lp-2023-07-17"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e341241a-214e-4ca3-9da7-7a4475347559</id>
-    <title>VITAS HOSPICE SERVICES, LLC acquires ROTO-ROOTER, INC from COVENANT HOSPICE, INC. (FL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vitas-hospice-services-llc-2025-10-01"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ROTO-ROOTER, INC; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3b738c14-6e1c-415d-94cb-23d5a139feb1</id>
-    <title>DOVER HOSPICE, LLC acquires a facility in IL from CENTERED CARE HOSPICE AND PALLIATIVE LLC (IL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-dover-hospice-llc-2025-10-01"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: DOVER HOSPICE IL CHICAGO METRO, LLC; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f4e4cd8f-ec76-49e5-a3bf-653d31cd7f5e</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires EMBLEM HOSPICE GREEN VALLEY and 3 more from ARDENT HOSPICE &amp; PALLIATIVE CARE, INC.; QURA HOSPICE INC; VALOR HOSPICECARE LLC (AZ, CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-cornerstone-healthcare-inc-2024-07-01"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: EMBLEM HOSPICE GREEN VALLEY, VALOR HOSPICE, ARDENT HOSPICE, FIRST CALL HOSPICE SOUTH; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:aeb01a40-a2e1-4333-8061-9f03245562dd</id>
-    <title>TRINITY HOME HEALTH SERVICES acquires ABOVE &amp; BEYOND HOSPICE CARE from ABOVE &amp; BEYOND HOME HEALTH CARE INC (IA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-trinity-home-health-services-2023-07-17"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ABOVE &amp; BEYOND HOSPICE CARE; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: EMUNAH HOSPICE LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:c5695c9a-6f65-48fc-b5a3-564cb2394972</id>
@@ -132,18 +90,32 @@
     <summary>Facilities: HEARTLAND HOSPICE (JACKSONVILLE); Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7148de18-bb3e-4234-915a-a9b673cbf25a</id>
-    <title>POST ACUTE HOLDINGS LLC acquires NOTRE DAME HOSPICE OF GREATER BATON ROUGE from NOTRE DAME HEALTH SYSTEM (LA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-post-acute-holdings-llc-2024-10-01"/>
+    <id>urn:uuid:b5a0dcd0-2a45-4fb2-bd04-42f3a92d8dff</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH from LUMICARE HOSPICE, LLC (KS)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-traditions-health-llc-2024-01-05"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: NOTRE DAME HOSPICE OF GREATER BATON ROUGE; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:5cd18156-8f7a-4d74-82dc-6d66dfc293e7</id>
-    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires 2 facilities in MS from HOSPICE MINISTRIES, INC.; SOLACE HOSPICE INC (MS)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-arden-home-health-and-hospice-llc-2024-04-01"/>
+    <id>urn:uuid:551ff866-2c53-441f-934c-cccd7fd6dd24</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH from AREA COMMUNITY HOSPICE, INC (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-traditions-health-llc-2023-07-17"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ARDEN OF CENTRAL MISSISSIPPI LLC, ARDEN OF SOUTH MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9f2cdf8b-902d-463b-97b2-02d47453e6ac</id>
+    <title>INTERIM HEALTHCARE BRANCHES HOLDINGS INC acquires INTERIM HEALTHCARE SAN DIEGO HOSPICE from GIFT OF HOSPICE (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-interim-healthcare-branches-holdings-inc-2024-01-05"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: INTERIM HEALTHCARE SAN DIEGO HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3c04cc95-35ec-4f63-afc6-bd9077524e07</id>
+    <title>TL HOOPES ENTERPRISES LLC acquires SUMMIT HOSPICE ST GEORGE from SUMMIT ST GEORGE, LLC (UT)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-tl-hoopes-enterprises-llc-2024-01-05"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: SUMMIT HOSPICE ST GEORGE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:46de5e6f-64c2-4454-a9a6-cbf32c735544</id>
@@ -153,6 +125,90 @@
     <summary>Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
+    <id>urn:uuid:5b7d2c03-8e37-410f-b642-cc5dfd91cded</id>
+    <title>TRINITY HEALTH CORPORATION acquires MERCYONE HOSPICE from CHI NATIONAL HOME CARE, LLC (IA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-trinity-health-corporation-2023-07-17"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: MERCYONE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a2540a1a-4509-47d9-86b1-fed7960a5e9b</id>
+    <title>IMPACT HEALTHCARE, LLC acquires CROSSROADS HOSPICE VALLEJO from COMPREHENSIVE HOME HEALTH CARE &amp; HOSPICE, INC. (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-impact-healthcare-llc-2023-10-02"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: CROSSROADS HOSPICE VALLEJO; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:77528d8f-38bf-41b5-8dd0-81986362a9f8</id>
+    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (BROWARD) from HCR MANOR CARE SERVICES OF FLORIDA III, LLC (FL)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-10-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HEARTLAND HOSPICE (BROWARD); Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:96bb96bc-8f01-4139-88f7-3989bf5e0745</id>
+    <title>HOME HEALTH HOLDINGS LLP acquires A PATH OF CARE HOSPICE from VICTORY HOSPICE, INC. (OK)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-home-health-holdings-llp-2025-04-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: A PATH OF CARE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:514a555a-7da8-4e9f-b2e2-3b6fcd0fe30e</id>
+    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires a facility in MS from UNITY HOSPICE CARE LLC. (MS)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-arden-home-health-and-hospice-llc-2025-01-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: ARDEN OF NORTH MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:45842298-0064-404b-92de-5a37203ab729</id>
+    <title>ACARA HOSPICE LLC acquires a facility in TX from SDK SUNRISE LLC (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-acara-hospice-llc-2023-10-02"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: ACARA HOSPICE LLC; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1409668c-f06f-46ba-a667-4de2b9f79881</id>
+    <title>HOSPICE HOLDING WEST LLC acquires SOUTHERN GRACE HOSPICE from CANON HOSPICE LLC (LA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-holding-west-llc-2025-10-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: SOUTHERN GRACE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a5ad052c-4759-4382-ba40-9f7d09823afe</id>
+    <title>COMMCARE LOUISIANA acquires NOTRE DAME HOSPICE from NOTRE DAME HEALTH SYSTEM (LA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-commcare-louisiana-2024-10-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: NOTRE DAME HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e81d833-6c08-42b3-9326-85d788a75bf1</id>
+    <title>THE HEALTH CARE AUTHORITY OF THE CITY OF HUNTSVILLE acquires LINCOLN MEDICAL HOME HEALTH AND HOSPICE from LINCOLN MEDICAL HOME HEALTH &amp; HOSPICE (TN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-the-health-care-authority-of-the-city-of-huntsville-2023-07-17"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: LINCOLN MEDICAL HOME HEALTH AND HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cad859ea-532f-445a-b78d-2128dd85f2ed</id>
+    <title>REFINED HOSPICE LLC acquires REFINED HEALTHCARE SERVICES LLC from CHARTER HEALTHCARE OF WEST JORDAN, LLC (UT)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-refined-hospice-llc-2024-04-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: REFINED HEALTHCARE SERVICES LLC; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:300f39a6-5019-4a04-ae11-36503e4a6332</id>
+    <title>PROHEALTH HOME HEALTH &amp; HOSPICE, LLC acquires a facility in GA from ULTRA CARE HOSPICE LLC (GA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-prohealth-home-health-hospice-llc-2024-10-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: PROHEALTH HOSPICE-GEORGIA LLC; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fa0425e7-65dd-4436-bdba-3fb463c8f3d7</id>
+    <title>VETTER SENIOR LIVING acquires BROOKESTONE HOME HEALTH &amp; HOSPICE from REGIONAL WEST MEDICAL CENTER (NE)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vetter-senior-living-2024-10-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: BROOKESTONE HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:034fda96-2068-4f5c-9c2e-9d8d8e93b60b</id>
     <title>ODYSSEY HEALTHCARE LP, LLC acquires HEARTLAND HOSPICE (SYLVANIA) from VISITING NURSE HOSPICE AND HEALTH CARE (OH)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2025-04-01"/>
@@ -160,46 +216,11 @@
     <summary>Facilities: HEARTLAND HOSPICE (SYLVANIA); Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:eacd33d5-cac6-48a4-8987-b77d21f294c8</id>
-    <title>SOUTHERNCARE HOLDINGS, INC. acquires HEARTLAND HOSPICE (ATLANTA) and 3 more from IN HOME HEALTH LLC (GA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-southerncare-holdings-inc-2024-04-01"/>
+    <id>urn:uuid:e6b51039-4e6f-48bb-9d34-05066cb05c66</id>
+    <title>POST ACUTE HOLDINGS LLC acquires NOTRE DAME HOSPICE OF MISSISSIPPI from NOTRE DAME HEALTH SYSTEM (MS)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-post-acute-holdings-llc-2025-07-01"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HEARTLAND HOSPICE (ATLANTA), HEARTLAND HOSPICE (MACON), HEARTLAND HOSPICE (AUGUSTA), HEARTLAND HOSPICE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:5eb1df78-ba74-44de-84d0-52c4551dc447</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires ARDENT HOSPICE OF THE VALLEY from ARDENT HOSPICE &amp; PALLIATIVE CARE OF THE VALLEY, INC. (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-cornerstone-healthcare-inc-2024-01-05"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ARDENT HOSPICE OF THE VALLEY; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:883a901f-92c0-43fe-9b1c-f2fa8bb6e2d2</id>
-    <title>ARKANSAS HOSPICE, INC. acquires a facility in AR from SHARE FOUNDATION (AR)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-arkansas-hospice-inc-2024-04-01"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ARKANSAS HOSPICE, INC.; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e07ecfab-9668-48cb-97d8-b1b0d42f27a9</id>
-    <title>ADVANCED HOMECARE MANAGEMENT LLC acquires ENHABIT HOSPICE from UNITY HOSPICE (AZ)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-advanced-homecare-management-llc-2023-07-17"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:fcaaf47f-fa2d-48a7-a3e3-5248e8e5eca3</id>
-    <title>G &amp; C FAMILY HOMES LLC acquires ALLEGIANCE HOSPICE from GENTLE HEALTH SYSTEM, INC. (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-g-c-family-homes-llc-2023-10-02"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ALLEGIANCE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8582cbae-f65c-4b52-8d6b-89fa76c9f23b</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires BELLA TERRA HOSPICE OF THE DESERT from ARDENT HOSPICE OF THE DESERT, INC. (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-cornerstone-healthcare-inc-2024-04-01"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: BELLA TERRA HOSPICE OF THE DESERT; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: NOTRE DAME HOSPICE OF MISSISSIPPI; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:c9af5ba8-687c-4de8-90c8-b4fbb035ccde</id>
@@ -216,60 +237,25 @@
     <summary>Facilities: HEALTH AT HOME HOSPICE-AUSTIN LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:eb46027e-96cf-4110-997f-831bd7faeee2</id>
-    <title>CARE HOSPICE, INC. acquires HOSPICE OF CHATTANOOGA and 1 more from ALTUS HOSPICE OF BEAUMONT, LP; HOSPICE OF CHATTANOOGA (TN, TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-care-hospice-inc-2023-10-02"/>
+    <id>urn:uuid:e07ecfab-9668-48cb-97d8-b1b0d42f27a9</id>
+    <title>ADVANCED HOMECARE MANAGEMENT LLC acquires ENHABIT HOSPICE from UNITY HOSPICE (AZ)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-advanced-homecare-management-llc-2023-07-17"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HOSPICE OF CHATTANOOGA, ALTUS HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1311961e-603b-460d-aaaf-27e291515ac4</id>
-    <title>GEISS MED HOSPICE LLC acquires a facility in CA from MOUNTAIN VIEW HOSPICE (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-geiss-med-hospice-llc-2023-10-02"/>
+    <id>urn:uuid:b3320857-b749-4285-bd21-2ab03077d675</id>
+    <title>INSPIRE HEALTHCARE LLC acquires FAITH HOSPICE from LARKSFIELD PLACE RETIREMENT COMMUNITIES, INC. (KS)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-inspire-healthcare-llc-2023-10-02"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: GEISS MED HOSPICE LLC; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: FAITH HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:fb612fce-e6c2-4b40-a3ad-110fa6fb4e26</id>
-    <title>AHS GA OPERATIONS LLC acquires ARCUTRUS HOSPICE &amp; PALLIATIVE CARE from ARCTURUS HEALTHCARE LLC (GA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-ahs-ga-operations-llc-2025-04-01"/>
+    <id>urn:uuid:8bbd4452-455c-4ebf-a4ba-89b3a914316f</id>
+    <title>BENCHMARK HOSPICE LLC acquires a facility in TX from HOME HEALTH CARE OF HUNTSVILLE, CO. (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-benchmark-hospice-llc-2024-01-05"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ARCUTRUS HOSPICE &amp; PALLIATIVE CARE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a2540a1a-4509-47d9-86b1-fed7960a5e9b</id>
-    <title>IMPACT HEALTHCARE, LLC acquires CROSSROADS HOSPICE VALLEJO from COMPREHENSIVE HOME HEALTH CARE &amp; HOSPICE, INC. (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-impact-healthcare-llc-2023-10-02"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: CROSSROADS HOSPICE VALLEJO; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1409668c-f06f-46ba-a667-4de2b9f79881</id>
-    <title>HOSPICE HOLDING WEST LLC acquires SOUTHERN GRACE HOSPICE from CANON HOSPICE LLC (LA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-holding-west-llc-2025-10-01"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: SOUTHERN GRACE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:9fe5978b-f6de-4803-9d87-0949655d0923</id>
-    <title>ACG ACQUISITION LLC acquires ACG HOSPICE and 1 more from JOURNEY HOSPICE CARE OF HOUMA LOUISIANA ,LLC; JOURNEY HOSPICE OF ALABAMA, LLC (AL, LA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-acg-acquisition-llc-2024-01-05"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ACG HOSPICE, ACG HOSPICE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:fc793eab-e93d-4be0-9bb8-225f92d73880</id>
-    <title>BRISTOL HOSPICE, L.L.C. acquires BRISTOL HOSPICE - THURSTON from COMPANION HOSPICE AND PALLIATIVE CARE, LLC (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-bristol-hospice-l-l-c-2024-04-01"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: BRISTOL HOSPICE - THURSTON; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:cad859ea-532f-445a-b78d-2128dd85f2ed</id>
-    <title>REFINED HOSPICE LLC acquires REFINED HEALTHCARE SERVICES LLC from CHARTER HEALTHCARE OF WEST JORDAN, LLC (UT)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-refined-hospice-llc-2024-04-01"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: REFINED HEALTHCARE SERVICES LLC; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: BENCHMARK HOSPICE LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:dfdacd30-1f46-42e8-a404-24f101b89a6d</id>
@@ -279,53 +265,18 @@
     <summary>Facilities: BELLA HOSPICE OF TEXAS; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:03f77cd7-6983-48cf-9d84-e4c3e81c1202</id>
-    <title>RATHBURN HEALTHCARE LLC acquires HOSPICE FOR UTAH from HOSPICE FOR UTAH LLC (UT)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-rathburn-healthcare-llc-2023-07-17"/>
+    <id>urn:uuid:ab7ea0f0-b558-4b5e-a831-624fb0abccef</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires FIRST CALL HOME CARE and 1 more from ARDENT HOSPICE &amp; PALLIATIVE CARE OF FRESNO, INC.; FIRST CALL SYSTEMS INC (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-cornerstone-healthcare-inc-2023-07-17"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HOSPICE FOR UTAH; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: FIRST CALL HOME CARE, ARDENT HOSPICE OF FRESNO; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:14d02912-4f04-4672-825f-b5de3ed2333a</id>
-    <title>LIFTED HEALTHCARE GROUP INC acquires LIFTED HOSPICE from CENTENNIAL HOSPICE LLC (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-lifted-healthcare-group-inc-2024-04-01"/>
+    <id>urn:uuid:f4e4cd8f-ec76-49e5-a3bf-653d31cd7f5e</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires EMBLEM HOSPICE GREEN VALLEY and 3 more from ARDENT HOSPICE &amp; PALLIATIVE CARE, INC.; QURA HOSPICE INC; VALOR HOSPICECARE LLC (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-cornerstone-healthcare-inc-2024-07-01"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: LIFTED HOSPICE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3c04cc95-35ec-4f63-afc6-bd9077524e07</id>
-    <title>TL HOOPES ENTERPRISES LLC acquires SUMMIT HOSPICE ST GEORGE from SUMMIT ST GEORGE, LLC (UT)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-tl-hoopes-enterprises-llc-2024-01-05"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: SUMMIT HOSPICE ST GEORGE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:551ff866-2c53-441f-934c-cccd7fd6dd24</id>
-    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH from AREA COMMUNITY HOSPICE, INC (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-traditions-health-llc-2023-07-17"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e6b51039-4e6f-48bb-9d34-05066cb05c66</id>
-    <title>POST ACUTE HOLDINGS LLC acquires NOTRE DAME HOSPICE OF MISSISSIPPI from NOTRE DAME HEALTH SYSTEM (MS)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-post-acute-holdings-llc-2025-07-01"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: NOTRE DAME HOSPICE OF MISSISSIPPI; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:9f2cdf8b-902d-463b-97b2-02d47453e6ac</id>
-    <title>INTERIM HEALTHCARE BRANCHES HOLDINGS INC acquires INTERIM HEALTHCARE SAN DIEGO HOSPICE from GIFT OF HOSPICE (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-interim-healthcare-branches-holdings-inc-2024-01-05"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: INTERIM HEALTHCARE SAN DIEGO HOSPICE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4f05d089-d7d6-4431-b3af-07fd7bae4c2e</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires GUARDIAN HOSPICE from TRUE GUARDIAN HOSPICE, INC. (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-cornerstone-healthcare-inc-2025-01-01"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: GUARDIAN HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: EMBLEM HOSPICE GREEN VALLEY, VALOR HOSPICE, ARDENT HOSPICE, FIRST CALL HOSPICE SOUTH; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:6da6bc11-a0a9-446e-bf1c-2788fe88bcdc</id>
@@ -335,24 +286,73 @@
     <summary>Facilities: OVATION HOSPICE NORTH; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
-    <title>EMUNAH HOSPICE LLC acquires a facility in OH from MONTEFIORE HOME (OH)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-emunah-hospice-llc-2025-04-01"/>
+    <id>urn:uuid:6d6a4ce7-4af1-41f6-8c15-23acd170fb75</id>
+    <title>RESIDENTIAL HEALTHCARE GROUP INC acquires RESIDENTIAL HOSPICE OF NW OH from COMFORTBROOK HOSPICE LLC (OH)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: EMUNAH HOSPICE LLC; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ab7ea0f0-b558-4b5e-a831-624fb0abccef</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires FIRST CALL HOME CARE and 1 more from ARDENT HOSPICE &amp; PALLIATIVE CARE OF FRESNO, INC.; FIRST CALL SYSTEMS INC (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-cornerstone-healthcare-inc-2023-07-17"/>
+    <id>urn:uuid:1311961e-603b-460d-aaaf-27e291515ac4</id>
+    <title>GEISS MED HOSPICE LLC acquires a facility in CA from MOUNTAIN VIEW HOSPICE (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-geiss-med-hospice-llc-2023-10-02"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: FIRST CALL HOME CARE, ARDENT HOSPICE OF FRESNO; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: GEISS MED HOSPICE LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:bef26d8a-a621-4ff0-b76f-aab366d9b084</id>
-    <title>CELTIC HEALTHCARE INC &amp; QUALIFIED SUBSIDIARIES acquires RESIDENTIAL HOSPICE OF E MO from COMFORT HOSPICE OF MISSOURI LLC (MO)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-celtic-healthcare-inc-qualified-subsidiaries-2023-10-02"/>
+    <id>urn:uuid:b46b4b8a-16ef-4401-becc-64e9121906ac</id>
+    <title>BLUE SUMMIT HOSPICE AND PALLIATIVE CARE, INC acquires a facility in GA from THE AGING GROUP LLC (GA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-blue-summit-hospice-and-palliative-care-inc-2023-07-17"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: RESIDENTIAL HOSPICE OF E MO; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Facilities: BLUE SUMMIT HOSPICE AND PALLIATIVE CARE, INC; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2e63a644-6fda-478b-9738-10f06f09890d</id>
+    <title>MO HOSPICE INVESTMENTS, LLC acquires a facility in MO from BREEZE HOSPICE OF MISSOURI LLC (MO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-mo-hospice-investments-llc-2023-07-17"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: SERENITY HOSPICE, LLC; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fcaaf47f-fa2d-48a7-a3e3-5248e8e5eca3</id>
+    <title>G &amp; C FAMILY HOMES LLC acquires ALLEGIANCE HOSPICE from GENTLE HEALTH SYSTEM, INC. (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-g-c-family-homes-llc-2023-10-02"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: ALLEGIANCE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b4de015f-1c17-4da3-af46-90ce7afa9206</id>
+    <title>VETTER SENIOR LIVING acquires BROOKESTONE HOME HEALTH &amp; HOSPICE from NORTH PLATTE NEBRASKA HOSPITAL CORPORATION (NE)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vetter-senior-living-2024-07-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: BROOKESTONE HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:03f77cd7-6983-48cf-9d84-e4c3e81c1202</id>
+    <title>RATHBURN HEALTHCARE LLC acquires HOSPICE FOR UTAH from HOSPICE FOR UTAH LLC (UT)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-rathburn-healthcare-llc-2023-07-17"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HOSPICE FOR UTAH; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fb612fce-e6c2-4b40-a3ad-110fa6fb4e26</id>
+    <title>AHS GA OPERATIONS LLC acquires ARCUTRUS HOSPICE &amp; PALLIATIVE CARE from ARCTURUS HEALTHCARE LLC (GA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-ahs-ga-operations-llc-2025-04-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: ARCUTRUS HOSPICE &amp; PALLIATIVE CARE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:14d02912-4f04-4672-825f-b5de3ed2333a</id>
+    <title>LIFTED HEALTHCARE GROUP INC acquires LIFTED HOSPICE from CENTENNIAL HOSPICE LLC (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-lifted-healthcare-group-inc-2024-04-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: LIFTED HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fc793eab-e93d-4be0-9bb8-225f92d73880</id>
+    <title>BRISTOL HOSPICE, L.L.C. acquires BRISTOL HOSPICE - THURSTON from COMPANION HOSPICE AND PALLIATIVE CARE, LLC (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-bristol-hospice-l-l-c-2024-04-01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: BRISTOL HOSPICE - THURSTON; Source: CMS Hospice Ownership Changes</summary>
   </entry>
 </feed>
