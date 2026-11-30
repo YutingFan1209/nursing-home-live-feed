@@ -2055,3 +2055,19 @@ def test_tx_al_licence_list_baseline_then_owner_change():
     deal = al_to_deal("TX", cards[0])
     assert deal["title"].startswith("[TX AL licence] OAK HILLS: new owner GEMSTONE")
     assert "#alf-licensee-" in deal["url"]
+
+
+def test_ks_al_directory_skips_nursing_facilities():
+    """KS assisted living (2026-11-30): homes that also hold a nursing
+    facility licence stay with the nursing home track; the licensee is the
+    Facility Name, the home is the DBA when there is one."""
+    from scraper.licence_lists import parse_ks_al_csv
+    text = ("Facility Name,DBA,State ID,Facility Type,Address,City,County,State,Zipcode,Administrator Name,"
+            "Inspection Results and Facility Details,Phone,Last Change Date,Last Change\n"
+            "TRINITY HOME PLUS LLC,MAXWELL HOME,B059015,Home Plus,101 N MAXWELL,MCPHERSON,,KS,,,,,,\n"
+            "SOME NF LLC,,N001,Nursing Facility<BR> Assisted Living Facility,1 A ST,TOPEKA,,KS,,,,,,\n"
+            "HERITAGE AVONLEA OF OLATHE LLC,,N046035, Assisted Living Facility<BR>Adult Day Care,625 N LINCOLN ST,OLATHE,,KS,,,,,,\n")
+    rows = parse_ks_al_csv(text)
+    assert [r["key"] for r in rows] == ["B059015", "N046035"]
+    assert rows[0]["licensee"] == "TRINITY HOME PLUS LLC" and rows[0]["facility"] == "Maxwell Home"
+    assert rows[0]["level"] == "Home Plus home" and rows[1]["level"] == "assisted living facility"

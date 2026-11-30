@@ -347,10 +347,10 @@ def parse_ks_csv(text: str) -> list[dict]:
     return rows
 
 
-def fetch_ks_csv() -> str:
+def fetch_ks_csv(url: str | None = None) -> str:
     """Open the report (APEX gives a session id), then ask for its CSV."""
     session = cffi_requests.Session(impersonate="chrome")
-    page = session.get(LISTS["KS"]["csv_url"], timeout=120)
+    page = session.get(url or LISTS["KS"]["csv_url"], timeout=120)
     page.raise_for_status()
     sid = re.search(r'name="p_instance" value="(\d+)"', page.text).group(1)
     resp = session.get(f"https://webapps.kdads.ks.gov/prod/f?p=113:901:{sid}:CSV:NO:::", timeout=120)
@@ -1233,6 +1233,15 @@ def ca_hospice_deals(conn, is_known, csv_text: str | None = None) -> list[dict]:
 # There's no CMS record behind these homes, so a seed has no seller; later
 # reads name the previous owner from the snapshot. A key not seen before is
 # a new home, not a sale.
+#   KS  KDADS's adult care home directory, the same APEX report as its nursing
+#       homes, for assisted living (XXM), residential health care (XX3) and
+#       Home Plus (XX5, homes of up to 12). Homes that also hold a nursing
+#       facility licence are left to the nursing home track. Keyed on State
+#       ID; the licensee is the Facility Name.
+#   KY  OIG's Personal Care Home Directory (owner named, ~47 homes). Its
+#       Assisted Living Community Directory has no owner column, so it can't
+#       show a sale.
+#   KS and KY first reads (2026-11-30) are baselines, like TX.
 TX_AL_PAGE_URL = "https://www.hhs.texas.gov/providers/long-term-care-providers/assisted-living-facilities-alf"
 AL_LISTS = {
     "FL": {"key": "FL_AL", "source_name": "Florida AHCA FloridaHealthFinder Assisted Living List",
@@ -1241,6 +1250,12 @@ AL_LISTS = {
     "MO": {"key": "MO_AL", "source_name": "Missouri DHSS Assisted Living / Residential Care Licence List",
            "page_url": LISTS["MO"]["page_url"] + "#alf",
            "label": "Missouri's licence list (DHSS, data.mo.gov)", "min_rows": 400},
+    "KS": {"key": "KS_AL", "source_name": "Kansas KDADS Assisted Living Directory",
+           "page_url": LISTS["KS"]["page_url"] + "#alf",
+           "label": "Kansas's adult care home directory (KDADS)", "min_rows": 400},
+    "KY": {"key": "KY_AL", "source_name": "Kentucky OIG Personal Care Home Directory",
+           "page_url": LISTS["KY"]["page_url"] + "#alf",
+           "label": "Kentucky's personal care home directory (OIG)", "min_rows": 30},
     "TX": {"key": "TX_AL", "source_name": "Texas HHSC Assisted Living Facility Directory",
            "page_url": TX_AL_PAGE_URL + "#alf", "file_only": True,
            "label": "Texas's assisted living directory (HHSC)", "min_rows": 1500},
@@ -1276,6 +1291,53 @@ def parse_tx_al_xlsx(content: bytes) -> list[dict]:
                      "beds": _int(str(r.get("Total Licensed Capacity") or "")),
                      "manager": str(r.get("Management Company_") or "").strip() or None,
                      "level": f"assisted living facility ({kind})" if kind else "assisted living facility"})
+    return rows
+
+
+KS_AL_TYPES = ("XXM", "XX3", "XX5")
+KY_PC_URL = "https://chfs.ky.gov/agencies/os/oig/dhc/Documents/Personal%20Care%20Home%20Directory.xlsx"
+
+
+def parse_ks_al_csv(text: str) -> list[dict]:
+    rows = []
+    for r in csv.DictReader(io.StringIO(text.lstrip("\ufeff"))):
+        kind = re.sub(r"<BR>", ";", r.get("Facility Type") or "", flags=re.I)
+        name = " ".join((r.get("Facility Name") or "").split())
+        if not name or not r.get("State ID") or "nursing facility" in kind.lower():
+            continue
+        level = ("assisted living facility" if "assisted living" in kind.lower()
+                 else "residential health care facility" if "residential health" in kind.lower()
+                 else "Home Plus home" if "home plus" in kind.lower() else "adult care home")
+        rows.append({"key": r["State ID"].strip(), "licensee": name, "licence_date": None,
+                     "facility": " ".join((r.get("DBA") or name).split()).title(),
+                     "city": (r.get("City") or "").strip(), "address": (r.get("Address") or "").strip(),
+                     "level": level})
+    return rows
+
+
+def fetch_ks_al_rows() -> list[dict]:
+    rows = {}
+    for code in KS_AL_TYPES:
+        url = f"https://webapps.kdads.ks.gov/prod/f?p=113:901:::::P901_FACILITY_TYPE,P901_SOURCE:{code},P"
+        for row in parse_ks_al_csv(fetch_ks_csv(url)):
+            rows.setdefault(row["key"], row)
+    return list(rows.values())
+
+
+def parse_ky_pc_xlsx(content: bytes) -> list[dict]:
+    from openpyxl import load_workbook
+    it = load_workbook(io.BytesIO(content), read_only=True).worksheets[0].iter_rows(values_only=True)
+    header = [str(v or "").strip() for v in next(it)]
+    rows = []
+    for values in it:
+        r = dict(zip(header, values))
+        owner = " ".join(str(r.get("OWNER") or "").split())
+        if not r.get("LICENSE #") or not owner:
+            continue
+        rows.append({"key": str(r["LICENSE #"]).strip(), "licensee": owner, "licence_date": None,
+                     "facility": " ".join(str(r.get("NAME") or "").split()).title(),
+                     "city": str(r.get("CITY") or "").strip(), "address": str(r.get("ADDRESS") or "").strip(),
+                     "beds": _int(str(r.get("BEDS") or "")), "level": "personal care home"})
     return rows
 
 
@@ -1386,13 +1448,20 @@ def al_licence_deals(state: str, conn, is_known, csv_text: str | None = None,
     cfg = AL_LISTS[state]
     if rows is None:
         try:
-            text = csv_text if csv_text is not None else (
-                _fetch_fl_csv("ALF") if state == "FL" else _download_text(LISTS[state]["csv_url"]))
+            if state == "KS":
+                rows = fetch_ks_al_rows()
+            elif state == "KY":
+                resp = cffi_requests.get(KY_PC_URL, impersonate="chrome", timeout=180)
+                resp.raise_for_status()
+                rows = parse_ky_pc_xlsx(resp.content)
+            else:
+                text = csv_text if csv_text is not None else (
+                    _fetch_fl_csv("ALF") if state == "FL" else _download_text(LISTS[state]["csv_url"]))
+                rows = parse_al_rows(state, text)
         except Exception as e:
             logger.error(f"{state} AL licence list fetch failed: {e}")
             health.source_failed(f"{state} AL licence list", str(e))
             return []
-        rows = parse_al_rows(state, text)
     if len(rows) < cfg["min_rows"]:
         health.source_failed(f"{state} AL licence list", f"only {len(rows)} homes (layout change?)")
         return []
