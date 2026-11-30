@@ -329,6 +329,14 @@ DEAL_TYPE_OVERRIDES = {
     "df5ed740-3e0e-40d9-b906-d8056d5f0381": "operations_transfer",    # Autumn Cove MC: new operator, $0, owner keeps the property
     "f611d281-d348-42a7-b0f3-ec86c324cf60": "control_change",         # Legacy Hospice of the East: merger at the indirect parent
     "93c0f41a-86eb-40ea-bd31-e461dccb324c": "control_change",         # WA: Heart'n Soul's LLC membership interest to Heart to Heart Hospice
+    # Hospice News backfill 2026-11-30, person agreed: no new majority owner / nonprofit affiliations
+    "6215f55e-754e-4291-baf9-9418a48b9cb7": "control_change",         # Humana sells its 40% Gentiva stake (CD&R keeps the majority)
+    "c66e69f7-4351-45b2-ae62-fb4febacc742": "control_change",         # Compassus-Providence 50/50 JV, Oregon
+    "6005a06c-a74c-4d7a-9224-31d023096d32": "control_change",         # Empath becomes Trustbridge's parent, "rather than a conventional sale"
+    "fe72eac1-22dc-4960-a3a0-9a636e520510": "control_change",         # Sangre de Cristo / HomeCare & Hospice of the Valley affiliation
+    "aa0bc5e3-eb61-49bd-be9c-c2db2c5bd0d1": "control_change",         # Chapters Health / Housecall Providers affiliation
+    "51db32f0-027a-48e4-ac6b-3b6a84dbbf5e": "control_change",         # Center for Hospice Care / VNA Hospice NWI affiliation
+    "c8b8b7d2-9817-4b9e-a7d3-18426dfb713d": "control_change",         # Inspire / Cadre Hospice affiliation, December 2025
 }
 # CCNs the exact-name match got wrong: same name, different home
 WRONG_CCNS = {
@@ -351,6 +359,8 @@ POSSIBLE_PARTIES = {
 
 STATUS_OVERRIDES = {
     "26f92fe3-de4a-4df0-896f-185b952bf11b": ("expected", "Expected: a 2012 court ruling cleared the purchase; "
+                                             "the article doesn't report it closing"),
+    "c66e69f7-4351-45b2-ae62-fb4febacc742": ("expected", "Expected: Oregon approved the proposed joint venture; "
                                              "the article doesn't report it closing"),
     "f611d281-d348-42a7-b0f3-ec86c324cf60": ("reported", "Reported: the Alabama SHPDA notice says the transaction "
                                              "closed November 10, 2025; not yet confirmed by CMS"),
