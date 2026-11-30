@@ -100,6 +100,36 @@ def parse_nursing_home_chows(agenda_text: str) -> list[dict]:
     return rows
 
 
+_ENTITY_RE = re.compile(r"\b(?:LLC|L\.L\.C\.|Inc\.?|L\.?P\.?|Corp\.?|Corporation|Company|Society|OpCo)\b", re.I)
+_FKA_SPLIT_RE = re.compile(r"\s+(?:f\s*/\s*k\s*/\s*a|fka)\s+", re.I)
+_DBA_SPLIT_RE = re.compile(r"\s+(?:d\s*/\s*b\s*/\s*a|dba)\s+", re.I)
+_ENTITY_TOWN_RE = re.compile(r"^(?P<entity>.*?\b(?:LLC|L\.L\.C\.|Inc\.?|L\.?P\.?))\s*,\s*(?P<town>[A-Z][A-Za-z .']{2,30})$")
+
+
+def agenda_parties(name: str) -> dict:
+    """Buyer, home and seller from the agenda's own entry, used when the
+    application form gives no parties (assisted care living entries,
+    2026-11-30): "<new LLC>[, town] d/b/a <home> f/k/a <old LLC> d/b/a <old
+    name>". An entry that is just a home's name gives only the home."""
+    new, *old = _FKA_SPLIT_RE.split(name.strip(), maxsplit=1)
+    head, *dba = _DBA_SPLIT_RE.split(new.strip(), maxsplit=1)
+    buyer, home = None, head
+    # Without an "f/k/a" the company before "d/b/a" is the current licensee
+    # renaming the home, not a buyer ("Good Samaritan Society-Fairfield Glade dba ...")
+    if dba and old and _ENTITY_RE.search(head):
+        m = _ENTITY_TOWN_RE.match(head.strip(" ,"))
+        buyer = (m.group("entity") if m else head).strip(" ,")
+        home = dba[0]
+        if m:   # "..., Gallatin" repeated after the home's name
+            home = re.sub(r",\s*" + re.escape(m.group("town")) + r"$", "", home.strip())
+    seller = None
+    if old:
+        first = _DBA_SPLIT_RE.split(old[0].strip(), maxsplit=1)[0]
+        first = re.sub(r"\s*\((?:LLC|Inc\.?)\)\s*$", "", first).strip(" ,")
+        seller = first or None
+    return {"licensee": buyer, "home": home.strip(" ,"), "seller": seller}
+
+
 def _field(text: str, label_re: str) -> str | None:
     m = re.search(label_re + r"\s*:?\s*\**\s*Name:?\**\s*(.+?)(?:\s{2,}|\s+Phone|\n|$)", text, re.I | re.S)
     if not m:
@@ -153,7 +183,9 @@ def record_url(row: dict, meeting: datetime | None, month: str, year: int) -> st
 def to_deal(row: dict, meeting: datetime | None, agenda_url: str, key: str, ccn: str | None,
             parties: dict | None, letter_url: str | None) -> dict:
     parties = parties or {}
-    buyer = parties.get("licensee")
+    own = agenda_parties(row["facility"])
+    buyer = parties.get("licensee") or own["licensee"]
+    seller = own["seller"] if buyer else None
     held = parties.get("holding")
     summary = (
         f"Tennessee Health Facilities Commission agenda"
@@ -163,6 +195,7 @@ def to_deal(row: dict, meeting: datetime | None, agenda_url: str, key: str, ccn:
           f"(#{row['number']}), up for ratification"
         + (f". New licensee: {buyer}" if buyer else "")
         + (f", held by {held}" if held and held != buyer else "")
+        + (f"; previously {seller}" if seller else "")
         + (f"; building owner {parties['building_owner']}" if parties.get("building_owner") else "")
         + ("." if buyer else ". The agenda doesn't name the buyer.")
     )
@@ -179,9 +212,9 @@ def to_deal(row: dict, meeting: datetime | None, agenda_url: str, key: str, ccn:
         "extraction_model": "con_direct",
         "_con_id": key.rsplit("#", 1)[1],
         "acquiring_entity": buyer,
-        "seller_entity": None,
+        "seller_entity": seller,
         "operator_names": [buyer] if buyer else [],
-        "facility_names": [_AKA_RE.split(row["facility"])[0]],
+        "facility_names": [own["home"] if own["licensee"] else _AKA_RE.split(row["facility"])[0]],
         # Linked by name + town to one CMS home, not by owner names
         **({"ccns": [ccn]} if ccn else {}),
         "states": ["TN"],

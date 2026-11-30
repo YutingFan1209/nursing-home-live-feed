@@ -2107,3 +2107,24 @@ def test_mi_acq_under_lease_is_a_sale_new_lease_is_a_lease():
     assert transaction_type(card("[MI CON] 26-0285 ACQ NH BY GP SNF, LLC [20 YR LEASE]: The Rivers")) == "ownership_change"
     assert transaction_type(card("[MI CON] 26-0072 ACQ 179-BED NH BY BCR&NC, LLC [29- YR LEASE]: Commons")) == "ownership_change"
     assert transaction_type(card("[MI CON] 25-0374 NEW 36-MTH LEASE & NEW LANDLORD [WAIVER]: Optalis")) == "lease"
+
+
+def test_tn_agenda_entry_names_buyer_home_and_seller():
+    """TN assisted care living CHOWs (first read 2026-11-30) come without an
+    application form; the agenda line itself names the parties."""
+    from scraper.con_tn import agenda_parties
+    assert agenda_parties("MCP Gallatin OpCo, LLC, Gallatin d/b/a The Capstone at Station Camp Assisted Living "
+                          "and Memory Care, Gallatin f/k/a Gallatin SLP, LLC") == {
+        "licensee": "MCP Gallatin OpCo, LLC", "seller": "Gallatin SLP, LLC",
+        "home": "The Capstone at Station Camp Assisted Living and Memory Care"}
+    p = agenda_parties("NHI Opco Crossville, LLC d/b/a Spring Arbor Crossville f/k/ a Dominion Crossville, LLC "
+                       "d/b/a Dominion Senior Living of Crossville")
+    assert (p["licensee"], p["home"], p["seller"]) == ("NHI Opco Crossville, LLC", "Spring Arbor Crossville",
+                                                       "Dominion Crossville, LLC")
+    assert agenda_parties("Canterfield of Oak Ridge") == {"licensee": None, "home": "Canterfield of Oak Ridge", "seller": None}
+
+
+def test_tn_agenda_entry_without_fka_names_no_buyer():
+    from scraper.con_tn import agenda_parties
+    p = agenda_parties("Good Samaritan Society-Fairfield Glade dba The Preserve at Fairfield Glade")
+    assert p["licensee"] is None and p["seller"] is None
