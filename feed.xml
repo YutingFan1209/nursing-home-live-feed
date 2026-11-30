@@ -4,18 +4,18 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-11-30T16:55:18.365108+00:00</updated>
+  <updated>2026-11-30T17:26:57.684247+00:00</updated>
+  <entry>
+    <id>urn:uuid:4e7b93e3-01d3-439a-bb43-38a67a83fcb5</id>
+    <title>Saber Healthcare acquires 4 facilities in PA (PA)</title>
+    <link href="https://skillednursingnews.com/2025/12/biggest-nursing-home-deals-of-2025-from-insider-bids-to-global-growth/"/>
+    <updated>2026-11-30T17:21:16.082194+00:00</updated>
+    <summary>Effective 2025-12-01; Source: Skilled Nursing News</summary>
+  </entry>
   <entry>
     <id>urn:uuid:769c5672-00b0-4737-b282-b63c004532b0</id>
     <title>Traditions Health sells to VitalCaring Group (AL, AZ, KS, LA, MO, MS, NE, NV, OK, TX)</title>
     <link href="https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/#:~:text=VitalCaring%20Group"/>
-    <updated>2026-11-30T16:47:18.009552+00:00</updated>
-    <summary>Source: Hospice News</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
-    <title>Traditions Health sells to The Care Team (IL, IN, OH, VA)</title>
-    <link href="https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/"/>
     <updated>2026-11-30T16:47:18.009552+00:00</updated>
     <summary>Source: Hospice News</summary>
   </entry>
@@ -27,11 +27,18 @@
     <summary>Source: Hospice News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2e4358d7-e7fd-4b63-aa51-5912aae980bd</id>
-    <title>UnitedHealth Group sells to The Pennant Group (TN, AL, GA)</title>
-    <link href="https://hospicenews.com/2025/12/22/hospice-ma-sees-strongest-quarter-since-2021/#:~:text=The%20Pennant%20Group"/>
+    <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
+    <title>Traditions Health sells to The Care Team (IL, IN, OH, VA)</title>
+    <link href="https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/"/>
+    <updated>2026-11-30T16:47:18.009552+00:00</updated>
+    <summary>Source: Hospice News</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fc4e362b-b904-48f3-9706-1a983ad7a64d</id>
+    <title>Good Samaritan Hospital sells to CommonSpirit Health at Home (IN)</title>
+    <link href="https://hospicenews.com/2025/12/22/hospice-ma-sees-strongest-quarter-since-2021/#:~:text=CommonSpirit%20Health%20at%20Home"/>
     <updated>2026-11-30T16:46:44.552614+00:00</updated>
-    <summary>$146.00M; Source: Hospice News</summary>
+    <summary>Source: Hospice News</summary>
   </entry>
   <entry>
     <id>urn:uuid:bc568019-c8fd-473a-a0fa-b4256716c502</id>
@@ -48,11 +55,11 @@
     <summary>Facilities: Grace Hospice &amp; Palliative Care; Source: Hospice News</summary>
   </entry>
   <entry>
-    <id>urn:uuid:fc4e362b-b904-48f3-9706-1a983ad7a64d</id>
-    <title>Good Samaritan Hospital sells to CommonSpirit Health at Home (IN)</title>
-    <link href="https://hospicenews.com/2025/12/22/hospice-ma-sees-strongest-quarter-since-2021/#:~:text=CommonSpirit%20Health%20at%20Home"/>
+    <id>urn:uuid:2e4358d7-e7fd-4b63-aa51-5912aae980bd</id>
+    <title>UnitedHealth Group sells to The Pennant Group (TN, AL, GA)</title>
+    <link href="https://hospicenews.com/2025/12/22/hospice-ma-sees-strongest-quarter-since-2021/#:~:text=The%20Pennant%20Group"/>
     <updated>2026-11-30T16:46:44.552614+00:00</updated>
-    <summary>Source: Hospice News</summary>
+    <summary>$146.00M; Source: Hospice News</summary>
   </entry>
   <entry>
     <id>urn:uuid:c8b8b7d2-9817-4b9e-a7d3-18426dfb713d</id>
@@ -347,12 +354,5 @@
     <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965715-martinez-family-home"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-10-05; Facilities: MARTINEZ FAMILY HOME LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f</id>
-    <title>Opco (FL) Jacksonville - 5760 Timuquana Rd, LLC acquires ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968535-opco-fl-jacksonville-5760-timuquana-rd"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
 </feed>
