@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-11-30T16:49:33.596899+00:00</updated>
+  <updated>2026-11-30T16:52:04.572238+00:00</updated>
   <entry>
     <id>urn:uuid:3a862f05-92e1-40b2-b564-b3eae34d2bf3</id>
     <title>ECU Health sells to Liberty Home Care and Hospice (NC)</title>
@@ -167,6 +167,20 @@
     <summary>Effective 2026-10-05; Facilities: MARTINEZ FAMILY HOME LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
+    <id>urn:uuid:d05e6703-bf3b-4bb7-87bf-d2cb4667da3a</id>
+    <title>Sunshine Love ALF II LLC acquires SUNSHINE LOVE ALF II LLC (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967943-sunshine-love-alf-ii"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: SUNSHINE LOVE ALF II LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f</id>
+    <title>Opco (FL) Jacksonville - 5760 Timuquana Rd, LLC acquires ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968535-opco-fl-jacksonville-5760-timuquana-rd"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:fcae0f63-058c-478d-b170-c089210bf7f9</id>
     <title>JL ASSISTING LIVING LLC acquires a facility in FL (FL)</title>
     <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968485-jl-assisting-living"/>
@@ -195,25 +209,18 @@
     <summary>Effective 2026-10-01; Facilities: THE ADDISON OF CLERMONT; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
-    <id>urn:uuid:d05e6703-bf3b-4bb7-87bf-d2cb4667da3a</id>
-    <title>Sunshine Love ALF II LLC acquires SUNSHINE LOVE ALF II LLC (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967943-sunshine-love-alf-ii"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: SUNSHINE LOVE ALF II LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f</id>
-    <title>Opco (FL) Jacksonville - 5760 Timuquana Rd, LLC acquires ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968535-opco-fl-jacksonville-5760-timuquana-rd"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:860031ea-f38c-4696-aeb6-db7e488dcd17</id>
     <title>BECKY GOLDEN HOME LLC acquires a facility in FL (FL)</title>
     <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965261-becky-golden-home"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-09-21; Facilities: BECKY GOLDEN HOME LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:92c25be1-86d2-4166-b4e8-e2928372ba89</id>
+    <title>Pine Island Assisted Living LLC acquires PINE ISLAND ASSISTED LIVING LLC (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11910720-pine-island-assisted-living"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-09-13; Facilities: PINE ISLAND ASSISTED LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:f4cb2e3b-9f07-487f-9be3-8ea51ccd8a7b</id>
@@ -228,13 +235,6 @@
     <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966133-palm-beach-assisted-living"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-09-13; Facilities: PALM BEACH ASSISTED LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:92c25be1-86d2-4166-b4e8-e2928372ba89</id>
-    <title>Pine Island Assisted Living LLC acquires PINE ISLAND ASSISTED LIVING LLC (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11910720-pine-island-assisted-living"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-09-13; Facilities: PINE ISLAND ASSISTED LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:a44fbdbe-4006-4840-9b95-a6947735329f</id>
@@ -272,18 +272,18 @@
     <summary>Effective 2026-08-26; Facilities: ALLEGRO HYDE PARK; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3d5777ba-706b-4c1d-af55-361450c09540</id>
-    <title>HIGHLAND PLACE TRS LLC acquires HIGHLAND PLACE (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964467-highland-place-trs"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-25; Facilities: HIGHLAND PLACE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:712ad26d-7338-40ef-bd60-e47ad08307c8</id>
     <title>NH ASL DUNEDIN TENANT, LLC acquires THE PRESERVE AT DUNEDIN (FL)</title>
     <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968254-nh-asl-dunedin-tenant"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-08-25; Facilities: THE PRESERVE AT DUNEDIN; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3d5777ba-706b-4c1d-af55-361450c09540</id>
+    <title>HIGHLAND PLACE TRS LLC acquires HIGHLAND PLACE (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964467-highland-place-trs"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-08-25; Facilities: HIGHLAND PLACE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:d91a43eb-0765-46ae-9ca0-d9f9fb85e14d</id>
@@ -314,11 +314,11 @@
     <summary>Effective 2026-08-04; Facilities: THE COLONNADE AT NORTHDALE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2f2048d4-d04c-4e2e-a398-f23807fb7847</id>
-    <title>WE Lake Wales OPCO, LLC acquires WATER'S EDGE OF LAKE WALES (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967657-we-lake-wales-opco"/>
+    <id>urn:uuid:0a85ce3f-5388-4d3a-b9f4-1c69fbd5e86c</id>
+    <title>Palm Avenue BT, LP acquires PALM AVENUE BAPTIST TOWER ALF (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966585-palm-avenue-bt"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-01; Facilities: WATER'S EDGE OF LAKE WALES; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+    <summary>Effective 2026-08-01; Facilities: PALM AVENUE BAPTIST TOWER ALF; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:1f047b68-434a-4fe6-a8e6-9027dda04de5</id>
@@ -328,11 +328,11 @@
     <summary>Effective 2026-08-01; Facilities: WATER'S EDGE OF BRADENTON; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
-    <id>urn:uuid:0a85ce3f-5388-4d3a-b9f4-1c69fbd5e86c</id>
-    <title>Palm Avenue BT, LP acquires PALM AVENUE BAPTIST TOWER ALF (FL)</title>
-    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966585-palm-avenue-bt"/>
+    <id>urn:uuid:2f2048d4-d04c-4e2e-a398-f23807fb7847</id>
+    <title>WE Lake Wales OPCO, LLC acquires WATER'S EDGE OF LAKE WALES (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967657-we-lake-wales-opco"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-01; Facilities: PALM AVENUE BAPTIST TOWER ALF; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+    <summary>Effective 2026-08-01; Facilities: WATER'S EDGE OF LAKE WALES; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
   </entry>
   <entry>
     <id>urn:uuid:104aee5e-8f92-44e5-894f-933dd394610a</id>
