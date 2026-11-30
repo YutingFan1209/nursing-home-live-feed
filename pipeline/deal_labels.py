@@ -489,6 +489,9 @@ def _looks_like_description(name: str | None) -> bool:
     return bool(name) and bool(_DESC_AS_NAME_RE.match(name.strip()))
 
 
+_INDIVIDUAL_BUYER_RE = re.compile(r"were replaced by ((?:an|\d+) individual owners?)")
+
+
 def buyer_fields(d: dict) -> dict:
     """buyer: a name; buyer_description: how the source describes an unnamed
     buyer ("a national owner"); buyer_disclosure: 'named', 'described',
@@ -519,6 +522,11 @@ def buyer_fields(d: dict) -> dict:
             desc = _clean_description(m.group(1).strip())
     if desc:
         return {"buyer": None, "seller": seller, "buyer_description": desc, "buyer_disclosure": "described"}
+    # CMS hospice cards where individuals replaced every owner: CMS names
+    # them, the site doesn't (private individuals; pac_owner_changes)
+    m = _INDIVIDUAL_BUYER_RE.search(summary) if d.get("source_type") == "chow" else None
+    if m:
+        return {"buyer": None, "seller": seller, "buyer_description": m.group(1), "buyer_disclosure": "described"}
     if d.get("source_type") in ("con", "chow"):
         return {"buyer": None, "seller": seller, "buyer_description": None, "buyer_disclosure": "undisclosed"}
     return {"buyer": None, "seller": seller, "buyer_description": None, "buyer_disclosure": "not_named"}
@@ -940,8 +948,13 @@ def label(d: dict, cms, facilities: list[str], today: date | None = None,
         out.update({"buyer": buyer, "seller": d.get("seller_entity"), "buyer_description": None,
                     "buyer_disclosure": None if not buyer else "named" if d.get("acquiring_entity") else "cms"})
     if out["deal_type"] == "control_change":
-        # No sale: no price, no buyer
-        out.update({"buyer": None, "buyer_disclosure": None, "buyer_description": None})
+        # No sale: no price. The organization taking control is shown when
+        # the source names it (an affiliation's new parent: Chapters Health
+        # for Housecall Providers; person's decision 2026-11-30), never one
+        # filled in from CMS
+        named = d.get("acquiring_entity") and not _looks_like_description(d.get("acquiring_entity"))
+        out.update({"buyer": d["acquiring_entity"] if named else None, "buyer_disclosure": "named" if named else None,
+                    "buyer_description": None})
     out.update(seller_fields({**d, **out}, out) if out["deal_type"] in SALE_TYPES
                else {"seller_disclosure": "named" if out.get("seller") else None, "seller_description": None})
     possible = POSSIBLE_PARTIES.get(d.get("id"), {})

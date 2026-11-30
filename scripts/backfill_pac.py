@@ -94,14 +94,22 @@ def replay(kind: str, seen: set, cards: dict) -> tuple[list[dict], list[dict], C
         changes = {k: v for k, v in changes.items()
                    if k[1] > first and fs["release"](k[1]) and not _near(cards, k[0], k[1])}
         built, internal = P.build(kind, rows, changes, sellers)
-        for x in built:
+        # person-to-person sales (individual owners replaced), same release logic
+        people, people_rows = P.individual_sales(kind, fs, seen, today=day, skip_ccns={k[0] for k in changes})
+        keep = {x["ccns"][0] for x in people if date.fromisoformat(x["acquisition_date"]) > first}
+        people = [x for x in people if x["ccns"][0] in keep
+                  and not _near(cards, x["ccns"][0], date.fromisoformat(x["acquisition_date"]))]
+        people_rows = [r for r in people_rows if r["ccn"] in {x["ccns"][0] for x in people}]
+        for x in built + people:
             _add(cards, x)
         stats["restructures"] += restructures
         stats["internal"] += internal
-        articles += built
-        rows_all += rows
-        seen |= {(r["ccn"], r["owner_name"], r["ownership_start_date"]) for r in rows}
-        print(f"  {kind} as of {d}: {len(rows)} new owner rows, {len(changes)} changes -> {len(built)} cards")
+        stats["person-to-person"] += len(people)
+        articles += built + people
+        rows_all += rows + people_rows
+        seen |= {(r["ccn"], r["owner_name"], r["ownership_start_date"]) for r in rows + people_rows}
+        print(f"  {kind} as of {d}: {len(rows)} new owner rows, {len(changes)} changes -> {len(built)} cards"
+              f" + {len(people)} person-to-person")
     enrolls = base["enrollment_releases"]
     if kind == "rehab":
         enrolls = enrolls[::3]

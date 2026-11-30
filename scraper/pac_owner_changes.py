@@ -308,6 +308,122 @@ def _article(kind: str, start: date, members: list, sellers: dict) -> dict:
     }
 
 
+# ── person-to-person sales (2026-11-30) ─────────────────────────────────
+# The owner diff above only reads company owners, so a hospice sold by one
+# set of individuals to another never made a card: ~70 a year (39 CA, 22 TX,
+# 10/2025 vs 10/2026 files), which left CA and TX at 3-4 cards per 100
+# hospices against 6-13 elsewhere. A provider whose direct 5%+ owners are all
+# individuals, all associated within the window and within INDIVIDUAL_GROUP_DAYS
+# of each other, none listed in the release before (which did list the
+# provider and its owners), is a sale. A shared surname across old and new
+# owners is a family handover and left out. People's names are never stored:
+# the card says "an individual owner" (person's decision 2026-11-30; the
+# repo and site are public).
+INDIVIDUAL_GROUP_DAYS = 90
+INDIVIDUAL_LATE_DAYS = 400
+INDIVIDUAL_SEEN_NAME = "INDIVIDUAL OWNERS"
+
+
+def _surname(r: dict) -> str:
+    return (r.get("LAST NAME - OWNER") or "").strip().upper()
+
+
+def individual_sales(kind: str, fs: dict, seen: set, today: date | None = None,
+                     skip_ccns=frozenset()) -> tuple[list[dict], list[dict]]:
+    """-> (articles, seen rows)."""
+    since = (today or date.today()) - timedelta(days=RECENCY_DAYS)
+    providers = _providers(kind, fs["enrollments"])
+    direct = defaultdict(list)
+    for r in _rows(fs["latest"]):
+        if r["ENROLLMENT ID"] in providers and r["ROLE TEXT - OWNER"] in DIRECT_ROLES and not _passive(r):
+            direct[r["ENROLLMENT ID"]].append(r)
+    cands = {}
+    for eid, rs in direct.items():
+        p = providers[eid]
+        days = [_day(r["ASSOCIATION DATE - OWNER"]) for r in rs]
+        if p["ccn"] in skip_ccns or any(r["TYPE - OWNER"] != "I" for r in rs) or None in days:
+            continue
+        start = min(days)
+        if (max(days) - start).days > INDIVIDUAL_GROUP_DAYS or (p["ccn"], INDIVIDUAL_SEEN_NAME, start) in seen:
+            continue
+        cands[(p["ccn"], start)] = (p, rs)
+    # Compared with the release before the owners' date; owners CMS dates
+    # earlier than the window are compared with the release before the
+    # latest (a sale CMS was told about late: 46 of ~70 in 10/2025-10/2026)
+    latest_day = date.fromisoformat(fs["owner_releases"][0][0]) if fs.get("owner_releases") else None
+    by_release = defaultdict(list)
+    for key in cands:
+        when = key[1] if key[1] >= since or not latest_day else latest_day
+        if (when - key[1]).days > INDIVIDUAL_LATE_DAYS:
+            continue  # owners dated years back: CMS filling in its data (2023 files), not a sale
+        rel = fs["release"](when) if fs.get("release") else None
+        if rel:
+            by_release[rel].append(key)
+    articles, seen_rows = [], []
+    for (owners_path, enroll_path), keys in by_release.items():
+        ccn_of = {r["ENROLLMENT ID"]: r["CCN"] for r in _rows(enroll_path) if r.get("CCN")}
+        wanted = {c for c, _ in keys}
+        before = defaultdict(list)
+        for r in _rows(owners_path):
+            c = ccn_of.get(r["ENROLLMENT ID"])
+            if c in wanted and r["ROLE TEXT - OWNER"] in DIRECT_ROLES and not _passive(r):
+                before[c].append(r)
+        for ccn, start in keys:
+            p, now = cands[(ccn, start)]
+            old = before.get(ccn)
+            if not old:
+                continue  # not in the release before (an opening), or no owners listed then
+            if {_owner(r).upper() for r in old} & {_owner(r).upper() for r in now}:
+                continue
+            old_days = [d for d in (_day(r["ASSOCIATION DATE - OWNER"]) for r in old) if d]
+            if old_days and start <= max(old_days):
+                continue  # same date as the owners it replaces: a name correction, not a sale
+            if {_surname(r) for r in old if r["TYPE - OWNER"] == "I"} & {_surname(r) for r in now} - {""}:
+                continue  # family handover
+            companies = sorted({_owner(r) for r in old if r["TYPE - OWNER"] == "O"})
+            late = latest_day if start < since else None
+            articles.append(_individual_article(kind, p, start, len(now), companies, len(old) - len(companies),
+                                                late.isoformat() if late else None))
+            seen_rows.append({"ccn": ccn, "owner_name": INDIVIDUAL_SEEN_NAME, "ownership_start_date": start})
+    return articles, seen_rows
+
+
+def _individual_article(kind: str, p: dict, start: date, n_new: int, old_companies: list, n_old_people: int,
+                        listed: str | None = None) -> dict:
+    k = KINDS[kind]
+    one, _ = k["noun"]
+    s = start.isoformat()
+    buyer = "an individual owner" if n_new == 1 else f"{n_new} individual owners"
+    seller = "; ".join(old_companies) or None
+    prior = ("; ".join(old_companies) + (f" and {n_old_people} individual owner(s)" if n_old_people else "")
+             if old_companies else f"{n_old_people} individual owner{'s' if n_old_people != 1 else ''}")
+    lines = [f"CMS {k['label']}: new owners", "",
+             f"New direct owners: {buyer} (5% or greater), associated since {s}",
+             f"Prior direct owners no longer listed: {prior}",
+             f"{one.capitalize()}: {p['name']}, {p['city']}, {p['state']} (CCN {p['ccn']})",
+             *([f"CMS first listed the new owners in its {listed} file"] if listed else []),
+             "CMS lists the owners by name; this card doesn't name private individuals."]
+    return {
+        "url": f"{k['source_url']}#individuals-{p['ccn']}-{s}",
+        "title": f"[CMS {kind.capitalize()} Ownership] {p['name']} ({p['state']}): all owners replaced by {buyer}",
+        "published_at": datetime.combine(start, datetime.min.time()).replace(tzinfo=timezone.utc),
+        "raw_text": "\n".join(lines), "source_name": k["source_name"], "source_url": k["source_url"],
+        "source_type": "chow", "pre_extracted": True, "extraction_model": k["model"],
+        # no buyer name: it isn't one, and the deals table's semantic unique
+        # index (buyer, states, date, count) would fold two same-day CA cards
+        # into one (38 of 238 on the first store); the site reads the
+        # description from the rationale (deal_labels.buyer_fields)
+        "acquiring_entity": None, "seller_entity": seller, "operator_names": [],
+        "facility_names": [p["name"]], "states": [p["state"]], "facility_count": 1, "deal_value_m": None,
+        "acquisition_date": s, "financing_amount_m": None, "lender": None,
+        "rationale": f"CMS {k['label']}: all direct 5%+ owners of {p['name']} were replaced by {buyer} "
+                     f"from {s}; the previous owners ({prior}) are no longer listed"
+                     + (f" (CMS first listed the new owners in its {listed} file)." if listed else "."),
+        "ccns": [p["ccn"]], "_ccn_names": {p["ccn"]: (p["name"], p["state"])},
+        "_cms_change_id": f"{kind}|individuals|{p['ccn']}|{s}",
+    }
+
+
 # ── re-enrollment: same CCN, new enrollment ID (2026-11-24) ─────────────
 # A provider sold without the buyer taking over the seller's enrollment
 # (for a hospice, any sale within 36 months of enrolling) keeps its CCN but
@@ -538,15 +654,17 @@ def fetch_pac_owner_change_deals(conn, kinds=("hospice", "rehab"), mark_seen: bo
                     logger.warning(f"POS hospice CHOW dates skipped: {e}")
             events, moved_internal = reenrollments(kind, fs, seen, pos, skip_ccns={c for c, _ in changes})
             articles += _reenrollment_articles(kind, events)
+            people, people_rows = individual_sales(kind, fs, seen, skip_ccns={c for c, _ in changes} | {e["ccn"] for e in events})
+            articles += people
             sid = ensure_source(conn, kind)
             for a in articles:
                 a["source_id"] = sid
             if mark_seen:
-                _mark_seen(conn, rows + [{"ccn": e["ccn"], "owner_name": e["new_legal"].upper(),
-                                          "ownership_start_date": e["key_day"]} for e in events])
+                _mark_seen(conn, rows + people_rows + [{"ccn": e["ccn"], "owner_name": e["new_legal"].upper(),
+                                                        "ownership_start_date": e["key_day"]} for e in events])
             if pos:
                 since = date.today() - timedelta(days=RECENCY_DAYS)
-                covered = {c for c, _ in changes} | {e["ccn"] for e in events} | {c for c, _, _ in seen}
+                covered = {c for c, _ in changes} | {e["ccn"] for e in events} | {a["ccns"][0] for a in people} | {c for c, _, _ in seen}
                 missed = sorted(c for c, d in pos.items() if d >= since and c not in covered)
                 if missed:
                     logger.info(f"POS: {len(missed)} hospice CHOWs dated in the last year with no card "

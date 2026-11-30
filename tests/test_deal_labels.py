@@ -128,7 +128,8 @@ def test_eger_is_a_control_change_with_a_neutral_headline():
     d = labeled("eger")
     assert d["deal_type"] == "control_change"
     assert text(d["headline"]) == "ArchCare becomes active parent of Eger Health Care and Rehabilitation Center"
-    assert d["buyer"] is None and d["buyer_disclosure"] is None
+    # the organization taking control is shown when named (person's decision 2026-11-30)
+    assert d["buyer"] == "Catholic Health Care System" and d["buyer_disclosure"] == "named"
 
 
 def test_maine_acquisition_of_control_is_still_a_sale():

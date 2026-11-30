@@ -2240,3 +2240,14 @@ def test_hospice_news_confirmed_by_cms_card_on_same_ccn():
     assert confirm_pac([cms, news, far, back]) == 1
     assert news["status"] == "confirmed" and "2025-11-14" in news["status_detail"]
     assert far["status"] == "reported" and back["status"] == "reported"
+
+
+def test_person_to_person_hospice_card_names_nobody():
+    from datetime import date
+    from scraper.pac_owner_changes import _individual_article
+    from pipeline.deal_labels import buyer_fields
+    p = {"ccn": "B21513", "name": "G AND G HOSPICE CARE INC", "city": "NORTH HOLLYWOOD", "state": "CA"}
+    a = _individual_article("hospice", p, date(2026, 5, 15), 1, [], 1)
+    assert a["acquiring_entity"] is None and "individual owner" in a["title"]
+    f = buyer_fields({"source_type": "chow", "acquiring_entity": None, "summary": a["rationale"]})
+    assert f["buyer"] is None and f["buyer_description"] == "an individual owner" and f["buyer_disclosure"] == "described"
