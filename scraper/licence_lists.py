@@ -1208,6 +1208,154 @@ def ca_hospice_deals(conn, is_known, csv_text: str | None = None) -> list[dict]:
     return [ca_hospice_to_deal(row) for row in changes]
 
 
+# ── FL / NY hospices (2026-11-30) ────────────────────────────────────────
+# Both states' downloads already carry their hospices with the licensee:
+#   FL  the AHCA locator's Hospice export (74 programs 11/2026), keyed on the
+#       licence number, Owner + Owner Since. All 10 owner dates since 6/2025
+#       were on new licence numbers (new programs from Florida's hospice CON
+#       awards, not sales), so the first read is a baseline.
+#   NY  HFIS rows with fac_desc_short HSPC (40 hospices), keyed on fac_id,
+#       Operator Name. Baseline on the first read.
+# A later read with a different licensee on the same key is a card naming the
+# previous one, like CA's hospices. The CMS number comes from CMS's hospice
+# enrollment file (same state and city, matching name), when one matches.
+HOSPICE_LISTS = {
+    "FL": {"key": "FL_HOSPICE", "source_name": "Florida AHCA Hospice List",
+           "page_url": LISTS["FL"]["page_url"] + "#hospice", "label": "Florida's hospice list (AHCA, FloridaHealthFinder)",
+           "min_rows": 50},
+    "NY": {"key": "NY_HOSPICE", "source_name": "New York DOH Hospice List (HFIS)",
+           "page_url": LISTS["NY"]["page_url"] + "#hospice", "label": "New York's hospice list (DOH HFIS, health.data.ny.gov)",
+           "csv_url": "https://health.data.ny.gov/resource/vn5v-hh5r.csv?fac_desc_short=HSPC&$limit=5000",
+           "min_rows": 25},
+}
+
+
+def parse_fl_hospice(text: str) -> list[dict]:
+    rows = []
+    for r in csv.DictReader(io.StringIO(text)):
+        if r.get("Facility Type") != "Hospice" or r.get("Closed Date") or not (r.get("Owner") or "").strip():
+            continue
+        rows.append({"key": r["License Number"].strip(), "licensee": r["Owner"].strip(), "facility": r["Name"].strip(),
+                     "city": r["Street City"].strip(), "address": r["Street Address"].strip(),
+                     "since": _date((r.get("Owner Since") or "").split(" ")[0])})
+    return rows
+
+
+def parse_ny_hospice(text: str) -> list[dict]:
+    rows = []
+    for r in csv.DictReader(io.StringIO(text)):
+        if r.get("fac_desc_short") != "HSPC" or not (r.get("operator_name") or "").strip():
+            continue
+        rows.append({"key": r["fac_id"].strip(), "licensee": r["operator_name"].strip(),
+                     "facility": r["facility_name"].strip(), "city": r["city"].strip(),
+                     "address": r["address1"].strip(), "since": None})
+    return rows
+
+
+def _hospice_key(name: str) -> str:
+    words = re.sub(r"[^A-Z0-9 ]", " ", (name or "").upper()).split()
+    drop = {"INC", "LLC", "CORP", "CORPORATION", "THE", "OF", "AND", "CO", "LP", "PLLC", "D", "B", "A"}
+    return " ".join(w for w in words if w not in drop)
+
+
+def hospice_ccn(state: str, row: dict, enrollments: list[dict]) -> str | None:
+    """The CMS hospice CCN for a list row: same state and city, and the CMS
+    legal or doing-business-as name close to the list's facility or licensee
+    name. None when it's not one clear match."""
+    city = _city(row["city"])
+    names = {_hospice_key(row["facility"]), _hospice_key(row["licensee"])} - {""}
+    hits = {e["CCN"] for e in enrollments
+            if e.get("STATE") == state and _city(e.get("CITY")) == city and e.get("CCN")
+            and any(fuzz.token_set_ratio(n, _hospice_key(x)) >= 90
+                    for n in names for x in (e.get("ORGANIZATION NAME"), e.get("DOING BUSINESS AS NAME")) if x)}
+    return hits.pop() if len(hits) == 1 else None
+
+
+def hospice_record_url(state: str, row: dict) -> str:
+    key = re.sub(r"[^a-z0-9]+", "-", row["licensee"].lower()).strip("-")
+    return f"{HOSPICE_LISTS[state]['page_url']}-licensee-{row['key']}-{key}"
+
+
+def detect_hospice_changes(state: str, rows: list[dict], previous: dict, is_known) -> tuple[list[dict], list[dict]]:
+    """-> (changed rows with "seller", snapshot rows). No previous = baseline."""
+    changes, snapshot = [], []
+    for row in rows:
+        prev = previous.get(row["key"])
+        if prev is not None and not same_entity(row["licensee"], prev) and not is_known(hospice_record_url(state, row)):
+            changes.append({**row, "seller": prev})
+            continue  # snapshot moves on once the record is stored
+        snapshot.append(row)
+    return changes, snapshot
+
+
+def hospice_to_deal(state: str, row: dict, ccn: str | None) -> dict:
+    cfg = HOSPICE_LISTS[state]
+    since = row.get("since")
+    summary = (f"{cfg['label']} shows the hospice {row['facility']} ({row['city'].title()}"
+               + (f", CCN {ccn}" if ccn else "") + f") licensed to {row['licensee']}"
+               + (f" since {since:%Y-%m-%d}" if since else "") + f"; the previous licensee was {row['seller']}. "
+               "A new licensee usually means a sale or a new operator; the list names the operating company, "
+               "not its parent" + ("" if since else ", and gives no price or date") + ".")
+    url = hospice_record_url(state, row)
+    return {
+        "url": url,
+        "title": f"[{state} hospice licence] {row['facility']}: new licensee {row['licensee']}",
+        "published_at": datetime.now(timezone.utc),
+        "raw_text": f"{summary}\n\nSource: {cfg['page_url'].split('#')[0]}",
+        "source_type": "con", "pre_extracted": True, "extraction_model": "con_hospice_licence",
+        "_con_id": url.rsplit("#", 1)[1],
+        "acquiring_entity": row["licensee"], "seller_entity": row["seller"],
+        "operator_names": [row["licensee"]], "facility_names": [row["facility"]],
+        "ccns": [ccn] if ccn else [], "states": [state], "facility_count": 1, "deal_value_m": None,
+        "acquisition_date": since.isoformat() if since else None, "financing_amount_m": None, "lender": None,
+        "rationale": summary,
+    }
+
+
+def _hospice_enrollments() -> list[dict]:
+    from scraper import pac_owner_changes as pac
+    with open(pac.files("hospice")["enrollments"], encoding="latin-1", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def hospice_list_deals(state: str, conn, is_known, text: str | None = None, enrollments: list[dict] | None = None) -> list[dict]:
+    cfg = HOSPICE_LISTS[state]
+    try:
+        if text is None:
+            text = _fetch_fl_csv("Hospice") if state == "FL" else _download_text(cfg["csv_url"])
+    except Exception as e:
+        logger.error(f"{state} hospice list fetch failed: {e}")
+        health.source_failed(f"{state} hospice licence list", str(e))
+        return []
+    rows = parse_fl_hospice(text) if state == "FL" else parse_ny_hospice(text)
+    if len(rows) < cfg["min_rows"]:
+        health.source_failed(f"{state} hospice licence list", f"only {len(rows)} hospices (layout change?)")
+        return []
+    with conn.cursor() as cur:
+        cur.execute("SELECT ccn, licensee FROM licence_list_snapshot WHERE state = %s", (cfg["key"],))
+        previous = dict(cur.fetchall())
+    changes, snapshot = detect_hospice_changes(state, rows, previous, is_known)
+    with conn.cursor() as cur:
+        for row in snapshot:
+            cur.execute("""INSERT INTO licence_list_snapshot (state, ccn, licensee, licence_date, seen_at)
+                           VALUES (%s, %s, %s, %s, now())
+                           ON CONFLICT (state, ccn) DO UPDATE
+                           SET licensee = EXCLUDED.licensee, licence_date = EXCLUDED.licence_date, seen_at = now()""",
+                        (cfg["key"], row["key"], row["licensee"], row.get("since")))
+    conn.commit()
+    logger.info(f"{state} hospice licence list: {len(rows)} hospices, "
+                f"{'first run (baseline), ' if not previous else ''}{len(changes)} new licensees")
+    if not changes:
+        return []
+    if enrollments is None:
+        try:
+            enrollments = _hospice_enrollments()
+        except Exception as e:
+            logger.warning(f"{state} hospice list: CMS enrollments unavailable, cards without a CCN ({e})")
+            enrollments = []
+    return [hospice_to_deal(state, row, hospice_ccn(state, row, enrollments)) for row in changes]
+
+
 # ── Assisted living ──────────────────────────────────────────────────────
 # AL / memory care is in scope since 2026-11-12, all sizes (person's choice
 # 2026-11-25: small 4-6 bed homes too). The same state lists carry it:

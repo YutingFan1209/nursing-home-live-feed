@@ -2212,3 +2212,18 @@ def test_rehab_kept_to_freestanding_rehab_hospital_ccns():
     assert is_rehab_hospital_ccn("673074") and is_rehab_hospital_ccn("183029")
     assert not is_rehab_hospital_ccn("19T176") and not is_rehab_hospital_ccn("450271")
     assert not is_rehab_hospital_ccn("45303600") and not is_rehab_hospital_ccn(None)
+
+
+def test_hospice_list_change_detection():
+    from scraper.licence_lists import detect_hospice_changes, hospice_to_deal
+    rows = [{"key": "1", "licensee": "New Owner Hospice LLC", "facility": "Sunrise Hospice", "city": "Tampa",
+             "address": "", "since": None},
+            {"key": "2", "licensee": "Same Hospice, Inc.", "facility": "Same", "city": "Miami", "address": "", "since": None},
+            {"key": "3", "licensee": "Brand New Hospice", "facility": "B", "city": "Ocala", "address": "", "since": None}]
+    prev = {"1": "Old Owner Hospice Inc", "2": "SAME HOSPICE INC"}
+    changes, snap = detect_hospice_changes("FL", rows, prev, lambda u: False)
+    assert [c["key"] for c in changes] == ["1"] and changes[0]["seller"] == "Old Owner Hospice Inc"
+    assert {r["key"] for r in snap} == {"2", "3"}  # unchanged + new program (opening, not a sale)
+    d = hospice_to_deal("FL", changes[0], "101500")
+    assert d["extraction_model"] == "con_hospice_licence" and d["ccns"] == ["101500"]
+    assert detect_hospice_changes("FL", rows, {}, lambda u: False)[0] == []  # first read = baseline

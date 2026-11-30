@@ -51,7 +51,7 @@ def test_wilson_bounds():
 def test_gold_file_is_well_formed():
     gold = load_gold()
     # 150 to start (2026-11-16); hospice cards added 2026-11-30. Never shrinks.
-    assert len(gold) >= 166 and len({g["id"] for g in gold}) == len(gold)
+    assert len(gold) >= 176 and len({g["id"] for g in gold}) == len(gold)
     for g in gold:
         assert g["verdict"] in {"right", "wrong", "minor", "duplicate", "noise", "uncertain"}
         assert set(g["wrong_fields"]) <= set(g["gold"]) | {"facility_names"}
