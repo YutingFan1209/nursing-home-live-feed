@@ -219,7 +219,8 @@ const CSV_COLUMNS = [
   ["status", d => STATUS[d.status] || d.status, "Confirmed (CMS record, or CMS shows a new owner within 6 months), On file (a UCC-1 filing: a record of the loan, not of a sale), Expected (filed or reported before closing), Unconfirmed (filed or reported as pending over 6 months ago, still not confirmed), Likely closed (filed or reported before closing, and its expected close date, or 90 days after filing, has passed; nothing confirms it closed), or Reported (news or a company filing, not yet confirmed)."],
   ["status_detail", d => d.status_detail, "What the status rests on."],
   ["deal_type", d => d.deal_type, "ownership_change (a sale), control_change (control moves without a sale), lease, financing, acquisition_financing, refinancing, operations_transfer (UCC-1 to an operator: a sale signal), non_deal_lien, or amendment (UCC-3)."],
-  ["facility_type", d => d.facility_type, "skilled_nursing (includes any record with a nursing home in it) or assisted_living (assisted living or memory care)."],
+  ["facility_type", d => d.facility_type, "skilled_nursing (includes any record with a nursing home in it), assisted_living (assisted living or memory care), hospice or rehab."],
+  ["left_medicare", d => (d.left_medicare || []).join(" "), "Hospice / rehab CCNs no longer in CMS's current enrollment file: the provider has since left Medicare (closed, or its enrollment ended)."],
   ["tag", d => cardTag(d)?.label, "The tag shown on the card, if any."],
   ["source", d => SOURCE[d.source_type]?.name || d.source_type, "Kind of source."],
   ["source_name", d => d.source_name, "The specific source (feed, agency or filing system)."],
@@ -1062,7 +1063,8 @@ export function DealCard({ deal, expanded, onToggle, searchForms, onEntity, hist
                 {deal.provider_ccns.slice(0, 12).map((ccn, i) => (
                   <div key={ccn} style={{ padding: "4px 0" }}>
                     <a href={`${PROVIDER_BASE[deal.facility_type]}/${ccn}`} target="_blank" rel="noopener noreferrer" style={lnk}>
-                      {(deal.facility_names || [])[i] || `CCN ${ccn}`}</a> <span style={{ color: "#5F636A" }}>CCN {ccn}</span>
+                      {(deal.facility_names || [])[i] || `CCN ${ccn}`}</a> <span style={{ color: "#5F636A" }}>CCN {ccn}
+                      {deal.left_medicare?.includes(ccn) && " · since left Medicare (not in CMS's current enrollment file)"}</span>
                   </div>
                 ))}
                 {deal.provider_ccns.length > 12 && <div>+{deal.provider_ccns.length - 12} more</div>}

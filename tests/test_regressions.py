@@ -2251,3 +2251,33 @@ def test_person_to_person_hospice_card_names_nobody():
     assert a["acquiring_entity"] is None and "individual owner" in a["title"]
     f = buyer_fields({"source_type": "chow", "acquiring_entity": None, "summary": a["rationale"]})
     assert f["buyer"] is None and f["buyer_description"] == "an individual owner" and f["buyer_disclosure"] == "described"
+
+
+def test_parent_change_names_and_grouping():
+    from scraper.pac_owner_changes import _key, _pick_parent
+    # holding-company renames are not departures
+    assert _key("EDGEWOOD OP CO LLC") == _key("EDGEWOOD OPCO LLC")
+    assert _key("REVELSTOKE CAPITAL PARTNERS FUND II, L.P.") == _key("REVELSTOKE CAPITAL PARTNERS FUND II LP")
+    # the fund at the top, not its blockers / parallel vehicles / buyer shells
+    names = ["ANCHOR MIDCO, LLC", "ANCHOR TOPCO, LP", "KINDERHOOK CAPITAL FUND 8, L.P.",
+             "KINDERHOOK CAPITAL FUND 8 (BLOCKER), L.P.", "COMFORT BUYER, LLC"]
+    assert _pick_parent(names) == "KINDERHOOK CAPITAL FUND 8, L.P."
+    assert _pick_parent(["ACOF VII HOLDINGS, LP", "ARES CORPORATE OPPORTUNITIES FUND VII PARALLEL (TE), L.P.",
+                         "ARES CORPORATE OPPORTUNITIES FUND VII, L.P."]) == "ARES CORPORATE OPPORTUNITIES FUND VII, L.P."
+
+
+def test_cms_operational_control_card_is_control_change():
+    from pipeline.deal_labels import transaction_type
+    d = {"deal_type": "ownership_change", "source_type": "chow",
+         "title": "[CMS Hospice Ownership] OSF HEALTHCARE MINISTRIES took operational control of 7 hospices (IL, MI)",
+         "summary": "OSF HEALTHCARE MINISTRIES took operational control of 7 hospices"}
+    assert transaction_type(d) == "control_change"
+
+
+def test_rehab_units_kept_apart_from_rehab_hospitals():
+    from scraper.pac_owner_changes import _in_scope
+    hosp = {"SUBGROUP - REHABILITATION": "Y", "CCN": "453035"}
+    unit = {"SUBGROUP - REHABILITATION": "Y", "CCN": "450271"}
+    plain = {"SUBGROUP - REHABILITATION": "N", "CCN": "450100"}
+    assert _in_scope("rehab", hosp) and not _in_scope("rehab", unit)
+    assert _in_scope("rehab_unit", unit) and not _in_scope("rehab_unit", hosp) and not _in_scope("rehab_unit", plain)

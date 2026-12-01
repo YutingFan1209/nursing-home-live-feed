@@ -748,6 +748,18 @@ def main():
         before = len(deals)
         deals = [d for d in deals if d["facility_type"] in SITE_FACILITY_TYPES]
         print(f"Left out {before - len(deals)} records that aren't nursing homes or assisted living")
+        # Hospice / rehab CCNs no longer in CMS's current enrollment file:
+        # the provider has since left Medicare (CA hospice licence churn)
+        from scraper.pac_owner_changes import enrolled_ccns
+        enrolled = {}
+        for deal in deals:
+            kind = deal["facility_type"]
+            if deal.get("provider_ccns") and kind in ("hospice", "rehab"):
+                if kind not in enrolled:
+                    enrolled[kind] = enrolled_ccns(kind)
+                if enrolled[kind]:
+                    deal["left_medicare"] = [c for c in deal["provider_ccns"] if c not in enrolled[kind]] or None
+        print(f"Hospice / rehab records with a provider since left Medicare: {sum(1 for d in deals if d.get('left_medicare'))}")
         # New cards the judge flagged wait for a person (evals/holds.py)
         from evals.holds import held_ids
         held = held_ids()

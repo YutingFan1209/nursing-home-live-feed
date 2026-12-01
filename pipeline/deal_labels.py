@@ -63,7 +63,9 @@ _CONTROL_RE = re.compile(
     # a new manager isn't a new owner (Trustwell "assumed management of")
     r"|\b(assumed|assumes|assuming|took over|takes over) (the )?management\b"
     # NY CON member-interest transfers (scraper/con_ny_apps.py)
-    r"|\bthe operator stays the same\b", re.I)
+    r"|\bthe operator stays the same\b"
+    # CMS operational / managerial control rows (scraper/pac_owner_changes.py)
+    r"|\btook operational control\b", re.I)
 
 _ACQ_FIN_RE = re.compile(
     r"\bacquisition financing\b|\bfor the (acquisition|purchase) of\b|\bto (acquire|purchase)\b"
@@ -265,6 +267,7 @@ _AL_FILING_SOURCES = {
 # CMS owner-file sources that are hospice / rehab by construction
 # (scraper/pac_owner_changes.MODEL_FACILITY_TYPE)
 _MODEL_FACILITY_TYPE = {"cms_hospice_owner_change": "hospice", "cms_rehab_owner_change": "rehab",
+                        "cms_rehab_unit_owner_change": "rehab",
                         "con_hospice_licence": "hospice", "con_al_licence": "assisted_living"}
 
 FACILITY_TYPES = ("skilled_nursing", "assisted_living", "hospice", "rehab", "senior_living", "hospital",

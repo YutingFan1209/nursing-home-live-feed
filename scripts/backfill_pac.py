@@ -100,18 +100,27 @@ def replay(kind: str, seen: set, cards: dict) -> tuple[list[dict], list[dict], C
         people = [x for x in people if x["ccns"][0] in keep
                   and not _near(cards, x["ccns"][0], date.fromisoformat(x["acquisition_date"]))]
         people_rows = [r for r in people_rows if r["ccn"] in {x["ccns"][0] for x in people}]
-        for x in built + people:
+        # new parent above an unchanged holding company, or operational control
+        parents, parent_rows, reshuffles = P.parent_changes(
+            kind, fs, seen, today=day, skip_ccns={k[0] for k in changes} | {x["ccns"][0] for x in people},
+            skip=lambda c, when: when <= first or _near(cards, c, when))
+        for x in built + people + parents:
             _add(cards, x)
+        stats["parent changes"] += len(parents)
+        stats["reshuffles"] += reshuffles
         stats["restructures"] += restructures
         stats["internal"] += internal
         stats["person-to-person"] += len(people)
-        articles += built + people
-        rows_all += rows + people_rows
-        seen |= {(r["ccn"], r["owner_name"], r["ownership_start_date"]) for r in rows + people_rows}
+        articles += built + people + parents
+        rows_all += rows + people_rows + parent_rows
+        seen |= {(r["ccn"], r["owner_name"], r["ownership_start_date"]) for r in rows + people_rows + parent_rows}
         print(f"  {kind} as of {d}: {len(rows)} new owner rows, {len(changes)} changes -> {len(built)} cards"
-              f" + {len(people)} person-to-person")
+              f" + {len(people)} person-to-person + {len(parents)} parent/control")
+    before = len(articles)
+    articles = P.merge_parent_articles(kind, articles)
+    stats["parent cards merged across releases"] = before - len(articles)
     enrolls = base["enrollment_releases"]
-    if kind == "rehab":
+    if kind != "hospice":  # hospital files are monthly
         enrolls = enrolls[::3]
     pos = P.pos_hospice_dates() if kind == "hospice" else {}
     events, moved = P.reenrollments(kind, {**base, "enrollment_releases": enrolls}, seen, pos,

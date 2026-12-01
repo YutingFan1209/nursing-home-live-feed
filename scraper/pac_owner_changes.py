@@ -70,8 +70,32 @@ KINDS = {
         "source_url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners",
         "model": "cms_rehab_owner_change", "noun": ("rehab hospital", "rehab hospitals"), "label": "Hospital All Owners file",
     },
+    # general hospitals with an inpatient rehab unit (Tyler Q4, 2026-12-01):
+    # the hospital's sale carries the unit, kept apart from rehab hospitals
+    "rehab_unit": {
+        "owners": "Hospital All Owners", "enrollments": "Hospital Enrollments",
+        "source_name": "CMS Hospital Rehab Unit Ownership Changes",
+        "source_url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners",
+        "model": "cms_rehab_unit_owner_change",
+        "noun": ("hospital with a rehab unit", "hospitals with a rehab unit"), "label": "Hospital All Owners file",
+        "prefix": "Hospital Rehab Unit",
+    },
 }
-MODEL_FACILITY_TYPE = {"cms_hospice_owner_change": "hospice", "cms_rehab_owner_change": "rehab"}
+MODEL_FACILITY_TYPE = {"cms_hospice_owner_change": "hospice", "cms_rehab_owner_change": "rehab",
+                       "cms_rehab_unit_owner_change": "rehab"}
+
+
+def _prefix(kind: str) -> str:
+    return KINDS[kind].get("prefix") or kind.capitalize()
+
+
+def _in_scope(kind: str, r: dict) -> bool:
+    """An enrollment row belongs to this kind (hospital files hold both rehab kinds)."""
+    if kind == "rehab":
+        return r.get("SUBGROUP - REHABILITATION") == "Y" and is_rehab_hospital_ccn(r.get("CCN"))
+    if kind == "rehab_unit":
+        return r.get("SUBGROUP - REHABILITATION") == "Y" and not is_rehab_hospital_ccn(r.get("CCN"))
+    return True
 
 # 5% holders of a listed parent's shares: not buyers or sellers
 _PASSIVE = re.compile(
@@ -142,6 +166,17 @@ def _rows(path: Path) -> list[dict]:
         return list(csv.DictReader(f))
 
 
+def enrolled_ccns(kind: str) -> set[str] | None:
+    """CCNs in CMS's latest enrollment file for this kind; a sold hospice
+    missing from it has since left Medicare (closed, or its enrollment ended).
+    None when the file can't be read: no flag rather than a wrong one."""
+    try:
+        return {r["CCN"].strip() for r in _rows(files(kind)["enrollments"]) if (r.get("CCN") or "").strip()}
+    except Exception as e:  # noqa: BLE001 — the export must not fail on this
+        logger.warning(f"{kind} enrollment file unreadable, no left-Medicare flags: {e}")
+        return None
+
+
 def _day(s: str) -> date | None:
     try:
         return datetime.strptime(s.strip(), "%m/%d/%Y").date()
@@ -163,7 +198,7 @@ def _providers(kind: str, path: Path) -> dict[str, dict]:
     """enrollment id -> {ccn, name, state, city} for the providers in scope."""
     out = {}
     for r in _rows(path):
-        if kind == "rehab" and (r.get("SUBGROUP - REHABILITATION") != "Y" or not is_rehab_hospital_ccn(r.get("CCN"))):
+        if not _in_scope(kind, r):
             continue
         if not r.get("CCN"):
             continue
@@ -294,7 +329,7 @@ def _article(kind: str, start: date, members: list, sellers: dict) -> dict:
         lines.append(f"Other new owners on the same date: {'; '.join(others)}")
     return {
         "url": f"{k['source_url']}#owner-{slug}-{s}",
-        "title": f"[CMS {kind.capitalize()} Ownership] {buyer} became owner of {len(ccns)} {noun} ({', '.join(states)})",
+        "title": f"[CMS {_prefix(kind)} Ownership] {buyer} became owner of {len(ccns)} {noun} ({', '.join(states)})",
         "published_at": datetime.combine(start, datetime.min.time()).replace(tzinfo=timezone.utc),
         "raw_text": "\n".join(lines), "source_name": k["source_name"], "source_url": k["source_url"],
         "source_type": "chow", "pre_extracted": True, "extraction_model": k["model"],
@@ -405,7 +440,7 @@ def _individual_article(kind: str, p: dict, start: date, n_new: int, old_compani
              "CMS lists the owners by name; this card doesn't name private individuals."]
     return {
         "url": f"{k['source_url']}#individuals-{p['ccn']}-{s}",
-        "title": f"[CMS {kind.capitalize()} Ownership] {p['name']} ({p['state']}): all owners replaced by {buyer}",
+        "title": f"[CMS {_prefix(kind)} Ownership] {p['name']} ({p['state']}): all owners replaced by {buyer}",
         "published_at": datetime.combine(start, datetime.min.time()).replace(tzinfo=timezone.utc),
         "raw_text": "\n".join(lines), "source_name": k["source_name"], "source_url": k["source_url"],
         "source_type": "chow", "pre_extracted": True, "extraction_model": k["model"],
@@ -424,6 +459,232 @@ def _individual_article(kind: str, p: dict, start: date, n_new: int, old_compani
     }
 
 
+# ── new parent above an unchanged holding company (2026-12-01) ───────────
+# candidates() drops a change when an older 5%+ owner is still listed (a
+# restructure). That also drops private-equity buyouts: the chain's holding
+# company stays the direct owner and only the owners above it change (Court
+# Square / Suncrest-Brighton 4/27/2026, 37 hospices; Kinderhook 41; Ares 18;
+# ~140 hospices with no card in 12 months, found via Oregon's HCMO list).
+# Told apart by the release before: a buyout drops some old owner (Deerfield,
+# Blue Wolf, the founders); a reshuffle only adds layers and drops nobody.
+# Also: a new organization with operational/managerial control and no
+# ownership change (Chapters over Willamette Valley Hospice 5/2025, ~9 a
+# year) -> a control change card ("took operational control").
+PARENT_SEEN_NAME = "PARENT CHANGE"
+CONTROL_SEEN_NAME = "CONTROL CHANGE"
+CONTROL_ROLES = ("OPERATIONAL/MANAGERIAL CONTROL",)
+PARENT_GROUP_DAYS = 45
+_FUNDISH = re.compile(r"\b(FUND|CAPITAL|PARTNERS|EQUITY|INVESTORS?|VENTURES?)\b")
+_VEHICLE = re.compile(r"\b(BLOCKER|PARALLEL|CO-?INVEST|FEEDER|SPLITTER|AGGREGATOR|OFFSHORE|\(TE\)|AIV)\b")
+
+
+def _key(name: str) -> str:
+    """'EDGEWOOD OP CO LLC' = 'EDGEWOOD OPCO LLC'; 'FUND II, L.P.' = 'FUND II LP'."""
+    k = re.sub(r"[^A-Z0-9]", "", (name or "").upper())
+    return re.sub(r"(LLC|INC|LP|LLP|LTD|CORP|CORPORATION|COMPANY|PLLC)$", "", k)
+
+
+def _pick_parent(names: list[str]) -> str:
+    """The fund at the top when CMS lists one (KINDERHOOK CAPITAL FUND 8,
+    L.P.), not its blockers and parallel vehicles; else the name most
+    providers share, shortest first."""
+    counts = defaultdict(int)
+    for n in names:
+        counts[n] += 1
+    def rank(n):
+        u = n.upper()
+        return (not _FUNDISH.search(u), bool(_VEHICLE.search(u)), -counts[n], len(n), n)
+    return min(counts, key=rank)
+
+
+def parent_changes(kind: str, fs: dict, seen: set, today: date | None = None,
+                   skip_ccns=frozenset(), skip=None) -> tuple[list[dict], list[dict], int]:
+    """-> (articles, seen rows, reshuffles left out). skip(ccn, day) -> True
+    leaves a provider out (the backfill: a card already near that date)."""
+    since = (today or date.today()) - timedelta(days=RECENCY_DAYS)
+    providers = _providers(kind, fs["enrollments"])
+    roles = DIRECT_ROLES + INDIRECT_ROLES
+    by_eid = defaultdict(list)
+    for r in _rows(fs["latest"]):
+        if r["ENROLLMENT ID"] in providers:
+            by_eid[r["ENROLLMENT ID"]].append(r)
+
+    cands = {}   # (ccn, start, kind) -> dict
+    for eid, rs in by_eid.items():
+        p = providers[eid]
+        if p["ccn"] in skip_ccns:
+            continue
+        owners = [r for r in rs if r["ROLE TEXT - OWNER"] in roles and not _passive(r) and _day(r["ASSOCIATION DATE - OWNER"])]
+        new = [r for r in owners if r["TYPE - OWNER"] == "O" and _day(r["ASSOCIATION DATE - OWNER"]) >= since
+               and not _NOT_A_BUYER.search(_owner(r))]
+        if new:
+            start = min(_day(r["ASSOCIATION DATE - OWNER"]) for r in new)
+            old = [r for r in owners if _day(r["ASSOCIATION DATE - OWNER"]) < start - timedelta(days=PRIOR_OWNER_GRACE_DAYS)]
+            if old and (p["ccn"], PARENT_SEEN_NAME, start) not in seen:
+                cands[(p["ccn"], start, "parent")] = {"p": p, "new": new, "now": owners}
+            continue
+        ctl = [r for r in rs if r["ROLE TEXT - OWNER"] in CONTROL_ROLES and r["TYPE - OWNER"] == "O"
+               and (_day(r["ASSOCIATION DATE - OWNER"]) or date.min) >= since and not _passive(r)
+               and not _NOT_A_BUYER.search(_owner(r))
+               and _key(_owner(r)) not in {_key(_owner(o)) for o in owners}]
+        if ctl:
+            start = min(_day(r["ASSOCIATION DATE - OWNER"]) for r in ctl)
+            if (p["ccn"], CONTROL_SEEN_NAME, start) not in seen:
+                cands[(p["ccn"], start, "control")] = {"p": p, "new": ctl,
+                                                        "now": [r for r in rs if r["ROLE TEXT - OWNER"] in CONTROL_ROLES]}
+
+    by_release = defaultdict(list)
+    for key in cands:
+        rel = fs["release"](key[1]) if fs.get("release") else None
+        if rel:
+            by_release[rel].append(key)
+    found, reshuffles = [], 0
+    for (owners_path, enroll_path), keys in by_release.items():
+        ccn_of = {r["ENROLLMENT ID"]: r["CCN"] for r in _rows(enroll_path) if r.get("CCN")}
+        wanted = {c for c, _, _ in keys}
+        before = defaultdict(list)
+        for r in _rows(owners_path):
+            c = ccn_of.get(r["ENROLLMENT ID"])
+            if c in wanted:
+                before[c].append(r)
+        for key in keys:
+            ccn, start, what = key
+            c = cands[key]
+            prior = before.get(ccn)
+            if not prior:
+                continue  # not listed before: a new provider
+            look = roles if what == "parent" else CONTROL_ROLES
+            now_keys = {_key(_owner(r)) for r in c["now"]}
+            gone = [r for r in prior if r["ROLE TEXT - OWNER"] in look and not _passive(r)
+                    and _key(_owner(r)) not in now_keys]
+            if what == "parent" and not gone:
+                reshuffles += 1
+                continue
+            new_names = sorted({_owner(r) for r in c["new"]})
+            gone_orgs = sorted({_owner(r) for r in gone if r["TYPE - OWNER"] == "O"})
+            gone_people = {_owner(r) for r in gone if r["TYPE - OWNER"] == "I"}
+            if gone_orgs and not gone_people and all(
+                    any(_family(g) == _family(n) or _related_names(g, n) for n in new_names) for g in gone_orgs):
+                reshuffles += 1
+                continue  # every departed owner is the same group under a new name (Wellspring TE -> offshore)
+            direct = sorted({_owner(r) for r in c["now"] if r["ROLE TEXT - OWNER"] in DIRECT_ROLES})
+            prior_keys = {_key(_owner(r)) for r in prior}
+            stay = sorted({_owner(r) for r in c["now"] if r["TYPE - OWNER"] == "O" and _key(_owner(r)) in prior_keys})
+            found.append({"ccn": ccn, "start": start, "what": what, "p": c["p"], "new": new_names,
+                          "gone_orgs": gone_orgs,
+                          "gone_people": len(gone_people),
+                          "direct": direct, "stay": stay, "pick": _pick_parent(new_names)})
+
+    # one card per deal: providers sharing a new owner (or the same fund
+    # family: KINDERHOOK CAPITAL FUND 8 / 8-B) within PARENT_GROUP_DAYS
+    if skip:
+        found = [f for f in found if not skip(f["ccn"], f["start"])]
+    # grouped on each provider's lead name only: a fund-of-funds LP sits in
+    # several unrelated buyouts (StepStone in both Kinderhook and Court Square)
+    def fam(n):
+        return _family(re.sub(r"\b\d+(-[A-Z])?\b|\(.*?\)", " ", n.upper()))
+    groups = []
+    for f in sorted(found, key=lambda f: f["start"]):
+        for g in groups:
+            if g[0]["what"] == f["what"] and (f["start"] - g[0]["start"]).days <= PARENT_GROUP_DAYS \
+                    and any(fam(f["pick"]) == fam(x["pick"]) or f["pick"] in x["new"] or x["pick"] in f["new"] for x in g):
+                g.append(f)
+                break
+        else:
+            groups.append([f])
+    kept = []
+    for g in groups:
+        picks = [f["pick"] for f in g]
+        buyer = max(set(picks), key=lambda n: (picks.count(n), -len(n)))
+        # the new parent shares a name with an owner that stayed: the same
+        # group re-layered (Encompass Health Owned Hospitals Holdings under
+        # Encompass Health Corp, 2026-01-01)
+        g = [f for f in g if not any(_related_names(buyer, o) or fam(buyer) == fam(o) for o in f["stay"])]
+        reshuffles += len(picks) - len(g)
+        for f in g:
+            f["buyer"] = buyer
+            f["gone_orgs"] = [n for n in f["gone_orgs"] if not (_related_names(buyer, n) or fam(buyer) == fam(n))]
+        if g:
+            kept.append(g)
+    groups = kept
+    found = [f for g in groups for f in g]
+    articles = [_parent_article(kind, g) for g in groups]
+    seen_rows = [{"ccn": f["ccn"], "owner_name": PARENT_SEEN_NAME if f["what"] == "parent" else CONTROL_SEEN_NAME,
+                  "ownership_start_date": f["start"]} for f in found]
+    return articles, seen_rows, reshuffles
+
+
+def _parent_article(kind: str, g: list[dict]) -> dict:
+    k = KINDS[kind]
+    one, many = k["noun"]
+    noun = one if len(g) == 1 else many
+    buyer, what, start = g[0]["buyer"], g[0]["what"], g[0]["start"]
+    s = start.isoformat()
+    gone_orgs = sorted({n for f in g for n in f["gone_orgs"]})
+    seller = _pick_parent([n for f in g for n in f["gone_orgs"]]) if gone_orgs else None
+    people = max(f["gone_people"] for f in g)
+    prior = "; ".join(gone_orgs[:6]) + (f" and {people} individual owner(s)" if people and gone_orgs else "") \
+        if gone_orgs else (f"{people} individual owner{'s' if people != 1 else ''}" if people else "none listed")
+    others = sorted({n for f in g for n in f["new"]} - {buyer})
+    direct = sorted({n for f in g for n in f["direct"]})
+    states = sorted({f["p"]["state"] for f in g if f["p"]["state"]})
+    slug = re.sub(r"[^a-z0-9]+", "-", buyer.lower()).strip("-")
+    if what == "parent":
+        head = f"{buyer} became the parent owner of {len(g)} {noun}"
+        lines = [f"CMS {k['label']}: new owners above the {noun}' holding company" if len(g) > 1 else
+                 f"CMS {k['label']}: new owners above the {one}'s holding company", "",
+                 f"New owner: {buyer} (5% or greater indirect ownership), associated since {s}",
+                 *([f"Other new indirect owners: {'; '.join(others[:12])}"] if others else []),
+                 f"Direct owner, still listed: {'; '.join(direct[:4]) or 'not listed'}",
+                 f"Previous owners no longer listed: {prior}"]
+        rationale = (f"CMS {k['label']}: {buyer} became an indirect owner of {len(g)} {noun} from {s} while the "
+                     f"direct owner stayed; previous owners ({prior}) are no longer listed (a sale of the parent).")
+    else:
+        head = f"{buyer} took operational control of {len(g)} {noun}"
+        lines = [f"CMS {k['label']}: new organization with operational/managerial control", "",
+                 f"{buyer} took operational control, associated since {s}; owners unchanged",
+                 f"Previous organization with control, no longer listed: {'; '.join(gone_orgs) or 'none listed'}"]
+        rationale = (f"CMS {k['label']}: {buyer} took operational control of {len(g)} {noun} from {s}; "
+                     f"the listed owners did not change.")
+    lines += [f"{noun.capitalize()} ({len(g)}):",
+              *[f"  - {f['p']['name']}, {f['p']['city']}, {f['p']['state']} (CCN {f['ccn']})" for f in g]]
+    ccns = [f["ccn"] for f in g]
+    return {
+        "url": f"{k['source_url']}#{what}-{slug}-{s}",
+        "title": f"[CMS {_prefix(kind)} Ownership] {head} ({', '.join(states)})",
+        "published_at": datetime.combine(start, datetime.min.time()).replace(tzinfo=timezone.utc),
+        "raw_text": "\n".join(lines), "source_name": k["source_name"], "source_url": k["source_url"],
+        "source_type": "chow", "pre_extracted": True, "extraction_model": k["model"],
+        "acquiring_entity": buyer, "seller_entity": seller, "operator_names": direct[:3] or [buyer],
+        "facility_names": [f["p"]["name"] for f in g], "states": states, "facility_count": len(g),
+        "deal_value_m": None, "acquisition_date": s, "financing_amount_m": None, "lender": None,
+        "rationale": rationale, "ccns": ccns,
+        "_ccn_names": {f["ccn"]: (f["p"]["name"], f["p"]["state"]) for f in g},
+        "_cms_change_id": f"{kind}|{what}|{buyer.upper()}|{s}",
+        "_parent_group": g,
+    }
+
+
+def merge_parent_articles(kind: str, articles: list[dict]) -> list[dict]:
+    """One card per deal when its providers showed up in different releases
+    (the backfill replays one release at a time: Martis Partners 10/2024 came
+    out as three cards)."""
+    out, groups = [], []
+    for a in sorted(articles, key=lambda a: a["acquisition_date"]):
+        g = a.get("_parent_group")
+        if not g:
+            out.append(a)
+            continue
+        for h in groups:
+            if h[0]["what"] == g[0]["what"] and _key(h[0]["buyer"]) == _key(g[0]["buyer"]) \
+                    and abs((g[0]["start"] - h[0]["start"]).days) <= PARENT_GROUP_DAYS:
+                h += [f for f in g if f["ccn"] not in {x["ccn"] for x in h}]
+                break
+        else:
+            groups.append(list(g))
+    return out + [_parent_article(kind, sorted(h, key=lambda f: f["start"])) for h in groups]
+
+
 # ── re-enrollment: same CCN, new enrollment ID (2026-11-24) ─────────────
 # A provider sold without the buyer taking over the seller's enrollment
 # (for a hospice, any sale within 36 months of enrolling) keeps its CCN but
@@ -437,7 +698,7 @@ def _enrollment_index(kind: str, path: Path) -> dict[str, dict]:
     """ccn -> {ids, legal, name, state, city} for providers in scope."""
     out: dict[str, dict] = {}
     for r in _rows(path):
-        if kind == "rehab" and (r.get("SUBGROUP - REHABILITATION") != "Y" or not is_rehab_hospital_ccn(r.get("CCN"))):
+        if not _in_scope(kind, r):
             continue
         c = (r.get("CCN") or "").strip()
         if not c:
@@ -569,7 +830,7 @@ def _reenrollment_articles(kind: str, events: list[dict]) -> list[dict]:
         day = when or new_day
         out.append({
             "url": f"{k['source_url']}#enrollment-{slug}-{day.isoformat()}",
-            "title": f"[CMS {kind.capitalize()} Enrollment] {buyer} took over {len(es)} {noun} ({', '.join(states)})",
+            "title": f"[CMS {_prefix(kind)} Enrollment] {buyer} took over {len(es)} {noun} ({', '.join(states)})",
             "published_at": datetime.combine(new_day, datetime.min.time()).replace(tzinfo=timezone.utc),
             "raw_text": "\n".join(lines), "source_name": k["source_name"], "source_url": k["source_url"],
             "source_type": "chow", "pre_extracted": True, "extraction_model": k["model"],
@@ -636,7 +897,7 @@ def ensure_source(conn, kind: str) -> str:
         return cur.fetchone()[0]
 
 
-def fetch_pac_owner_change_deals(conn, kinds=("hospice", "rehab"), mark_seen: bool = True) -> list[dict]:
+def fetch_pac_owner_change_deals(conn, kinds=("hospice", "rehab", "rehab_unit"), mark_seen: bool = True) -> list[dict]:
     """New hospice and rehab hospital owner changes as pre-extracted articles
     (source_id set) ready for process_article."""
     out, catalog = [], None
@@ -656,11 +917,14 @@ def fetch_pac_owner_change_deals(conn, kinds=("hospice", "rehab"), mark_seen: bo
             articles += _reenrollment_articles(kind, events)
             people, people_rows = individual_sales(kind, fs, seen, skip_ccns={c for c, _ in changes} | {e["ccn"] for e in events})
             articles += people
+            parents, parent_rows, reshuffles = parent_changes(
+                kind, fs, seen, skip_ccns={c for c, _ in changes} | {e["ccn"] for e in events} | {a["ccns"][0] for a in people})
+            articles += parents
             sid = ensure_source(conn, kind)
             for a in articles:
                 a["source_id"] = sid
             if mark_seen:
-                _mark_seen(conn, rows + people_rows + [{"ccn": e["ccn"], "owner_name": e["new_legal"].upper(),
+                _mark_seen(conn, rows + people_rows + parent_rows + [{"ccn": e["ccn"], "owner_name": e["new_legal"].upper(),
                                                         "ownership_start_date": e["key_day"]} for e in events])
             if pos:
                 since = date.today() - timedelta(days=RECENCY_DAYS)
