@@ -2338,3 +2338,12 @@ def test_hospice_pos_news_evidence_file_and_brand_change():
     assert all(r["verdict"] in ("buyer", "internal") and r["url"].startswith("http") and r["buyer"] for r in ev.values())
     assert m.brand_change("Hallmark Hospice", "Traditions Hospice")
     assert not m.brand_change("Faith Hospice Of S W Oklahoma", "Faith Hospice Of Sw Oklahoma")
+
+
+def test_hospice_pos_reregistration_words():
+    import importlib.util, pathlib
+    spec = importlib.util.spec_from_file_location("hpn2", pathlib.Path(__file__).parent.parent / "scripts" / "hospice_pos_news.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    assert m._words("CARTER HEALTHCARE ,LLC") & m._words("CARTER HEALTHCARE & HOSPICE") == {"carter"}
+    assert not m._words("PAM SQUARED AT BEAUMONT LLC") & m._words("HEALTHSOUTH REHABILITATION HOSPITAL")
+    assert not m._words("KINDRED HEALTHCARE") & m._words("Arkansas Department Of Health Hospice 9E")

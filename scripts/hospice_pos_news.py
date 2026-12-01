@@ -9,6 +9,10 @@ the buyer. Manual/hospice_pos_news.csv holds what news confirmed, one row per
   verdict=internal  the system already owned the hospice (a re-registration,
                     not a sale): the card is dismissed with a correction note
 Cards with no buyer also say what CMS renamed the hospice to after the sale.
+A card whose matched buyer's distinctive name was already in the hospice's
+name before the sale (Carter Healthcare -> Carter, McLaren Home Care ->
+McLaren) is a re-registration by the owner it already had: dismissed with a
+correction note (person's rule 2026-12-01; 20-card audit: all such were internal).
 In place, so card ids stay; rerunning changes nothing.
 
     venv/bin/python3 scripts/hospice_pos_news.py          # dry run
@@ -68,7 +72,32 @@ def renames(pos_files) -> dict:
     return out
 
 
-def plan(cur, evidence, renamed) -> dict:
+_GENERIC = set("hospice health healthcare care home services service holdings holding group inc llc corp corporation "
+               "company co lp the of and at palliative management partners partnership enterprises ventures midco "
+               "opco capital".split())
+
+
+def _words(s: str) -> set:
+    return {w for w in re.findall(r"[a-z]{4,}", (s or "").lower()) if w not in _GENERIC}
+
+
+def names_before(pos_files) -> dict:
+    """(ccn, sale day) -> the hospice's name in the last release before the sale."""
+    names = defaultdict(dict)
+    for rel, path in pos_files:
+        with open(path, encoding="latin-1", newline="") as f:
+            for r in csv.DictReader(f):
+                if r.get("PRVDR_CTGRY_CD") == P.QIES_HOSPICE_CATEGORY:
+                    names[r["PRVDR_NUM"].strip()][rel] = r["FAC_NAME"].strip()
+    out = {}
+    for (ccn, day), p in P.pos_hospice_sales(pos_files).items():
+        before = [n for r, n in sorted(names[ccn].items()) if r < p["release"]]
+        if before:
+            out[(ccn, day)] = before[-1]
+    return out
+
+
+def plan(cur, evidence, renamed, before=None) -> dict:
     cards = pos_cards(cur)
     cur.execute("SELECT id::text, acquiring_entity, summary, facility_names FROM deals WHERE id::text = ANY(%s)",
                 ([v[0] for v in cards.values()],))
@@ -90,10 +119,23 @@ def plan(cur, evidence, renamed) -> dict:
         if ids[0] in done and len(ids) == 1:
             continue
         merges.append({"buyer": buyer, "day": day, "keep": ids[0], "drop": ids[1:], "rows": rows})
+    # matched buyer already in the hospice's name before the sale
+    reregistered, seen_ids = [], {d for d, _ in internal} | {m["keep"] for m in merges}
+    cur.execute("SELECT deal_id::text FROM annotations WHERE tag = %s", (TAG,))
+    news_ids = {r[0] for r in cur.fetchall()}
+    for k, (did, _, stage) in cards.items():
+        buyer = deal[did][0]
+        if (stage == "dismissed" or not buyer or did in news_ids or did in seen_ids or k in evidence
+                or not before or k not in before):
+            continue
+        common = _words(buyer) & _words(before[k])
+        if common:
+            seen_ids.add(did)
+            reregistered.append((did, buyer, before[k]))
     notes = [(cards[k][0], b, a) for k, (b, a) in renamed.items()
              if k in cards and k not in evidence and not deal[cards[k][0]][0]
              and "Renamed after the sale" not in (deal[cards[k][0]][1] or "")]
-    return {"merges": merges, "internal": internal, "renames": notes, "missing": missing}
+    return {"merges": merges, "internal": internal, "reregistered": reregistered, "renames": notes, "missing": missing}
 
 
 def apply(conn, p) -> None:
@@ -131,6 +173,11 @@ def apply(conn, p) -> None:
         cur.execute("INSERT INTO annotations (deal_id, tag, note) VALUES (%s, 'correction', %s)",
                     (did, f"Not a sale: {e['title']} ({e['outlet']}, {e['url']}). CMS recorded a change of "
                           f"ownership when the hospice was re-registered within {e['buyer']}."))
+    for did, buyer, before in p["reregistered"]:
+        cur.execute("UPDATE deals SET stage = 'dismissed' WHERE id = %s", (did,))
+        cur.execute("INSERT INTO annotations (deal_id, tag, note) VALUES (%s, 'correction', %s)",
+                    (did, f"Not a sale: the hospice was already named {before.title()} before CMS's change-of-ownership "
+                          f"date, so {buyer} already ran it; CMS recorded a re-registration under the same owner."))
     for did, before, after in p["renames"]:
         cur.execute("UPDATE deals SET summary = summary || %s WHERE id = %s",
                     (f" Renamed after the sale: {before} became {after} (CMS Provider of Services file).", did))
@@ -142,11 +189,14 @@ def main():
     ap.add_argument("--yes", action="store_true")
     a = ap.parse_args()
     conn = psycopg2.connect(get_config().database_url)
-    p = plan(conn.cursor(), load(), renames(P.qies_pos_files()))
+    pf = P.qies_pos_files()
+    p = plan(conn.cursor(), load(), renames(pf), names_before(pf))
     for m in p["merges"]:
         print(f"buyer  {m['day']} {m['buyer']}: {len(m['rows'])} hospice(s), {len(m['drop'])} card(s) merged in")
     for did, e in p["internal"]:
         print(f"internal  {did[:8]} {e['buyer']}")
+    for did, buyer, before in p["reregistered"]:
+        print(f"re-registered  {did[:8]} {buyer[:45]} | before: {before[:40]}")
     print(f"{len(p['renames'])} unnamed cards get a rename note; evidence rows with no card: {p['missing']}")
     if a.yes:
         apply(conn, p)
