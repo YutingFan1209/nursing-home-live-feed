@@ -159,6 +159,9 @@ EXCLUDE_PATTERNS = [
     # Fresh sample 2026-10-21
     r"\bred-?d-?arc\b",              # welding equipment rental
     r"\bairx\b", r"\bferguson enterprises\b",  # HVAC and plumbing supply
+    # 2026-12-01: CA filing PDF shows a lease of a gas cogeneration microgrid
+    # generator (Granada Post Acute), lessee/lessor designation
+    r"\bcfp california\b",
 ]
 
 
