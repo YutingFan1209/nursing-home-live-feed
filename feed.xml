@@ -4,355 +4,355 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-01T16:06:39.044311+00:00</updated>
+  <updated>2026-12-01T16:19:29.709832+00:00</updated>
   <entry>
-    <id>urn:uuid:28d7eeff-0ebb-4273-bb40-d5e99b1f891d</id>
-    <title>OLYMPIA FIELDS HOSPITAL, LLC acquires OLYMPIA FIELDS HOSPITAL from FRANCISCAN HEALTH OLYMPIA FIELDS (IL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T172-2026-05-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2026-05-01; Facilities: OLYMPIA FIELDS HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:00c0673a-7095-4f4c-8bf1-80a70f791e73</id>
+    <title>229 HEALTHCARE LLC / JDM LAND LLC / M 5 HOLDINGS LLC acquires Hope Healthcare &amp; Hospice Bc, Llc (LA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191510-2022-05-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2022-05-01; Facilities: Hope Healthcare &amp; Hospice Bc, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2c629dd5-1c92-4450-a66f-adb78a247205</id>
-    <title>UNION HOSPITAL INC acquires TERRE HAUTE REGIONAL HOSPITAL from TERRE HAUTE REGIONAL HOSPITAL LP (IN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-15T046-2025-12-13"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2025-12-13; Facilities: TERRE HAUTE REGIONAL HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:62f992de-7c61-4717-bac0-573bec315618</id>
+    <title>RHH VENTURES ILLINOIS, LLC acquires Residential Hospice (IL)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141522-2022-03-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2022-03-01; Facilities: Residential Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:8faccd0a-8eeb-4e35-8da1-3a3ebaba5af6</id>
-    <title>GALEN OF FLORIDA INC acquires HCA FLORIDA PASADENA HOSPITAL from WEST FLORIDA - PPH, LLC (FL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-10T126-2025-08-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2025-08-01; Facilities: HCA FLORIDA PASADENA HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:f205159e-e7df-429c-bba0-3bed25df7941</id>
+    <title>Sale of Journeycare - Barrington · Buyer not disclosed (IL)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141525-2022-02-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2022-02-01; Facilities: Journeycare - Barrington; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6</id>
-    <title>RESURRECTION MEDICAL CENTER - CHICAGO LLC acquires RESURRECTION MEDICAL CENTER from PRESENCE CHICAGO HOSPITALS NETWORK (IL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T117-2025-03-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2025-03-01; Facilities: RESURRECTION MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:f1b75744-9dc8-4ddd-8397-d0cb7c544edc</id>
+    <title>ZAMWELL GROUP LLC acquires If Hospice Opco Llc (ID)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-131566-2022-01-31"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2022-01-31; Facilities: If Hospice Opco Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:4eecabbf-189a-45c3-876f-9b7ce3377023</id>
-    <title>SAINT JOSEPH HOSPITAL - ELGIN LLC acquires SAINT JOSEPH HOSPITAL from PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK (IL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T217-2025-03-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:753792d1-867d-44b9-bff1-a50a69f6e81d</id>
+    <title>THREE OAKS HOSPICE, INC. acquires Three Oaks Hospice Pittsburgh (PA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391641-2021-12-20"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-12-20; Facilities: Three Oaks Hospice Pittsburgh; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:bc780b2f-2383-4a87-826d-177a6c72c37b</id>
-    <title>SAINT JOSEPH MEDICAL CENTER - JOLIET LLC acquires SAINT JOSEPH MEDICAL CENTER from PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK (IL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T007-2025-03-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:3f3fb8e7-9b79-43b3-ba17-b5f3e49fd68a</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health Of Harwood Heights (IL)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141618-2021-12-10"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-12-10; Facilities: Traditions Health Of Harwood Heights; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:72238bed-4154-412d-a5ee-fc94f17efb15</id>
-    <title>THHBP MANAGEMENT COMPANY LLC acquires BAYLOR SCOTT &amp; WHITE THE HEART HOSPITAL REHABILITATION from CORINTH INVESTOR HOLDINGS, LLC (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-67T347-2024-11-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2024-11-01; Facilities: BAYLOR SCOTT &amp; WHITE THE HEART HOSPITAL REHABILITATION; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:f9c59444-7a85-454d-838c-0757b8e6d1fb</id>
+    <title>Sale of Catholic Community Hospice · Buyer not disclosed (MO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-261644-2021-11-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-11-01; Facilities: Catholic Community Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:88d0b06b-49e7-495d-8f5f-35a02896fbc9</id>
-    <title>MERCY HOSPITAL PITTSBURG INC acquires MERCY HEALTH from ASCENSION VIA CHRISTI HOSPITAL PITTSBURG INC (KS)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-17T006-2024-09-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2024-09-01; Facilities: MERCY HEALTH; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:6799efd6-6b16-4f2f-9ae9-c2ad11a9e04a</id>
+    <title>ASJ HOSPICE LLC acquires Groves Community Hospice, Llc (MO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-261609-2021-10-19"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-19; Facilities: Groves Community Hospice, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:96a0362f-dbdb-46f2-8a91-8eaca4267a36</id>
-    <title>WHEELING REHABILITATION AND HEALTHCARE CENTER LLC acquires SENECA REHABILITATION HOSPITAL from GUARDIAN ELDER CARE AT WHEELING LLC (WV)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-513025-2024-04-09"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2024-04-09; Facilities: SENECA REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:cf9557e2-6215-4362-8303-b8cbadb5ad08</id>
+    <title>Sale of Mayo Clinic Health System - Albert Lea · Buyer not disclosed (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241534-2021-10-04"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Albert Lea; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:d19aa367-9940-4610-9844-334aeafae4aa</id>
-    <title>NACOGDOCHES COUNTY HOSPITAL DISTRICT acquires CECIL R. BOMAR REHABILITATION CENTER from LION STAR NACOGDOCHES HOSPITAL, LLC (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-45T508-2024-03-11"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2024-03-11; Facilities: CECIL R. BOMAR REHABILITATION CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:b526feb2-5861-4f10-a529-656744fe43ef</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health (AZ)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031606-2021-10-04"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b823cf62-86ca-44b2-9159-f3c89b73c4aa</id>
-    <title>EAST COOPER MEDICAL CENTER LLC acquires EAST COOPER MEDICAL CENTER from EAST COOPER COMMUNITY HOSPITAL, INC. (SC)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-42T089-2024-02-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2024-02-01; Facilities: EAST COOPER MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:95276d63-0f81-4667-8180-d3667e3bd34d</id>
+    <title>Sale of Mayo Clinic Health System - Austin · Buyer not disclosed (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241544-2021-10-04"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Austin; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:8e4ed1f9-dd6c-4a18-a0a1-6f5ef1a2d9f7</id>
-    <title>ROSEMILL LLC acquires OASIS POINT REHABILITATION HOSPITAL from UNITED MEDICAL HEALTHCARE INC (LA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-193079-2024-01-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2024-01-01; Facilities: OASIS POINT REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:a1915f3f-985a-42b4-a7f4-b9b75a2bfef7</id>
+    <title>Sale of Mayo Clinic Health System - Red Wing Hospice · Buyer not disclosed (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241539-2021-10-04"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Red Wing Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e9496a8d-5f70-404d-975e-b11b4e8632ee</id>
-    <title>CURATORS OF THE UNIVERSITY OF MISSOURI acquires CAPITAL REGION MEDICAL CENTER from CAPITAL REGION MEDICAL CENTER (MO)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-26T047-2024-01-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2024-01-01; Facilities: CAPITAL REGION MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:ae3d1480-0edb-4b7b-8539-87508d204e44</id>
+    <title>Sale of Compassus Milwaukee Metro · Buyer not disclosed (WI)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-521561-2021-10-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-01; Facilities: Compassus Milwaukee Metro; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:fc9fad8e-29d6-48da-b114-eeadfa2143b1</id>
-    <title>SOUTH GEORGIA MEDICAL CENTER INC acquires a facility in GA from HOSPITAL AUTHORITY OF VALDOSTA AND LOWNDES COUNTY GEORGIA (GA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-11T122-2023-11-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: SOUTH GEORGIA MEDICAL CENTER INC; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:77668059-9f4a-4e74-ba8e-49ec884fe7c3</id>
+    <title>HIG HALCYON SMA - EQUITY LP acquires St Croix Hospice (MO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-261570-2021-09-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-09-01; Facilities: St Croix Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:8f8a1123-9def-43bd-aaf3-8e1ca56d6fcb</id>
-    <title>OHRH, LLC acquires REUNION REHABILITATION HOSPITAL DUBLIN from DUBLIN REHABILITATION HOSPITAL, LLC (OH)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-363044-2023-03-28"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2023-03-28; Facilities: REUNION REHABILITATION HOSPITAL DUBLIN; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:3d324b8a-03c2-455a-b718-2ef7243051f6</id>
+    <title>THE PENNANT GROUP INC acquires Kinder Hearts Hospice Of Amarillo (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671768-2021-09-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-09-01; Facilities: Kinder Hearts Hospice Of Amarillo; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ce793c8c-9303-4af9-8555-e1911e42e86f</id>
-    <title>LAWRENCE OPERATOR LLC acquires LAWRENCE REHABILITATION HOSPITAL from MORRIS HALL ST LAWRENCE INC (NJ)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-313027-2023-02-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2023-02-01; Facilities: LAWRENCE REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:33fff974-96dc-4469-93b0-039c9392b275</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health (MO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-261680-2021-08-31"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-08-31; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3d8d7f83-e72c-4b2a-b83e-ebb002ec8b2c</id>
-    <title>PAM HEALTH REHABILITATION HOSPITAL OF SUGAR LAND LLC acquires a facility in TX from APOLLO REHAB HOSPITAL LLC (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-673068-2021-12-30"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2021-12-30; Facilities: PAM HEALTH REHABILITATION HOSPITAL OF SUGAR LAND LLC; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:516ab6e3-05ea-4e18-a329-567c15309c70</id>
+    <title>Sale of Unicare Palliative &amp; Hospice Care, Llc to an individual owner (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-971649-2021-08-20"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-08-20; Facilities: Unicare Palliative &amp; Hospice Care, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:0e313f52-ab2b-44ef-8c93-fbd5127e2ecd</id>
-    <title>HMH HOSPITALS CORPORATION acquires JFK JOHNSON REHABILITATION INSTITUTE from COMMUNITY HOSPITAL GROUP INC (NJ)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-31T108-2021-07-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2021-07-01; Facilities: JFK JOHNSON REHABILITATION INSTITUTE; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:0c0e1c30-f11d-402a-826b-50c47f19e838</id>
+    <title>Sale of Traditions Health Of Elk City · Buyer not disclosed (OK)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371583-2021-07-31"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-07-31; Facilities: Traditions Health Of Elk City; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:74a6c763-1969-4ef3-9828-0e709c1c2134</id>
-    <title>RHODE ISLAND REHABILITATION HOSPITAL LLC acquires REHABILITATION HOSPITAL OF RHODE ISLAND from PRIME HEALTHCARE SERVICES LANDMARK LLC (RI)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-413025-2021-04-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2021-04-01; Facilities: REHABILITATION HOSPITAL OF RHODE ISLAND; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:956501aa-a124-45ed-9418-0851ffeb3095</id>
+    <title>Sale of Catholic Comm Hospice · Buyer not disclosed (KS)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-171540-2021-07-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-07-01; Facilities: Catholic Comm Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7163d4fb-7fa3-44ef-900b-7fac63345d3b</id>
-    <title>NOVANT HEALTH NEW HANOVER REGIONAL MEDICAL CENTER LLC acquires NOVANT HEALTH NEW HANOVER REHABILITATION HOSPITAL from NEW HANOVER REGIONAL MEDICAL CENTER (NC)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-34T141-2021-02-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2021-02-01; Facilities: NOVANT HEALTH NEW HANOVER REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:3c64055c-59e6-4b25-bf10-8234cacda446</id>
+    <title>Sale of Aseracare Hospice, An Amedisys Company · Buyer not disclosed (NE)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-281503-2021-07-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-07-01; Facilities: Aseracare Hospice, An Amedisys Company; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:54665a2e-d660-4ab4-bcad-80ce3f20f1d1</id>
-    <title>PROVIDENCE HEALTH &amp; SERVICES- WASHINGTON acquires PROVIDENCE ST LUKES REHABILITATION MEDICAL CENTER from INLAND NORTHWEST HEALTH SERVICES (WA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-503025-2021-01-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2021-01-01; Facilities: PROVIDENCE ST LUKES REHABILITATION MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:4c332271-44da-47af-a7ac-3cc82a9b2f23</id>
+    <title>KKR AMERICAS FUND XII LP acquires Generations Hospice (WI)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-521590-2021-06-29"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-29; Facilities: Generations Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:30de38b5-70ee-457a-84c3-3fca22b02c52</id>
-    <title>OHI WEST, INC. acquires ORLANDO HEALTH BAYFRONT HOSPITAL from BAYFRONT HMA MEDICAL CENTER LLC (FL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-10T032-2020-10-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2020-10-01; Facilities: ORLANDO HEALTH BAYFRONT HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:636f9a9b-6e87-4367-8711-62111776a059</id>
+    <title>HEALTH AT HOME HOLDINGS, LLC acquires Health At Home Hospice - Phoenix, Llc (AZ)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031618-2021-06-22"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Health At Home Hospice - Phoenix, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ce2542fb-7186-49e6-954e-556c6928abc6</id>
-    <title>PAM CUBED REHABILITATION HOSPITAL OF FARGO LLC acquires PAM REHABILITATION HOSPITAL OF FARGO from COBALT REHABILITATION HOSPITAL FARGO LLC (ND)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-353026-2020-10-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2020-10-01; Facilities: PAM REHABILITATION HOSPITAL OF FARGO; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:661e8321-5cbb-435a-818e-f419ac317217</id>
+    <title>Sale of Brookdale Hospice · Buyer not disclosed (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01594-2021-06-22"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:d26d704c-be94-4738-bd83-91f4798a6ce7</id>
-    <title>CARLE BROMENN MEDICAL CENTER acquires a facility in IL from ADVOCATE HEALTH AND HOSPITALS CORPORATION (IL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T127-2020-07-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2020-07-01; Facilities: CARLE BROMENN MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:ac587f72-7387-49c6-bf46-3c46db76fc44</id>
+    <title>HEALTH AT HOME-BHS, LLC acquires Brookdale Hospice Dayton (OH)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361672-2021-06-22"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Dayton; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:76e8f485-e48f-46aa-a5f9-dcbbf69caaff</id>
-    <title>RECOVER-CARE MEADOWBROOK REHABILITATION LLC acquires MEADOWBROOK REHABILITATION HOSPITAL from PINNACLE HEALTH FACILITIES XVIII LP (KS)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-173033-2020-03-16"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2020-03-16; Facilities: MEADOWBROOK REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:1d430210-4a26-4240-85be-99b6696e5c65</id>
+    <title>Sale of Brookdale Hospice Minnesota · Buyer not disclosed (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241593-2021-06-22"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Minnesota; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:356c6aa0-0e52-4301-ae33-a7e142dc690d</id>
-    <title>HUNTSVILLE COMMUNITY HOSPITAL, INC. acquires HUNTSVILLE MEMORIAL HOSPITAL from WALKER COUNTY HOSPITAL CORPORATION (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-45T347-2020-02-28"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2020-02-28; Facilities: HUNTSVILLE MEMORIAL HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:f374de4b-2221-4f9e-8504-c7ccb1e2f78f</id>
+    <title>Sale of Caretenders Hospice · Buyer not disclosed (OH)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361658-2021-06-22"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Caretenders Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:248d191e-5c91-497a-b09f-330c1e59b855</id>
-    <title>UOFL HEALTH-LOUISVILLE INC acquires FRAZIER REHAB INSTITUTE from JEWISH HOSPITAL &amp; ST. MARY'S HEALTHCARE INC. (KY)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-18T040-2019-11-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-11-01; Facilities: FRAZIER REHAB INSTITUTE; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:f983e075-6075-47da-98b4-c4d257031d04</id>
+    <title>Sale of Haven Hospice to an individual owner (AZ)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031674-2021-06-15"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-15; Facilities: Haven Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:94746ef3-a1f7-4a0c-8ecf-44effb071efd</id>
-    <title>SVMC HOLDINGS, INC acquires ST VINCENT'S MEDICAL CENTER from ST. VINCENT'S MEDICAL CENTER (CT)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-07T028-2019-10-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-10-01; Facilities: ST VINCENT'S MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:7f71b12a-5ac6-4578-894a-478f0ec6c2f4</id>
+    <title>ADVANCED HOMECARE MANAGEMENT LLC acquires Encompass Health Hospice (WY)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531508-2021-06-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2b6e93f6-bc6e-4bfc-9145-384eaff6b314</id>
-    <title>THIBODAUX REGIONAL HEALTH SYSTEM INC acquires THIBODAUX REGIONAL MEDICAL CENTER from HOSPITAL SERVICE DISTRICT NO. 3 (LA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-19T004-2019-10-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-10-01; Facilities: THIBODAUX REGIONAL MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:e4792389-ea59-47d2-96d9-bbe1c224828e</id>
+    <title>ENHABIT INC acquires Encompass Health Hospice and 1 more (MT, WY)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-271514-2021-06-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice, Encompass Health Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ddf8ce41-ccb6-4314-a867-00e143ae4831</id>
-    <title>OCHSNER MORGAN CITY LLC acquires OCHSNER ST MARY from PHC-MORGAN CITY LP (LA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-19T014-2019-10-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-10-01; Facilities: OCHSNER ST MARY; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:3cf2e737-c91a-4562-900c-ba4e9d896a0c</id>
+    <title>Sale of Encompass Health Hospice · Buyer not disclosed (WY)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531507-2021-06-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:049ff413-60f9-4641-913c-ba0949763bca</id>
-    <title>CLEAR LAKE INSTITUTE FOR REHABILITATION LLC acquires KINDRED REHABILITATION HOSPITAL NORTHEAST HOUSTON from TRIUMPH REHABILITATION HOSPITAL OF NORTHEAST HOUSTON, LLC (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-673051-2019-08-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-08-01; Facilities: KINDRED REHABILITATION HOSPITAL NORTHEAST HOUSTON; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:554f02fd-dff2-4eab-83bf-871963348b5c</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health (LA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191597-2021-05-17"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-05-17; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e465973f-babd-4732-adca-121ed69cc690</id>
-    <title>REHABILITATION HOSPITAL OF NORTH ALABAMA, LLC acquires ENCOMPASS HEALTH REHABILITATION HOSPITAL OF NORTH ALABAMA from REBOUND LLC (AL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-013029-2019-06-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-06-01; Facilities: ENCOMPASS HEALTH REHABILITATION HOSPITAL OF NORTH ALABAMA; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:2c0d9c7e-f497-43c8-9fcc-568500fb7dfe</id>
+    <title>Sale of Concord Regional Vna - Hospice · Buyer not disclosed (NH)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-301500-2021-04-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-04-01; Facilities: Concord Regional Vna - Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2d07dce8-663b-4212-8d7e-48b3834bb8ad</id>
-    <title>MEDICAL UNIVERSITY HOSPITAL AUTHORITY acquires MEDICAL UNIVERSITY HOSPITAL AUTHORITY and 1 more from LANCASTER HOSPITAL CORPORATION; QHG OF SOUTH CAROLINA INC (SC)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-42T091-2019-03-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-03-01; Facilities: MEDICAL UNIVERSITY HOSPITAL AUTHORITY, MUSC HEALTH LANCASTER REHABILITATION CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:b00e3115-01b1-4002-8aad-ac52af96a7bc</id>
+    <title>ACSK HOSPICE INC acquires Angels Care Hospice (NE)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-281540-2021-03-29"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-03-29; Facilities: Angels Care Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:8d66beaa-b4c2-42bc-95e9-9f1fbdb237e5</id>
-    <title>ARNOT OGDEN MEDICAL CENTER acquires a facility in NY from ST. JOSEPH'S HOSPITAL (NY)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-33T090-2019-03-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-03-01; Facilities: ARNOT OGDEN MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:498592fc-7a16-4aa0-87bd-191ac4a0f40e</id>
+    <title>Sale of Quality Care, Llc to an individual owner (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671640-2021-02-26"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-02-26; Facilities: Quality Care, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:0502b2cc-9c8e-4cc2-b3fe-1f64055a2c19</id>
-    <title>CAREPARTNERS REHABILITATION HOSPITAL, LLLP acquires a facility in NC from COMMUNITY CAREPARTNERS INC (NC)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-343025-2019-02-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-02-01; Facilities: CAREPARTNERS REHABILITATION HOSPITAL, LLLP; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:0a0531cb-aff8-4534-9514-116184ff47d4</id>
+    <title>BRISTOL HOSPICE, L.L.C. acquires Bristol Hospice - Coachella Valley, Llc (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-921731-2021-02-19"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-02-19; Facilities: Bristol Hospice - Coachella Valley, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6522b5d4-1ec8-417b-8c5d-d31599bb5710</id>
-    <title>THE CHARLOTTE-MECKLENBURG HOSPITAL AUTHORITY acquires ATRIUM HEALTH PINEVILLE REHAB from MERCY HOSPITAL INC (NC)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-34T098-2019-01-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-01-01; Facilities: ATRIUM HEALTH PINEVILLE REHAB; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:90d38dec-c041-43b9-8aed-1db82fe5924c</id>
+    <title>BRISTOL HOSPICE TOPCO INC acquires Bristol Hospice Inland Empire, Llc (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01582-2021-02-19"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-02-19; Facilities: Bristol Hospice Inland Empire, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7333510b-11ce-43b2-b2e7-bc35b5c58993</id>
-    <title>THE TOLEDO HOSPITAL acquires FLOWER HOSPITAL from FLOWER HOSPITAL (OH)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-36T074-2018-12-02"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2018-12-02; Facilities: FLOWER HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:75880c60-8233-4f24-9e29-44d5fcb90190</id>
+    <title>Sale of St Mary High Desert Hospice · Buyer not disclosed (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-751625-2021-02-19"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-02-19; Facilities: St Mary High Desert Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:41c3dc97-6885-406a-8f61-0533b0070de9</id>
-    <title>LOURDES HOSPITAL LLC acquires LOURDES HEALTH from OUR LADY OF LOURDES HEALTH CENTER (WA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-50R337-2018-09-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2018-09-01; Facilities: LOURDES HEALTH; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:89fcd7ad-5a41-4ef5-96cb-4817f9e96cd2</id>
+    <title>Sale of Angelic Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391746-2021-02-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-02-01; Facilities: Angelic Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6c43f4e6-dc7c-42b1-a1aa-02671300adc3</id>
-    <title>CLHG-VILLE PLATTE LLC acquires MERCY REGIONAL MEDICAL CENTER from VILLE PLATTE MEDICAL CENTER LLC (LA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-19T167-2018-08-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2018-08-01; Facilities: MERCY REGIONAL MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:31d9563f-916e-4100-a010-3ec887b884f7</id>
+    <title>THE PENNANT GROUP INC acquires Emblem Hospice Chandler and 1 more (AZ, TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031678-2021-01-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-01-01; Facilities: Emblem Hospice Chandler, Southern Pines Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:01ed4d07-638d-4d9c-a595-2e41a459c754</id>
-    <title>ST JOSEPH MERCY CHELSEA INC acquires CHELSEA HOSPITAL from TRINITY HEALTH-MICHIGAN (MI)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-23T259-2018-07-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2018-07-01; Facilities: CHELSEA HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:8fd1374e-bd2b-46a0-9fbb-d207c798cd89</id>
+    <title>Sale of Ability Hospice to 4 individual owners (UT)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461617-2021-01-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-01-01; Facilities: Ability Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ce9d6c05-1593-41fc-86f6-d9a8ca2ebf32</id>
-    <title>ST JOSEPH HEALTH NORTHERN CALIFORNIA LLC acquires PROVIDENCE QUEEN OF THE VALLEY MEDICAL CENTER and 1 more from QUEEN OF THE VALLEY MEMORIAL HOSPITAL; SANTA ROSA MEMORIAL HOSPITAL (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-05T009-2018-04-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2018-04-01; Facilities: PROVIDENCE QUEEN OF THE VALLEY MEDICAL CENTER, PROVIDENCE SANTA ROSA MEMORIAL HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:2023a268-f16a-43cf-8c9d-8ec6c1d4e28b</id>
+    <title>Sale of Wvuhs Home Care · Buyer not disclosed (WV)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-511502-2021-01-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-01-01; Facilities: Wvuhs Home Care; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:353ae499-2eb6-4995-8354-f4204cce74af</id>
-    <title>GOTTLIEB COMMUNITY HEALTH SERVICES CORPORATION acquires MACNEAL HOSPITAL from VHS OF ILLINOIS INC (IL)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T054-2018-03-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2018-03-01; Facilities: MACNEAL HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:ffbe1bf3-ca62-4f65-ae06-82ad6a46c5aa</id>
+    <title>TCF III CH INVESTOR LLC acquires Choice Hospice Of Oklahoma Llc (OK)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371591-2021-01-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-01-01; Facilities: Choice Hospice Of Oklahoma Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:27b357a1-b862-4301-b21d-64f99909d347</id>
-    <title>HMH HOSPITALS CORPORATION acquires JOHNSON REHABILITATION INSTITUTE AT RIVERVIEW MEDICAL CENTER from MERIDIAN HOSPITALS CORPORATION (NJ)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-31T034-2018-01-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2018-01-01; Facilities: JOHNSON REHABILITATION INSTITUTE AT RIVERVIEW MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:1764ed1b-f67f-437b-a30e-3986c6aee52d</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 1 more (LA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191653-2020-12-31"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-12-31; Facilities: Traditions Health, Traditions Health; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ee7e9a45-1fa7-4fe6-a03f-452386a61cbf</id>
-    <title>MCHS HOSPITALS INC acquires MARSHFIELD MEDICAL CENTER REHAB UNIT from ST JOSEPHS HOSPITAL OF MARSHFIELD INC (WI)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-52T037-2017-07-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2017-07-01; Facilities: MARSHFIELD MEDICAL CENTER REHAB UNIT; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:a1119499-bc47-46a4-a491-cf33adcf7a99</id>
+    <title>LHC GROUP, INC acquires Grace Hospice (OK)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371595-2020-12-31"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-12-31; Facilities: Grace Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:877485f3-14cd-4ef9-b1cd-b409bdd3bc6c</id>
-    <title>NORTH HOUSTON - TRMC LLC acquires HCA HOUSTON HEALTHCARE TOMBALL from TOMBALL TEXAS HOSPITAL COMPANY LLC (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-45T670-2017-07-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2017-07-01; Facilities: HCA HOUSTON HEALTHCARE TOMBALL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:d1ad0b13-430a-4df8-af92-0ef0b0040407</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Hospice Of Oklahoma City, Llc (OK)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371680-2020-12-03"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-12-03; Facilities: Traditions Hospice Of Oklahoma City, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:cfe61037-cdaf-43ee-83c0-b472a6d09b4a</id>
-    <title>WEST TENNESSEE REHABILITATION HOSPITAL, LLC acquires WEST TENNESSEE HEALTHCARE REHABILITATION HOSPITAL CANE CREEK, A PARTNE from REBOUND LLC (TN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-443030-2017-07-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2017-07-01; Facilities: WEST TENNESSEE HEALTHCARE REHABILITATION HOSPITAL CANE CREEK, A PARTNE; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:b78f169d-8dc4-498e-823d-59926b1a65e5</id>
+    <title>Sale of Glenoaks Hospice Care to an individual owner (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01750-2020-12-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-12-01; Facilities: Glenoaks Hospice Care; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:5c805c9a-f2b1-410d-bbe1-655a4b50e19e</id>
-    <title>UPMC CARLISLE acquires a facility in PA from CARLISLE HMA LLC (PA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-39T058-2017-07-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2017-07-01; Facilities: UPMC CARLISLE; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:05c88d29-1f95-494d-9623-11e8cb5313d9</id>
+    <title>Sale of Main Street Hospice, Llc · Buyer not disclosed (IN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151540-2020-11-30"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-11-30; Facilities: Main Street Hospice, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:129d239f-7424-49cd-8b9a-1002d0ac55f1</id>
-    <title>COASTAL VIRGINIA REHABILITATION LLC acquires RIVERSIDE REHABILITATION HOSPITAL from REHABILITATION INSTITUTE OF VIRGINIA INC (VA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-493027-2017-06-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2017-06-01; Facilities: RIVERSIDE REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:5c0bb7b9-33b9-43ce-8b74-153059b89b7c</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 4 more (IL, NE, OH, TX, VA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141569-2020-11-30"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-11-30; Facilities: Traditions Health, Traditions Health, Traditions Health, Traditions Health, Traditions Hospice Of Glen Allen Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:5c9de48c-b382-4522-9286-e2b4dd9db0e4</id>
-    <title>SAINT FRANCIS HOSPITAL MUSKOGEE INC acquires SAINT FRANCIS HOSPITAL MUSKOGEE, SAINT FRANCIS HOSPITAL MUSKOGEE - EAS from MUSKOGEE REGIONAL MEDICAL CENTER LLC (OK)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-37T025-2017-04-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2017-04-01; Facilities: SAINT FRANCIS HOSPITAL MUSKOGEE, SAINT FRANCIS HOSPITAL MUSKOGEE - EAS; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:fa8b4940-75c5-4110-8923-e4cce9ec04f7</id>
+    <title>ACCENTCARE, INC. acquires Accentcare Fairview Hospice - West, Llc (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241514-2020-11-02"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-11-02; Facilities: Accentcare Fairview Hospice - West, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:63c887ce-8e7b-461c-bca6-701c051e9a79</id>
-    <title>KESSLER INSTITUTE FOR REHABILITATION INC acquires KESSLER INSTITUTE FOR REHABILITATION from 92 BRICK ROAD OPERATING COMPANY LLC (NJ)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-313032-2016-11-01"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2016-11-01; Facilities: KESSLER INSTITUTE FOR REHABILITATION; Source: CMS Inpatient Rehab Ownership Changes</summary>
+    <id>urn:uuid:7f74fb10-9e30-4671-ba9c-9ae3d75de0ed</id>
+    <title>LHC GROUP, INC acquires Christus Hospice -  Central Texas (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-451548-2020-11-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-11-01; Facilities: Christus Hospice -  Central Texas; Source: CMS Hospice Ownership Changes</summary>
   </entry>
 </feed>
