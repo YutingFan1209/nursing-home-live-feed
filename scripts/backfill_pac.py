@@ -24,6 +24,7 @@ card (live, or found earlier in the replay) within NEAR_DAYS is skipped.
     venv/bin/python3 scripts/backfill_pac.py hospice           # dry run: list the cards
     venv/bin/python3 scripts/backfill_pac.py rehab --yes       # store them
     venv/bin/python3 scripts/backfill_pac.py hospital_chow     # rehab sales from Hospital CHOW, 2016 on
+    venv/bin/python3 scripts/backfill_pac.py hospice_pos       # hospice sales 2016-2022 from the old POS file
 """
 import argparse
 import logging
@@ -138,7 +139,7 @@ def replay(kind: str, seen: set, cards: dict) -> tuple[list[dict], list[dict], C
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("kind", choices=sorted(P.KINDS) + ["hospital_chow"])
+    ap.add_argument("kind", choices=sorted(P.KINDS) + ["hospital_chow", "hospice_pos"])
     ap.add_argument("--yes", action="store_true", help="store the cards (default: list them)")
     a = ap.parse_args()
 
@@ -147,7 +148,13 @@ def main() -> None:
     with conn.cursor() as cur:
         cur.execute("SELECT url FROM articles")
         known = {u for (u,) in cur.fetchall()}
-    if a.kind == "hospital_chow":
+    if a.kind == "hospice_pos":
+        cards = P.pac_card_days(conn, (P.KINDS["hospice"]["model"],))
+        articles, rows = P.pos_sale_articles(P.pos_hospice_sales(P.qies_pos_files()),
+                                             P._owners_2023(P.files("hospice")), seen,
+                                             skip=lambda c, d: P._near_card(cards, c, d))
+        stats = Counter(("named buyer" if x["acquiring_entity"] else "no company buyer") for x in articles)
+    elif a.kind == "hospital_chow":
         cards = P.pac_card_days(conn, (P.KINDS["rehab"]["model"], P.KINDS["rehab_unit"]["model"]))
         articles, rows, internal = P.hospital_chow_changes(P.hospital_chow_file(), seen,
                                                            skip=lambda c, d: P._near_card(cards, c, d))

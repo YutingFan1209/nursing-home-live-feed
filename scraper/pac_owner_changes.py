@@ -1007,6 +1007,151 @@ def _chow_article(kind: str, buyer: str, day: date, fac: list[dict]) -> dict:
     }
 
 
+# ── Hospice sales 2016-2022 from the old QIES Provider of Services file (2026-12-01)
+# There's no Hospice CHOW file and the owner files start 2023-04. Hospices
+# were in the QIES POS file (category 16) until their 2022 move to iQIES;
+# each release keeps a hospice's latest and prior change-of-ownership dates
+# (CHOW_DT, CHOW_PRIOR_DT), so the December release of each year misses only
+# a hospice sold three times in one year. No buyer or seller names: the
+# buyer is the company owner in the earliest owner file (2023-04) associated
+# within POS_BUYER_DAYS of the sale (202 of 386 sales, 2026-12-01 probe).
+QIES_POS_TITLE = "Provider of Services File - Quality Improvement and Evaluation System"
+QIES_POS_YEARS = range(2015, 2023)
+QIES_HOSPICE_CATEGORY = "16"
+POS_SALES_FROM, POS_SALES_TO = date(2016, 1, 1), date(2023, 3, 31)
+POS_BUYER_DAYS = 90
+POS_SEEN_NAME = "POS CHOW"
+QIES_POS_URL = "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system"
+
+
+def qies_pos_files(catalog: list[dict] | None = None) -> list[tuple[str, Path]]:
+    """(release, path) of each year's last QIES POS release, oldest first."""
+    if catalog is None:
+        catalog = requests.get(DATA_JSON, timeout=120).json()["dataset"]
+    rel = _releases(QIES_POS_TITLE, catalog)
+    out = []
+    for y in QIES_POS_YEARS:
+        last = max(((t.split(" : ")[-1], u) for t, u in rel if t.split(" : ")[-1].startswith(str(y))), default=None)
+        if last:
+            out.append((last[0], _get(last[1])))
+    return out
+
+
+def _pos_day(s: str) -> date | None:
+    try:
+        return datetime.strptime((s or "").strip(), "%Y%m%d").date()
+    except ValueError:
+        return None
+
+
+def pos_hospice_sales(pos_files: list[tuple[str, Path]]) -> dict:
+    """(ccn, sale date) -> {name, city, state, release first showing it}."""
+    out: dict = {}
+    for release, path in pos_files:
+        with open(path, encoding="latin-1", newline="") as f:
+            for r in csv.DictReader(f):
+                if r.get("PRVDR_CTGRY_CD") != QIES_HOSPICE_CATEGORY:
+                    continue
+                for col in ("CHOW_DT", "CHOW_PRIOR_DT"):
+                    day = _pos_day(r.get(col))
+                    if day and POS_SALES_FROM <= day <= POS_SALES_TO:
+                        out.setdefault((r["PRVDR_NUM"].strip(), day), {
+                            "name": r["FAC_NAME"].strip().title(), "city": r["CITY_NAME"].strip().title(),
+                            "state": r["STATE_CD"].strip(), "release": release})
+    return out
+
+
+def _owners_2023(fs: dict) -> dict:
+    """ccn -> [(owner, type O/I, direct?, association date)] from the earliest owner release."""
+    ccn_of = {r["ENROLLMENT ID"]: r["CCN"] for r in _rows(_get(fs["enrollment_releases"][-1][1])) if r.get("CCN")}
+    out = defaultdict(list)
+    for r in _rows(_get(fs["owner_releases"][-1][1])):
+        c = ccn_of.get(r["ENROLLMENT ID"])
+        if c and r["ROLE TEXT - OWNER"] in DIRECT_ROLES + INDIRECT_ROLES and not _passive(r):
+            out[c].append((_owner(r).upper(), r["TYPE - OWNER"], r["ROLE TEXT - OWNER"] in DIRECT_ROLES,
+                           _day(r["ASSOCIATION DATE - OWNER"])))
+    return out
+
+
+def _pos_buyer(orgs: list[tuple], day: date) -> str | None:
+    """Only the company owners dated closest to the sale (a fund that came in
+    with a later deal isn't this buyer). A parent above the hospice wins;
+    several direct co-owners with no parent are all named."""
+    if not orgs:
+        return None
+    gap = min(abs((o[3] - day).days) for o in orgs)
+    orgs = [o for o in orgs if abs((o[3] - day).days) == gap]
+    indirect = sorted({o[0] for o in orgs if not o[2]})
+    if indirect:
+        return _pick_parent(indirect)
+    direct = sorted({o[0] for o in orgs})
+    return direct[0] if len(direct) == 1 else " / ".join(direct[:3]) + (" and others" if len(direct) > 3 else "")
+
+
+def pos_sale_articles(sales: dict, owners: dict, seen: set, skip=None) -> tuple[list[dict], list[dict]]:
+    """One card per buyer and date (named buyer), else one per hospice."""
+    groups: dict = {}
+    for (ccn, day), p in sorted(sales.items(), key=lambda x: x[0][1]):
+        if (ccn, POS_SEEN_NAME, day) in seen or (skip and skip(ccn, day)):
+            continue
+        near = [o for o in owners.get(ccn, ()) if o[3] and abs((o[3] - day).days) <= POS_BUYER_DAYS]
+        orgs = [o for o in near if o[1] == "O" and not _NOT_A_BUYER.search(o[0])]
+        buyer = _pos_buyer(orgs, day)
+        people = len({o[0] for o in near if o[1] == "I"}) if not orgs else 0
+        key = ("buyer", buyer, day) if buyer else ("one", ccn, day)
+        g = groups.setdefault(key, {"buyer": buyer, "people": people, "day": day, "fac": []})
+        g["fac"].append({"ccn": ccn, **p})
+    articles, rows = [], []
+    for g in groups.values():
+        articles.append(_pos_article(g))
+        rows += [{"ccn": f["ccn"], "owner_name": POS_SEEN_NAME, "ownership_start_date": g["day"]} for f in g["fac"]]
+    return articles, rows
+
+
+def _pos_article(g: dict) -> dict:
+    k = KINDS["hospice"]
+    fac, day, s = g["fac"], g["day"], g["day"].isoformat()
+    states = sorted({f["state"] for f in fac})
+    noun = "hospice" if len(fac) == 1 else "hospices"
+    if g["buyer"]:
+        who = g["buyer"]
+        title = f"[CMS Hospice POS] {who} acquired {len(fac)} {noun} ({', '.join(states)})"
+        how = (f"{who} is listed as an owner in CMS's April 2023 Hospice All Owners file, "
+               f"associated within {POS_BUYER_DAYS} days of the sale")
+    elif g["people"]:
+        who = "an individual owner" if g["people"] == 1 else f"{g['people']} individual owners"
+        title = f"[CMS Hospice POS] {fac[0]['name']} ({fac[0]['state']}): sold to {who}"
+        how = (f"CMS's April 2023 Hospice All Owners file lists {who} and no company associated "
+               f"within {POS_BUYER_DAYS} days of the sale")
+    else:
+        who = None
+        title = f"[CMS Hospice POS] {fac[0]['name']} ({fac[0]['state']}): sold, buyer not in CMS records"
+        how = "CMS's owner files start in 2023 and list no owner associated at the time of this sale"
+    lines = ["CMS Provider of Services file (QIES), hospices", "",
+             *[f"Hospice: {f['name']}, {f['city']}, {f['state']} (CCN {f['ccn']}); change of ownership {s} "
+               f"(first shown in the {f['release']} release)" for f in fac],
+             "The Provider of Services file records the date of a change of ownership but not the buyer or seller.",
+             how + "."]
+    return {
+        "url": f"{QIES_POS_URL}#hospice-{fac[0]['ccn']}-{s}",
+        "title": title,
+        "published_at": datetime.combine(day, datetime.min.time()).replace(tzinfo=timezone.utc),
+        "raw_text": "\n".join(lines), "source_name": k["source_name"], "source_url": k["source_url"],
+        "source_type": "chow", "pre_extracted": True, "extraction_model": k["model"],
+        # no buyer name stored for unnamed / individual buyers: the semantic
+        # unique index (buyer, states, date, count) would fold same-day cards
+        "acquiring_entity": g["buyer"], "seller_entity": None, "operator_names": [g["buyer"]] if g["buyer"] else [],
+        "facility_names": [f["name"] for f in fac], "states": states, "facility_count": len(fac),
+        "deal_value_m": None, "acquisition_date": s, "financing_amount_m": None, "lender": None,
+        "rationale": f"CMS Provider of Services file: change of ownership of "
+                     + "; ".join(f"{f['name']} (CCN {f['ccn']})" for f in fac) + f" on {s}. "
+                     + ("Buyer: " + g["buyer"] + f" ({how})." if g["buyer"] else
+                        f"The previous owners were replaced by {who} ({how})." if who else how + "."),
+        "ccns": [f["ccn"] for f in fac], "_ccn_names": {f["ccn"]: (f["name"], f["state"]) for f in fac},
+        "_cms_change_id": f"hospice|pos|{g['buyer'] or fac[0]['ccn']}|{s}",
+    }
+
+
 def pac_card_days(conn, models: tuple) -> dict:
     """ccn -> dates of hospice / rehab cards already in the database."""
     out: dict = {}

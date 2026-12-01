@@ -2293,3 +2293,28 @@ def test_hospital_chow_rehab_scope_and_internal_merges():
     # a system merging its own unit, and a system renaming its own hospital
     assert _chow_internal(row("AM", "THE NEW YORK AND PRESBYTERIAN HOSPITAL", "NEWYORK-PRESBYTERIAN BROOKLYN/METHODIST HOSPITAL"))
     assert _chow_internal(row("CH", "ENCOMPASS PAHS REHABILITATION HOSPITAL, LLC", "ENCOMPASS HEALTH REHABILITATION HOSPITAL OF LITTLETON"))
+
+
+def test_hospice_pos_sales_name_buyer_only_from_dated_company_owner():
+    from datetime import date
+    from scraper.pac_owner_changes import pos_sale_articles
+    sales = {("451500", date(2019, 10, 25)): {"name": "A Hospice", "city": "Waco", "state": "TX", "release": "2019-12-31"},
+             ("451501", date(2019, 10, 25)): {"name": "B Hospice", "city": "Waco", "state": "TX", "release": "2019-12-31"},
+             ("051502", date(2018, 3, 1)): {"name": "C Hospice", "city": "Fresno", "state": "CA", "release": "2018-12-31"}}
+    owners = {"451500": [("CARE HOSPICE INC", "O", True, date(2019, 11, 1))],
+              "451501": [("CARE HOSPICE INC", "O", True, date(2019, 10, 25))],
+              "051502": [("SOME PERSON", "I", True, date(2018, 3, 1)), ("OLD CO LLC", "O", True, date(2012, 1, 1))]}
+    arts, rows = pos_sale_articles(sales, owners, set())
+    named = [a for a in arts if a["acquiring_entity"]]
+    assert len(arts) == 2 and named[0]["facility_count"] == 2 and named[0]["acquiring_entity"] == "CARE HOSPICE INC"
+    person = [a for a in arts if not a["acquiring_entity"]][0]
+    assert "individual owner" in person["title"] and "SOME PERSON" not in str(person)
+    assert len(rows) == 3
+
+
+def test_hospice_pos_buyer_closest_owners_and_co_owners():
+    from datetime import date
+    from scraper.pac_owner_changes import _pos_buyer
+    d = date(2018, 12, 31)
+    assert _pos_buyer([("RES-CARE INC", "O", False, d), ("KKR AMERICAS FUND XII LP", "O", False, date(2019, 3, 5))], d) == "RES-CARE INC"
+    assert _pos_buyer([("B LLC", "O", True, d), ("A LLC", "O", True, d)], d) == "A LLC / B LLC"
