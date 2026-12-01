@@ -4,355 +4,355 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-01T14:47:18.900324+00:00</updated>
+  <updated>2026-12-01T15:22:13.504655+00:00</updated>
   <entry>
-    <id>urn:uuid:a147f7b6-0c00-4d78-8837-a3b24cfe77ef</id>
-    <title>Sale of ANGELIC TOUCH HOSPICE to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-A11695-2026-01-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2026-01-01; Facilities: ANGELIC TOUCH HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:ccc12aa0-5a64-4f4e-927d-2209f8c2ae57</id>
+    <title>COMMONSPIRIT HEALTH acquires HOLY CROSS HOSPITAL - JORDAN VALLEY from JORDAN VALLEY MEDICAL CENTER LP (UT)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#enrollment-commonspirit-health-2023-12-01"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Facilities: HOLY CROSS HOSPITAL - JORDAN VALLEY; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:feed2b5c-bfcf-4517-b9fd-a21fc2776c6b</id>
-    <title>Sale of TREK HEALTHCARE to an individual owner (MT)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-271537-2024-06-20"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2024-06-20; Facilities: TREK HEALTHCARE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:53496c0b-d024-434c-8356-588f3cbbf33b</id>
+    <title>SARH HOLDINGS, INC acquires a facility in AR from MCSA LLC (AR)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#enrollment-sarh-holdings-inc-2023-12-01"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Facilities: SOUTH ARKANSAS REGIONAL HOSPITAL LLC; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:18a20722-cf11-4b89-87d4-3f2d2e5f9a1f</id>
-    <title>Sale of MOUNT ZION HOSPICE CARE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-A11597-2024-04-18"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2024-04-18; Facilities: MOUNT ZION HOSPICE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:cedd156b-2219-4b69-9542-7e0e2caeda12</id>
+    <title>Control change at ASCENSION ALL SAINTS HOSPITAL (ASCENSION WISCONSIN, INC) (WI)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#control-ascension-wisconsin-inc-2026-07-01"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: ASCENSION ALL SAINTS HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7de029f2-514c-48bc-9fd9-78ea28017097</id>
-    <title>Sale of FIRST UNLIMITED HOSPICE CARE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B21715-2024-01-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2024-01-01; Facilities: FIRST UNLIMITED HOSPICE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:320c36cc-5b9f-4bbb-8eb3-4380c1a93e22</id>
+    <title>Control change at OUR LADY OF FATIMA HOSPITAL (CHARTERCARE HEALTH OF RHODE ISLAND, INC.) (RI)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#control-chartercare-health-of-rhode-island-inc-2026-03-06"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Effective 2026-03-06; Facilities: OUR LADY OF FATIMA HOSPITAL, SOUTHERN NEW ENGLAND REHABILITATION CENTER; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:51fd5466-db81-4823-a515-41f351c042db</id>
-    <title>Sale of SYNCHRONY HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B21512-2023-12-22"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-12-22; Facilities: SYNCHRONY HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:6eb81111-0a15-49b2-a63d-2e9c7150a749</id>
+    <title>ORLANDO HEALTH INC acquires BAPTIST HEALTH BROOKWOOD HOSPITAL from TENET HEALTHCARE CORPORATION (AL)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-orlando-health-inc-2024-10-01"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Effective 2024-10-01; Facilities: BAPTIST HEALTH BROOKWOOD HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:f442ba44-455f-495c-bdce-31390935c3c2</id>
-    <title>Sale of SALUD HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41773-2023-12-08"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-12-08; Facilities: SALUD HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:ca8bb871-f230-4029-9bf4-56dcedfbb63b</id>
+    <title>Control change at THEDACARE REGIONAL MEDICAL CENTER-NEENAH INC (FROEDTERT HEALTH INC) (WI)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#control-froedtert-health-inc-2024-01-01"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Effective 2024-01-01; Facilities: THEDACARE REGIONAL MEDICAL CENTER-NEENAH INC, THEDACARE REGIONAL MEDICAL CENTER-NEENAH INC; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:f480c2c5-d8b5-4f19-930b-9704b6928fbd</id>
-    <title>Sale of 5 STAR HOSPICE to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31682-2023-12-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-12-01; Facilities: 5 STAR HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:35b571bc-3c42-4bb7-9cd6-7d2681a8c63a</id>
+    <title>CENTERRE HEALTHCARE LLC acquires LIBERTY REHABILITATION HOSPITAL and 1 more from EVEREST REHABILITATION HOSPITAL LONGVIEW LLC; EVEREST REHABILITATION HOSPITAL NORTHERN CINCINNATI LLC (OH, TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#enrollment-centerre-healthcare-llc-2023-11-01"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Facilities: LIBERTY REHABILITATION HOSPITAL, LONGVIEW REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:74ae3724-ab25-4a96-96fc-97e3c7560ff1</id>
-    <title>Sale of ULTRA CARE HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31665-2023-12-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-12-01; Facilities: ULTRA CARE HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:edd3bfd4-11d1-47b6-90ce-9cecf28c3929</id>
+    <title>ONE EQUITY PARTNERS VII LP acquires NORTH TEXAS REHABILITATION INSTITUTE and 1 more from MANDOLA, INC (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-one-equity-partners-vii-lp-2026-07-31"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2026-07-31; Facilities: NORTH TEXAS REHABILITATION INSTITUTE, ARLINGTON REGIONAL REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:aae2fa2d-c03c-48ec-b4e7-ba319afd0781</id>
-    <title>Sale of COMFORT MANAGEMENT HOSPICE to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51526-2023-12-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-12-01; Facilities: COMFORT MANAGEMENT HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:066394af-4978-4f0f-be2a-59c8ca60a6be</id>
+    <title>MERIT GALA LIMITED, INC. acquires PENSA NUWIND, LLC from NINE GOING AWAY, LLC (FL)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-merit-gala-limited-inc-2026-03-07"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2026-03-07; Facilities: PENSA NUWIND, LLC; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:9211aab8-4ea6-4df7-97b2-bb91cbe8a7f3</id>
-    <title>Sale of SIGNATURE HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31639-2023-12-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-12-01; Facilities: SIGNATURE HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:9eb8581e-a8e6-4cde-abcb-0c2bc8dc4966</id>
+    <title>FRISCO HOLDING II acquires HCA HEALTHONE SPALDING REHABILITATION from HCA HOLDINGS, INC. (CO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-frisco-holding-ii-2026-02-06"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2026-02-06; Facilities: HCA HEALTHONE SPALDING REHABILITATION; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:4e071c20-cdc2-4881-9d31-657262c1383e</id>
-    <title>Sale of A-Z HOSPICE CARE 366D 247 to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31708-2023-11-28"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-28; Facilities: A-Z HOSPICE CARE 366D 247; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:078b97db-ffa9-4429-afc1-aad2675963f5</id>
+    <title>ADI HOSPITALS, LLC acquires REUNION REHABILITATION HOSPITAL DENVER (CO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-adi-hospitals-llc-2025-12-18"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2025-12-18; Facilities: REUNION REHABILITATION HOSPITAL DENVER; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e0b92cf1-c2ed-49d0-875d-a49026245cf7</id>
-    <title>Sale of TINY OASIS HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41728-2023-11-21"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-21; Facilities: TINY OASIS HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:eaa1e4df-3776-46a4-90fc-5f492bc6bc47</id>
+    <title>AKRON REGIONAL HOSPITAL LLC acquires SUMMA REHAB HOSPITAL from SUMMA HEALTH (OH)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-akron-regional-hospital-llc-2025-09-22"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2025-09-22; Facilities: SUMMA REHAB HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7ca71270-4086-4107-a0b3-33f47c4cfc0f</id>
-    <title>Sale of VERITY HOSPICE AND PALLIATIVE CARE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31661-2023-11-16"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-16; Facilities: VERITY HOSPICE AND PALLIATIVE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:a2cd1992-11ca-4e13-9339-ce32ee5e06ce</id>
+    <title>SHAVELT MANAGEMENT INVESTORS, LLC acquires CINCINNATI REHABILITATION HOSPITAL, LLC from METROMARKE REHAB PARTNERS I, LLC (OH)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-shavelt-management-investors-llc-2025-07-28"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2025-07-28; Facilities: CINCINNATI REHABILITATION HOSPITAL, LLC; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c01a8329-682d-454b-9c5d-86d7163d6ce8</id>
-    <title>Sale of LUAR HOSPICE CARE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51528-2023-11-16"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-16; Facilities: LUAR HOSPICE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:03bea62c-6513-4919-b31e-16cf13a26d5f</id>
+    <title>SPC CAPITAL, INC. acquires SHREVEPORT REHABILITATION HOSPITAL, LLC and 2 more from M2123, LLC (FL, IN, LA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-spc-capital-inc-2025-07-28"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2025-07-28; Facilities: SHREVEPORT REHABILITATION HOSPITAL, LLC, NOBIS REHABILITATION PARTNERS, LLC, INDIANAPOLIS REHABILITATION HOSPITAL, LLC; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:a09ba2f2-c276-439e-b5e0-80874818c7ed</id>
-    <title>Sale of MONTCLAIR HORIZON HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51643-2023-11-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: MONTCLAIR HORIZON HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:0098dbaa-4983-4bd1-b9df-2dc90ee93396</id>
+    <title>PAM CUBED LLC acquires PAM REHABILITATION HOSPITAL OF VICTORIA and 2 more from LONE STAR HEALTHCARE LLC (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-pam-cubed-llc-2024-07-23"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2024-07-23; Facilities: PAM REHABILITATION HOSPITAL OF VICTORIA, WARM SPRINGS REHABILITATION HOSPITAL OF SAN ANTONIO, PAM REHABILITATION HOSPITAL OF ALLEN; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:4f12fbd9-0a62-47c1-980c-ed3206be9317</id>
-    <title>Sale of HEALTH CORNER HOSPICE to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41600-2023-11-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: HEALTH CORNER HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:91c2163e-1601-4b8e-a911-2c71e2e508f5</id>
+    <title>MERCY HOSPITAL ROGERS acquires MERCY REHABILITATION HOSPITAL NORTHWEST ARKANSAS from PARADISE CAPITAL, LLC (AR)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-mercy-hospital-rogers-2023-09-28"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2023-09-28; Facilities: MERCY REHABILITATION HOSPITAL NORTHWEST ARKANSAS; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3866682b-7dfe-4a40-908c-73618ab6518c</id>
-    <title>Sale of AROUND THE CLOCK HOSPICE to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41623-2023-11-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: AROUND THE CLOCK HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:0efba682-d5ed-436e-8f73-9bf3bb736280</id>
+    <title>SELECT MEDICAL CORPORATION acquires SELECT MEDICAL REHABILITATION HOSPITAL AT LUTHERAN HOSPITAL from HMA-TRI HOLDINGS LLC (IN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-select-medical-corporation-2023-09-01"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2023-09-01; Facilities: SELECT MEDICAL REHABILITATION HOSPITAL AT LUTHERAN HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:bf1518f7-e6b5-49a2-9db1-8fefb30cbdec</id>
-    <title>Sale of CHOSEN HOSPICE CARE to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41558-2023-11-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: CHOSEN HOSPICE CARE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:35804342-3f7d-4e6f-a2b1-caa11467cbd5</id>
+    <title>Control change at REHABILITATION HOSPITAL OF SOUTHERN CALIFORNIA, LLC (ERNEST HEALTH, INC) (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#control-ernest-health-inc-2023-06-01"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2023-06-01; Facilities: REHABILITATION HOSPITAL OF SOUTHERN CALIFORNIA, LLC; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:d96878a3-9f3d-4d09-9eb5-b5e279656530</id>
-    <title>Sale of PALIO HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41522-2023-11-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: PALIO HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:ed42fb29-00bf-4677-9307-5ebb9e363947</id>
+    <title>VICTORIA HEALTHCARE INC acquires BAYLOR SCOTT &amp; WHITE INSTITUTE FOR REHABILITATION and 1 more from SLMC FINANCE CORPORATION (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-victoria-healthcare-inc-2023-01-01"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2023-01-01; Facilities: BAYLOR SCOTT &amp; WHITE INSTITUTE FOR REHABILITATION, BAYLOR SCOTT &amp; WHITE INSTITUTE FOR REHABILITATION - LAKEWAY; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:4c4422c6-784f-432c-a499-f3c4d374f66d</id>
-    <title>Sale of PERENNIAL HOSPICE CARE LLC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51670-2023-11-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: PERENNIAL HOSPICE CARE LLC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:7f7ea1dd-b9c9-47e9-adfd-66feaa425a6b</id>
+    <title>BJC HEALTH SYSTEM acquires THE REHABILITATION INSTITUTE OF ST. LOUIS, AN AFFILIATION OF BJC HEALT from BARNES JEWISH HOSPITAL (MO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-bjc-health-system-2023-01-01"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2023-01-01; Facilities: THE REHABILITATION INSTITUTE OF ST. LOUIS, AN AFFILIATION OF BJC HEALT; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:271d1ad3-7710-4dca-8ed2-29a1f3da8d0c</id>
-    <title>Sale of RED LINE HOSPICE, INC. to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51671-2023-10-20"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-10-20; Facilities: RED LINE HOSPICE, INC.; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:bcc083d1-fced-4dbe-8d80-51903938f2ee</id>
+    <title>Control change at ATRIUM HEALTH NAVICENT REHABILITATION HOPSITAL (ADVOCATE HEALTH, INC.) (GA, NC)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#control-advocate-health-inc-2022-12-02"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2022-12-02; Facilities: ATRIUM HEALTH NAVICENT REHABILITATION HOPSITAL, CAROLINAS REHABILITATION; Source: CMS Inpatient Rehab Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:daf920f0-133d-4e92-bb4c-1f5ee4f3208f</id>
-    <title>Sale of HELPFUL HOSPICE CARE to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51579-2023-10-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-10-01; Facilities: HELPFUL HOSPICE CARE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:e42ae82d-5ca3-48c3-b9b2-f8379d8fee3a</id>
+    <title>HANOMI HEALTH LLC acquires HOSPICE OF HOPE, LLC (AZ)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-hanomi-health-llc-2026-07-01"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: HOSPICE OF HOPE, LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b72b7f68-79f6-4caf-a361-ef80e5028c98</id>
-    <title>Sale of COMFOR CARE HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51603-2023-09-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-09-01; Facilities: COMFOR CARE HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:a79e45b5-8984-4061-b271-74af4374541b</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 17 more from KIA IX (HH) INVESTOR, L.P. (IL, IN, LA, MI, MO, OH, OK, TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-29"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-06-29; Facilities: ELARA CARING, ELARA CARING XXIV, ELARA CARING I, ELARA CARING XIV, ELARA CARING; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ba30c360-18cc-4ae1-9978-05715b74db9a</id>
-    <title>Sale of UNITED ANGELS HOSPICE INC. to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41658-2023-08-07"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-08-07; Facilities: UNITED ANGELS HOSPICE INC.; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:9ac41575-60eb-40e1-aeba-078cbb7c4892</id>
+    <title>UNITED HOSPICE HOLDCO LLC acquires UNITED HOSPICE INC (IL)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-united-hospice-holdco-llc-2026-06-12"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-06-12; Facilities: UNITED HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c2a2b33f-3d37-4bf8-917a-b1de94452b47</id>
-    <title>Sale of MEGA HOSPICE SERVICES INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-A11540-2023-08-03"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-08-03; Facilities: MEGA HOSPICE SERVICES INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:49ef55df-0e87-45f7-acc8-f791e7014611</id>
+    <title>ELEVATE HOSPICE HOLDINGS LLC acquires PRIME HEALTHCARE HOSPICE AND PALLIATIVE CARE LLC from PRIME HEALTHCARE SERVICES, INC (IL)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-elevate-hospice-holdings-llc-2026-06-01"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-06-01; Facilities: PRIME HEALTHCARE HOSPICE AND PALLIATIVE CARE LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:5afb3dc2-f7d8-4782-a1c5-65a2f6ac3ebe</id>
-    <title>Sale of COASTAL HOSPICE CARE to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51619-2023-08-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-08-01; Facilities: COASTAL HOSPICE CARE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:6e7f1142-97c8-4e10-a591-91d187eafefb</id>
+    <title>Control change at COVENANT HOSPICE CARE (GENESIS MANAGEMENT SERVICES LLC) (AZ, NV)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-genesis-management-services-llc-2026-05-27"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-27; Facilities: COVENANT HOSPICE CARE, CHRISTIAN HOSPICE, LLC, CREEK VIEW HOSPICE LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e044acb8-7a02-4f0f-84d7-3bc84944e1b2</id>
-    <title>Sale of GOLDEN BRIDGE HOSPICE INC. to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41620-2023-07-17"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-07-17; Facilities: GOLDEN BRIDGE HOSPICE INC.; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:cf2268d5-02f3-4ca5-90c2-c53379f81648</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOSPICE and 40 more from DEERFIELD MANAGEMENT COMPANY LP (AK, AL, AR, AZ, GA, ID, LA, MS, MT, NM, TN, TX, WY)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-15"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7591c492-05dd-4cbb-8d2e-380a801ae711</id>
-    <title>Sale of PRO-MED HEALTH HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41619-2023-07-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-07-01; Facilities: PRO-MED HEALTH HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:66a6a80f-6957-4aac-82a7-24c1ae90f773</id>
-    <title>Sale of PRO HOSPICE CARE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41544-2023-07-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-07-01; Facilities: PRO HOSPICE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:d3634cda-7767-4c47-b24d-df1eb02ed244</id>
+    <title>Control change at HOSPICE OF PAYSON, LLC (STRATEGIC HEALTHCARE MANAGEMENT LLC) (AZ)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-strategic-healthcare-management-llc-2026-04-02"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-02; Facilities: HOSPICE OF PAYSON, LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:5f42eb37-cce5-4859-872c-6a4032d3f9f7</id>
-    <title>Sale of CRYSTAL ANGELS PALLIATIVE AND HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41760-2023-07-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-07-01; Facilities: CRYSTAL ANGELS PALLIATIVE AND HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:5fa811b9-c398-40bc-8fc7-01a04665d4a8</id>
+    <title>KCM STRATEGIC SERVICES, LLC acquires TRINITY HOSPICE from CARTER HEALTHCARE OF SOUTHWEST OKLAHOMA, LLC (OK)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kcm-strategic-services-llc-2026-04-01"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-01; Facilities: TRINITY HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:daa2d284-1349-45a3-9120-b2738e10ac4f</id>
-    <title>Sale of HEAVENS ANGELS HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41667-2023-06-01"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-06-01; Facilities: HEAVENS ANGELS HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:b0e9698a-9e32-476f-8fc1-00751545b335</id>
+    <title>TCFIII CH INVESTOR LLC acquires CHOICE HOSPICE and 2 more (AZ, TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-tcfiii-ch-investor-llc-2026-03-10"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-03-10; Facilities: CHOICE HOSPICE, CHOICE HOSPICE, CHOICE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1cf23b4b-c3ca-426a-9aad-6f1284f7d965</id>
-    <title>Sale of BELLEVUE HOSPICE CARE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31577-2023-05-30"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-05-30; Facilities: BELLEVUE HOSPICE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:37e2fd3b-b0bc-4887-b12b-c39f5e16047b</id>
+    <title>SGS VENTURES, LLC acquires CHOICE HOSPICE (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-sgs-ventures-llc-2026-03-10"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-03-10; Facilities: CHOICE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:bcc1c58b-1682-47f2-8e3f-73b3daf00585</id>
-    <title>Sale of WOODLAND HOSPICE CARE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41778-2023-05-03"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-05-03; Facilities: WOODLAND HOSPICE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:4f1edcb1-aa87-435c-8078-5e144a25a9ed</id>
+    <title>EAGLE FUND VI-A, LP acquires STILLWATER HOSPICE OF SOUTH DAKOTA and 3 more (MT, SD, WY)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-eagle-fund-vi-a-lp-2026-02-27"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-02-27; Facilities: STILLWATER HOSPICE OF SOUTH DAKOTA, STILLWATER HOSPICE, STILLWATER HOSPICE OF NORTHERN WYOMING LLC, STILLWATER HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ade9402d-ba5b-4d7c-b798-a55081d2dbc3</id>
-    <title>Sale of EDEN HOSPICE CARE INC to an individual owner (AZ)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-031770-2023-04-28"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-04-28; Facilities: EDEN HOSPICE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:f77bf94f-d34f-4a31-8d8c-f858708310e4</id>
+    <title>ASPIRE PARTNERS LP acquires LUMINOS HOSPICE and 1 more from OPCO 1 AGGREGATOR LLC (OK, TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-aspire-partners-lp-2026-02-27"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-02-27; Facilities: LUMINOS HOSPICE, LUMINOS HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:873f7b67-a630-4633-a86a-928b4241dfef</id>
-    <title>Sale of TREASURE CARE HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41654-2023-04-25"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-04-25; Facilities: TREASURE CARE HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:b1274dcf-3732-44bb-90eb-964808d21ca3</id>
+    <title>Control change at SANGRE DE CRISTO COMMUNITY CARE (SANGRE DE CRISTO HOSPICE &amp; PALLIATIVE CARE) (CO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-sangre-de-cristo-hospice-palliative-care-2026-01-09"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-01-09; Facilities: SANGRE DE CRISTO COMMUNITY CARE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:44115118-0260-4c68-9be7-01e1092c70a7</id>
-    <title>Sale of GREEN PATH HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41612-2023-04-25"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-04-25; Facilities: GREEN PATH HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:4a1a57b6-e3c5-4be5-b1be-b6d407bc52a0</id>
+    <title>ENNOBLE HOSPICE NJ HOLDINGS LLC acquires ENNOBLE CARE from PETERSON PARTNERS VII, LP (NJ)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-ennoble-hospice-nj-holdings-llc-2026-01-09"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-01-09; Facilities: ENNOBLE CARE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:4bb2caed-4f36-4b4d-9df3-b0744e337460</id>
-    <title>Sale of INFINITE LIFE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41736-2023-04-12"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-04-12; Facilities: INFINITE LIFE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:b69fb5c9-9e68-4935-8fdb-f97799af4ffd</id>
+    <title>EDGEWOOD OP CO LLC acquires CARINGEDGE HOSPICE OF CASPER LLC (WY)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-edgewood-op-co-llc-2025-12-31"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: CARINGEDGE HOSPICE OF CASPER LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:cfbcdc6a-9c97-45f1-9796-9086e6fbea42</id>
-    <title>Sale of OMNI HOSPICE SERVICES to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B21556-2023-04-11"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-04-11; Facilities: OMNI HOSPICE SERVICES; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:6de487ad-0dd5-473e-b33f-e851fe14a514</id>
+    <title>REVELSTOKE CAPITAL PARTNERS FUND II, L.P. acquires TRADITIONS HEALTH and 4 more from GBHHC HOLDING CORPORATION (IL, IN, OH)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-revelstoke-capital-partners-fund-ii-l-p-2025-12-03"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:81e974c8-9666-4e05-8a0c-0aabc6040ecb</id>
-    <title>Sale of MIMAS HOSPICE AND PALLIATIVE CARE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51559-2026-07-15"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-07-15; Facilities: MIMAS HOSPICE AND PALLIATIVE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:ba54b33b-1d17-4c2e-8b84-355bcbfbeb1b</id>
+    <title>LIFECARE INTERMEDIATE II LLC acquires TRADITIONS HEALTH from TRADITIONS HEALTH, LLC (GA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lifecare-intermediate-ii-llc-2025-12-03"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:df67cea3-87b2-45b8-bb39-be92f5b7bfad</id>
-    <title>Sale of G AND G HOSPICE CARE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B21513-2026-05-15"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-05-15; Facilities: G AND G HOSPICE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:ec9c2ca8-f1fe-4cb4-81ce-f5c6e2ebcfe0</id>
+    <title>VISTRIA FUND III LP acquires TRADITIONS HEALTH from TRADITIONS HEALTH, LLC (KS)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-vistria-fund-iii-lp-2025-12-03"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:16f30c25-5154-4be2-b35e-f35f3a62d480</id>
-    <title>Sale of ETERNA CARE HOSPICE to an individual owner (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-A91603-2026-04-30"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-04-30; Facilities: ETERNA CARE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:55323630-7272-41e7-894f-5fd3453b80f6</id>
+    <title>LIFECARE HOME HEALTH PARTNERS LLC acquires TRADITIONS HEALTH and 2 more from TRADITIONS HEALTH, LLC (GA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lifecare-home-health-partners-llc-2025-12-03"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH, TRADITIONS HEALTH, HOMESTEAD HOSPICE OF SOUTH GEORGIA, LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c9e66b34-e604-49db-ba5b-830de14e509f</id>
-    <title>Sale of ST MARKOSS HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-A11686-2026-04-01"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-04-01; Facilities: ST MARKOSS HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:d1c197dc-2962-4f94-9e50-c26c1cd9ccd5</id>
+    <title>Control change at HOSPICE OF THE CHESAPEAKE, INC. (CHESAPEAKE HEALTH PARTNERS, INC.) (MD)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-chesapeake-health-partners-inc-2025-12-01"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: HOSPICE OF THE CHESAPEAKE, INC., HOSPICE OF THE CHESAPEAKE, INC., HOSPICE OF THE CHESAPEAKE, INC.; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1a6984d9-f3df-420e-92cc-51da0fbb9125</id>
-    <title>Sale of CIRCLE OF LIFE HOSPICE to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B21642-2026-03-25"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-03-25; Facilities: CIRCLE OF LIFE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:24b1780f-157c-487b-92c8-961bff34a8ac</id>
+    <title>LVH HEALTH LLC acquires 1CARE KIDS RENO and 1 more (NV)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lvh-health-llc-2025-11-10"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-11-10; Facilities: 1CARE KIDS RENO, 1CARE KIDS LAS VEGAS; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2f3fbf44-56ee-4b72-aab0-22fe0b5f49f4</id>
-    <title>Sale of THE GUARDIAN HOSPICE COMPANY OF TEXAS to 2 individual owners (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-A91529-2026-03-03"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-03-03; Facilities: THE GUARDIAN HOSPICE COMPANY OF TEXAS; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:c0bdcc3b-2256-42d5-8eef-81ae74b122d6</id>
+    <title>Control change at MOUNT EVANS HOME HEALTH CARE AND HOSPICE, INC. (MOUNT EVANS HOSPICE, INC.) (CO)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-mount-evans-hospice-inc-2025-11-01"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: MOUNT EVANS HOME HEALTH CARE AND HOSPICE, INC.; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:53c2a1e6-b8f5-4ed3-a00d-058bfa907f7c</id>
-    <title>Sale of STAR HOSPICE CARE INC to an individual owner (NV)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291602-2026-02-10"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-02-10; Facilities: STAR HOSPICE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:7f735da4-a328-4cf5-baf4-1a170165001e</id>
+    <title>BRIGADE HEALTH, INC. acquires CABRILLO HOSPICE (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-brigade-health-inc-2025-10-24"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: CABRILLO HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e762fdba-a70b-468c-8fbb-fc8671fbb8c3</id>
-    <title>Sale of LOVE AND LIGHT HOSPICE CARE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-A11611-2026-02-01"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-02-01; Facilities: LOVE AND LIGHT HOSPICE CARE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:bd9066e6-eeb0-418c-b76f-55ee86221a48</id>
+    <title>PARTNERS GROUP ACCESS PF 882 LP acquires ST CROIX HOSPICE LOMBARD and 32 more from HIG HALCYON SMA-EQUITY LP (IA, IL, IN, KS, MI, MN, MO, NE, SD, WI)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b395b6e7-be90-47be-a953-a30f4bf08135</id>
-    <title>Sale of GOLDSTONE HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51540-2026-01-27"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-01-27; Facilities: GOLDSTONE HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:28b10277-d990-454d-be73-d4db3112f73e</id>
+    <title>VINAYAKA HOLDINGS LLC acquires ARCHWAY HOSPICE from MCM HOSPICE, LLC (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-vinayaka-holdings-llc-2025-10-01"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: ARCHWAY HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3c69b4e7-2fd4-49d3-b3bf-b74f9150ecb9</id>
-    <title>Sale of NEW HOPE HOSPICE CARE to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51560-2026-01-21"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-01-21; Facilities: NEW HOPE HOSPICE CARE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:682ac0cd-5c00-45f2-ac28-2ebe846a8727</id>
+    <title>THE PENNANT GROUP INC acquires SUNCREST HOSPICE and 2 more from LHC GROUP, INC (TN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-the-pennant-group-inc-2025-10-01"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: SUNCREST HOSPICE, UNIVERSITY OF TN MEDICAL CENTER HOME CARE SERVICES-HOSPICE, UNIVERSITY OF TN MEDICAL CENTER HOSPICE SERVICES; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:d26cbaf7-c012-417e-a5fb-8df9e924c82d</id>
-    <title>Sale of EVERYCARE HOSPICE to an individual owner (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-971520-2026-01-16"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-01-16; Facilities: EVERYCARE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:877e8b89-5795-4f37-bd45-9d21c7a06905</id>
+    <title>Control change at HOSPICE OF SANTA CRUZ COUNTY (CHAPTERS HEALTH SYSTEM INC) (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-chapters-health-system-inc-2025-10-01"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: HOSPICE OF SANTA CRUZ COUNTY, HOSPICE OF THE EAST BAY; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:956af7e0-5b7a-456a-8ee0-9abba7e2fea9</id>
-    <title>Sale of ROSE GARDEN HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41756-2026-01-12"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2026-01-12; Facilities: ROSE GARDEN HOSPICE INC; Source: CMS Hospice Ownership Changes</summary>
+    <id>urn:uuid:2f95b7a9-8cda-458e-bdd0-bc62c48ef420</id>
+    <title>K-TEAM LLC acquires BRIGHTENLIFE HOSPICE from AVALON HOLDING, INC. (UT)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-k-team-llc-2025-10-01"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: BRIGHTENLIFE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
 </feed>
