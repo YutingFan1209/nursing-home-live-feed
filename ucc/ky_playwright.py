@@ -58,10 +58,14 @@ def _search_one(page, owner_name: str, is_individual: bool = False) -> list[UCCF
 
         today = date.today()
         for row in rows:
-            cells = [td.get_text(strip=True) for td in row.find_all("td")]
+            tds = row.find_all("td")
+            cells = [td.get_text(strip=True) for td in tds]
             if len(cells) < 5:
                 continue
             debtor_name, file_num, file_date_str, lapse_date_str, secured_party = cells[:5]
+            # several secured parties sit on separate lines of one cell; strip=True
+            # alone glued them ("...CAPITAL LLCSECRETARY OF HUD", 2026-12-01)
+            secured_party = tds[4].get_text("; ", strip=True)
             secured_party = secured_party.replace("*", "").strip()
             lapse_date = _parse_date(lapse_date_str)
             filing_date = _parse_date(file_date_str)

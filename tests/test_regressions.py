@@ -2370,3 +2370,19 @@ def test_score_counts_duplicate_merged_as_source_as_fixed(tmp_path, monkeypatch)
     p.write_text(json.dumps({"deals": [{"id": "host", "sources": [{"id": "dup1"}]}]}))
     res = score.score_export(p)
     assert res["records"]["news"] == [1, 1]
+
+
+def test_ky_cell_keeps_secured_parties_apart():
+    from bs4 import BeautifulSoup
+    td = BeautifulSoup("<td>NEWPOINT REAL ESTATE CAPITAL LLC<br/>SECRETARY OF HUD</td>", "html.parser").td
+    assert td.get_text("; ", strip=True) == "NEWPOINT REAL ESTATE CAPITAL LLC; SECRETARY OF HUD"
+    import inspect
+    from ucc import ky_playwright
+    assert 'get_text("; ", strip=True)' in inspect.getsource(ky_playwright)
+
+
+def test_equipment_renters_are_vendors_but_rental_lps_are_not():
+    from ucc.lender_classifier import classify_secured_party as c
+    assert not c("RESTAURANT REFRIGERATION RENTALS", state="CA").is_acquisition_relevant
+    assert not c("TRIMARK USA, LLC (SERVICE AND RENTAL)", state="FL").is_acquisition_relevant
+    assert c("HILLCREST RENTAL COMPANY L.P.", state="CA").is_acquisition_relevant

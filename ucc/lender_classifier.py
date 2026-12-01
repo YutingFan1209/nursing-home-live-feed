@@ -114,6 +114,11 @@ EXCLUDE_PATTERNS = [
     # Equipment leasing companies — any name containing "leasing" is near-certainly
     # an equipment/vehicle lessor, not a nursing home acquisition financier
     r"\bleasing\b",
+    # Equipment renters file on the kitchen / refrigeration gear they rent out:
+    # RESTAURANT REFRIGERATION RENTALS, TRIMARK USA (SERVICE AND RENTAL)
+    # (2026-12-01 audit). Not "X RENTAL COMPANY L.P.": in CA those are usually
+    # the building's owner (a landlord lien), an open question for the person.
+    r"\brentals\b", r"\bservice and rental\b", r"\brefrigeration\b",
     # Explicit equipment finance patterns not caught by the above
     r"\bequipment finance\b",      # "Old National Equipment Finance", "Popular Equipment Finance"
     # Known medical device / imaging vendors that file UCC-1s for equipment
