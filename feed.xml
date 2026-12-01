@@ -4,7 +4,63 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-01T16:56:28.406738+00:00</updated>
+  <updated>2026-12-01T17:41:26.021632+00:00</updated>
+  <entry>
+    <id>urn:uuid:6d436bd5-1ca3-4a16-b42f-e4f162d07abf</id>
+    <title>Pawling SNF LLC to acquire The Grand Rehabilitation and Nursing at Pawling from The Center for Rehabilitation and Healthcare at Dutchess, LLC (NY)</title>
+    <link href="https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262209"/>
+    <updated>2026-12-01T17:37:11.186550+00:00</updated>
+    <summary>Facilities: The Grand Rehabilitation and Nursing at Pawling; Source: New York DOH Certificate of Need Applications (open data)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b9664da-b402-4b62-ac5c-ca89b3a72fc1</id>
+    <title>Naples Opco 1, LLC acquires CARLISLE NAPLES from SRG CN MANAGEMENT FL, LLC (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964914-naples-opco-1"/>
+    <updated>2026-12-01T17:37:11.164275+00:00</updated>
+    <summary>Effective 2026-11-10; Facilities: CARLISLE NAPLES; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b727dbbe-4fc4-4131-a035-4b4e47d37909</id>
+    <title>SENIOR CARE CENTER MANAGEMENT, LLC acquires Pecan Bayou Nursing and Rehabilitation from Winnie Stowell Hospital District (TX)</title>
+    <link href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-search#licensee-676278-senior-care-center-management"/>
+    <updated>2026-12-01T17:37:11.127438+00:00</updated>
+    <summary>Facilities: Pecan Bayou Nursing and Rehabilitation; Source: Texas HHSC TULIP LTC Provider Search</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5fe14505-c9b7-47ce-a592-ea6c3d7bb9f2</id>
+    <title>SENIOR CARE CENTERS LLC acquires Harbor Lakes Nursing and Rehabilitation Center from Winnie Stowell Hospital District (TX)</title>
+    <link href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-search#licensee-676185-senior-care-centers"/>
+    <updated>2026-12-01T17:37:11.108871+00:00</updated>
+    <summary>Facilities: Harbor Lakes Nursing and Rehabilitation Center; Source: Texas HHSC TULIP LTC Provider Search</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:028b339e-2502-491f-becf-a3b337c5eef1</id>
+    <title>ABRI HEALTH SERVICES, LLC acquires Green Oaks Nursing and Rehabilitation from Winnie Stowell Hospital District (TX)</title>
+    <link href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-search#licensee-676139-abri-health-services"/>
+    <updated>2026-12-01T17:37:11.090234+00:00</updated>
+    <summary>Facilities: Green Oaks Nursing and Rehabilitation; Source: Texas HHSC TULIP LTC Provider Search</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7b1f593e-74b2-4f91-89ef-9114b246a564</id>
+    <title>WEST WHARTON COUNTY HOSPITAL DISTRICT acquires Cedar Ridge Rehabilitation and Healthcare Center from Nexion Health at Pilot Point, Inc. (TX)</title>
+    <link href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-search#licensee-455930-west-wharton-county-hospital-district"/>
+    <updated>2026-12-01T17:37:11.071945+00:00</updated>
+    <summary>Facilities: Cedar Ridge Rehabilitation and Healthcare Center; Source: Texas HHSC TULIP LTC Provider Search</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4a4d85c1-ca3e-4d85-a0db-2079cf48b1fb</id>
+    <title>SIESTA SPRING HEALTHCARE, INC. acquires DAVENPORT POST-ACUTE AND REHABILITATION from DAVENPORT OPCO LLC (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28863"/>
+    <updated>2026-12-01T17:37:11.045456+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: DAVENPORT POST-ACUTE AND REHABILITATION; Source: Florida AHCA FloridaHealthFinder Nursing Home List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:deb25006-849b-4d81-ac49-701c472e85ac</id>
+    <title>Caroline Creek Healthcare, Inc. acquires CEDAR HILL POST-ACUTE AND REHABILITATION from JACKSONVILLE OPCO LLC (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28628"/>
+    <updated>2026-12-01T17:37:03.810840+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: CEDAR HILL POST-ACUTE AND REHABILITATION; Source: Florida AHCA FloridaHealthFinder Nursing Home List</summary>
+  </entry>
   <entry>
     <id>urn:uuid:00c0673a-7095-4f4c-8bf1-80a70f791e73</id>
     <title>229 HEALTHCARE LLC / JDM LAND LLC / M 5 HOLDINGS LLC acquires Hope Healthcare &amp; Hospice Bc, Llc (LA)</title>
@@ -62,6 +118,20 @@
     <summary>Effective 2021-10-19; Facilities: Groves Community Hospice, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
+    <id>urn:uuid:b526feb2-5861-4f10-a529-656744fe43ef</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health (AZ)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031606-2021-10-04"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf9557e2-6215-4362-8303-b8cbadb5ad08</id>
+    <title>Sale of Mayo Clinic Health System - Albert Lea · Buyer not disclosed (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241534-2021-10-04"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Albert Lea; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:95276d63-0f81-4667-8180-d3667e3bd34d</id>
     <title>Sale of Mayo Clinic Health System - Austin · Buyer not disclosed (MN)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241544-2021-10-04"/>
@@ -74,20 +144,6 @@
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241539-2021-10-04"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Red Wing Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:cf9557e2-6215-4362-8303-b8cbadb5ad08</id>
-    <title>Sale of Mayo Clinic Health System - Albert Lea · Buyer not disclosed (MN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241534-2021-10-04"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Albert Lea; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b526feb2-5861-4f10-a529-656744fe43ef</id>
-    <title>GBHHC HOLDING CORPORATION acquires Traditions Health (AZ)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031606-2021-10-04"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-10-04; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:ae3d1480-0edb-4b7b-8539-87508d204e44</id>
@@ -167,18 +223,18 @@
     <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Dayton; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1d430210-4a26-4240-85be-99b6696e5c65</id>
-    <title>Sale of Brookdale Hospice Minnesota · Buyer not disclosed (MN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241593-2021-06-22"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Minnesota; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:661e8321-5cbb-435a-818e-f419ac317217</id>
     <title>Sale of Brookdale Hospice · Buyer not disclosed (CA)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01594-2021-06-22"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-06-22; Facilities: Brookdale Hospice; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d430210-4a26-4240-85be-99b6696e5c65</id>
+    <title>Sale of Brookdale Hospice Minnesota · Buyer not disclosed (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241593-2021-06-22"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Minnesota; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:f374de4b-2221-4f9e-8504-c7ccb1e2f78f</id>
@@ -265,18 +321,18 @@
     <summary>Effective 2021-01-01; Facilities: Emblem Hospice Chandler, Southern Pines Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:8fd1374e-bd2b-46a0-9fbb-d207c798cd89</id>
-    <title>Sale of Ability Hospice to 4 individual owners (UT)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461617-2021-01-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-01-01; Facilities: Ability Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:2023a268-f16a-43cf-8c9d-8ec6c1d4e28b</id>
     <title>Sale of Wvuhs Home Care · Buyer not disclosed (WV)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-511502-2021-01-01"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-01-01; Facilities: Wvuhs Home Care; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8fd1374e-bd2b-46a0-9fbb-d207c798cd89</id>
+    <title>Sale of Ability Hospice to 4 individual owners (UT)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461617-2021-01-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-01-01; Facilities: Ability Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:ffbe1bf3-ca62-4f65-ae06-82ad6a46c5aa</id>
@@ -286,13 +342,6 @@
     <summary>Effective 2021-01-01; Facilities: Choice Hospice Of Oklahoma Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1764ed1b-f67f-437b-a30e-3986c6aee52d</id>
-    <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 1 more (LA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191653-2020-12-31"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-12-31; Facilities: Traditions Health, Traditions Health; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:a1119499-bc47-46a4-a491-cf33adcf7a99</id>
     <title>LHC GROUP, INC acquires Grace Hospice (OK)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371595-2020-12-31"/>
@@ -300,59 +349,10 @@
     <summary>Effective 2020-12-31; Facilities: Grace Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:d1ad0b13-430a-4df8-af92-0ef0b0040407</id>
-    <title>GBHHC HOLDING CORPORATION acquires Traditions Hospice Of Oklahoma City, Llc (OK)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371680-2020-12-03"/>
+    <id>urn:uuid:1764ed1b-f67f-437b-a30e-3986c6aee52d</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 1 more (LA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191653-2020-12-31"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-12-03; Facilities: Traditions Hospice Of Oklahoma City, Llc; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b78f169d-8dc4-498e-823d-59926b1a65e5</id>
-    <title>Sale of Glenoaks Hospice Care to an individual owner (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01750-2020-12-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-12-01; Facilities: Glenoaks Hospice Care; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:05c88d29-1f95-494d-9623-11e8cb5313d9</id>
-    <title>Sale of Main Street Hospice, Llc · Buyer not disclosed (IN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151540-2020-11-30"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-11-30; Facilities: Main Street Hospice, Llc; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:5c0bb7b9-33b9-43ce-8b74-153059b89b7c</id>
-    <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 4 more (IL, NE, OH, TX, VA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141569-2020-11-30"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-11-30; Facilities: Traditions Health, Traditions Health, Traditions Health, Traditions Health, Traditions Hospice Of Glen Allen Llc; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:fa8b4940-75c5-4110-8923-e4cce9ec04f7</id>
-    <title>ACCENTCARE, INC. acquires Accentcare Fairview Hospice - West, Llc (MN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241514-2020-11-02"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-11-02; Facilities: Accentcare Fairview Hospice - West, Llc; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7f74fb10-9e30-4671-ba9c-9ae3d75de0ed</id>
-    <title>LHC GROUP, INC acquires Christus Hospice -  Central Texas (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-451548-2020-11-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-11-01; Facilities: Christus Hospice -  Central Texas; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:fa602e28-cacb-4653-bf2b-1b7f9ec6305e</id>
-    <title>Sale of Compassus - Central Oklahoma · Buyer not disclosed (OK)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371506-2020-10-20"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-10-20; Facilities: Compassus - Central Oklahoma; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:686d6eb1-11a4-4300-b847-1c330cfcfeed</id>
-    <title>SCRIPPS HEALTH acquires Seaport Hospice (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551745-2020-10-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-10-01; Facilities: Seaport Hospice; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Effective 2020-12-31; Facilities: Traditions Health, Traditions Health; Source: CMS Hospice Ownership Changes</summary>
   </entry>
 </feed>
