@@ -808,6 +808,17 @@ def main():
                     "id": f"{did}-free", "source_type": "rss", "source_name": urlparse(url).hostname.removeprefix("www."),
                     "source_url": url, "source_title": title, "headline": title, "free_copy": True, "status": None,
                     "date": (pub or created).date().isoformat(), "found_date": created.date().isoformat()})
+        # News naming the buyer of a CMS sale whose CMS record has none
+        # (scripts/hospice_pos_news.py): shown as a second source
+        cur.execute("SELECT n.deal_id::text, n.note, n.created_at FROM annotations n WHERE n.tag = 'buyer_news'")
+        for did, note, created in cur.fetchall():
+            if did in live:
+                e = json.loads(note)
+                merged.setdefault(did, []).append({
+                    "id": f"{did}-buyer-news", "source_type": "rss", "source_name": e["outlet"],
+                    "source_url": e["url"], "source_title": e["title"], "headline": e["title"], "status": None,
+                    "date": ((e.get("published") or created.date().isoformat()) + "-01")[:10] if len(e.get("published") or "") == 7 else (e.get("published") or created.date().isoformat())[:10],
+                    "found_date": created.date().isoformat()})
         # Public corrections log: every correction note, newest first
         cur.execute("""
             SELECT n.created_at, n.deal_id::text, n.note, d.stage, a.title

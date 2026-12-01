@@ -1020,6 +1020,7 @@ QIES_POS_YEARS = range(2015, 2023)
 QIES_HOSPICE_CATEGORY = "16"
 POS_SALES_FROM, POS_SALES_TO = date(2016, 1, 1), date(2023, 3, 31)
 POS_BUYER_DAYS = 90
+POS_CORRECTION_DAYS = 120
 POS_SEEN_NAME = "POS CHOW"
 QIES_POS_URL = "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system"
 
@@ -1057,7 +1058,20 @@ def pos_hospice_sales(pos_files: list[tuple[str, Path]]) -> dict:
                     if day and POS_SALES_FROM <= day <= POS_SALES_TO:
                         out.setdefault((r["PRVDR_NUM"].strip(), day), {
                             "name": r["FAC_NAME"].strip().title(), "city": r["CITY_NAME"].strip().title(),
-                            "state": r["STATE_CD"].strip(), "release": release})
+                            "state": r["STATE_CD"].strip(), "release": release, "seen": release})
+                        out[(r["PRVDR_NUM"].strip(), day)]["seen"] = release
+    # CMS correcting a date between releases (Hallmark Hospice 2017-05-12 ->
+    # 06-12): two dates for one hospice within POS_CORRECTION_DAYS are one
+    # sale; keep the date the newest release still shows, else the later one
+    by_ccn = defaultdict(list)
+    for ccn, day in out:
+        by_ccn[ccn].append(day)
+    for ccn, days in by_ccn.items():
+        days.sort()
+        for a, b in zip(days, days[1:]):
+            if (b - a).days <= POS_CORRECTION_DAYS and (ccn, a) in out and (ccn, b) in out:
+                drop = a if out[(ccn, b)]["seen"] >= out[(ccn, a)]["seen"] else b
+                out.pop((ccn, drop))
     return out
 
 

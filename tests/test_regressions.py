@@ -2318,3 +2318,23 @@ def test_hospice_pos_buyer_closest_owners_and_co_owners():
     d = date(2018, 12, 31)
     assert _pos_buyer([("RES-CARE INC", "O", False, d), ("KKR AMERICAS FUND XII LP", "O", False, date(2019, 3, 5))], d) == "RES-CARE INC"
     assert _pos_buyer([("B LLC", "O", True, d), ("A LLC", "O", True, d)], d) == "A LLC / B LLC"
+
+
+def test_hospice_pos_date_correction_is_one_sale(tmp_path):
+    from datetime import date
+    from scraper.pac_owner_changes import pos_hospice_sales
+    hdr = "PRVDR_CTGRY_CD,PRVDR_NUM,FAC_NAME,CITY_NAME,STATE_CD,CHOW_DT,CHOW_PRIOR_DT\n"
+    (tmp_path / "a.csv").write_text(hdr + "16,671686,HALLMARK HOSPICE,WACO,TX,20170512,\n")
+    (tmp_path / "b.csv").write_text(hdr + "16,671686,TRADITIONS HOSPICE,WACO,TX,20170612,\n")
+    sales = pos_hospice_sales([("2017-12-31", tmp_path / "a.csv"), ("2018-12-31", tmp_path / "b.csv")])
+    assert list(sales) == [("671686", date(2017, 6, 12))]
+
+
+def test_hospice_pos_news_evidence_file_and_brand_change():
+    import importlib.util, pathlib
+    spec = importlib.util.spec_from_file_location("hpn", pathlib.Path(__file__).parent.parent / "scripts" / "hospice_pos_news.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    ev = m.load()
+    assert all(r["verdict"] in ("buyer", "internal") and r["url"].startswith("http") and r["buyer"] for r in ev.values())
+    assert m.brand_change("Hallmark Hospice", "Traditions Hospice")
+    assert not m.brand_change("Faith Hospice Of S W Oklahoma", "Faith Hospice Of Sw Oklahoma")
