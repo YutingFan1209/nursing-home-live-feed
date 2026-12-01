@@ -44,6 +44,20 @@ class LenderClassification:
     is_acquisition_relevant: bool
 
 
+# A secured party named for a street address ("2108 STILLMAN STREET LLC") or a
+# "... RENTAL COMPANY L.P." is usually the building's owner taking a lien on the
+# operator when a lease starts. Person's rule 2026-12-01: show these only when
+# filed in the last 2 years (a recent one can mean a new operator).
+_LANDLORD_RE = re.compile(
+    r"^\s*\d+[A-Z]? [A-Z0-9 .]+ (DRIVE|DR|STREET|ST|ROAD|RD|AVENUE|AVE|BOULEVARD|BLVD|LANE|LN|WAY|PIKE|"
+    r"HIGHWAY|HWY|PLACE|COURT|CT|PARKWAY)\b|\bRENTAL COMPANY\b", re.I)
+LANDLORD_LIEN_MAX_DAYS = 730
+
+
+def is_landlord_name(name: str) -> bool:
+    return bool(_LANDLORD_RE.search(name or ""))
+
+
 # Seed list — known healthcare REITs and PE sponsors active in the SNF
 # space. Extend this as real filings surface unfamiliar names; this is
 # meant to be a living list, not exhaustive on day one.

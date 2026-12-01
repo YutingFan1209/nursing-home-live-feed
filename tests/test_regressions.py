@@ -2386,3 +2386,17 @@ def test_equipment_renters_are_vendors_but_rental_lps_are_not():
     assert not c("RESTAURANT REFRIGERATION RENTALS", state="CA").is_acquisition_relevant
     assert not c("TRIMARK USA, LLC (SERVICE AND RENTAL)", state="FL").is_acquisition_relevant
     assert c("HILLCREST RENTAL COMPANY L.P.", state="CA").is_acquisition_relevant
+
+
+def test_landlord_lien_shown_only_when_recent():
+    from datetime import date, timedelta
+    from ucc.base import UCCFiling
+    from scraper.ucc import _filing_to_article
+    def art(name, days):
+        f = UCCFiling(state="CA", debtor_name="X POST ACUTE LLC", secured_party_name=name,
+                      filing_number=f"N{days}", filing_date=date.today() - timedelta(days=days))
+        return _filing_to_article(f)["_ucc_classification"].is_acquisition_relevant
+    assert art("2108 STILLMAN STREET LLC", 100)
+    assert not art("2108 STILLMAN STREET LLC", 1000)
+    assert not art("HILLCREST RENTAL COMPANY L.P.", 1000)
+    assert art("GREYSTONE FUNDING COMPANY LLC", 1000)

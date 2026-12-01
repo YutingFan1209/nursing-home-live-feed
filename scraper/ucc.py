@@ -3,6 +3,8 @@ scraper/ucc.py
 """
 from __future__ import annotations
 
+from datetime import date
+
 import logging
 import os
 from ucc.ny_playwright import search_ny_batch_cdp
@@ -16,7 +18,8 @@ from ucc.ri import search_lenders as search_ri_lenders
 from ucc.id import search_debtors as search_id_debtors
 from ucc import pa_playwright
 from ucc.lender_search import LENDER_TERMS, filter_lender_hits
-from ucc.lender_classifier import classify_secured_party
+from ucc.lender_classifier import (classify_secured_party, is_landlord_name, LANDLORD_LIEN_MAX_DAYS,
+                                   LenderClassification, LenderCategory)
 from ucc.base import UCCFiling
 from pipeline.run_health import health
 
@@ -68,6 +71,10 @@ ENABLE_ID_DEBTOR = True
 
 def _filing_to_article(filing: UCCFiling) -> dict:
     classification = classify_secured_party(filing.secured_party_name, state=filing.state)
+    if (is_landlord_name(filing.secured_party_name) and filing.filing_date
+            and (date.today() - filing.filing_date).days > LANDLORD_LIEN_MAX_DAYS):
+        classification = LenderClassification(LenderCategory.UNKNOWN, 0.0,
+                                              "landlord lien older than 2 years", False)
     return {
         "url": f"ucc://{filing.state}/{filing.filing_number}",
         "title": f"UCC-1 filing: {filing.debtor_name} / {filing.secured_party_name} ({filing.state})",
