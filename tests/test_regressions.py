@@ -2359,3 +2359,14 @@ def test_ny_hospice_duplicate_rows_are_not_a_new_licensee():
     for prev in ("Rockland County", "Livingston County"):
         changes, snap = L.detect_hospice_changes("NY", rows, {"4545": prev}, lambda u: False)
         assert changes == [] and snap[0]["licensee"] == prev
+
+
+def test_score_counts_duplicate_merged_as_source_as_fixed(tmp_path, monkeypatch):
+    import json
+    from evals import score
+    gold = [{"id": "dup1", "group": "news", "verdict": "duplicate", "note": "", "unsure_fields": [], "wrong_fields": []}]
+    monkeypatch.setattr(score, "load_gold", lambda *a: gold)
+    p = tmp_path / "e.json"
+    p.write_text(json.dumps({"deals": [{"id": "host", "sources": [{"id": "dup1"}]}]}))
+    res = score.score_export(p)
+    assert res["records"]["news"] == [1, 1]

@@ -162,8 +162,9 @@ def score_export(path) -> dict:
     # A grouped multi-source card keeps one id; its members' ids live in d["sources"].
     for d in deals:
         for s in d.get("sources") or []:
-            if isinstance(s, dict) and s.get("id"):
-                by_id.setdefault(s["id"], d)
+            if isinstance(s, dict) and s.get("id") and s["id"] not in by_id:
+                # shown only as a source of another card = merged into it
+                by_id[s["id"]] = {**d, "grouped_into": d["id"]}
     shown = {g["id"]: by_id[g["id"]] for g in gold if g["id"] in by_id}
     return score_records(gold, shown, SCORED)
 
