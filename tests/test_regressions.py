@@ -2281,3 +2281,15 @@ def test_rehab_units_kept_apart_from_rehab_hospitals():
     plain = {"SUBGROUP - REHABILITATION": "N", "CCN": "450100"}
     assert _in_scope("rehab", hosp) and not _in_scope("rehab", unit)
     assert _in_scope("rehab_unit", unit) and not _in_scope("rehab_unit", hosp) and not _in_scope("rehab_unit", plain)
+
+
+def test_hospital_chow_rehab_scope_and_internal_merges():
+    from scraper.pac_owner_changes import chow_kind, _chow_internal
+    assert chow_kind("453048") == "rehab" and chow_kind("16T146") == "rehab_unit" and chow_kind("450100") is None
+    row = lambda t, b, s, bd="", sd="": {"CHOW TYPE CODE": t, "ORGANIZATION NAME - BUYER": b, "ORGANIZATION NAME - SELLER": s,
+                                         "DOING BUSINESS AS NAME - BUYER": bd, "DOING BUSINESS AS NAME - SELLER": sd}
+    # a sale: a place name in common is not the same owner
+    assert not _chow_internal(row("CH", "PAM SQUARED AT BEAUMONT LLC", "HEALTHSOUTH REHABILITATION HOSPITAL OF BEAUMONT, LLC"))
+    # a system merging its own unit, and a system renaming its own hospital
+    assert _chow_internal(row("AM", "THE NEW YORK AND PRESBYTERIAN HOSPITAL", "NEWYORK-PRESBYTERIAN BROOKLYN/METHODIST HOSPITAL"))
+    assert _chow_internal(row("CH", "ENCOMPASS PAHS REHABILITATION HOSPITAL, LLC", "ENCOMPASS HEALTH REHABILITATION HOSPITAL OF LITTLETON"))

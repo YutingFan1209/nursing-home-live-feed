@@ -23,6 +23,7 @@ card (live, or found earlier in the replay) within NEAR_DAYS is skipped.
 
     venv/bin/python3 scripts/backfill_pac.py hospice           # dry run: list the cards
     venv/bin/python3 scripts/backfill_pac.py rehab --yes       # store them
+    venv/bin/python3 scripts/backfill_pac.py hospital_chow     # rehab sales from Hospital CHOW, 2016 on
 """
 import argparse
 import logging
@@ -137,7 +138,7 @@ def replay(kind: str, seen: set, cards: dict) -> tuple[list[dict], list[dict], C
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("kind", choices=sorted(P.KINDS))
+    ap.add_argument("kind", choices=sorted(P.KINDS) + ["hospital_chow"])
     ap.add_argument("--yes", action="store_true", help="store the cards (default: list them)")
     a = ap.parse_args()
 
@@ -146,7 +147,13 @@ def main() -> None:
     with conn.cursor() as cur:
         cur.execute("SELECT url FROM articles")
         known = {u for (u,) in cur.fetchall()}
-    articles, rows, stats = replay(a.kind, seen, card_days(conn, a.kind))
+    if a.kind == "hospital_chow":
+        cards = P.pac_card_days(conn, (P.KINDS["rehab"]["model"], P.KINDS["rehab_unit"]["model"]))
+        articles, rows, internal = P.hospital_chow_changes(P.hospital_chow_file(), seen,
+                                                           skip=lambda c, d: P._near_card(cards, c, d))
+        stats = Counter({"internal merges": internal})
+    else:
+        articles, rows, stats = replay(a.kind, seen, card_days(conn, a.kind))
     fresh = [x for x in articles if x["url"] not in known]
     by_year = Counter((x["acquisition_date"] or str(x["published_at"])[:10])[:4] for x in fresh)
     print(f"\n{len(fresh)} new {a.kind} cards ({len(articles) - len(fresh)} already stored); by year {sorted(by_year.items())}; "
@@ -157,10 +164,9 @@ def main() -> None:
         print("\nDry run. Rerun with --yes to store.")
         return
     import main as M
-    sid = P.ensure_source(conn, a.kind)
     stored = 0
     for x in fresh:
-        x["source_id"] = sid
+        x["source_id"] = P.ensure_source(conn, next(k for k, v in P.KINDS.items() if v["model"] == x["extraction_model"]))
         stored += M.process_article(x, conn)
     P._mark_seen(conn, rows)
     conn.commit()

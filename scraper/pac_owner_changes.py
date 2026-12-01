@@ -888,6 +888,141 @@ def _mark_seen(conn, rows: list[dict]) -> None:
                         "ON CONFLICT DO NOTHING", [(r["ccn"], r["owner_name"], r["ownership_start_date"]) for r in rows])
 
 
+# ── Hospital CHOW: rehab hospital and rehab-unit sales back to 2016 (2026-12-01)
+# CMS's Hospital Change of Ownership file (effective dates from 2016) names
+# buyer and seller. The owner files above start 2022-11, so this is the only
+# CMS record of older IRF sales (24 IRF rows, 18 CCNs with no card; 53 unit
+# rows). There's no Hospice CHOW file. CH = the buyer takes the provider
+# over (its CCN is the facility); AM = the seller's provider is merged into
+# the buyer's (the seller's CCN is the facility bought) -- a system merging
+# its own units (NewYork-Presbyterian / Brooklyn Methodist) is an AM too, so
+# AM rows whose buyer and seller share a distinctive name word are left out.
+HOSPITAL_CHOW_TITLE = "Hospital Change of Ownership"
+HOSPITAL_CHOW_URL = "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership"
+CHOW_SEEN_NAME = "HOSPITAL CHOW"
+CHOW_NEAR_DAYS = 300
+
+
+def chow_kind(ccn: str) -> str | None:
+    """rehab (freestanding IRF), rehab_unit (a hospital's IRF unit, xxT/xxR) or None."""
+    ccn = (ccn or "").strip()
+    if is_rehab_hospital_ccn(ccn):
+        return "rehab"
+    if len(ccn) == 6 and ccn[2] in "TR" and ccn[3:].isdigit():
+        return "rehab_unit"
+    return None
+
+
+def hospital_chow_file(catalog: list[dict] | None = None) -> Path:
+    state = CACHE / "hospital_chow.json"
+    known = json.loads(state.read_text()) if state.exists() else {}
+    if not known or (datetime.now(timezone.utc) - datetime.fromisoformat(known["checked"])).days >= REFRESH_MAX_AGE_DAYS:
+        if catalog is None:
+            catalog = requests.get(DATA_JSON, timeout=120).json()["dataset"]
+        rel = _releases(HOSPITAL_CHOW_TITLE, catalog)
+        known = {"checked": datetime.now(timezone.utc).isoformat(), "release": rel[0][0], "url": rel[0][1]}
+        CACHE.mkdir(parents=True, exist_ok=True)
+        state.write_text(json.dumps(known))
+    return _get(known["url"])
+
+
+def _lead_word(name: str) -> str:
+    w = [x for x in _legal_key(name).split() if len(x) >= 4 and x not in _GENERIC]
+    return w[0] if w and _legal_key(name).split()[0] == w[0] else ""
+
+
+def _chow_internal(r: dict) -> bool:
+    b, sl = r["ORGANIZATION NAME - BUYER"], r["ORGANIZATION NAME - SELLER"]
+    # the same system renaming or re-enrolling its own hospital (Encompass ->
+    # Encompass PAHS, Dignity Health -> Dignity Community Care, Sutter East
+    # Bay -> Sutter Bay)
+    if _legal_key(b) == _legal_key(sl) or (_lead_word(b) and _lead_word(b) == _lead_word(sl)):
+        return True
+    if r["CHOW TYPE CODE"] != "AM":
+        return False
+    buyer = [r["ORGANIZATION NAME - BUYER"], r.get("DOING BUSINESS AS NAME - BUYER") or ""]
+    seller = [r["ORGANIZATION NAME - SELLER"], r.get("DOING BUSINESS AS NAME - SELLER") or ""]
+    return any(a and b and _related_names(a, b) for a in buyer for b in seller)
+
+
+def hospital_chow_changes(path: Path, seen: set, since: date | None = None,
+                          skip=None) -> tuple[list[dict], list[dict], int]:
+    """-> (articles, seen rows, internal merges left out). skip(ccn, day) ->
+    True leaves a facility out (a card already near that date)."""
+    groups: dict = {}
+    internal = 0
+    for r in _rows(path):
+        kind_of = "CCN - SELLER" if r["CHOW TYPE CODE"] == "AM" else "CCN - BUYER"
+        ccn = (r.get(kind_of) or "").strip()
+        kind = chow_kind(ccn)
+        day = _day(r.get("EFFECTIVE DATE") or "")
+        if not kind or not day or (since and day < since):
+            continue
+        if (ccn, CHOW_SEEN_NAME, day) in seen or (skip and skip(ccn, day)):
+            continue
+        if _chow_internal(r):
+            internal += 1
+            continue
+        g = groups.setdefault((kind, r["ORGANIZATION NAME - BUYER"].strip().upper(), day), {})
+        side = "SELLER" if r["CHOW TYPE CODE"] == "AM" else "BUYER"
+        g[ccn] = {"ccn": ccn, "type": r["CHOW TYPE TEXT"].title(),
+                  "name": (r.get(f"DOING BUSINESS AS NAME - {side}") or r[f"ORGANIZATION NAME - {side}"]).strip(),
+                  "state": r.get(f"ENROLLMENT STATE - {side}") or r.get("ENROLLMENT STATE - BUYER"),
+                  "seller": r["ORGANIZATION NAME - SELLER"].strip(),
+                  "buyer_dba": (r.get("DOING BUSINESS AS NAME - BUYER") or "").strip()}
+    articles, rows = [], []
+    for (kind, buyer, day), fac in sorted(groups.items(), key=lambda x: x[0][2]):
+        fac = list(fac.values())
+        articles.append(_chow_article(kind, buyer, day, fac))
+        rows += [{"ccn": f["ccn"], "owner_name": CHOW_SEEN_NAME, "ownership_start_date": day} for f in fac]
+    return articles, rows, internal
+
+
+def _chow_article(kind: str, buyer: str, day: date, fac: list[dict]) -> dict:
+    k = KINDS[kind]
+    one, many = k["noun"]
+    s = day.isoformat()
+    states = sorted({f["state"] for f in fac if f["state"]})
+    sellers = sorted({f["seller"] for f in fac})
+    noun = one if len(fac) == 1 else many
+    dba = next((f["buyer_dba"] for f in fac if f["buyer_dba"]), "")
+    lines = [f"CMS Hospital Change of Ownership file", "",
+             f"Buyer: {buyer}" + (f" (doing business as {dba})" if dba else ""),
+             f"Seller: {'; '.join(sellers)}", f"Effective date: {s}",
+             *[f"{one.capitalize()}: {f['name']}, {f['state']} (CCN {f['ccn']}), {f['type'].lower()}" for f in fac]]
+    return {
+        "url": f"{HOSPITAL_CHOW_URL}#{kind}-{fac[0]['ccn']}-{s}",
+        "title": f"[CMS {_prefix(kind)} CHOW] {buyer} acquired {len(fac)} {noun} ({', '.join(states)})",
+        "published_at": datetime.combine(day, datetime.min.time()).replace(tzinfo=timezone.utc),
+        "raw_text": "\n".join(lines), "source_name": k["source_name"], "source_url": k["source_url"],
+        "source_type": "chow", "pre_extracted": True, "extraction_model": k["model"],
+        "acquiring_entity": buyer, "seller_entity": "; ".join(sellers), "operator_names": [buyer],
+        "facility_names": [f["name"] for f in fac], "states": states, "facility_count": len(fac),
+        "deal_value_m": None, "acquisition_date": s, "financing_amount_m": None, "lender": None,
+        "rationale": f"CMS Hospital Change of Ownership file: {buyer} took over "
+                     + "; ".join(f"{f['name']} (CCN {f['ccn']}, {f['type'].lower()})" for f in fac)
+                     + f" from {'; '.join(sellers)}, effective {s}.",
+        "ccns": [f["ccn"] for f in fac], "_ccn_names": {f["ccn"]: (f["name"], f["state"]) for f in fac},
+        "_cms_change_id": f"{kind}|chow|{buyer}|{s}",
+    }
+
+
+def pac_card_days(conn, models: tuple) -> dict:
+    """ccn -> dates of hospice / rehab cards already in the database."""
+    out: dict = {}
+    with conn.cursor() as cur:
+        cur.execute("""SELECT m.ccn, COALESCE(d.acquisition_date::date, a.published_at::date)
+                       FROM deals d JOIN articles a ON a.id = d.article_id JOIN cms_matches m ON m.deal_id = d.id
+                       WHERE d.extraction_model = ANY(%s) AND d.merged_into IS NULL""", (list(models),))
+        for ccn, day in cur.fetchall():
+            out.setdefault(ccn, []).append(day)
+    return out
+
+
+def _near_card(cards: dict, ccn: str, day: date) -> bool:
+    return any(d and abs((d - day).days) <= CHOW_NEAR_DAYS for d in cards.get(ccn, ()))
+
+
 def ensure_source(conn, kind: str) -> str:
     k = KINDS[kind]
     with conn.cursor() as cur:
@@ -941,4 +1076,22 @@ def fetch_pac_owner_change_deals(conn, kinds=("hospice", "rehab", "rehab_unit"),
         except Exception as e:
             logger.warning(f"CMS {kind} ownership changes skipped: {e}")
             health.source_failed(f"CMS {kind} ownership changes", e)
+    if {"rehab", "rehab_unit"} & set(kinds):
+        try:
+            cards = pac_card_days(conn, (KINDS["rehab"]["model"], KINDS["rehab_unit"]["model"]))
+            arts, rows, internal = hospital_chow_changes(
+                hospital_chow_file(catalog), _seen(conn), since=date.today() - timedelta(days=RECENCY_DAYS),
+                skip=lambda c, d: _near_card(cards, c, d))
+            arts = [a for a in arts if MODEL_FACILITY_TYPE[a["extraction_model"]] and
+                    next(k for k, v in KINDS.items() if v["model"] == a["extraction_model"]) in kinds]
+            for a in arts:
+                a["source_id"] = ensure_source(conn, next(k for k, v in KINDS.items() if v["model"] == a["extraction_model"]))
+            if mark_seen:
+                _mark_seen(conn, [r for r in rows if any(r["ccn"] in a["ccns"] for a in arts)])
+            logger.info(f"CMS Hospital CHOW (rehab): {len(arts)} deals, {internal} internal merges left out")
+            health.attempted("CMS Hospital CHOW (rehab)", len(arts))
+            out += arts
+        except Exception as e:
+            logger.warning(f"CMS Hospital CHOW (rehab) skipped: {e}")
+            health.source_failed("CMS Hospital CHOW (rehab)", e)
     return out
