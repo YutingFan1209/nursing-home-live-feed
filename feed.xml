@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-01T15:22:13.504655+00:00</updated>
+  <updated>2026-12-01T15:34:11.683555+00:00</updated>
   <entry>
     <id>urn:uuid:ccc12aa0-5a64-4f4e-927d-2209f8c2ae57</id>
     <title>COMMONSPIRIT HEALTH acquires HOLY CROSS HOSPITAL - JORDAN VALLEY from JORDAN VALLEY MEDICAL CENTER LP (UT)</title>
@@ -216,13 +216,6 @@
     <summary>Effective 2026-04-01; Facilities: TRINITY HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b0e9698a-9e32-476f-8fc1-00751545b335</id>
-    <title>TCFIII CH INVESTOR LLC acquires CHOICE HOSPICE and 2 more (AZ, TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-tcfiii-ch-investor-llc-2026-03-10"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2026-03-10; Facilities: CHOICE HOSPICE, CHOICE HOSPICE, CHOICE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:37e2fd3b-b0bc-4887-b12b-c39f5e16047b</id>
     <title>SGS VENTURES, LLC acquires CHOICE HOSPICE (TX)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-sgs-ventures-llc-2026-03-10"/>
@@ -230,11 +223,11 @@
     <summary>Effective 2026-03-10; Facilities: CHOICE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:4f1edcb1-aa87-435c-8078-5e144a25a9ed</id>
-    <title>EAGLE FUND VI-A, LP acquires STILLWATER HOSPICE OF SOUTH DAKOTA and 3 more (MT, SD, WY)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-eagle-fund-vi-a-lp-2026-02-27"/>
+    <id>urn:uuid:b0e9698a-9e32-476f-8fc1-00751545b335</id>
+    <title>TCFIII CH INVESTOR LLC acquires CHOICE HOSPICE and 2 more (AZ, TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-tcfiii-ch-investor-llc-2026-03-10"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2026-02-27; Facilities: STILLWATER HOSPICE OF SOUTH DAKOTA, STILLWATER HOSPICE, STILLWATER HOSPICE OF NORTHERN WYOMING LLC, STILLWATER HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Effective 2026-03-10; Facilities: CHOICE HOSPICE, CHOICE HOSPICE, CHOICE HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:f77bf94f-d34f-4a31-8d8c-f858708310e4</id>
@@ -242,6 +235,13 @@
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-aspire-partners-lp-2026-02-27"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2026-02-27; Facilities: LUMINOS HOSPICE, LUMINOS HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f1edcb1-aa87-435c-8078-5e144a25a9ed</id>
+    <title>EAGLE FUND VI-A, LP acquires STILLWATER HOSPICE OF SOUTH DAKOTA and 3 more (MT, SD, WY)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-eagle-fund-vi-a-lp-2026-02-27"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-02-27; Facilities: STILLWATER HOSPICE OF SOUTH DAKOTA, STILLWATER HOSPICE, STILLWATER HOSPICE OF NORTHERN WYOMING LLC, STILLWATER HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:b1274dcf-3732-44bb-90eb-964808d21ca3</id>
@@ -265,6 +265,13 @@
     <summary>Effective 2025-12-31; Facilities: CARINGEDGE HOSPICE OF CASPER LLC; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
+    <id>urn:uuid:ec9c2ca8-f1fe-4cb4-81ce-f5c6e2ebcfe0</id>
+    <title>VISTRIA FUND III LP acquires TRADITIONS HEALTH from TRADITIONS HEALTH, LLC (KS)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-vistria-fund-iii-lp-2025-12-03"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:6de487ad-0dd5-473e-b33f-e851fe14a514</id>
     <title>REVELSTOKE CAPITAL PARTNERS FUND II, L.P. acquires TRADITIONS HEALTH and 4 more from GBHHC HOLDING CORPORATION (IL, IN, OH)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-revelstoke-capital-partners-fund-ii-l-p-2025-12-03"/>
@@ -275,13 +282,6 @@
     <id>urn:uuid:ba54b33b-1d17-4c2e-8b84-355bcbfbeb1b</id>
     <title>LIFECARE INTERMEDIATE II LLC acquires TRADITIONS HEALTH from TRADITIONS HEALTH, LLC (GA)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lifecare-intermediate-ii-llc-2025-12-03"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ec9c2ca8-f1fe-4cb4-81ce-f5c6e2ebcfe0</id>
-    <title>VISTRIA FUND III LP acquires TRADITIONS HEALTH from TRADITIONS HEALTH, LLC (KS)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-vistria-fund-iii-lp-2025-12-03"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes</summary>
   </entry>
@@ -328,11 +328,11 @@
     <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:28b10277-d990-454d-be73-d4db3112f73e</id>
-    <title>VINAYAKA HOLDINGS LLC acquires ARCHWAY HOSPICE from MCM HOSPICE, LLC (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-vinayaka-holdings-llc-2025-10-01"/>
+    <id>urn:uuid:877e8b89-5795-4f37-bd45-9d21c7a06905</id>
+    <title>Control change at HOSPICE OF SANTA CRUZ COUNTY (CHAPTERS HEALTH SYSTEM INC) (CA)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-chapters-health-system-inc-2025-10-01"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-10-01; Facilities: ARCHWAY HOSPICE; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Effective 2025-10-01; Facilities: HOSPICE OF SANTA CRUZ COUNTY, HOSPICE OF THE EAST BAY; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:682ac0cd-5c00-45f2-ac28-2ebe846a8727</id>
@@ -342,11 +342,11 @@
     <summary>Effective 2025-10-01; Facilities: SUNCREST HOSPICE, UNIVERSITY OF TN MEDICAL CENTER HOME CARE SERVICES-HOSPICE, UNIVERSITY OF TN MEDICAL CENTER HOSPICE SERVICES; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:877e8b89-5795-4f37-bd45-9d21c7a06905</id>
-    <title>Control change at HOSPICE OF SANTA CRUZ COUNTY (CHAPTERS HEALTH SYSTEM INC) (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-chapters-health-system-inc-2025-10-01"/>
+    <id>urn:uuid:28b10277-d990-454d-be73-d4db3112f73e</id>
+    <title>VINAYAKA HOLDINGS LLC acquires ARCHWAY HOSPICE from MCM HOSPICE, LLC (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-vinayaka-holdings-llc-2025-10-01"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-10-01; Facilities: HOSPICE OF SANTA CRUZ COUNTY, HOSPICE OF THE EAST BAY; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Effective 2025-10-01; Facilities: ARCHWAY HOSPICE; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:2f95b7a9-8cda-458e-bdd0-bc62c48ef420</id>
