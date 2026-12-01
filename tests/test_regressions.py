@@ -2347,3 +2347,15 @@ def test_hospice_pos_reregistration_words():
     assert m._words("CARTER HEALTHCARE ,LLC") & m._words("CARTER HEALTHCARE & HOSPICE") == {"carter"}
     assert not m._words("PAM SQUARED AT BEAUMONT LLC") & m._words("HEALTHSOUTH REHABILITATION HOSPITAL")
     assert not m._words("KINDRED HEALTHCARE") & m._words("Arkansas Department Of Health Hospice 9E")
+
+
+def test_ny_hospice_duplicate_rows_are_not_a_new_licensee():
+    from scraper import licence_lists as L
+    text = ("fac_id,facility_name,fac_desc_short,operator_name,city,address1\n"
+            "4545,Livingston County Hospice,HSPC,Rockland County,Mount Morris,1 Main\n"
+            "4545,Livingston County Hospice,HSPC,Livingston County,Mount Morris,1 Main\n")
+    rows = L.parse_ny_hospice(text)
+    assert len(rows) == 1 and rows[0]["licensee"] == "Livingston County"
+    for prev in ("Rockland County", "Livingston County"):
+        changes, snap = L.detect_hospice_changes("NY", rows, {"4545": prev}, lambda u: False)
+        assert changes == [] and snap[0]["licensee"] == prev

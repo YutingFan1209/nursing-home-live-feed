@@ -1249,7 +1249,23 @@ def parse_ny_hospice(text: str) -> list[dict]:
         rows.append({"key": r["fac_id"].strip(), "licensee": r["operator_name"].strip(),
                      "facility": r["facility_name"].strip(), "city": r["city"].strip(),
                      "address": r["address1"].strip(), "since": None})
-    return rows
+    return _one_row_per_key(rows)
+
+
+def _one_row_per_key(rows: list[dict]) -> list[dict]:
+    """HFIS sometimes lists one facility twice with different operators
+    (fac_id 4545 Livingston County Hospice: Livingston County and Rockland
+    County, 2026-12-01), in an order that changes between downloads. Keep one
+    row per facility, the alphabetically first operator, and remember the
+    others so a flip between them isn't read as a new licensee."""
+    by_key = {}
+    for r in rows:
+        by_key.setdefault(r["key"], []).append(r)
+    out = []
+    for group in by_key.values():
+        group.sort(key=lambda r: r["licensee"])
+        out.append({**group[0], "also": [r["licensee"] for r in group[1:]]})
+    return out
 
 
 def _hospice_key(name: str) -> str:
@@ -1281,9 +1297,12 @@ def detect_hospice_changes(state: str, rows: list[dict], previous: dict, is_know
     changes, snapshot = [], []
     for row in rows:
         prev = previous.get(row["key"])
-        if prev is not None and not same_entity(row["licensee"], prev) and not is_known(hospice_record_url(state, row)):
+        if (prev is not None and not any(same_entity(n, prev) for n in [row["licensee"], *row.get("also", [])])
+                and not is_known(hospice_record_url(state, row))):
             changes.append({**row, "seller": prev})
             continue  # snapshot moves on once the record is stored
+        if prev is not None and not same_entity(row["licensee"], prev):
+            row = {**row, "licensee": prev}  # a duplicate row's other operator: keep what we had
         snapshot.append(row)
     return changes, snapshot
 
