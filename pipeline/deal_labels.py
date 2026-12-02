@@ -681,6 +681,8 @@ def after_closing(d: dict) -> str | None:
         return "State licence list shows a new owner"
     if re.search(r"#(?:hospice-)?licensee-", url):
         return "State licence list shows a new licensee"
+    if re.search(r"#licence-\d", url):  # IA: a new licence off the renewal anniversary
+        return "State licence list shows a new licence"
     if "tn.gov/hfc/" in url and "#chow-" in url:
         return "State commission ratified the change of ownership"
     # A state's own list of completed changes of ownership, sent in reply to

@@ -603,3 +603,8 @@ def test_party_groups_from_cms_chain():
     assert party_groups({"source_type": "ucc", "ucc_debtor": "ENSIGN WOODLAND, L.L.C."}, cms)["borrower_group"] == "ENSIGN GROUP"
     # no CMS index, no group
     assert party_groups({"buyer": "Harvest Acres Nursing and Rehab LLC"}, None)["buyer_group"] is None
+
+
+def test_iowa_licence_date_card_is_after_closing():
+    from pipeline.deal_labels import after_closing
+    assert after_closing({"source_url": "https://dia-hfd.iowa.gov/#licence-165525-2026-12-01"}) == "State licence list shows a new licence"
