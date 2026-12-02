@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OK"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK</id>
-  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <updated>2026-12-02T19:09:26.963006+00:00</updated>
   <entry>
     <id>urn:uuid:0c0e1c30-f11d-402a-826b-50c47f19e838</id>
     <title>Sale of Traditions Health Of Elk City · Buyer not disclosed (OK)</title>
@@ -209,18 +209,18 @@
     <summary>Effective 2023-06-03; Facilities: NOBIS REHABILITATION PARTNERS, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#owner-saint-francis-hospital-inc-2023-06-03</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6b228f65-94ad-489c-9820-cac8d14809b1</id>
-    <title>HOME HEALTH HOLDINGS LLP acquires a facility in OK from PROMISECARE HOSPICE INC (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6b228f65-94ad-489c-9820-cac8d14809b1"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: A PATH OF CARE HOSPICE V, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-home-health-holdings-llp-2025-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:96bb96bc-8f01-4139-88f7-3989bf5e0745</id>
     <title>HOME HEALTH HOLDINGS LLP acquires A PATH OF CARE HOSPICE from VICTORY HOSPICE, INC. (OK)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=96bb96bc-8f01-4139-88f7-3989bf5e0745"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: A PATH OF CARE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-home-health-holdings-llp-2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6b228f65-94ad-489c-9820-cac8d14809b1</id>
+    <title>HOME HEALTH HOLDINGS LLP acquires a facility in OK from PROMISECARE HOSPICE INC (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6b228f65-94ad-489c-9820-cac8d14809b1"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: A PATH OF CARE HOSPICE V, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-home-health-holdings-llp-2025-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:676ffffa-5d85-4f04-9a4b-79dcc0e00895</id>
@@ -237,18 +237,18 @@
     <summary>Effective 2024-10-23; Facilities: ACCENTRA HOSPICE - NORTHEASTERN; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-choice-health-at-home-holdings-llc-2024-10-23</summary>
   </entry>
   <entry>
-    <id>urn:uuid:28880c9f-bc8a-4575-b3e4-b15c5120c922</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires GUARDIAN HOSPICE OF OKLAHOMA (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28880c9f-bc8a-4575-b3e4-b15c5120c922"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: GUARDIAN HOSPICE OF OKLAHOMA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2023-11-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:81805888-694d-46d6-b0bc-fcfa84a551bc</id>
     <title>HOSPICE DEVELOPMENT COMPANY 2, LLC acquires HEARTLAND HOSPICE (NEWARK) and 2 more from HEARTLAND HOSPICE SERVICES LLC (DE, OK)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=81805888-694d-46d6-b0bc-fcfa84a551bc"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (NEWARK), HEARTLAND HOSPICE (SHAWNEE), HEARTLAND HOSPICE (MCALESTER); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-development-company-2-llc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:28880c9f-bc8a-4575-b3e4-b15c5120c922</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires GUARDIAN HOSPICE OF OKLAHOMA (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28880c9f-bc8a-4575-b3e4-b15c5120c922"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: GUARDIAN HOSPICE OF OKLAHOMA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2023-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:63e20497-0ae9-43e5-aa03-698cfdb7e116</id>

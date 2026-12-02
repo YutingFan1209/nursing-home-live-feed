@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OH"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH</id>
-  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <updated>2026-12-02T19:09:26.963006+00:00</updated>
   <entry>
     <id>urn:uuid:ac587f72-7387-49c6-bf46-3c46db76fc44</id>
     <title>HEALTH AT HOME-BHS, LLC acquires Brookdale Hospice Dayton (OH)</title>
@@ -230,11 +230,11 @@
     <summary>Effective 2024-04-11; Facilities: CARELINE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-expect-exceptional-llc-2024-04-11</summary>
   </entry>
   <entry>
-    <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
-    <title>EMUNAH HOSPICE LLC acquires a facility in OH from MONTEFIORE HOME (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55bec4db-469e-4fe9-b97b-01db703e4750"/>
+    <id>urn:uuid:6d6a4ce7-4af1-41f6-8c15-23acd170fb75</id>
+    <title>RESIDENTIAL HEALTHCARE GROUP INC acquires RESIDENTIAL HOSPICE OF NW OH from COMFORTBROOK HOSPICE LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6a4ce7-4af1-41f6-8c15-23acd170fb75"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: EMUNAH HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-emunah-hospice-llc-2025-04-01</summary>
+    <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:034fda96-2068-4f5c-9c2e-9d8d8e93b60b</id>
@@ -244,11 +244,11 @@
     <summary>Facilities: HEARTLAND HOSPICE (SYLVANIA); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2025-04-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6d6a4ce7-4af1-41f6-8c15-23acd170fb75</id>
-    <title>RESIDENTIAL HEALTHCARE GROUP INC acquires RESIDENTIAL HOSPICE OF NW OH from COMFORTBROOK HOSPICE LLC (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6a4ce7-4af1-41f6-8c15-23acd170fb75"/>
+    <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
+    <title>EMUNAH HOSPICE LLC acquires a facility in OH from MONTEFIORE HOME (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55bec4db-469e-4fe9-b97b-01db703e4750"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
+    <summary>Facilities: EMUNAH HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-emunah-hospice-llc-2025-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
@@ -328,6 +328,20 @@
     <summary>Effective 2026-11-23; Facilities: PAINESVILLE SNF OPCO LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7285334</summary>
   </entry>
   <entry>
+    <id>urn:uuid:ad8a3a11-f9f6-4371-806d-fcac0a953f23</id>
+    <title>LYNDHURST SNF PROPCO LLC — UCC-1 financing (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ad8a3a11-f9f6-4371-806d-fcac0a953f23"/>
+    <updated>2026-11-24T18:40:05.756708+00:00</updated>
+    <summary>Effective 2026-11-23; Facilities: LYNDHURST SNF PROPCO LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7285312</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d16df1e8-0801-44a2-9e73-ff439ae6f275</id>
+    <title>EUCLID SNF PROPCO LLC — UCC-1 financing (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d16df1e8-0801-44a2-9e73-ff439ae6f275"/>
+    <updated>2026-11-24T18:40:04.940234+00:00</updated>
+    <summary>Effective 2026-11-23; Facilities: EUCLID SNF PROPCO LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7285300</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:fb5294bc-9855-486f-85ed-cac42fe57a0a</id>
     <title>Sale of a facility in OH to an operator holding a 12% ownership stake (OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fb5294bc-9855-486f-85ed-cac42fe57a0a"/>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=408d249d-93d6-4ee2-bdad-fcd9d54494b5"/>
     <updated>2026-11-11T13:40:54.866116+00:00</updated>
     <summary>Effective 2025-06-27; Facilities: LOVELAND CARE CENTER, BROOKWOOD CARE CENTER, Covenant Village Care Center, Arlington Pointe Care Center, ALOIS ALZHEIMER'S CARE CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=365427&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=BEARCAT+OPCO+HOLDINGS+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:36d0e7f4-b210-46d8-b53d-e1b8f72137ec</id>
-    <title>JB EAST END INVESTMENTS, LLC acquires The Enclave at Cambridge (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36d0e7f4-b210-46d8-b53d-e1b8f72137ec"/>
-    <updated>2026-11-11T13:40:54.859176+00:00</updated>
-    <summary>Effective 2025-06-15; Facilities: The Enclave at Cambridge; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=366273&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=JB+EAST+END+INVESTMENTS%2C+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:2ba462b1-934d-4240-91f3-a4aa1b4d4167</id>
-    <title>AVON OPCO acquires AVON PLACE HEALTHCARE CENTER (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2ba462b1-934d-4240-91f3-a4aa1b4d4167"/>
-    <updated>2026-11-11T13:40:54.824185+00:00</updated>
-    <summary>Effective 2025-05-01; Facilities: AVON PLACE HEALTHCARE CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=365155&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=AVON+OPCO</summary>
   </entry>
 </feed>

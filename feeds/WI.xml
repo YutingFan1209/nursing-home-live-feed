@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=WI"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WI.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WI</id>
-  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <updated>2026-12-02T19:09:26.963006+00:00</updated>
   <entry>
     <id>urn:uuid:ae3d1480-0edb-4b7b-8539-87508d204e44</id>
     <title>Sale of Compassus Milwaukee Metro · Buyer not disclosed (WI)</title>
@@ -95,6 +95,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1358cc0f-f553-4a5f-8cd8-c3119f1deb90"/>
     <updated>2026-11-30T17:21:04.634460+00:00</updated>
     <summary>Effective 2025-12-01; Facilities: Portage County Health Care Center; $2.70M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2025/12/reputation-vs-affordability-inside-the-sale-of-a-county-owned-nursing-home-to-ensign-amid-protests/#:~:text=Portage%20County%20Health%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:443e272f-10ed-4444-8a70-04a50e17fb8a</id>
+    <title>NSH COLBY SENIOR CARE LLC — UCC-1 financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=443e272f-10ed-4444-8a70-04a50e17fb8a"/>
+    <updated>2026-11-24T20:18:31.428150+00:00</updated>
+    <summary>Effective 2026-11-24; Facilities: NSH COLBY SENIOR CARE LLC; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
   </entry>
   <entry>
     <id>urn:uuid:da47ab47-4f97-4c4c-b9fd-b9143e583c9e</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c8dc0dca-9798-4cd9-92b7-817baae61b59"/>
     <updated>2026-10-27T20:21:35.047618+00:00</updated>
     <summary>Effective 2017-09-29; Facilities: Heritage Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7ad1c2b0-13c2-4cf6-9b0c-9ffd7c4dc042</id>
-    <title>Plymouth Health Services — acquisition financing (WI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ad1c2b0-13c2-4cf6-9b0c-9ffd7c4dc042"/>
-    <updated>2026-10-27T20:21:34.046247+00:00</updated>
-    <summary>Effective 2019-11-08; Facilities: Plymouth Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
   </entry>
 </feed>

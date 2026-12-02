@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MO"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO</id>
-  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <updated>2026-12-02T19:09:26.963006+00:00</updated>
   <entry>
     <id>urn:uuid:f9c59444-7a85-454d-838c-0757b8e6d1fb</id>
     <title>Sale of Catholic Community Hospice · Buyer not disclosed (MO)</title>
@@ -111,18 +111,18 @@
     <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
   </entry>
   <entry>
-    <id>urn:uuid:be153da4-b665-4aa9-81f8-3eafe29a3cb6</id>
-    <title>ACG BUYER, INC. acquires AGAPE CARE SOUTH CAROLINA II and 1 more from REP AGP III, L.P. (MO, SC)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=be153da4-b665-4aa9-81f8-3eafe29a3cb6"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-07-25; Facilities: AGAPE CARE SOUTH CAROLINA II, ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-acg-buyer-inc-2025-07-25</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:64e956f7-a798-4e7a-9f1d-47a7e385db7c</id>
     <title>LINDEN CAPITAL PARTNERS V LP acquires GEORGIA HOSPICE CARE and 4 more from REP AGP HOLDCO, LLC (AL, GA, KS, MO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=64e956f7-a798-4e7a-9f1d-47a7e385db7c"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2025-07-25; Facilities: GEORGIA HOSPICE CARE, ACG HOSPICE, ACG HOSPICE, ACG HOSPICE, ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-linden-capital-partners-v-lp-2025-07-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:be153da4-b665-4aa9-81f8-3eafe29a3cb6</id>
+    <title>ACG BUYER, INC. acquires AGAPE CARE SOUTH CAROLINA II and 1 more from REP AGP III, L.P. (MO, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=be153da4-b665-4aa9-81f8-3eafe29a3cb6"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-07-25; Facilities: AGAPE CARE SOUTH CAROLINA II, ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-acg-buyer-inc-2025-07-25</summary>
   </entry>
   <entry>
     <id>urn:uuid:9ab2f2a0-2639-4c4e-b17e-d78a1e838621</id>

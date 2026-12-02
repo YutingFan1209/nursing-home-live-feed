@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MI"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MI.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MI</id>
-  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <updated>2026-12-02T19:09:26.963006+00:00</updated>
   <entry>
     <id>urn:uuid:a51a3000-ab77-4a61-8a7a-cf1e65ca8f58</id>
     <title>Sale of Compassus - Upper Peninsula · Buyer not disclosed (MI)</title>
@@ -90,18 +90,18 @@
     <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
   </entry>
   <entry>
-    <id>urn:uuid:97d2b40f-204b-4265-bd79-801eeb80b638</id>
-    <title>Control change at HONOR HOSPICE (CARING HOSPICE FINANCE LLC) (MI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97d2b40f-204b-4265-bd79-801eeb80b638"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2024-11-01; Facilities: HONOR HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-caring-hospice-finance-llc-2024-11-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:e36b45d8-f0f4-406d-8f33-a8e5f0bf8d95</id>
     <title>Control change at OSF BAY DE NOC HOSPICE (OSF HEALTHCARE MINISTRIES) (IL, MI)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e36b45d8-f0f4-406d-8f33-a8e5f0bf8d95"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2024-11-01; Facilities: OSF BAY DE NOC HOSPICE, OSF SAINT ANTHONY'S HOSPICE, OSF HOSPICE, OSF HOSPICE, OSF HOSPICE-EASTERN REGION; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-osf-healthcare-ministries-2024-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:97d2b40f-204b-4265-bd79-801eeb80b638</id>
+    <title>Control change at HONOR HOSPICE (CARING HOSPICE FINANCE LLC) (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97d2b40f-204b-4265-bd79-801eeb80b638"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-11-01; Facilities: HONOR HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-caring-hospice-finance-llc-2024-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:9ab2f2a0-2639-4c4e-b17e-d78a1e838621</id>
@@ -125,18 +125,18 @@
     <summary>Effective 2023-12-19; Facilities: ODYSSEY HOSPICE CARE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-231709-2023-12-19</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3d25a9e7-9d27-415d-91e4-e01d0878edf1</id>
-    <title>HOSPICE ACQUISITION COMPANY - MICHIGAN EAST, LLC acquires CROSSBRIDGE HOSPICE from US MEDICAL MANAGEMENT LLC (MI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d25a9e7-9d27-415d-91e4-e01d0878edf1"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-05-23; Facilities: CROSSBRIDGE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-michigan-east-llc-2025-05-23</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
     <title>HOSPICE ACQUISITION COMPANY - OHIO, LLC acquires GRACE HOSPICE and 4 more from US MEDICAL MANAGEMENT LLC (MI, OH, TX, WI)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23724b1f-db7c-4ba8-a1ba-0b5ce0266269"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2025-05-23; Facilities: GRACE HOSPICE, GRACE HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-ohio-llc-2025-05-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3d25a9e7-9d27-415d-91e4-e01d0878edf1</id>
+    <title>HOSPICE ACQUISITION COMPANY - MICHIGAN EAST, LLC acquires CROSSBRIDGE HOSPICE from US MEDICAL MANAGEMENT LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d25a9e7-9d27-415d-91e4-e01d0878edf1"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-05-23; Facilities: CROSSBRIDGE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-michigan-east-llc-2025-05-23</summary>
   </entry>
   <entry>
     <id>urn:uuid:905cc82c-fbf5-4b18-afdd-251eeebc01cf</id>

@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=LA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA</id>
-  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <updated>2026-12-02T19:09:26.963006+00:00</updated>
   <entry>
     <id>urn:uuid:00c0673a-7095-4f4c-8bf1-80a70f791e73</id>
     <title>229 HEALTHCARE LLC / JDM LAND LLC / M 5 HOLDINGS LLC acquires Hope Healthcare &amp; Hospice Bc, Llc (LA)</title>
@@ -34,11 +34,11 @@
     <summary>Effective 2020-06-16; Facilities: Interim Healthcare Hospice Of East Louisiana; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191681-2020-06-16</summary>
   </entry>
   <entry>
-    <id>urn:uuid:a1dbdce5-cdd2-4685-bed1-3e8392b706ad</id>
-    <title>Sale of Passages Hospice to 3 individual owners (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a1dbdce5-cdd2-4685-bed1-3e8392b706ad"/>
+    <id>urn:uuid:987b113e-54c7-4b95-8c04-d826b7e38fb2</id>
+    <title>PASSAGES HOSPICE NORTH-NORTHEAST LLC acquires Passages Hospice (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=987b113e-54c7-4b95-8c04-d826b7e38fb2"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191535-2020-03-01</summary>
+    <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191541-2020-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:193b6ff2-81f7-46c9-bcb7-64ec8cb5ecc0</id>
@@ -48,11 +48,11 @@
     <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191579-2020-03-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:987b113e-54c7-4b95-8c04-d826b7e38fb2</id>
-    <title>PASSAGES HOSPICE NORTH-NORTHEAST LLC acquires Passages Hospice (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=987b113e-54c7-4b95-8c04-d826b7e38fb2"/>
+    <id>urn:uuid:a1dbdce5-cdd2-4685-bed1-3e8392b706ad</id>
+    <title>Sale of Passages Hospice to 3 individual owners (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a1dbdce5-cdd2-4685-bed1-3e8392b706ad"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191541-2020-03-01</summary>
+    <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191535-2020-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:294ede2f-c38a-4754-9ceb-6b05e070ab8e</id>
@@ -139,11 +139,11 @@
     <summary>Effective 2016-05-01; Facilities: Heart Of Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191515-2016-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
-    <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
+    <id>urn:uuid:03f84e1f-503f-4c4f-8464-1bed220eeec5</id>
+    <title>Sale of Compassus-Ruston · Buyer not disclosed (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03f84e1f-503f-4c4f-8464-1bed220eeec5"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-03-01; Facilities: Compassus-Mangham; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191590-2016-03-01</summary>
+    <summary>Effective 2016-03-01; Facilities: Compassus-Ruston; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191593-2016-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:5e69494c-6175-4725-86ea-599fe0e33d93</id>
@@ -153,11 +153,11 @@
     <summary>Effective 2016-03-01; Facilities: Heart Of Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191622-2016-03-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:03f84e1f-503f-4c4f-8464-1bed220eeec5</id>
-    <title>Sale of Compassus-Ruston · Buyer not disclosed (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03f84e1f-503f-4c4f-8464-1bed220eeec5"/>
+    <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
+    <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-03-01; Facilities: Compassus-Ruston; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191593-2016-03-01</summary>
+    <summary>Effective 2016-03-01; Facilities: Compassus-Mangham; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191590-2016-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:8e4ed1f9-dd6c-4a18-a0a1-6f5ef1a2d9f7</id>
@@ -244,13 +244,6 @@
     <summary>Effective 2024-10-01; Facilities: TITAN REHABILITATION HOSPITAL OF ROSEPINE; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#owner-titan-rehabilitation-institute-of-america-llc-2024-10-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1409668c-f06f-46ba-a667-4de2b9f79881</id>
-    <title>HOSPICE HOLDING WEST LLC acquires SOUTHERN GRACE HOSPICE from CANON HOSPICE LLC (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1409668c-f06f-46ba-a667-4de2b9f79881"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: SOUTHERN GRACE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-holding-west-llc-2025-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:a5ad052c-4759-4382-ba40-9f7d09823afe</id>
     <title>COMMCARE LOUISIANA acquires NOTRE DAME HOSPICE from NOTRE DAME HEALTH SYSTEM (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5ad052c-4759-4382-ba40-9f7d09823afe"/>
@@ -263,6 +256,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7148de18-bb3e-4234-915a-a9b673cbf25a"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: NOTRE DAME HOSPICE OF GREATER BATON ROUGE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-post-acute-holdings-llc-2024-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1409668c-f06f-46ba-a667-4de2b9f79881</id>
+    <title>HOSPICE HOLDING WEST LLC acquires SOUTHERN GRACE HOSPICE from CANON HOSPICE LLC (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1409668c-f06f-46ba-a667-4de2b9f79881"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: SOUTHERN GRACE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-holding-west-llc-2025-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:afefc4ea-688a-40aa-bbcd-680e4014eb9e</id>

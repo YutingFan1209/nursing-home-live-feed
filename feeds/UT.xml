@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=UT"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/UT.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/UT</id>
-  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <updated>2026-12-02T19:09:26.963006+00:00</updated>
   <entry>
     <id>urn:uuid:8fd1374e-bd2b-46a0-9fbb-d207c798cd89</id>
     <title>Sale of Ability Hospice to 4 individual owners (UT)</title>
@@ -118,11 +118,11 @@
     <summary>Effective 2024-07-01; Facilities: ASPEN RIDGE HOSPICE, AHC HOME HEALTH OF ARIZONA, LLC, AHC HOME HEALTH OF LAS VEGAS LLC, AHC HOME HEALTH OF COEUR D ALENE LLC, AHC HOME HEALTH OF KANSAS CITY LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lhm-man-hhh-llc-2024-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:cad859ea-532f-445a-b78d-2128dd85f2ed</id>
-    <title>REFINED HOSPICE LLC acquires REFINED HEALTHCARE SERVICES LLC from CHARTER HEALTHCARE OF WEST JORDAN, LLC (UT)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cad859ea-532f-445a-b78d-2128dd85f2ed"/>
+    <id>urn:uuid:6da6bc11-a0a9-446e-bf1c-2788fe88bcdc</id>
+    <title>STELLAR HOSPICE SALT LAKE LLC acquires OVATION HOSPICE NORTH from INTERMOUNTAIN HOME HEALTH INC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6da6bc11-a0a9-446e-bf1c-2788fe88bcdc"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: REFINED HEALTHCARE SERVICES LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-refined-hospice-llc-2024-04-01</summary>
+    <summary>Facilities: OVATION HOSPICE NORTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-stellar-hospice-salt-lake-llc-2024-01-05</summary>
   </entry>
   <entry>
     <id>urn:uuid:03f77cd7-6983-48cf-9d84-e4c3e81c1202</id>
@@ -132,11 +132,11 @@
     <summary>Facilities: HOSPICE FOR UTAH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-rathburn-healthcare-llc-2023-07-17</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6da6bc11-a0a9-446e-bf1c-2788fe88bcdc</id>
-    <title>STELLAR HOSPICE SALT LAKE LLC acquires OVATION HOSPICE NORTH from INTERMOUNTAIN HOME HEALTH INC (UT)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6da6bc11-a0a9-446e-bf1c-2788fe88bcdc"/>
+    <id>urn:uuid:cad859ea-532f-445a-b78d-2128dd85f2ed</id>
+    <title>REFINED HOSPICE LLC acquires REFINED HEALTHCARE SERVICES LLC from CHARTER HEALTHCARE OF WEST JORDAN, LLC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cad859ea-532f-445a-b78d-2128dd85f2ed"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: OVATION HOSPICE NORTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-stellar-hospice-salt-lake-llc-2024-01-05</summary>
+    <summary>Facilities: REFINED HEALTHCARE SERVICES LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-refined-hospice-llc-2024-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:3c04cc95-35ec-4f63-afc6-bd9077524e07</id>

@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
-  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <updated>2026-12-02T19:09:26.963006+00:00</updated>
   <entry>
     <id>urn:uuid:661e8321-5cbb-435a-818e-f419ac317217</id>
     <title>Sale of Brookdale Hospice · Buyer not disclosed (CA)</title>
@@ -251,6 +251,13 @@
     <summary>Effective 2023-12-01; Facilities: 5 STAR HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31682-2023-12-01</summary>
   </entry>
   <entry>
+    <id>urn:uuid:74ae3724-ab25-4a96-96fc-97e3c7560ff1</id>
+    <title>Sale of ULTRA CARE HOSPICE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=74ae3724-ab25-4a96-96fc-97e3c7560ff1"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-12-01; Facilities: ULTRA CARE HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31665-2023-12-01</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:aae2fa2d-c03c-48ec-b4e7-ba319afd0781</id>
     <title>Sale of COMFORT MANAGEMENT HOSPICE to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aae2fa2d-c03c-48ec-b4e7-ba319afd0781"/>
@@ -263,13 +270,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9211aab8-4ea6-4df7-97b2-bb91cbe8a7f3"/>
     <updated>2026-11-30T18:48:42.081457+00:00</updated>
     <summary>Effective 2023-12-01; Facilities: SIGNATURE HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31639-2023-12-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:74ae3724-ab25-4a96-96fc-97e3c7560ff1</id>
-    <title>Sale of ULTRA CARE HOSPICE INC to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=74ae3724-ab25-4a96-96fc-97e3c7560ff1"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-12-01; Facilities: ULTRA CARE HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31665-2023-12-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:4e071c20-cdc2-4881-9d31-657262c1383e</id>
@@ -286,13 +286,6 @@
     <summary>Effective 2023-11-21; Facilities: TINY OASIS HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41728-2023-11-21</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c01a8329-682d-454b-9c5d-86d7163d6ce8</id>
-    <title>Sale of LUAR HOSPICE CARE INC to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c01a8329-682d-454b-9c5d-86d7163d6ce8"/>
-    <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-16; Facilities: LUAR HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51528-2023-11-16</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:7ca71270-4086-4107-a0b3-33f47c4cfc0f</id>
     <title>Sale of VERITY HOSPICE AND PALLIATIVE CARE INC to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca71270-4086-4107-a0b3-33f47c4cfc0f"/>
@@ -300,11 +293,11 @@
     <summary>Effective 2023-11-16; Facilities: VERITY HOSPICE AND PALLIATIVE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31661-2023-11-16</summary>
   </entry>
   <entry>
-    <id>urn:uuid:4f12fbd9-0a62-47c1-980c-ed3206be9317</id>
-    <title>Sale of HEALTH CORNER HOSPICE to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f12fbd9-0a62-47c1-980c-ed3206be9317"/>
+    <id>urn:uuid:c01a8329-682d-454b-9c5d-86d7163d6ce8</id>
+    <title>Sale of LUAR HOSPICE CARE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c01a8329-682d-454b-9c5d-86d7163d6ce8"/>
     <updated>2026-11-30T18:48:42.081457+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: HEALTH CORNER HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41600-2023-11-01</summary>
+    <summary>Effective 2023-11-16; Facilities: LUAR HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51528-2023-11-16</summary>
   </entry>
   <entry>
     <id>urn:uuid:a09ba2f2-c276-439e-b5e0-80874818c7ed</id>
@@ -312,6 +305,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a09ba2f2-c276-439e-b5e0-80874818c7ed"/>
     <updated>2026-11-30T18:48:42.081457+00:00</updated>
     <summary>Effective 2023-11-01; Facilities: MONTCLAIR HORIZON HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51643-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f12fbd9-0a62-47c1-980c-ed3206be9317</id>
+    <title>Sale of HEALTH CORNER HOSPICE to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f12fbd9-0a62-47c1-980c-ed3206be9317"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEALTH CORNER HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41600-2023-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:bf1518f7-e6b5-49a2-9db1-8fefb30cbdec</id>
