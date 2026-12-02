@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-02T16:17:28.635058+00:00</updated>
+  <updated>2026-12-02T16:21:44.190007+00:00</updated>
+  <entry>
+    <id>urn:uuid:27957d06-0922-43c3-8917-162382fc363d</id>
+    <title>Pennant Group acquires South Coast Hospice (OR)</title>
+    <link href="https://quantisnow.com/insight/pennant-announces-hospice-acquisition-in-oregon-6812163"/>
+    <updated>2026-12-02T16:14:35.193125+00:00</updated>
+    <summary>Facilities: South Coast Hospice; Source: Google Alerts — Nursing Home Acquisition</summary>
+  </entry>
   <entry>
     <id>urn:uuid:64f7bce3-3475-4255-aa59-64c6a1094d19</id>
     <title>VOP PPR LLC acquires The Piper from FSL KANSAS CITY TENANT, LLC (KS)</title>
@@ -60,6 +67,20 @@
     <link href="https://npiregistry.cms.hhs.gov/provider-view/1316815731#:~:text=Winslow%20House%20Care%20Center"/>
     <updated>2026-12-02T15:49:19.582103+00:00</updated>
     <summary>Effective 2026-02-01; Facilities: Winslow House Care Center, Winslow Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3cb6e959-4b1e-4738-a79a-1914a1e3b0d8</id>
+    <title>4210 Hickman Rd Opco LLC acquires Calvin Community from Calvin Community (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1275464174#:~:text=4210%20Hickman%20Rd%20Opco%20LLC"/>
+    <updated>2026-12-02T15:49:19.564187+00:00</updated>
+    <summary>Effective 2026-08-01; Facilities: Calvin Community; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:706704ee-881d-4a06-8c48-92883b9bfcc8</id>
+    <title>Pleasant Valley Opco LLC acquires Aspire of Pleasant Valley from Riverview SNF Operator LLC (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1457297269#:~:text=Aspire%20of%20Pleasant%20Valley"/>
+    <updated>2026-12-02T15:49:19.546965+00:00</updated>
+    <summary>Effective 2026-07-15; Facilities: Aspire of Pleasant Valley, River Valley Nursing and Rehabilitation; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
   </entry>
   <entry>
     <id>urn:uuid:b1f504a2-5fc7-4d73-b077-5196dd004a8d</id>
@@ -160,6 +181,13 @@
     <summary>Facilities: Cedar Ridge Rehabilitation and Healthcare Center; Source: Texas HHSC TULIP LTC Provider Search</summary>
   </entry>
   <entry>
+    <id>urn:uuid:145a7ec5-d44f-47b2-8932-ede67b903371</id>
+    <title>TNH OPERATIONS, LLC sells The New Homestead Care Center · Buyer not disclosed (IA)</title>
+    <link href="https://dia-hfd.iowa.gov/Home/PublicEntityDetails?recordid=716"/>
+    <updated>2026-12-01T17:37:11.066454+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: The New Homestead Care Center; Source: Iowa DIAL Health Facility Database</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:4a4d85c1-ca3e-4d85-a0db-2079cf48b1fb</id>
     <title>SIESTA SPRING HEALTHCARE, INC. acquires DAVENPORT POST-ACUTE AND REHABILITATION from DAVENPORT OPCO LLC (FL)</title>
     <link href="https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28863"/>
@@ -230,25 +258,11 @@
     <summary>Effective 2021-10-19; Facilities: Groves Community Hospice, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:95276d63-0f81-4667-8180-d3667e3bd34d</id>
-    <title>Sale of Mayo Clinic Health System - Austin · Buyer not disclosed (MN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241544-2021-10-04"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Austin; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:cf9557e2-6215-4362-8303-b8cbadb5ad08</id>
     <title>Sale of Mayo Clinic Health System - Albert Lea · Buyer not disclosed (MN)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241534-2021-10-04"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Albert Lea; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b526feb2-5861-4f10-a529-656744fe43ef</id>
-    <title>GBHHC HOLDING CORPORATION acquires Traditions Health (AZ)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031606-2021-10-04"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-10-04; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:a1915f3f-985a-42b4-a7f4-b9b75a2bfef7</id>
@@ -258,6 +272,20 @@
     <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Red Wing Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
+    <id>urn:uuid:95276d63-0f81-4667-8180-d3667e3bd34d</id>
+    <title>Sale of Mayo Clinic Health System - Austin · Buyer not disclosed (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241544-2021-10-04"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Austin; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b526feb2-5861-4f10-a529-656744fe43ef</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health (AZ)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031606-2021-10-04"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:ae3d1480-0edb-4b7b-8539-87508d204e44</id>
     <title>Sale of Compassus Milwaukee Metro · Buyer not disclosed (WI)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-521561-2021-10-01"/>
@@ -265,18 +293,18 @@
     <summary>Effective 2021-10-01; Facilities: Compassus Milwaukee Metro; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3d324b8a-03c2-455a-b718-2ef7243051f6</id>
-    <title>THE PENNANT GROUP INC acquires Kinder Hearts Hospice Of Amarillo (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671768-2021-09-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-09-01; Facilities: Kinder Hearts Hospice Of Amarillo; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:77668059-9f4a-4e74-ba8e-49ec884fe7c3</id>
     <title>HIG HALCYON SMA - EQUITY LP acquires St Croix Hospice (MO)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-261570-2021-09-01"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-09-01; Facilities: St Croix Hospice; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3d324b8a-03c2-455a-b718-2ef7243051f6</id>
+    <title>THE PENNANT GROUP INC acquires Kinder Hearts Hospice Of Amarillo (TX)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671768-2021-09-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-09-01; Facilities: Kinder Hearts Hospice Of Amarillo; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:33fff974-96dc-4469-93b0-039c9392b275</id>
@@ -300,18 +328,18 @@
     <summary>Effective 2021-07-31; Facilities: Traditions Health Of Elk City; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:956501aa-a124-45ed-9418-0851ffeb3095</id>
-    <title>Sale of Catholic Comm Hospice · Buyer not disclosed (KS)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-171540-2021-07-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-07-01; Facilities: Catholic Comm Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:3c64055c-59e6-4b25-bf10-8234cacda446</id>
     <title>AMEDISYS acquires Aseracare Hospice, An Amedisys Company (NE)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-281503-2021-07-01"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-07-01; Facilities: Aseracare Hospice, An Amedisys Company; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:956501aa-a124-45ed-9418-0851ffeb3095</id>
+    <title>Sale of Catholic Comm Hospice · Buyer not disclosed (KS)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-171540-2021-07-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-07-01; Facilities: Catholic Comm Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:4c332271-44da-47af-a7ac-3cc82a9b2f23</id>
@@ -321,38 +349,10 @@
     <summary>Effective 2021-06-29; Facilities: Generations Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:661e8321-5cbb-435a-818e-f419ac317217</id>
-    <title>Sale of Brookdale Hospice · Buyer not disclosed (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01594-2021-06-22"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1d430210-4a26-4240-85be-99b6696e5c65</id>
-    <title>Sale of Brookdale Hospice Minnesota · Buyer not disclosed (MN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241593-2021-06-22"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Minnesota; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:636f9a9b-6e87-4367-8711-62111776a059</id>
     <title>HEALTH AT HOME HOLDINGS, LLC acquires Health At Home Hospice - Phoenix, Llc (AZ)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031618-2021-06-22"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-06-22; Facilities: Health At Home Hospice - Phoenix, Llc; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ac587f72-7387-49c6-bf46-3c46db76fc44</id>
-    <title>HEALTH AT HOME-BHS, LLC acquires Brookdale Hospice Dayton (OH)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361672-2021-06-22"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Dayton; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f374de4b-2221-4f9e-8504-c7ccb1e2f78f</id>
-    <title>Sale of Caretenders Hospice · Buyer not disclosed (OH)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361658-2021-06-22"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-22; Facilities: Caretenders Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
 </feed>
