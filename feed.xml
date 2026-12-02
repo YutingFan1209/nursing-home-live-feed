@@ -4,7 +4,119 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-01T19:59:03.037469+00:00</updated>
+  <updated>2026-12-02T16:17:28.635058+00:00</updated>
+  <entry>
+    <id>urn:uuid:64f7bce3-3475-4255-aa59-64c6a1094d19</id>
+    <title>VOP PPR LLC acquires The Piper from FSL KANSAS CITY TENANT, LLC (KS)</title>
+    <link href="https://kdads.ks.gov/licensing-policy/adult-care-home-directory#alf-licensee-N105018-vop-ppr"/>
+    <updated>2026-12-02T16:11:23.637698+00:00</updated>
+    <summary>Facilities: The Piper; Source: Kansas KDADS Assisted Living Directory</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ca927f98-cb80-4c4b-983e-ec8738db36e7</id>
+    <title>TALLAHASSEE OPCO 1, LLC acquires DISCOVERY VILLAGE TALLAHASSEE from KAPG TALLAHASSEE SENIOR HOUSING OPCO, LLC (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965421-tallahassee-opco-1"/>
+    <updated>2026-12-02T16:11:23.613147+00:00</updated>
+    <summary>Effective 2026-11-29; Facilities: DISCOVERY VILLAGE TALLAHASSEE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8a4c084e-b6ee-464d-9def-4427ce8ec3f8</id>
+    <title>St. Augustine OpCo 1, LLC acquires DISCOVERY VILLAGE ST. AUGUSTINE from KAPG ST. AUGUSTINE SENIOR HOUSING OPCO, LLC (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967230-st-augustine-opco-1"/>
+    <updated>2026-12-02T16:11:23.586487+00:00</updated>
+    <summary>Effective 2026-11-29; Facilities: DISCOVERY VILLAGE ST. AUGUSTINE; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:19525423-945c-485c-a899-1d9a111d3bde</id>
+    <title>Fleming Island OpCo 1, LLC acquires DISCOVERY VILLAGE FLEMING ISLAND from KAPG FLEMING ISLAND SENIOR HOUSING OPCO, LLC (FL)</title>
+    <link href="https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966027-fleming-island-opco-1"/>
+    <updated>2026-12-02T16:11:21.430178+00:00</updated>
+    <summary>Effective 2026-11-29; Facilities: DISCOVERY VILLAGE FLEMING ISLAND; Source: Florida AHCA FloridaHealthFinder Assisted Living List</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8e7150c3-99c7-4822-87e1-80df5e3ba6cc</id>
+    <title>Accura Healthcare of South Des Moines LLC acquires Via of South Des Moines (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1598643835#:~:text=Via%20of%20South%20Des%20Moines"/>
+    <updated>2026-12-02T15:49:19.634582+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: Via of South Des Moines, Accura Healthcare of Des Moines; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:58f476bc-886f-4341-8650-52a3c69476f2</id>
+    <title>Accura Healthcare of Ottumwa LLC acquires Vista Woods (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1255296240#:~:text=Vista%20Woods"/>
+    <updated>2026-12-02T15:49:19.617064+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: Vista Woods, Accura Healthcare of Ottumwa, Vista Woods Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0f9dd469-4fd0-497e-ab5d-f26bfe71e03b</id>
+    <title>Campbell Street Services (OPCO Dayton, IA, LLC) acquires Grandview Health Care Center from Premier Estates 502, LLC (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1386473239#:~:text=Grandview%20Health%20Care%20Center"/>
+    <updated>2026-12-02T15:49:19.599299+00:00</updated>
+    <summary>Effective 2025-02-01; Facilities: Grandview Health Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b6ad9217-d35e-4e0e-bc6a-cb6c85c90739</id>
+    <title>Campbell Street Services (OPCO Marion, IA, LLC) acquires Winslow House Care Center from WH Operations, LLC (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1316815731#:~:text=Winslow%20House%20Care%20Center"/>
+    <updated>2026-12-02T15:49:19.582103+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: Winslow House Care Center, Winslow Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b1f504a2-5fc7-4d73-b077-5196dd004a8d</id>
+    <title>EMY Healthcare (Northbrook Opco, LLC) acquires Northbrook Healthcare and Rehabilitation Center from Erez Healthcare Group LLC (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1255298980#:~:text=Northbrook%20Healthcare%20and%20Rehabilitation%20Center"/>
+    <updated>2026-12-02T15:49:19.529801+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: Northbrook Healthcare and Rehabilitation Center, Northbrook Healthcare and Rehabilitation; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0c432d12-0421-4464-a054-e257a3bda19d</id>
+    <title>EMY Healthcare (Hiawatha Opco LLC) acquires Hiawatha Care Center from Hiawatha Care Center Inc (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1780547232#:~:text=Hiawatha%20Care%20Center"/>
+    <updated>2026-12-02T15:49:19.512787+00:00</updated>
+    <summary>Effective 2026-06-01; Facilities: Hiawatha Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d6787613-86fe-42a1-961c-3e951f6bb3c1</id>
+    <title>Fairway Landings Senior Living LLC acquires Caring Acres Nursing and Rehab Center from Anew Healthcare Operations - Anita LLC (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1780516344#:~:text=Caring%20Acres%20Nursing%20and%20Rehab%20Center"/>
+    <updated>2026-12-02T15:49:19.495214+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: Caring Acres Nursing and Rehab Center, Fairway Landing Senior Living; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b94ac4ac-f238-4c3e-8191-94ec6ea5b83b</id>
+    <title>Foxglove Wellness and Rehabilitation LLC acquires Stone Cottage Care Center from Stone Cottage Care Center LLC (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1033044607#:~:text=Stone%20Cottage%20Care%20Center"/>
+    <updated>2026-12-02T15:49:19.477822+00:00</updated>
+    <summary>Effective 2026-10-06; Facilities: Stone Cottage Care Center, Foxglove Wellness and Rehabilitation; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:29460f19-5d01-4322-98e3-cedd2063ad3d</id>
+    <title>Eagle Ridge Nursing and Rehabilitation LLC acquires Harvest Acres Nursing &amp; Rehab from Harvest Acres Nursing and Rehab, LLC (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1851227698#:~:text=Harvest%20Acres%20Nursing%20%26%20Rehab"/>
+    <updated>2026-12-02T15:49:19.460109+00:00</updated>
+    <summary>Effective 2026-10-06; Facilities: Harvest Acres Nursing &amp; Rehab, Eagle Ridge Nursing and Rehabilitation; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3b2c115a-505e-4f37-9061-d43c62510a0c</id>
+    <title>Westridge Opco, LLC acquires West Ridge Care Center (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1447100896#:~:text=West%20Ridge%20Care%20Center"/>
+    <updated>2026-12-02T15:49:19.441546+00:00</updated>
+    <summary>Effective 2026-04-01; Facilities: West Ridge Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e25e1c4d-389a-42d8-a62a-7533cc857e85</id>
+    <title>Osage Opco LLC acquires Osage Rehab &amp; Health Care Center from OPCO Osage IA LLC (Campbell Street Services) (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1407772932#:~:text=Osage%20Rehab%20%26%20Health%20Care%20Center"/>
+    <updated>2026-12-02T15:49:19.423615+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: Osage Rehab &amp; Health Care Center, Osage Ridge Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b1ae6d3-2767-472d-9fac-5706d6a47c80</id>
+    <title>Cedar Falls Opco LLC acquires Cedar Falls Health Care Center from OPCO Cedar Falls, IA, LLC (Campbell Street Services) (IA)</title>
+    <link href="https://npiregistry.cms.hhs.gov/provider-view/1992621429#:~:text=Cedar%20Falls%20Health%20Care%20Center"/>
+    <updated>2026-12-02T15:49:19.385488+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: Cedar Falls Health Care Center, Hudson Healthcare &amp; Rehabilitation; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes)</summary>
+  </entry>
   <entry>
     <id>urn:uuid:6d436bd5-1ca3-4a16-b42f-e4f162d07abf</id>
     <title>Pawling SNF LLC to acquire The Grand Rehabilitation and Nursing at Pawling from The Center for Rehabilitation and Healthcare at Dutchess, LLC (NY)</title>
@@ -118,18 +230,18 @@
     <summary>Effective 2021-10-19; Facilities: Groves Community Hospice, Llc; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:a1915f3f-985a-42b4-a7f4-b9b75a2bfef7</id>
-    <title>Sale of Mayo Clinic Health System - Red Wing Hospice · Buyer not disclosed (MN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241539-2021-10-04"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Red Wing Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:95276d63-0f81-4667-8180-d3667e3bd34d</id>
     <title>Sale of Mayo Clinic Health System - Austin · Buyer not disclosed (MN)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241544-2021-10-04"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Austin; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf9557e2-6215-4362-8303-b8cbadb5ad08</id>
+    <title>Sale of Mayo Clinic Health System - Albert Lea · Buyer not disclosed (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241534-2021-10-04"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Albert Lea; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:b526feb2-5861-4f10-a529-656744fe43ef</id>
@@ -139,11 +251,11 @@
     <summary>Effective 2021-10-04; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:cf9557e2-6215-4362-8303-b8cbadb5ad08</id>
-    <title>Sale of Mayo Clinic Health System - Albert Lea · Buyer not disclosed (MN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241534-2021-10-04"/>
+    <id>urn:uuid:a1915f3f-985a-42b4-a7f4-b9b75a2bfef7</id>
+    <title>Sale of Mayo Clinic Health System - Red Wing Hospice · Buyer not disclosed (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241539-2021-10-04"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Albert Lea; Source: CMS Hospice Ownership Changes</summary>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Red Wing Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:ae3d1480-0edb-4b7b-8539-87508d204e44</id>
@@ -188,18 +300,18 @@
     <summary>Effective 2021-07-31; Facilities: Traditions Health Of Elk City; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3c64055c-59e6-4b25-bf10-8234cacda446</id>
-    <title>AMEDISYS acquires Aseracare Hospice, An Amedisys Company (NE)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-281503-2021-07-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-07-01; Facilities: Aseracare Hospice, An Amedisys Company; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:956501aa-a124-45ed-9418-0851ffeb3095</id>
     <title>Sale of Catholic Comm Hospice · Buyer not disclosed (KS)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-171540-2021-07-01"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-07-01; Facilities: Catholic Comm Hospice; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3c64055c-59e6-4b25-bf10-8234cacda446</id>
+    <title>AMEDISYS acquires Aseracare Hospice, An Amedisys Company (NE)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-281503-2021-07-01"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-07-01; Facilities: Aseracare Hospice, An Amedisys Company; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:4c332271-44da-47af-a7ac-3cc82a9b2f23</id>
@@ -209,18 +321,18 @@
     <summary>Effective 2021-06-29; Facilities: Generations Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1d430210-4a26-4240-85be-99b6696e5c65</id>
-    <title>Sale of Brookdale Hospice Minnesota · Buyer not disclosed (MN)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241593-2021-06-22"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Minnesota; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:661e8321-5cbb-435a-818e-f419ac317217</id>
     <title>Sale of Brookdale Hospice · Buyer not disclosed (CA)</title>
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01594-2021-06-22"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-06-22; Facilities: Brookdale Hospice; Source: CMS Hospice Ownership Changes</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d430210-4a26-4240-85be-99b6696e5c65</id>
+    <title>Sale of Brookdale Hospice Minnesota · Buyer not disclosed (MN)</title>
+    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241593-2021-06-22"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Minnesota; Source: CMS Hospice Ownership Changes</summary>
   </entry>
   <entry>
     <id>urn:uuid:636f9a9b-6e87-4367-8711-62111776a059</id>
@@ -242,117 +354,5 @@
     <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361658-2021-06-22"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-06-22; Facilities: Caretenders Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f983e075-6075-47da-98b4-c4d257031d04</id>
-    <title>Sale of Haven Hospice to an individual owner (AZ)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031674-2021-06-15"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-15; Facilities: Haven Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3cf2e737-c91a-4562-900c-ba4e9d896a0c</id>
-    <title>ENCOMPASS HEALTH acquires Encompass Health Hospice (WY)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531507-2021-06-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7f71b12a-5ac6-4578-894a-478f0ec6c2f4</id>
-    <title>ADVANCED HOMECARE MANAGEMENT LLC acquires Encompass Health Hospice (WY)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531508-2021-06-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e4792389-ea59-47d2-96d9-bbe1c224828e</id>
-    <title>ENHABIT INC acquires Encompass Health Hospice and 1 more (MT, WY)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-271514-2021-06-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice, Encompass Health Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:554f02fd-dff2-4eab-83bf-871963348b5c</id>
-    <title>GBHHC HOLDING CORPORATION acquires Traditions Health (LA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191597-2021-05-17"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-05-17; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:2c0d9c7e-f497-43c8-9fcc-568500fb7dfe</id>
-    <title>Sale of Concord Regional Vna - Hospice · Buyer not disclosed (NH)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-301500-2021-04-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-04-01; Facilities: Concord Regional Vna - Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b00e3115-01b1-4002-8aad-ac52af96a7bc</id>
-    <title>ACSK HOSPICE INC acquires Angels Care Hospice (NE)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-281540-2021-03-29"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-03-29; Facilities: Angels Care Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:498592fc-7a16-4aa0-87bd-191ac4a0f40e</id>
-    <title>Sale of Quality Care, Llc to an individual owner (TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671640-2021-02-26"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-02-26; Facilities: Quality Care, Llc; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:75880c60-8233-4f24-9e29-44d5fcb90190</id>
-    <title>Sale of St Mary High Desert Hospice · Buyer not disclosed (CA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-751625-2021-02-19"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-02-19; Facilities: St Mary High Desert Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:89fcd7ad-5a41-4ef5-96cb-4817f9e96cd2</id>
-    <title>Sale of Angelic Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391746-2021-02-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-02-01; Facilities: Angelic Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:2023a268-f16a-43cf-8c9d-8ec6c1d4e28b</id>
-    <title>Sale of Wvuhs Home Care · Buyer not disclosed (WV)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-511502-2021-01-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-01-01; Facilities: Wvuhs Home Care; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:31d9563f-916e-4100-a010-3ec887b884f7</id>
-    <title>THE PENNANT GROUP INC acquires Emblem Hospice Chandler and 1 more (AZ, TX)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031678-2021-01-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-01-01; Facilities: Emblem Hospice Chandler, Southern Pines Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8fd1374e-bd2b-46a0-9fbb-d207c798cd89</id>
-    <title>Sale of Ability Hospice to 4 individual owners (UT)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461617-2021-01-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-01-01; Facilities: Ability Hospice; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ffbe1bf3-ca62-4f65-ae06-82ad6a46c5aa</id>
-    <title>TCF III CH INVESTOR LLC acquires Choice Hospice Of Oklahoma Llc (OK)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371591-2021-01-01"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-01-01; Facilities: Choice Hospice Of Oklahoma Llc; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1764ed1b-f67f-437b-a30e-3986c6aee52d</id>
-    <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 1 more (LA)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191653-2020-12-31"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-12-31; Facilities: Traditions Health, Traditions Health; Source: CMS Hospice Ownership Changes</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a1119499-bc47-46a4-a491-cf33adcf7a99</id>
-    <title>LHC GROUP, INC acquires Grace Hospice (OK)</title>
-    <link href="https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371595-2020-12-31"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-12-31; Facilities: Grace Hospice; Source: CMS Hospice Ownership Changes</summary>
   </entry>
 </feed>
