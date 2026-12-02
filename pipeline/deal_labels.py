@@ -969,12 +969,25 @@ def label(d: dict, cms, facilities: list[str], today: date | None = None,
     out["possible_seller"] = possible.get("seller") if not out.get("seller") else None
     out["current_licensee"] = current_licensee({**d, **out}, cms, today or date.today())
     out["cms_confirmed_on"] = out["cms_event"]["date"] if out["cms_event"] else None
+    out.update(party_groups({**d, **out}, cms))
     merged = {**d, **out}
     out.update(status(merged, out["cms_event"], today))
     merged = {**d, **out}
     out["headline"] = headline(merged, facilities, show_individual_names)
     out["ucc_narrative"] = ucc_narrative(merged, facilities)
     return out
+
+
+def party_groups(d: dict, cms) -> dict:
+    """The group behind a bare operator LLC: CMS's chain (affiliated entity)
+    for buyer, seller and UCC borrower, when that LLC is a home's licensed
+    company in CMS's file today (user rule 2026-12-02: know who's behind every
+    name). None when the name already is the group, or a person."""
+    def group(name):
+        g = cms.group_of(name) if cms and name and not is_person(name) else None
+        return g if g and not same_party(name, g) else None
+    return {"buyer_group": group(d.get("buyer")), "seller_group": group(d.get("seller")),
+            "borrower_group": group(d.get("ucc_debtor")) if d.get("source_type") == "ucc" else None}
 
 
 def is_individual_filing(d: dict) -> bool:

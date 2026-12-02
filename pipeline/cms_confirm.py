@@ -11,7 +11,7 @@ in the same state (after normalizing spelling) adds it; nothing fuzzy.
 """
 
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date, timedelta
 
 WINDOW = timedelta(days=183)
@@ -86,6 +86,16 @@ def legal_key(name: str) -> str:
     return " ".join(k.split())
 
 
+def entity_key(name: str) -> str:
+    """A company name without punctuation, entity suffixes or a d/b/a, for
+    exact matching. Stricter than legal_key: "Cedar Falls Opco LLC" and
+    "OPCO CEDAR FALLS IA LLC" stay different companies."""
+    s = re.split(r"\bD/?B/?A\b", (name or "").upper())[0]
+    s = re.sub(r"[^A-Z0-9 ]", " ", s)
+    s = re.sub(r"\b(L\s*L\s*C|INC|INCORPORATED|L\s*P|LLP|CORP|CORPORATION|COMPANY|CO|LTD|PLLC|THE)\b", " ", s)
+    return "".join(s.split())
+
+
 def _street_in(address: str | None, text: str) -> bool:
     m = re.match(r"(\d+)\s+([A-Za-z]+)", address or "")
     return bool(m and text and re.search(rf"\b{m[1]}\s+{re.escape(m[2])}\b", text, re.I))
@@ -105,12 +115,15 @@ class CmsIndex:
         with conn.cursor() as cur:
             self.licensee = {}             # ccn -> legal business name (the licensed company)
             self.address = {}              # ccn -> street address
-            cur.execute("SELECT ccn, provider_name, provider_state, bed_count, legal_business_name, provider_address "
-                        "FROM cms_facilities")
-            for ccn, name, state, beds, legal, address in cur.fetchall():
+            self.chains = defaultdict(Counter)  # entity_key(legal name) -> Counter(chain name)
+            cur.execute("SELECT ccn, provider_name, provider_state, bed_count, legal_business_name, provider_address, "
+                        "chain_name FROM cms_facilities")
+            for ccn, name, state, beds, legal, address, chain in cur.fetchall():
                 self.facility[ccn] = (name, state, beds)
                 if legal:
                     self.licensee[ccn] = legal
+                    if chain:
+                        self.chains[entity_key(legal)][chain] += 1
                 if address:
                     self.address[ccn] = address
                 self.by_name[(state, facility_key(name))].add(ccn)
@@ -202,6 +215,14 @@ class CmsIndex:
                                   "source": "CMS change-of-ownership file",
                                   "facility": self.facility.get(c, (None,))[0]})
         return best[1] if best else None
+
+    def group_of(self, name: str | None) -> str | None:
+        """The chain (affiliated entity) CMS lists over the homes whose licensed
+        company is `name` today. Only an exact legal-name match counts: CMS's
+        file lags a sale by months, so a home's chain belongs to whoever is
+        its legal operator in the file, not to a buyer named elsewhere."""
+        chains = getattr(self, "chains", {}).get(entity_key(name or ""))
+        return chains.most_common(1)[0][0] if chains else None
 
     def current_licensee(self, ccns) -> str | None:
         """The one licensed company CMS lists today for these facilities."""

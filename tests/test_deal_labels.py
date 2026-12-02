@@ -586,3 +586,20 @@ def test_state_filing_about_a_hospice_only_is_a_hospice():
     d = {"source_type": "con", "summary": "Buyer acquires a skilled nursing facility and its hospice",
          "source_title": "[CA OHCA] X", "facility_names": []}
     assert facility_type(d) == "skilled_nursing"
+
+
+def test_party_groups_from_cms_chain():
+    from collections import Counter
+    from pipeline.cms_confirm import CmsIndex, entity_key
+    from pipeline.deal_labels import party_groups
+    cms = CmsIndex.__new__(CmsIndex)
+    cms.chains = {entity_key("HARVEST ACRES NURSING AND REHAB, LLC"): Counter({"CEDAR VIEW HOLDINGS": 1}),
+                  entity_key("Ensign Woodland LLC"): Counter({"ENSIGN GROUP": 1})}
+    g = party_groups({"buyer": "Harvest Acres Nursing and Rehab LLC", "seller": "Osage Opco LLC"}, cms)
+    assert g == {"buyer_group": "CEDAR VIEW HOLDINGS", "seller_group": None, "borrower_group": None}
+    # exact legal name only: an opco named like the home is a different company
+    assert party_groups({"buyer": "Harvest Acres Opco LLC"}, cms)["buyer_group"] is None
+    # a UCC debtor gets the borrower's group
+    assert party_groups({"source_type": "ucc", "ucc_debtor": "ENSIGN WOODLAND, L.L.C."}, cms)["borrower_group"] == "ENSIGN GROUP"
+    # no CMS index, no group
+    assert party_groups({"buyer": "Harvest Acres Nursing and Rehab LLC"}, None)["buyer_group"] is None

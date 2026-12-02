@@ -24,6 +24,7 @@ Column reference (verified against the June 2026 release):
   Number of Certified Beds       -> bed_count
   Ownership Type                 -> ownership_type
   Legal Business Name            -> legal_business_name, and cms_legal_names
+  Chain Name / Chain ID          -> chain_name / chain_id (the group behind the operator)
                                     (first seen on the file's Processing Date)
 """
 
@@ -125,6 +126,8 @@ def load_care_compare(conn):
             now,
             _legal_name(r),
             r.get("Provider Address", "").strip() or None,
+            (r.get("Chain Name") or "").strip() or None,
+            (r.get("Chain ID") or "").strip() or None,
         ))
 
     with conn.cursor() as cur:
@@ -134,7 +137,7 @@ def load_care_compare(conn):
                  ownership_type, provider_type, bed_count,
                  five_star_rating, staffing_rating, health_insp_rating,
                  sff_flag, sff_candidate_flag, cms_refreshed_at, legal_business_name,
-                 provider_address)
+                 provider_address, chain_name, chain_id)
             VALUES %s
             ON CONFLICT (ccn) DO UPDATE SET
                 provider_name      = EXCLUDED.provider_name,
@@ -146,13 +149,16 @@ def load_care_compare(conn):
                 bed_count          = EXCLUDED.bed_count,
                 cms_refreshed_at   = EXCLUDED.cms_refreshed_at,
                 legal_business_name = COALESCE(EXCLUDED.legal_business_name, cms_facilities.legal_business_name),
-                provider_address   = COALESCE(EXCLUDED.provider_address, cms_facilities.provider_address)
+                provider_address   = COALESCE(EXCLUDED.provider_address, cms_facilities.provider_address),
+                -- a home that leaves its chain loses it: no COALESCE
+                chain_name         = EXCLUDED.chain_name,
+                chain_id           = EXCLUDED.chain_id
         """, records)
         processed = _processing_date(rows) or now.date()
         psycopg2.extras.execute_values(cur, """
             INSERT INTO cms_legal_names (ccn, legal_business_name, first_seen) VALUES %s
             ON CONFLICT DO NOTHING
-        """, [(rec[0], rec[-1], processed) for rec in records if rec[-1]])
+        """, [(rec[0], rec[14], processed) for rec in records if rec[14]])
 
     logger.info(f"Care Compare: upserted {len(records)} facilities")
     return len(records)
