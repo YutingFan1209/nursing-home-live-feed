@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (MT)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MT"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MT.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MT</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:e4792389-ea59-47d2-96d9-bbe1c224828e</id>
+    <title>ENHABIT INC acquires Encompass Health Hospice and 1 more (MT, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4792389-ea59-47d2-96d9-bbe1c224828e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice, Encompass Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-271514-2021-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d9b9cb0e-f987-41e2-85f2-656f45827ae4</id>
+    <title>THE PENNANT GROUP INC acquires Hospice Of Missoula (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d9b9cb0e-f987-41e2-85f2-656f45827ae4"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-03-01; Facilities: Hospice Of Missoula; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-271525-2020-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf2268d5-02f3-4ca5-90c2-c53379f81648</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOSPICE and 40 more from DEERFIELD MANAGEMENT COMPANY LP (AK, AL, AR, AZ, GA, ID, LA, MS, MT, NM, TN, TX, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf2268d5-02f3-4ca5-90c2-c53379f81648"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f1edcb1-aa87-435c-8078-5e144a25a9ed</id>
+    <title>EAGLE FUND VI-A, LP acquires STILLWATER HOSPICE OF SOUTH DAKOTA and 3 more (MT, SD, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f1edcb1-aa87-435c-8078-5e144a25a9ed"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-02-27; Facilities: STILLWATER HOSPICE OF SOUTH DAKOTA, STILLWATER HOSPICE, STILLWATER HOSPICE OF NORTHERN WYOMING LLC, STILLWATER HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-eagle-fund-vi-a-lp-2026-02-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:feed2b5c-bfcf-4517-b9fd-a21fc2776c6b</id>
+    <title>Sale of TREK HEALTHCARE to an individual owner (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=feed2b5c-bfcf-4517-b9fd-a21fc2776c6b"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2024-06-20; Facilities: TREK HEALTHCARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-271537-2024-06-20</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f5f4a601-3e32-4353-a0c4-a08fd7aae1f5</id>
+    <title>Sale of TREK HEALTHCARE to an individual owner (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f5f4a601-3e32-4353-a0c4-a08fd7aae1f5"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2024-06-20; Facilities: TREK HEALTHCARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-271535-2024-06-20</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7dc3f191-f200-4f1a-b30b-4af6c65a67e7</id>
+    <title>STILLWATER HOSPICE HOLDINGS LLC acquires HESTIA HOME ADVANTAGE from FRONT STREET CAPITAL MANAGEMENT, INC (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7dc3f191-f200-4f1a-b30b-4af6c65a67e7"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-06-30; Facilities: HESTIA HOME ADVANTAGE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-stillwater-hospice-holdings-llc-2025-06-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:23a8e228-e063-49c7-90a5-63fd10c10c0a</id>
+    <title>STILLWATER HOSPICE HOLDINGS LLC acquires STILLWATER HOSPICE and 1 more (MT, SD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23a8e228-e063-49c7-90a5-63fd10c10c0a"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-12-27; Facilities: STILLWATER HOSPICE, STILLWATER HOSPICE OF SOUTH DAKOTA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-stillwater-hospice-holdings-llc-2023-12-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:14a54bb5-3c75-4db0-b4ea-2ab8f567bda1</id>
+    <title>Sale of Ivy at Deer Lodge · Buyer not disclosed (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=14a54bb5-3c75-4db0-b4ea-2ab8f567bda1"/>
+    <updated>2026-10-27T15:49:50.199248+00:00</updated>
+    <summary>Effective 2025-06-26; Facilities: Ivy at Deer Lodge; Source: Montana DPHHS Certificate of Need Monthly Reports; Source link: https://dphhs.mt.gov/assets/oig/LicensureBureau/HealthCareFacilityLicensing/CertificateofNeed/2025CONreports.pdf#page=6</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:84544dc1-be12-44ad-86d7-ca2cff64c78d</id>
+    <title>Sale of Discovery Care Centre, LLC · Buyer not disclosed (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84544dc1-be12-44ad-86d7-ca2cff64c78d"/>
+    <updated>2026-10-27T15:49:50.188657+00:00</updated>
+    <summary>Effective 2025-04-21; Facilities: Discovery Care Centre, LLC; Source: Montana DPHHS Certificate of Need Monthly Reports; Source link: https://dphhs.mt.gov/assets/oig/LicensureBureau/HealthCareFacilityLicensing/CertificateofNeed/2025CONreports.pdf#page=5</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8a088560-5878-421e-87b6-8ab7d09eb217</id>
+    <title>Sale of Copper Ridge Nursing and Rehabilitation · Buyer not disclosed (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8a088560-5878-421e-87b6-8ab7d09eb217"/>
+    <updated>2026-10-27T15:49:50.184744+00:00</updated>
+    <summary>Effective 2026-07-30; Facilities: Copper Ridge Nursing and Rehabilitation; Source: Montana DPHHS Certificate of Need Monthly Reports; Source link: https://dphhs.mt.gov/assets/oig/LicensureBureau/HealthCareFacilityLicensing/CertificateofNeed/2026CONreports.pdf#page=8</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4a39b958-4a72-4031-9cdf-191e4853f0c6</id>
+    <title>Sale of Deer Lodge Nursing and Rehabilitation Center · Buyer not disclosed (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4a39b958-4a72-4031-9cdf-191e4853f0c6"/>
+    <updated>2026-10-27T15:49:50.179982+00:00</updated>
+    <summary>Effective 2026-07-30; Facilities: Deer Lodge Nursing and Rehabilitation Center; Source: Montana DPHHS Certificate of Need Monthly Reports; Source link: https://dphhs.mt.gov/assets/oig/LicensureBureau/HealthCareFacilityLicensing/CertificateofNeed/2026CONreports.pdf#page=8</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1f6dd0a-ee83-4c2d-9501-9e4b884fbc84</id>
+    <title>Sale of Skyline Heights Nursing and Rehabilitation · Buyer not disclosed (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1f6dd0a-ee83-4c2d-9501-9e4b884fbc84"/>
+    <updated>2026-10-27T15:49:50.170585+00:00</updated>
+    <summary>Effective 2026-07-30; Facilities: Skyline Heights Nursing and Rehabilitation; Source: Montana DPHHS Certificate of Need Monthly Reports; Source link: https://dphhs.mt.gov/assets/oig/LicensureBureau/HealthCareFacilityLicensing/CertificateofNeed/2026CONreports.pdf#page=7</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c735b1a2-dcd0-4d81-90d0-0807c11be890</id>
+    <title>Sale of Yellowstone River Nursing and Rehabilitation · Buyer not disclosed (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c735b1a2-dcd0-4d81-90d0-0807c11be890"/>
+    <updated>2026-10-27T15:49:50.166015+00:00</updated>
+    <summary>Effective 2026-07-30; Facilities: Yellowstone River Nursing and Rehabilitation; Source: Montana DPHHS Certificate of Need Monthly Reports; Source link: https://dphhs.mt.gov/assets/oig/LicensureBureau/HealthCareFacilityLicensing/CertificateofNeed/2026CONreports.pdf#page=7</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fc125773-d85f-44c3-b187-5a0775fd9b0a</id>
+    <title>Sale of Elkhorn Healthcare and Rehabilitation · Buyer not disclosed (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fc125773-d85f-44c3-b187-5a0775fd9b0a"/>
+    <updated>2026-10-27T15:49:50.161201+00:00</updated>
+    <summary>Effective 2026-07-30; Facilities: Elkhorn Healthcare and Rehabilitation; Source: Montana DPHHS Certificate of Need Monthly Reports; Source link: https://dphhs.mt.gov/assets/oig/LicensureBureau/HealthCareFacilityLicensing/CertificateofNeed/2026CONreports.pdf#page=7</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3fb82b24-9648-478a-b662-d6149ad69c66</id>
+    <title>Sale of Northern Pines · Buyer not disclosed (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3fb82b24-9648-478a-b662-d6149ad69c66"/>
+    <updated>2026-10-27T15:49:50.156081+00:00</updated>
+    <summary>Effective 2026-05-28; Facilities: Northern Pines; Source: Montana DPHHS Certificate of Need Monthly Reports; Source link: https://dphhs.mt.gov/assets/oig/LicensureBureau/HealthCareFacilityLicensing/CertificateofNeed/2026CONreports.pdf#page=5</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6f62ddf8-2edc-438f-8613-16c1f75f434b</id>
+    <title>Dwight Capital finances acquisition of 4 facilities in MT, CO (MT, CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6f62ddf8-2edc-438f-8613-16c1f75f434b"/>
+    <updated>2026-10-22T16:55:10.055626+00:00</updated>
+    <summary>$71.25M financing; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.morningstar.com/news/business-wire/20261022270979/dwight-capital-and-dwight-investment-management-close-607mm-in-seniors-housing-financings-during-q3-2026</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dc9e2600-0c02-481f-8224-0a09ebff2bbb</id>
+    <title>DISCOVER CARE CENTER REHABILITATION AND NURSING LLC acquires a facility in MT from DISCOVERY CARE CENTRE, LLC (MT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dc9e2600-0c02-481f-8224-0a09ebff2bbb"/>
+    <updated>2026-10-19T21:19:56.967476+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=275135&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bfb0cebd-0bce-49d3-a8ab-021ce92dcf83</id>
+    <title>PACS Group acquires Cooney Healthcare and Rehabilitation from Eduro Healthcare (MT, ND, NM, SD, TX, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bfb0cebd-0bce-49d3-a8ab-021ce92dcf83"/>
+    <updated>2026-06-30T14:27:56.331677+00:00</updated>
+    <summary>Facilities: Cooney Healthcare and Rehabilitation; Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
+  </entry>
+</feed>

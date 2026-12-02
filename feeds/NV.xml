@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (NV)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NV"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NV.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NV</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:749d46e0-5fc0-45d1-a949-0c6219ef6226</id>
+    <title>THE PENNANT GROUP INC acquires Peaceful Heart Hospice and 1 more (CA, NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=749d46e0-5fc0-45d1-a949-0c6219ef6226"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-10-01; Facilities: Peaceful Heart Hospice, Spanish Meadows Healthcare Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551620-2020-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0f63858a-8966-4ac2-b052-7480144beb2b</id>
+    <title>PHYSICIANS CHOICE HOSPICE LLC acquires Physicians Choice Hospice (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f63858a-8966-4ac2-b052-7480144beb2b"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-07-14; Facilities: Physicians Choice Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-291508-2020-07-14</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6e7248a4-d174-48a9-a7b3-f1d6ed6000e9</id>
+    <title>Sale of Pebble Creek Hospice · Buyer not disclosed (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6e7248a4-d174-48a9-a7b3-f1d6ed6000e9"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-09-27; Facilities: Pebble Creek Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-291525-2018-09-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d133997e-ada6-46f8-a31b-38673018e7cf</id>
+    <title>ENHABIT INC acquires Encompass Health Hospice (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d133997e-ada6-46f8-a31b-38673018e7cf"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-06-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-291528-2018-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:33519879-abb0-4fcf-aea4-4c70f5a552bd</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires Comfort Hospice (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=33519879-abb0-4fcf-aea4-4c70f5a552bd"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-09-01; Facilities: Comfort Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-291520-2017-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6e7f1142-97c8-4e10-a591-91d187eafefb</id>
+    <title>Control change at COVENANT HOSPICE CARE (GENESIS MANAGEMENT SERVICES LLC) (AZ, NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6e7f1142-97c8-4e10-a591-91d187eafefb"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-27; Facilities: COVENANT HOSPICE CARE, CHRISTIAN HOSPICE, LLC, CREEK VIEW HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-genesis-management-services-llc-2026-05-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:24b1780f-157c-487b-92c8-961bff34a8ac</id>
+    <title>LVH HEALTH LLC acquires 1CARE KIDS RENO and 1 more (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=24b1780f-157c-487b-92c8-961bff34a8ac"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-11-10; Facilities: 1CARE KIDS RENO, 1CARE KIDS LAS VEGAS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lvh-health-llc-2025-11-10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4ed598ba-2c15-4a6e-89fa-104ea1c5ee06</id>
+    <title>DVELDE LLC acquires CHS HOSPICE (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4ed598ba-2c15-4a6e-89fa-104ea1c5ee06"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-01-16; Facilities: CHS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-dvelde-llc-2025-01-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:11302d29-2fcb-461c-84dc-834e8477a1ce</id>
+    <title>LHM MAN HHH LLC acquires ASPEN RIDGE HOSPICE and 10 more from NEW AHC HOLDINGS, LLC (AZ, CO, ID, KS, MO, NM, NV, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11302d29-2fcb-461c-84dc-834e8477a1ce"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-07-01; Facilities: ASPEN RIDGE HOSPICE, AHC HOME HEALTH OF ARIZONA, LLC, AHC HOME HEALTH OF LAS VEGAS LLC, AHC HOME HEALTH OF COEUR D ALENE LLC, AHC HOME HEALTH OF KANSAS CITY LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lhm-man-hhh-llc-2024-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a1723c63-a090-4fa8-8d9e-f0816358d82a</id>
+    <title>ONECARE HEALTH LLC acquires 1 CARE HOSPICE RENO (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a1723c63-a090-4fa8-8d9e-f0816358d82a"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2023-11-21; Facilities: 1 CARE HOSPICE RENO; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-onecare-health-llc-2023-11-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:53c2a1e6-b8f5-4ed3-a00d-058bfa907f7c</id>
+    <title>Sale of STAR HOSPICE CARE INC to an individual owner (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=53c2a1e6-b8f5-4ed3-a00d-058bfa907f7c"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2026-02-10; Facilities: STAR HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291602-2026-02-10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8ba4187c-aefe-4e1f-889e-cd5057d9ca34</id>
+    <title>Sale of PERPETUAL HELP HOSPICE OF NEVADA LLC to 2 individual owners (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8ba4187c-aefe-4e1f-889e-cd5057d9ca34"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2025-01-01; Facilities: PERPETUAL HELP HOSPICE OF NEVADA LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291565-2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9abe789e-a673-4040-b1c8-1b6c2a74464d</id>
+    <title>Sale of GENESIS HOSPICE CARE to an individual owner (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9abe789e-a673-4040-b1c8-1b6c2a74464d"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2024-04-17; Facilities: GENESIS HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291585-2024-04-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c4b74bf5-f5ee-4814-b434-9f55c274ff64</id>
+    <title>Sale of PURICARE HEALTH SERVICES LLC to 2 individual owners (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4b74bf5-f5ee-4814-b434-9f55c274ff64"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-12-26; Facilities: PURICARE HEALTH SERVICES LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291628-2023-12-26</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dd3c3152-cab4-4ae1-a968-89d4da6c567d</id>
+    <title>Sale of ADORA VIDA CARE LLC to an individual owner (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dd3c3152-cab4-4ae1-a968-89d4da6c567d"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-12-22; Facilities: ADORA VIDA CARE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291641-2023-12-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c6cd0ff6-91db-4624-be20-889e1d5ffe73</id>
+    <title>Sale of GLOBALCARE HEALTH SERVICES LLC to 3 individual owners (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c6cd0ff6-91db-4624-be20-889e1d5ffe73"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-12-13; Facilities: GLOBALCARE HEALTH SERVICES LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291613-2023-12-13</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4427b3e3-e5c9-415a-abde-2a51e61dc5e4</id>
+    <title>Sale of DAHLIA HOSPICE to an individual owner (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4427b3e3-e5c9-415a-abde-2a51e61dc5e4"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-12-11; Facilities: DAHLIA HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291642-2023-12-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1dd1d9e9-12bc-4008-a395-94df6f58e0ff</id>
+    <title>Sale of SOLACE CARE HOSPICE to an individual owner (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1dd1d9e9-12bc-4008-a395-94df6f58e0ff"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-10-25; Facilities: SOLACE CARE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291633-2023-10-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:701e1538-8de9-4c28-84e9-307deab7b663</id>
+    <title>Sale of REGAL HOSPICE INC to an individual owner (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=701e1538-8de9-4c28-84e9-307deab7b663"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-07-19; Facilities: REGAL HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291620-2023-07-19</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:89aae924-4c74-47bf-b159-3a79ccc07e9b</id>
+    <title>Sale of SUMMERLIN HOSPICE AND PALLIATIVE CARE INC to 2 individual owners (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=89aae924-4c74-47bf-b159-3a79ccc07e9b"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-06-20; Facilities: SUMMERLIN HOSPICE AND PALLIATIVE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291622-2023-06-20</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:813d1923-4374-406f-ac49-367281de7183</id>
+    <title>Sale of PATIENT CARE HOSPICE to an individual owner (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=813d1923-4374-406f-ac49-367281de7183"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-05-10; Facilities: PATIENT CARE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291587-2023-05-10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ba2ba554-91cd-4dd2-a2b8-f0380ba3068b</id>
+    <title>Sale of PRAYERS HOSPICE CARE INC to an individual owner (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ba2ba554-91cd-4dd2-a2b8-f0380ba3068b"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-04-16; Facilities: PRAYERS HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291626-2023-04-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:58d3eb81-bef3-4f40-92c9-637b28d101b8</id>
+    <title>Sale of UNIFIED CARE HOSPICE to an individual owner (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=58d3eb81-bef3-4f40-92c9-637b28d101b8"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-04-14; Facilities: UNIFIED CARE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-291624-2023-04-14</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:66fe08a3-a421-45aa-a9c0-1f1d25e50b58</id>
+    <title>LIFECARE HAVEN HOLDINGS LLC acquires INFINITY HOSPICE CARE and 1 more from NEVADA HOSPICE &amp; PALLIATIVE CARE, INC. (AZ, NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=66fe08a3-a421-45aa-a9c0-1f1d25e50b58"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-10-28; Facilities: INFINITY HOSPICE CARE, INFINITY HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-lifecare-haven-holdings-llc-2025-10-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d0aa6d43-995f-4075-9404-684bef4e4bca</id>
+    <title>UPLIFT HOSPICE NEVADA LLC acquires UPLIFT HOSPICE (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d0aa6d43-995f-4075-9404-684bef4e4bca"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-08-15; Facilities: UPLIFT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-uplift-hospice-nevada-llc-2025-08-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bf5b80ce-7765-4f68-aba8-1973d0f3abae</id>
+    <title>LIFECARE HAVEN HOLDINGS LLC acquires VALLEY HOSPICE OF NEVADA LLC (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bf5b80ce-7765-4f68-aba8-1973d0f3abae"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-04-01; Facilities: VALLEY HOSPICE OF NEVADA LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-lifecare-haven-holdings-llc-2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:64bf136b-c544-424c-9a06-7a06a0d4a6a8</id>
+    <title>AURA HEALTHCARE LV LLC acquires AURA HOSPICE (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=64bf136b-c544-424c-9a06-7a06a0d4a6a8"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-12-11; Facilities: AURA HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-aura-healthcare-lv-llc-2024-12-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2a480c3b-5437-4e2a-a701-0a277dc3956c</id>
+    <title>CHOICE HEALTH OF NEVADA, LLC acquires NEVADA HOSPICE AGENCY INC (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2a480c3b-5437-4e2a-a701-0a277dc3956c"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-06-22; Facilities: NEVADA HOSPICE AGENCY INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-choice-health-of-nevada-llc-2023-06-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:23dd63da-5f82-4c76-b5ad-b5e06adcf850</id>
+    <title>Sale of Sandstone Spring Valley (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23dd63da-5f82-4c76-b5ad-b5e06adcf850"/>
+    <updated>2026-11-30T17:21:32.588809+00:00</updated>
+    <summary>Facilities: Sandstone Spring Valley; $52.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2025/12/skilled-nursing-dealbook-saber-expands-pennsylvania-footprint-vegas-facility-sells-for-52m/#:~:text=Sandstone%20Spring%20Valley</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:08b27059-4403-4797-adee-36456cff33eb</id>
+    <title>CIBC Bank USA finances acquisition of a facility in NV (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08b27059-4403-4797-adee-36456cff33eb"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>$34.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5ba11d88-fc1b-43fd-abe6-a0cf4b03640d</id>
+    <title>BRISTOL HOSPICE, L.L.C. acquires BRISTOL HOSPICE - LAS VEGAS (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5ba11d88-fc1b-43fd-abe6-a0cf4b03640d"/>
+    <updated>2026-11-23T15:17:41.495330+00:00</updated>
+    <summary>Effective 2026-03-06; Facilities: BRISTOL HOSPICE - LAS VEGAS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-bristol-hospice-l-l-c-2026-03-06</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0c938541-0c30-4587-b38a-40c1ff8144b2</id>
+    <title>AT HOME HOLDINGS, INC. acquires VITALCARING GROUP and 22 more from TRADITIONS HEALTH, LLC (AL, AZ, CA, LA, MS, NV, OK, OR, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0c938541-0c30-4587-b38a-40c1ff8144b2"/>
+    <updated>2026-11-23T15:17:36.249926+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-at-home-holdings-inc-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:649734d5-ed10-4fce-b68f-eb93dc287a69</id>
+    <title>WILLOW HAVEN HEALTH AND REHAB LLC acquires a facility in NV from EL JEN SNF OPERATIONS LLC (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=649734d5-ed10-4fce-b68f-eb93dc287a69"/>
+    <updated>2026-10-19T21:19:58.025445+00:00</updated>
+    <summary>Effective 2026-01-02; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=295008&amp;filter%5BEFFECTIVE+DATE%5D=2026-01-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5512cc57-fda0-4fff-87d1-08a2ce6eebf6</id>
+    <title>LAS VEGAS RIDGE HEALTHCARE LLC acquires a facility in NV from COVENANT CARE VEGAS, INC. (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5512cc57-fda0-4fff-87d1-08a2ce6eebf6"/>
+    <updated>2026-10-19T21:19:57.613518+00:00</updated>
+    <summary>Effective 2025-08-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=295072&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c4cc5d84-6b34-4ae9-9d55-2741ee6ce1ab</id>
+    <title>COVENANT CARE VEGAS, INC. acquires a facility in NV from LAS VEGAS HILLS HEALTHCARE LLC (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4cc5d84-6b34-4ae9-9d55-2741ee6ce1ab"/>
+    <updated>2026-10-19T21:19:55.609171+00:00</updated>
+    <summary>Effective 2025-08-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=295066&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e68728e8-7dd6-4803-9d79-ea049a5fef5d</id>
+    <title>CARSON CITY COMMUNITY HEALTHCARE, LLC acquires a facility in NV from COVENANT CARE CARSON, LLC (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e68728e8-7dd6-4803-9d79-ea049a5fef5d"/>
+    <updated>2026-09-22T15:57:26.904671+00:00</updated>
+    <summary>Effective 2025-08-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=295023&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:172c8169-8b6b-4aa5-9d60-096d9804003d</id>
+    <title>HENDERSON DELMAR NV OPCO LLC acquires a facility in NV from DELMAR GARDENS OF GREEN VALLEY OPERATING, LLC (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=172c8169-8b6b-4aa5-9d60-096d9804003d"/>
+    <updated>2026-09-22T15:57:25.688690+00:00</updated>
+    <summary>Effective 2025-04-17; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=295041&amp;filter%5BEFFECTIVE+DATE%5D=2025-04-17</summary>
+  </entry>
+</feed>

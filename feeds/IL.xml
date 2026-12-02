@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (IL)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IL"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IL.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IL</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:62f992de-7c61-4717-bac0-573bec315618</id>
+    <title>RHH VENTURES ILLINOIS, LLC acquires Residential Hospice (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=62f992de-7c61-4717-bac0-573bec315618"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2022-03-01; Facilities: Residential Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141522-2022-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f205159e-e7df-429c-bba0-3bed25df7941</id>
+    <title>Sale of Journeycare - Barrington · Buyer not disclosed (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f205159e-e7df-429c-bba0-3bed25df7941"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2022-02-01; Facilities: Journeycare - Barrington; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141525-2022-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3f3fb8e7-9b79-43b3-ba17-b5f3e49fd68a</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health Of Harwood Heights (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3f3fb8e7-9b79-43b3-ba17-b5f3e49fd68a"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-12-10; Facilities: Traditions Health Of Harwood Heights; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141618-2021-12-10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c0bb7b9-33b9-43ce-8b74-153059b89b7c</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 4 more (IL, NE, OH, TX, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c0bb7b9-33b9-43ce-8b74-153059b89b7c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-11-30; Facilities: Traditions Health, Traditions Health, Traditions Health, Traditions Health, Traditions Hospice Of Glen Allen Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141569-2020-11-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9cf968b7-1117-46d5-82a2-2276c43d0c0a</id>
+    <title>OSF HEALTHCARE acquires Osf Hospice (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9cf968b7-1117-46d5-82a2-2276c43d0c0a"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-02-01; Facilities: Osf Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141511-2020-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e76f6778-002a-442f-af8b-84a9a283685e</id>
+    <title>Sale of Northwestern Medicine Home Health And Hospice · Buyer not disclosed (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e76f6778-002a-442f-af8b-84a9a283685e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-06-01; Facilities: Northwestern Medicine Home Health And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141518-2019-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b78926c5-e57a-44b0-88c8-5b36ccd321da</id>
+    <title>Sale of Hospice Of Northeastern Illinois · Buyer not disclosed (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b78926c5-e57a-44b0-88c8-5b36ccd321da"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-06-01; Facilities: Hospice Of Northeastern Illinois; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141602-2019-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c06977f-7ffc-40bd-8c4a-87d9e3cdc82a</id>
+    <title>Sale of Hospice Care Of America · Buyer not disclosed (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c06977f-7ffc-40bd-8c4a-87d9e3cdc82a"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-11-01; Facilities: Hospice Care Of America; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141621-2017-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:07bd4e6f-7fa0-43a6-8491-7916f5f1d714</id>
+    <title>Sale of Silverado Hospice Of Greater Chicago · Buyer not disclosed (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07bd4e6f-7fa0-43a6-8491-7916f5f1d714"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-08-25; Facilities: Silverado Hospice Of Greater Chicago; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141660-2017-08-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:98de129a-0403-42a4-b2b6-ca525e88ca69</id>
+    <title>Sale of Brookdale Hospice · Buyer not disclosed (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=98de129a-0403-42a4-b2b6-ca525e88ca69"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-06-22; Facilities: Brookdale Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141665-2017-06-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:28d7eeff-0ebb-4273-bb40-d5e99b1f891d</id>
+    <title>OLYMPIA FIELDS HOSPITAL, LLC acquires OLYMPIA FIELDS HOSPITAL from FRANCISCAN HEALTH OLYMPIA FIELDS (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28d7eeff-0ebb-4273-bb40-d5e99b1f891d"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: OLYMPIA FIELDS HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T172-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4eecabbf-189a-45c3-876f-9b7ce3377023</id>
+    <title>SAINT JOSEPH HOSPITAL - ELGIN LLC acquires SAINT JOSEPH HOSPITAL from PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4eecabbf-189a-45c3-876f-9b7ce3377023"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T217-2025-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bc780b2f-2383-4a87-826d-177a6c72c37b</id>
+    <title>SAINT JOSEPH MEDICAL CENTER - JOLIET LLC acquires SAINT JOSEPH MEDICAL CENTER from PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bc780b2f-2383-4a87-826d-177a6c72c37b"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T007-2025-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6</id>
+    <title>RESURRECTION MEDICAL CENTER - CHICAGO LLC acquires RESURRECTION MEDICAL CENTER from PRESENCE CHICAGO HOSPITALS NETWORK (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2025-03-01; Facilities: RESURRECTION MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T117-2025-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d26d704c-be94-4738-bd83-91f4798a6ce7</id>
+    <title>CARLE BROMENN MEDICAL CENTER acquires a facility in IL from ADVOCATE HEALTH AND HOSPITALS CORPORATION (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d26d704c-be94-4738-bd83-91f4798a6ce7"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2020-07-01; Facilities: CARLE BROMENN MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T127-2020-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:353ae499-2eb6-4995-8354-f4204cce74af</id>
+    <title>GOTTLIEB COMMUNITY HEALTH SERVICES CORPORATION acquires MACNEAL HOSPITAL from VHS OF ILLINOIS INC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=353ae499-2eb6-4995-8354-f4204cce74af"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2018-03-01; Facilities: MACNEAL HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T054-2018-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a79e45b5-8984-4061-b271-74af4374541b</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 17 more from KIA IX (HH) INVESTOR, L.P. (IL, IN, LA, MI, MO, OH, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a79e45b5-8984-4061-b271-74af4374541b"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-06-29; Facilities: ELARA CARING, ELARA CARING XXIV, ELARA CARING I, ELARA CARING XIV, ELARA CARING; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ac41575-60eb-40e1-aeba-078cbb7c4892</id>
+    <title>UNITED HOSPICE HOLDCO LLC acquires UNITED HOSPICE INC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9ac41575-60eb-40e1-aeba-078cbb7c4892"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-06-12; Facilities: UNITED HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-united-hospice-holdco-llc-2026-06-12</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:49ef55df-0e87-45f7-acc8-f791e7014611</id>
+    <title>ELEVATE HOSPICE HOLDINGS LLC acquires PRIME HEALTHCARE HOSPICE AND PALLIATIVE CARE LLC from PRIME HEALTHCARE SERVICES, INC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=49ef55df-0e87-45f7-acc8-f791e7014611"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-06-01; Facilities: PRIME HEALTHCARE HOSPICE AND PALLIATIVE CARE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-elevate-hospice-holdings-llc-2026-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6de487ad-0dd5-473e-b33f-e851fe14a514</id>
+    <title>REVELSTOKE CAPITAL PARTNERS FUND II, L.P. acquires TRADITIONS HEALTH and 4 more from GBHHC HOLDING CORPORATION (IL, IN, OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6de487ad-0dd5-473e-b33f-e851fe14a514"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-revelstoke-capital-partners-fund-ii-l-p-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd9066e6-eeb0-418c-b76f-55ee86221a48</id>
+    <title>PARTNERS GROUP ACCESS PF 882 LP acquires ST CROIX HOSPICE LOMBARD and 32 more from HIG HALCYON SMA-EQUITY LP (IA, IL, IN, KS, MI, MN, MO, NE, SD, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd9066e6-eeb0-418c-b76f-55ee86221a48"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3313b275-c684-4e30-a315-17c9c191f358</id>
+    <title>Control change at UCM HOME CARE (UCHICAGO MEDICINE NETWORK) (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3313b275-c684-4e30-a315-17c9c191f358"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-01-17; Facilities: UCM HOME CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-uchicago-medicine-network-2025-01-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e36b45d8-f0f4-406d-8f33-a8e5f0bf8d95</id>
+    <title>Control change at OSF BAY DE NOC HOSPICE (OSF HEALTHCARE MINISTRIES) (IL, MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e36b45d8-f0f4-406d-8f33-a8e5f0bf8d95"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-11-01; Facilities: OSF BAY DE NOC HOSPICE, OSF SAINT ANTHONY'S HOSPICE, OSF HOSPICE, OSF HOSPICE, OSF HOSPICE-EASTERN REGION; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-osf-healthcare-ministries-2024-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ab2f2a0-2639-4c4e-b17e-d78a1e838621</id>
+    <title>MARTIS PARTNERS IV, LP acquires THREE OAKS HOSPICE and 14 more from PETRA GROWTH FUND IV, L.P. (IL, KS, MI, MO, PA, SC, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9ab2f2a0-2639-4c4e-b17e-d78a1e838621"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-10-22; Facilities: THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-martis-partners-iv-lp-2024-10-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d455b88a-eda4-44e7-8f75-b37b5f38d2b8</id>
+    <title>Sale of ELYSIAN HOSPICE INC to 2 individual owners (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d455b88a-eda4-44e7-8f75-b37b5f38d2b8"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2024-06-18; Facilities: ELYSIAN HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-141695-2024-06-18</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3b738c14-6e1c-415d-94cb-23d5a139feb1</id>
+    <title>DOVER HOSPICE, LLC acquires a facility in IL from CENTERED CARE HOSPICE AND PALLIATIVE LLC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b738c14-6e1c-415d-94cb-23d5a139feb1"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: DOVER HOSPICE IL CHICAGO METRO, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-dover-hospice-llc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:85d39b3b-4a67-4254-8322-18fbc66402f6</id>
+    <title>HOSPICE ACQUISITION COMPANY - ILLINOIS, LLC acquires HARMONYCARES HOSPICE and 1 more from US MEDICAL MANAGEMENT LLC (IL, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=85d39b3b-4a67-4254-8322-18fbc66402f6"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-05-23; Facilities: HARMONYCARES HOSPICE, HARMONYCARES HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-illinois-llc-2025-05-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:84cafdcc-f4d0-478b-9453-56c766db71af</id>
+    <title>IL HOSPICE INVESTMENTS, LLC acquires MAPLE CREEK HOSPICE INC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84cafdcc-f4d0-478b-9453-56c766db71af"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-02-23; Facilities: MAPLE CREEK HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-il-hospice-investments-llc-2024-02-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf3aff3b-e64f-4d64-83b2-6fd46d5dcf0c</id>
+    <title>SOUTHERNCARE HOLDINGS, INC. acquires HEARTLAND HOSPICE and 14 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (GA, IL, PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf3aff3b-e64f-4d64-83b2-6fd46d5dcf0c"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE, HEARTLAND HOSPICE (ALLENTOWN), HEARTLAND HOSPICE (ATLANTA), HEARTLAND HOSPICE (AUGUSTA), HEARTLAND HOSPICE (CARTERSVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-southerncare-holdings-inc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:abf816ef-b58b-4a5c-85de-32a1dbe243ad</id>
+    <title>Cascade Capital Group — new owner in IL, MO, TN, LA, MS, AL, GA (IL, MO, TN, LA, MS, AL, GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=abf816ef-b58b-4a5c-85de-32a1dbe243ad"/>
+    <updated>2026-11-30T17:21:58.525914+00:00</updated>
+    <summary>$545.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2025/12/7-state-skilled-nursing-portfolio-sells-for-545-million/#:~:text=Cascade%20Capital%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0d57d25b-a9dc-4eb2-acd6-39738e339d5e</id>
+    <title>CIBC Bank USA finances acquisition of 4 facilities in IL (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0d57d25b-a9dc-4eb2-acd6-39738e339d5e"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>$51.50M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4965e6d4-e4d7-44ce-89d3-f0d5870a60c5</id>
+    <title>Sale of Community Care Center and 1 more (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4965e6d4-e4d7-44ce-89d3-f0d5870a60c5"/>
+    <updated>2026-11-30T17:13:08.028774+00:00</updated>
+    <summary>Facilities: Community Care Center, The Terrace; $20.90M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/#:~:text=Community%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
+    <title>Traditions Health sells to The Care Team (IL, IN, OH, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94dd7b98-87f7-4d49-b698-428df83e08fa"/>
+    <updated>2026-11-30T16:47:18.009552+00:00</updated>
+    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0f8dd991-fc42-4a99-ad2e-eb8e28ee3dd4</id>
+    <title>SEVEN SPECIES LLC acquires BREEZE HOSPICE from BREEZE HOSPICE LLC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f8dd991-fc42-4a99-ad2e-eb8e28ee3dd4"/>
+    <updated>2026-11-24T16:47:40.069410+00:00</updated>
+    <summary>Facilities: BREEZE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-seven-species-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:45946f12-c6e8-455f-be42-b7d58f232736</id>
+    <title>MERCY HEALTH CORPORATION acquires FHN HOSPICE (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=45946f12-c6e8-455f-be42-b7d58f232736"/>
+    <updated>2026-11-23T15:17:39.154391+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: FHN HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-mercy-health-corporation-2026-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:aa5bbbaa-b098-4e89-a08f-25084dc97f44</id>
+    <title>CFG finances acquisition of 3 facilities in IL (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aa5bbbaa-b098-4e89-a08f-25084dc97f44"/>
+    <updated>2026-11-19T16:54:53.707581+00:00</updated>
+    <summary>Effective 2026-10-30; $12.90M financing; Source: Google Alerts (Gmail); Source link: https://i95business.com/releases/8312</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ce2570ed-73a7-4cf1-b203-89b9913d86b5</id>
+    <title>APERION CARE EXEC HOLDINGS LLC acquires ELEVATE CARE PALOS HEIGHTS (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ce2570ed-73a7-4cf1-b203-89b9913d86b5"/>
+    <updated>2026-11-11T13:40:54.803324+00:00</updated>
+    <summary>Effective 2025-05-01; Facilities: ELEVATE CARE PALOS HEIGHTS; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=145779&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=APERION+CARE+EXEC+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b46ce6fb-e663-4efd-81e3-3aa69fdb75b7</id>
+    <title>CREST CRJS HOLDCO LLC acquires JACKSONVILLE SKLD NUR &amp; REHAB and 1 more (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b46ce6fb-e663-4efd-81e3-3aa69fdb75b7"/>
+    <updated>2026-11-11T13:40:54.727837+00:00</updated>
+    <summary>Effective 2025-03-14; Facilities: JACKSONVILLE SKLD NUR &amp; REHAB, CEDAR RIDGE HEALTH &amp; REHAB CTR; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=145273&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=CREST+CRJS+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3059955b-7e1a-47b0-981a-0ca641a9f273</id>
+    <title>APERION CARE EXEC HOLDINGS LLC acquires ELEVATE CARE ABINGTON (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3059955b-7e1a-47b0-981a-0ca641a9f273"/>
+    <updated>2026-11-11T13:40:54.648125+00:00</updated>
+    <summary>Effective 2025-01-01; Facilities: ELEVATE CARE ABINGTON; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=145683&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=APERION+CARE+EXEC+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c698e0ed-3adb-4fe3-a807-a4080b4a718b</id>
+    <title>LINICARE HOLDCO LLC acquires EFFINGHAM HEALTHCARE &amp; SENIOR LIVING (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c698e0ed-3adb-4fe3-a807-a4080b4a718b"/>
+    <updated>2026-11-11T13:40:54.611546+00:00</updated>
+    <summary>Effective 2024-12-01; Facilities: EFFINGHAM HEALTHCARE &amp; SENIOR LIVING; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=145514&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=LINICARE+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d977398e-45c3-4507-a2a0-78b30fe8fcd1</id>
+    <title>VENTAS REALTY LIMITED PARTNERSHIP acquires LIBERTY HEIGHTS and 1 more (CO, IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d977398e-45c3-4507-a2a0-78b30fe8fcd1"/>
+    <updated>2026-11-04T16:09:19.746987+00:00</updated>
+    <summary>Effective 2026-07-07; Facilities: LIBERTY HEIGHTS, LINCOLNWOOD PLACE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=065305&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=VENTAS+REALTY+LIMITED+PARTNERSHIP</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:950716c0-d366-4c4e-9df9-d44a3273bea4</id>
+    <title>LTC Properties acquires a facility in IL (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=950716c0-d366-4c4e-9df9-d44a3273bea4"/>
+    <updated>2026-11-04T14:59:18.060466+00:00</updated>
+    <summary>Effective 2026-10-01; $9.21M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6643cf6f-c79f-4f9d-882c-e8425eab25a3</id>
+    <title>Dwight Capital finances 4 facilities in IL (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6643cf6f-c79f-4f9d-882c-e8425eab25a3"/>
+    <updated>2026-10-26T15:57:22.817141+00:00</updated>
+    <summary>$47.20M financing; Source: Google Alerts (Gmail); Source link: https://pulse2.com/dwight-capital-and-dwight-investment-management-close-607-million-in-seniors-housing-financings-during-q3-2026/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c4de1a23-f70e-47c7-b326-1f9f40171e0c</id>
+    <title>MONMOUTH REHAB AND NURSING LLC acquires a facility in IL from COMMUNITY CARE CENTER OF MONMOUTH, INC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4de1a23-f70e-47c7-b326-1f9f40171e0c"/>
+    <updated>2026-10-19T21:25:05.108984+00:00</updated>
+    <summary>Effective 2025-04-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=146057&amp;filter%5BEFFECTIVE+DATE%5D=2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6fd1f615-8fc5-43ba-97aa-e4945edad8a6</id>
+    <title>SULLIVAN HEALTHCARE &amp; SENIOR LIVING LLC acquires a facility in IL from SULLIVAN HCO, LLC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6fd1f615-8fc5-43ba-97aa-e4945edad8a6"/>
+    <updated>2026-10-19T21:25:05.108984+00:00</updated>
+    <summary>Effective 2024-12-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=145370&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1b32536-007e-4b0b-b0fa-cd3823aa247c</id>
+    <title>EASTSIDE REHABILITATION &amp; HEALTH CARE CENTER LLC acquires a facility in IL from PETERSEN HEALTH OPERATIONS LLC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1b32536-007e-4b0b-b0fa-cd3823aa247c"/>
+    <updated>2026-10-19T21:19:58.467558+00:00</updated>
+    <summary>Effective 2026-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=145851&amp;filter%5BEFFECTIVE+DATE%5D=2026-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3bdc8774-9779-41cb-8d1b-c1df5b51d85c</id>
+    <title>WHITE COUNTY REHAB AND NURSING LLC acquires a facility in IL from CARMI MANOR REHABILITATION AND NURSING CENTER LLC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3bdc8774-9779-41cb-8d1b-c1df5b51d85c"/>
+    <updated>2026-10-19T21:19:58.413586+00:00</updated>
+    <summary>Effective 2026-03-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=146124&amp;filter%5BEFFECTIVE+DATE%5D=2026-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9a3d3886-c82a-4214-875d-aba95530c652</id>
+    <title>EVERCARE AT STEARNS LLC acquires a facility in IL from STEARNS NURSING AND REHABILITATION CENTER LLC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9a3d3886-c82a-4214-875d-aba95530c652"/>
+    <updated>2026-10-19T21:19:58.015257+00:00</updated>
+    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=145847&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:adcc1c11-c8d0-4d57-bc76-381a85f457bb</id>
+    <title>PARK RIDGE SKILLED NURSING FACILITY LLC acquires a facility in IL from PRIME HEALTHCARE SENIOR LIVING, LLC (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=adcc1c11-c8d0-4d57-bc76-381a85f457bb"/>
+    <updated>2026-10-19T21:19:57.982393+00:00</updated>
+    <summary>Effective 2025-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=145324&amp;filter%5BEFFECTIVE+DATE%5D=2025-10-01</summary>
+  </entry>
+</feed>

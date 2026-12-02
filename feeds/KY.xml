@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (KY)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=KY"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/KY.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/KY</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:248d191e-5c91-497a-b09f-330c1e59b855</id>
+    <title>UOFL HEALTH-LOUISVILLE INC acquires FRAZIER REHAB INSTITUTE from JEWISH HOSPITAL &amp; ST. MARY'S HEALTHCARE INC. (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=248d191e-5c91-497a-b09f-330c1e59b855"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2019-11-01; Facilities: FRAZIER REHAB INSTITUTE; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-18T040-2019-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:530507eb-0e7a-4835-a79a-9e96eee39fcd</id>
+    <title>HOSPITAL HOLDINGS CORPORATION acquires SOUTHERN KENTUCKY REHABILITATION HOSPITAL (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=530507eb-0e7a-4835-a79a-9e96eee39fcd"/>
+    <updated>2026-11-23T15:17:43.177792+00:00</updated>
+    <summary>Effective 2025-12-17; Facilities: SOUTHERN KENTUCKY REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#owner-hospital-holdings-corporation-2025-12-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:92a50cd8-b41b-43cc-b022-e328eaa2484a</id>
+    <title>ELKTON OPCO HOLDCO LLC acquires Elkton Nursing and Rehabilitation Center (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=92a50cd8-b41b-43cc-b022-e328eaa2484a"/>
+    <updated>2026-11-11T13:40:54.921678+00:00</updated>
+    <summary>Effective 2025-08-07; Facilities: Elkton Nursing and Rehabilitation Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=185400&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=ELKTON+OPCO+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d53dc927-4eb8-4681-b649-4102e7d375f1</id>
+    <title>HR FT OP LLC acquires Harrison Nursing and Rehabilitation Center (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d53dc927-4eb8-4681-b649-4102e7d375f1"/>
+    <updated>2026-11-11T13:40:54.810211+00:00</updated>
+    <summary>Effective 2025-05-01; Facilities: Harrison Nursing and Rehabilitation Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=185332&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=HR+FT+OP+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:47a57ef7-6fe1-42e6-a5a6-708d3f283fb3</id>
+    <title>KY 10 SNF OPERATIONS HOLDINGS LLC acquires Lake Barkley Health &amp; Rehabilitation (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=47a57ef7-6fe1-42e6-a5a6-708d3f283fb3"/>
+    <updated>2026-11-11T13:40:54.655204+00:00</updated>
+    <summary>Effective 2025-01-01; Facilities: Lake Barkley Health &amp; Rehabilitation; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=185318&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=KY+10+SNF+OPERATIONS+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5513ccc9-e8ff-4502-921c-dbd93788ffe8</id>
+    <title>McKenzie Health Care, LLC — UCC-1 financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5513ccc9-e8ff-4502-921c-dbd93788ffe8"/>
+    <updated>2026-11-09T17:48:41.319331+00:00</updated>
+    <summary>Effective 2012-11-05; Facilities: McKenzie Health Care, LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=857132</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a5a64bb9-9b59-4755-a6ad-7fdafdca7b4e</id>
+    <title>McKenzie Health Care, LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5a64bb9-9b59-4755-a6ad-7fdafdca7b4e"/>
+    <updated>2026-11-09T17:48:41.305960+00:00</updated>
+    <summary>Effective 2025-09-10; Facilities: McKenzie Health Care, LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1612887</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:169b3d37-5325-45c1-b6af-d590063b6ae7</id>
+    <title>Somerwoods SNF Operations LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=169b3d37-5325-45c1-b6af-d590063b6ae7"/>
+    <updated>2026-10-26T16:38:38.717905+00:00</updated>
+    <summary>Effective 2025-09-10; Facilities: Somerwoods SNF Operations LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1612884</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4fab0a26-5cfb-4932-b65a-3231be437c84</id>
+    <title>Essex SNF Operations LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4fab0a26-5cfb-4932-b65a-3231be437c84"/>
+    <updated>2026-10-26T16:38:38.704035+00:00</updated>
+    <summary>Effective 2025-09-10; Facilities: Essex SNF Operations LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1612875</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:62c9749d-2f5e-4859-b0a3-a53cac609509</id>
+    <title>TRILOGY HEALTHCARE OF FAYETTE III, LLC — UCC-1 financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=62c9749d-2f5e-4859-b0a3-a53cac609509"/>
+    <updated>2026-10-26T16:38:38.687959+00:00</updated>
+    <summary>Effective 2019-09-10; Facilities: TRILOGY HEALTHCARE OF FAYETTE III, LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1271579</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3978b18d-3b23-437c-acf0-fcba8ddfc1ed</id>
+    <title>Mountain View SNF Operations LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3978b18d-3b23-437c-acf0-fcba8ddfc1ed"/>
+    <updated>2026-10-26T16:38:38.677259+00:00</updated>
+    <summary>Effective 2025-09-10; Facilities: Mountain View SNF Operations LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1612881</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8d77d7f1-8660-49da-b232-a44ab4ec8618</id>
+    <title>VL OPCO LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8d77d7f1-8660-49da-b232-a44ab4ec8618"/>
+    <updated>2026-10-26T16:38:38.665396+00:00</updated>
+    <summary>Effective 2025-09-26; Facilities: VL OPCO LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1614840</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8eca13fc-dda6-4be9-8668-fe685b1a5415</id>
+    <title>Tri Cities SNF Operations LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8eca13fc-dda6-4be9-8668-fe685b1a5415"/>
+    <updated>2026-10-26T16:38:38.651858+00:00</updated>
+    <summary>Effective 2025-09-10; Facilities: Tri Cities SNF Operations LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1612885</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f7f95a79-00fd-4159-8d12-a5381fac31ed</id>
+    <title>Greenwood SNF Operations LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f7f95a79-00fd-4159-8d12-a5381fac31ed"/>
+    <updated>2026-10-26T16:38:38.622565+00:00</updated>
+    <summary>Effective 2025-09-10; Facilities: Greenwood SNF Operations LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1612876</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1b0d794f-0893-449a-b78c-d4e491b0524b</id>
+    <title>HENSON SNF OPERATIONS LLC acquires a facility in KY from LANDMARK OF DANVILLE REHABILITATION AND NURSING CENTER LLC (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1b0d794f-0893-449a-b78c-d4e491b0524b"/>
+    <updated>2026-10-19T21:25:05.108984+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=185264&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6a037130-54b7-46f5-a5ff-367152bcaede</id>
+    <title>LEXINGTON SNF OPERATIONS LLC acquires a facility in KY from LEXINGTON PREMIER NURSING &amp; REHAB LLC (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a037130-54b7-46f5-a5ff-367152bcaede"/>
+    <updated>2026-10-19T21:19:57.234506+00:00</updated>
+    <summary>Effective 2025-08-28; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=185463&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4de0b425-465d-4cde-891f-7c243cd89524</id>
+    <title>JORDAN SNF OPERATIONS LLC acquires a facility in KY from MCKENZIE HEALTH CARE, LLC. (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4de0b425-465d-4cde-891f-7c243cd89524"/>
+    <updated>2026-10-19T21:19:57.203583+00:00</updated>
+    <summary>Effective 2025-11-03; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=185131&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:53a522ec-4b01-41eb-89b0-9aedd670c24b</id>
+    <title>LAKE WAY SNF OPERATIONS LLC acquires a facility in KY from THAMES HEALTHCARE GROUP, LLC (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=53a522ec-4b01-41eb-89b0-9aedd670c24b"/>
+    <updated>2026-10-19T21:19:57.085647+00:00</updated>
+    <summary>Effective 2025-09-04; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=185258&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-04</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:52645672-a907-439b-9cee-6d4627584c0d</id>
+    <title>Boyd Nursing and Rehabilitation — UCC-1 financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=52645672-a907-439b-9cee-6d4627584c0d"/>
+    <updated>2026-10-14T16:39:24.112220+00:00</updated>
+    <summary>Effective 2026-10-09; Facilities: Boyd Nursing and Rehabilitation; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1668977</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7a8c059b-a096-4d03-99af-e108910c9aba</id>
+    <title>METCALF OPCO HOLDCO LLC acquires Metcalfe Nursing and Rehabilitation Center from METCALFE HEALTH SERVICES, INC. (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7a8c059b-a096-4d03-99af-e108910c9aba"/>
+    <updated>2026-10-12T17:44:06.990298+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: Metcalfe Nursing and Rehabilitation Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=185217&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=METCALF+OPCO+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a1825030-fc31-41fc-a082-fed1ec2efbf1</id>
+    <title>BAK OPCO HOLDINGS LLC acquires Mt. Sterling Health &amp; Rehab, LLC from REGENCY CARE OF MOUNT STERLING, LLC (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a1825030-fc31-41fc-a082-fed1ec2efbf1"/>
+    <updated>2026-10-12T17:44:06.957702+00:00</updated>
+    <summary>Effective 2025-12-08; Facilities: Mt. Sterling Health &amp; Rehab, LLC; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=185242&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=BAK+OPCO+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bb374370-d5a9-4974-8207-a5f10c0a650d</id>
+    <title>Triple Crown Senior Living sells Bridgepointe Gardens and 1 more · Buyer not disclosed (IN, KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bb374370-d5a9-4974-8207-a5f10c0a650d"/>
+    <updated>2026-10-08T14:21:08.691429+00:00</updated>
+    <summary>Facilities: Bridgepointe Gardens, Forest Hills Commons; Source: Google Alerts (Gmail); Source link: https://seniorhousingnews.com/2026/06/08/senior-living-dealbook-trustwell-assumes-management-of-new-community-12-oaks-jv-makes-kansas-acquisition/#:~:text=Bridgepointe%20Gardens</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:238c4490-ca02-4527-bd96-ce97a5010fcb</id>
+    <title>National Health Investors acquires 6 facilities in KY, MI, TN (KY, MI, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=238c4490-ca02-4527-bd96-ce97a5010fcb"/>
+    <updated>2026-10-07T17:53:53.068228+00:00</updated>
+    <summary>Effective 2026-10-01; $107.70M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/877860/000087786026000222/ex991-q32026earningsrelease.htm#:~:text=National%20Health%20Investors</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6171f6f3-26d9-48be-883c-f92aee5a1f55</id>
+    <title>a facility in KY — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6171f6f3-26d9-48be-883c-f92aee5a1f55"/>
+    <updated>2026-10-07T17:52:31.034486+00:00</updated>
+    <summary>$21.50M financing; Source: Google Alerts (Gmail); Source link: https://seniorshousingbusiness.com/cambridge-arranges-21-5m-bridge-to-hud-financing-for-kentucky-skilled-nursing-facility/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e79555ac-a8b2-4c8d-99bd-729ee337826f</id>
+    <title>Stanton Nursing and Rehabilitation Center — UCC-1 financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e79555ac-a8b2-4c8d-99bd-729ee337826f"/>
+    <updated>2026-10-02T15:18:42.329777+00:00</updated>
+    <summary>Effective 2026-09-23; Facilities: Stanton Nursing and Rehabilitation Center; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1666401</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ec4ccd81-ccec-4ca1-92fc-688eab4fce0d</id>
+    <title>Rivers Edge Rehabilitation and Healthcare Center — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ec4ccd81-ccec-4ca1-92fc-688eab4fce0d"/>
+    <updated>2026-10-02T15:18:41.646178+00:00</updated>
+    <summary>Effective 2025-09-11; Facilities: Rivers Edge Rehabilitation and Healthcare Center; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1612974</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7cb89da8-f2f0-4a11-a2d1-6ecdcd940e97</id>
+    <title>RIVERS EDGE SNF OPERATIONS LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7cb89da8-f2f0-4a11-a2d1-6ecdcd940e97"/>
+    <updated>2026-10-02T15:18:40.640842+00:00</updated>
+    <summary>Effective 2025-09-12; Facilities: RIVERS EDGE SNF OPERATIONS LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1613147</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1bcfd31f-611c-4ca3-aacb-aedd679af051</id>
+    <title>Springfield Nursing and Rehabilitation Center — UCC-1 financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1bcfd31f-611c-4ca3-aacb-aedd679af051"/>
+    <updated>2026-10-02T15:18:40.216332+00:00</updated>
+    <summary>Effective 2026-09-23; Facilities: Springfield Nursing and Rehabilitation Center; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1666400</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:40340cdb-7157-4f31-9252-0f8f6487b17b</id>
+    <title>NORTHPOINT SNF OPERATIONS LLC acquires a facility in KY from NORTHPOINT SENIOR SERVICES KY I LLC (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=40340cdb-7157-4f31-9252-0f8f6487b17b"/>
+    <updated>2026-09-22T15:57:27.065200+00:00</updated>
+    <summary>Effective 2025-03-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=185197&amp;filter%5BEFFECTIVE+DATE%5D=2025-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1179d561-f5a1-4f27-b1ed-6600b0d35f2d</id>
+    <title>GREEN MEADOWS SNF OPERATIONS LLC acquires a facility in KY from BEDROCK HC AT GREEN MEADOWS LLC (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1179d561-f5a1-4f27-b1ed-6600b0d35f2d"/>
+    <updated>2026-09-22T15:57:26.978047+00:00</updated>
+    <summary>Effective 2024-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=185464&amp;filter%5BEFFECTIVE+DATE%5D=2024-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8982cb0d-ff95-421b-ada6-ff2e896262f2</id>
+    <title>AUBURN OPCO LLC acquires a facility in KY from BOLSTER HEALTH CARE GROUP LLC (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8982cb0d-ff95-421b-ada6-ff2e896262f2"/>
+    <updated>2026-09-22T15:57:26.456881+00:00</updated>
+    <summary>Effective 2025-08-07; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=185049&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-07</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e5621962-7414-423b-84d1-5186f267838c</id>
+    <title>MENIFEE MEADOWS NURSING &amp; REHAB LLC acquires a facility in KY from MENIFEE COUNTY NURSING HOME CORPORATION (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e5621962-7414-423b-84d1-5186f267838c"/>
+    <updated>2026-09-22T15:57:26.255955+00:00</updated>
+    <summary>Effective 2025-06-10; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=185423&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e023f5e8-1595-4314-a673-a1c20ed04150</id>
+    <title>CHESTNUT SNF OPERATIONS LLC acquires a facility in KY from LANDMARK OF RIVER CITY REHABILITATION AND NURSING CENTER (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e023f5e8-1595-4314-a673-a1c20ed04150"/>
+    <updated>2026-09-22T15:57:26.152545+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=185468&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b0bf54ff-ebd6-4370-a681-375c7d4febbb</id>
+    <title>NHC/Op, L.P acquires 35 facilities in AL, FL, KS, KY, MO, OH, SC, TN, VA from National Health Investors (AL, FL, KS, KY, MO, OH, SC, TN, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b0bf54ff-ebd6-4370-a681-375c7d4febbb"/>
+    <updated>2026-08-11T02:27:47.938764+00:00</updated>
+    <summary>Effective 2026-07-01; $560.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/877860/000087786026000200/ex991-q22026earningsrelease.htm#:~:text=NHC%2FOp%2C%20L.P</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1527ad0-bf81-4035-bcf6-ee6fca32a166</id>
+    <title>"Freedom Senior Services L.L.C." — UCC-1 financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1527ad0-bf81-4035-bcf6-ee6fca32a166"/>
+    <updated>2026-07-29T12:54:14.535700+00:00</updated>
+    <summary>Effective 2026-03-23; Facilities: "Freedom Senior Services L.L.C."; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1639010</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:158b3e1b-2948-4ebe-9f01-6dd2a446e193</id>
+    <title>Maple Grove Senior Living LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=158b3e1b-2948-4ebe-9f01-6dd2a446e193"/>
+    <updated>2026-07-06T16:54:28.731232+00:00</updated>
+    <summary>Effective 2024-08-30; Facilities: Maple Grove Senior Living LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1559762</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f86c6665-c98a-4eeb-a857-b19a36195c31</id>
+    <title>Vanceburg Hills — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f86c6665-c98a-4eeb-a857-b19a36195c31"/>
+    <updated>2026-07-06T16:54:28.731232+00:00</updated>
+    <summary>Effective 2024-08-05; Facilities: Vanceburg Hills; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1556381</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bee0795e-57a0-4703-9968-edc9fc82ebf6</id>
+    <title>Clifton Heights — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bee0795e-57a0-4703-9968-edc9fc82ebf6"/>
+    <updated>2026-07-06T16:54:28.731232+00:00</updated>
+    <summary>Effective 2024-08-05; Facilities: Clifton Heights; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1556375</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd77be26-16e9-477b-a1d3-5765743265ac</id>
+    <title>Stanford Crossing — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd77be26-16e9-477b-a1d3-5765743265ac"/>
+    <updated>2026-07-06T16:54:28.731232+00:00</updated>
+    <summary>Effective 2024-08-05; Facilities: Stanford Crossing; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1556379</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:43d0ad51-04bc-4dcd-bb83-3db8b0c592e5</id>
+    <title>Woodland Oaks — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=43d0ad51-04bc-4dcd-bb83-3db8b0c592e5"/>
+    <updated>2026-07-06T16:54:28.731232+00:00</updated>
+    <summary>Effective 2016-11-04; Facilities: Woodland Oaks; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1104300</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d0ca63b4-1233-444e-b8ce-80019a1eea12</id>
+    <title>Pioneer Trace Group LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d0ca63b4-1233-444e-b8ce-80019a1eea12"/>
+    <updated>2026-07-06T16:54:28.731232+00:00</updated>
+    <summary>Effective 2016-11-02; Facilities: Pioneer Trace Group LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1103853</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a2e0e059-c219-4b46-bbc9-635f873979f4</id>
+    <title>Grant Healthcare and Rehabilitation — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a2e0e059-c219-4b46-bbc9-635f873979f4"/>
+    <updated>2026-07-01T14:32:10.318656+00:00</updated>
+    <summary>Effective 2021-06-30; Facilities: Grant Healthcare and Rehabilitation; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1383607</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b81c1167-c9af-406d-bdb0-767bb2e7dbc4</id>
+    <title>Stanford Crossing — UCC-1 financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b81c1167-c9af-406d-bdb0-767bb2e7dbc4"/>
+    <updated>2026-07-01T14:32:10.221079+00:00</updated>
+    <summary>Effective 2020-01-16; Facilities: Stanford Crossing; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1288470</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e19c6989-9710-408f-bf69-f043b4cf71a5</id>
+    <title>Providence Pointe Healthcare — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e19c6989-9710-408f-bf69-f043b4cf71a5"/>
+    <updated>2026-07-01T14:32:10.023046+00:00</updated>
+    <summary>Effective 2020-11-17; Facilities: Providence Pointe Healthcare; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1345905</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fd65d4f8-8aee-4c59-99ce-7f51ab076764</id>
+    <title>Chautauqua Health and Rehabilitation — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fd65d4f8-8aee-4c59-99ce-7f51ab076764"/>
+    <updated>2026-07-01T14:32:09.828528+00:00</updated>
+    <summary>Effective 2021-07-01; Facilities: Chautauqua Health and Rehabilitation; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1383613</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c9ad46dd-5443-425d-be3d-d4f927d509c7</id>
+    <title>Martin County Health Care Facility — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c9ad46dd-5443-425d-be3d-d4f927d509c7"/>
+    <updated>2026-07-01T14:32:09.709588+00:00</updated>
+    <summary>Effective 2016-11-04; Facilities: Martin County Health Care Facility; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1104287</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6f75cd54-28f1-43b0-8f8d-e3c8babfb9c3</id>
+    <title>Madisonville Health and Rehabilitation, LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6f75cd54-28f1-43b0-8f8d-e3c8babfb9c3"/>
+    <updated>2026-07-01T14:32:09.670102+00:00</updated>
+    <summary>Effective 2021-12-03; Facilities: Madisonville Health and Rehabilitation, LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1411907</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f5bc4378-b2ca-4ac0-aeed-c4820da6f377</id>
+    <title>Lyndon Crossing, LLC — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f5bc4378-b2ca-4ac0-aeed-c4820da6f377"/>
+    <updated>2026-07-01T14:32:09.594200+00:00</updated>
+    <summary>Effective 2024-08-05; Facilities: Lyndon Crossing, LLC; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1556378</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:876f7d34-d6bf-43c1-b628-ea93b4a17684</id>
+    <title>Lexington Premier Nursing &amp; Rehab — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=876f7d34-d6bf-43c1-b628-ea93b4a17684"/>
+    <updated>2026-07-01T14:32:09.580151+00:00</updated>
+    <summary>Effective 2022-03-14; Facilities: Lexington Premier Nursing &amp; Rehab; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1428114</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:efae8e64-c5a7-435c-a44e-3036f7ac1eef</id>
+    <title>Spring View Nursing &amp; Rehabilitation — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=efae8e64-c5a7-435c-a44e-3036f7ac1eef"/>
+    <updated>2026-07-01T14:32:09.559164+00:00</updated>
+    <summary>Effective 2022-01-19; Facilities: Spring View Nursing &amp; Rehabilitation; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1420013</summary>
+  </entry>
+</feed>

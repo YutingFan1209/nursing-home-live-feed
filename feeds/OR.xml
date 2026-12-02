@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (OR)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OR"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OR.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OR</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:27957d06-0922-43c3-8917-162382fc363d</id>
+    <title>Pennant Group acquires South Coast Hospice (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=27957d06-0922-43c3-8917-162382fc363d"/>
+    <updated>2026-12-02T16:14:35.193125+00:00</updated>
+    <summary>Facilities: South Coast Hospice; Source: Google Alerts — Nursing Home Acquisition; Source link: https://quantisnow.com/insight/pennant-announces-hospice-acquisition-in-oregon-6812163</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d0ca1f70-802f-4167-99a9-f1424639c0d3</id>
+    <title>CAREOREGON, INC. acquires Housecall Providers Hospice (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d0ca1f70-802f-4167-99a9-f1424639c0d3"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-05-30; Facilities: Housecall Providers Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-381556-2017-05-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:af2489cf-fbb3-4863-b698-777453813a61</id>
+    <title>Control change at CASCADE HEALTH (WILLAMETTE COMMUNITY HEALTH SOLUTIONS) (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=af2489cf-fbb3-4863-b698-777453813a61"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-05-30; Facilities: CASCADE HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-willamette-community-health-solutions-2025-05-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e68f735-a4a3-4a95-b46a-3458dcfb4114</id>
+    <title>Control change at WILLAMETTE VITAL HEALTH (CHAPTERS HEALTH SYSTEM INC) (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e68f735-a4a3-4a95-b46a-3458dcfb4114"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-05-23; Facilities: WILLAMETTE VITAL HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-chapters-health-system-inc-2025-05-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9b08d375-8ad6-4af9-bc18-42a3b4d697f7</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires SIGNATURE HEALTHCARE AT HOME and 1 more from NORTHWEST HOSPICE, LLC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9b08d375-8ad6-4af9-bc18-42a3b4d697f7"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-01-01; Facilities: SIGNATURE HEALTHCARE AT HOME, SIGNATURE HEALTHCARE AT HOME; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c66e69f7-4351-45b2-ae62-fb4febacc742</id>
+    <title>Control change at Providence Home Health &amp; Hospice (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c66e69f7-4351-45b2-ae62-fb4febacc742"/>
+    <updated>2026-11-30T16:43:49.561064+00:00</updated>
+    <summary>Facilities: Providence Home Health &amp; Hospice; Source: Hospice News; Source link: https://hospicenews.com/2026/05/18/compassus-providence-jv-to-move-forward-in-oregon/#:~:text=Providence%20Home%20Health%20%26%20Hospice</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:aa0bc5e3-eb61-49bd-be9c-c2db2c5bd0d1</id>
+    <title>Control change at facility (Chapters Health System) (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aa0bc5e3-eb61-49bd-be9c-c2db2c5bd0d1"/>
+    <updated>2026-11-30T16:42:45.610433+00:00</updated>
+    <summary>Facilities: Housecall Providers; Source: Hospice News; Source link: https://hospicenews.com/2026/08/05/chapters-health-finalizes-housecall-providers-affiliation/#:~:text=Chapters%20Health%20System</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3afaea2f-63dc-4dc3-9ee2-d75dbabdee26</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires SIGNATURE HEALTHCARE AT HOME and 1 more from SIGNATURE HOSPICE BEND, LLC; SIGNATURE HOSPICE OREGON COAST, LLC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3afaea2f-63dc-4dc3-9ee2-d75dbabdee26"/>
+    <updated>2026-11-24T16:47:40.154715+00:00</updated>
+    <summary>Facilities: SIGNATURE HEALTHCARE AT HOME, SIGNATURE HEALTHCARE AT HOME; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-cornerstone-healthcare-inc-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0c938541-0c30-4587-b38a-40c1ff8144b2</id>
+    <title>AT HOME HOLDINGS, INC. acquires VITALCARING GROUP and 22 more from TRADITIONS HEALTH, LLC (AL, AZ, CA, LA, MS, NV, OK, OR, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0c938541-0c30-4587-b38a-40c1ff8144b2"/>
+    <updated>2026-11-23T15:17:36.249926+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-at-home-holdings-inc-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f598245f-156c-47e8-ab2b-92ae6d47de81</id>
+    <title>MARQUIS COMPANIES I, INC. — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f598245f-156c-47e8-ab2b-92ae6d47de81"/>
+    <updated>2026-11-06T16:29:48.277842+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: MARQUIS COMPANIES I, INC.; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c4991c80-306b-423b-95b9-8651df87a2fc</id>
+    <title>CRESTVIEW OPERATIONS, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4991c80-306b-423b-95b9-8651df87a2fc"/>
+    <updated>2026-10-20T15:46:19.037513+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: CRESTVIEW OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:eb3c6687-744e-4583-9934-1597d2630c14</id>
+    <title>KING CITY REHAB, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eb3c6687-744e-4583-9934-1597d2630c14"/>
+    <updated>2026-10-20T15:46:18.812027+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: KING CITY REHAB, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:475d4a4d-ecd9-4187-bcc4-32f1f8197da8</id>
+    <title>EUGENE REHABILITATION, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=475d4a4d-ecd9-4187-bcc4-32f1f8197da8"/>
+    <updated>2026-10-20T15:46:18.654636+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: EUGENE REHABILITATION, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bea08a3b-8936-4841-9959-7593309eb846</id>
+    <title>LEBANON CARE CENTER, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bea08a3b-8936-4841-9959-7593309eb846"/>
+    <updated>2026-10-20T15:46:18.488911+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: LEBANON CARE CENTER, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:31cae72c-efae-4811-a790-6e23f636d42a</id>
+    <title>COOS BAY REHABILITATION, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=31cae72c-efae-4811-a790-6e23f636d42a"/>
+    <updated>2026-10-20T15:46:18.241924+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: COOS BAY REHABILITATION, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:51dfb23b-91ed-497f-8d93-d8b081da82b9</id>
+    <title>Richmond Beach Rehab — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=51dfb23b-91ed-497f-8d93-d8b081da82b9"/>
+    <updated>2026-10-20T15:46:18.015120+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: Richmond Beach Rehab; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8bc8381c-78f5-4f2c-af8e-3c64fab5ae3c</id>
+    <title>WATERFORD OPERATIONS, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8bc8381c-78f5-4f2c-af8e-3c64fab5ae3c"/>
+    <updated>2026-10-20T15:46:17.597354+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: WATERFORD OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:41e0dc82-2c46-4720-ac6f-88b3b6bb3421</id>
+    <title>MEDFORD OPERATIONS, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=41e0dc82-2c46-4720-ac6f-88b3b6bb3421"/>
+    <updated>2026-10-20T15:46:17.307975+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: MEDFORD OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:48f68476-5074-4d8a-ad36-a88003f5290a</id>
+    <title>AVAMERE LAKE OSWEGO OPERATIONS INVESTORS, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=48f68476-5074-4d8a-ad36-a88003f5290a"/>
+    <updated>2026-10-20T15:46:16.937433+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: AVAMERE LAKE OSWEGO OPERATIONS INVESTORS, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c9f40c2a-eb98-4b44-8c83-ca857f8a509c</id>
+    <title>AVAMERE REHABILITATION OF NEWPORT — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c9f40c2a-eb98-4b44-8c83-ca857f8a509c"/>
+    <updated>2026-10-20T15:46:16.777030+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: AVAMERE REHABILITATION OF NEWPORT; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:60459fa0-55d7-4b8d-82ba-4972c732759a</id>
+    <title>CLACKAMAS REHABILITATION, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=60459fa0-55d7-4b8d-82ba-4972c732759a"/>
+    <updated>2026-10-20T15:46:16.607384+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: CLACKAMAS REHABILITATION, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0160d033-0883-4721-83ff-8ee45044bca9</id>
+    <title>SUNNYSIDE OPERATIONS, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0160d033-0883-4721-83ff-8ee45044bca9"/>
+    <updated>2026-10-20T15:46:16.348582+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: SUNNYSIDE OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:107ea1de-9e7c-4f40-b9d6-af5c0280dd9f</id>
+    <title>Avamere Rehabilitation Of Junction City — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=107ea1de-9e7c-4f40-b9d6-af5c0280dd9f"/>
+    <updated>2026-10-20T15:46:16.151968+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: Avamere Rehabilitation Of Junction City; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b6aecbc4-7a73-4627-b959-c0c01fc06247</id>
+    <title>SEQUIM REHABILITATION, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6aecbc4-7a73-4627-b959-c0c01fc06247"/>
+    <updated>2026-10-20T15:46:15.999936+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: SEQUIM REHABILITATION, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ffa38325-7c59-4504-906f-0ffef1fc0026</id>
+    <title>PECKHAM-MILLER, INC. — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ffa38325-7c59-4504-906f-0ffef1fc0026"/>
+    <updated>2026-10-20T15:46:15.786035+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: PECKHAM-MILLER, INC.; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9164917a-f549-4a6c-ad51-b5fdd0848c19</id>
+    <title>KEIZER CAMPUS OPERATIONS, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9164917a-f549-4a6c-ad51-b5fdd0848c19"/>
+    <updated>2026-10-20T15:46:15.490801+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: KEIZER CAMPUS OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7c12c846-afab-43b1-a4bc-0d4da5bd4e17</id>
+    <title>RIVERPARK OPERATIONS, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7c12c846-afab-43b1-a4bc-0d4da5bd4e17"/>
+    <updated>2026-10-20T15:46:15.235407+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: RIVERPARK OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7e08f092-add3-45a5-994a-c8285a68958e</id>
+    <title>MOUNTAIN VIEW REHAB, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7e08f092-add3-45a5-994a-c8285a68958e"/>
+    <updated>2026-10-20T15:46:14.867777+00:00</updated>
+    <summary>Effective 2026-10-05; Facilities: MOUNTAIN VIEW REHAB, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4b815427-592f-4c84-9f5b-85b1307d76fc</id>
+    <title>SOUTH BEACH MANOR OPCO, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4b815427-592f-4c84-9f5b-85b1307d76fc"/>
+    <updated>2026-10-20T15:46:14.518425+00:00</updated>
+    <summary>Effective 2026-10-07; Facilities: SOUTH BEACH MANOR OPCO, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8259d65e-0057-4b25-94ec-bc0d065e55cf</id>
+    <title>CPNW MASTER, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8259d65e-0057-4b25-94ec-bc0d065e55cf"/>
+    <updated>2026-10-20T15:46:14.275985+00:00</updated>
+    <summary>Effective 2026-10-07; Facilities: CPNW MASTER, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e5e507a1-7881-42e0-9332-66fd874695d1</id>
+    <title>FRIENDSHIP HEALTH SNF OPERATIONS LLC acquires a facility in OR from FRIENDSHIP HEALTH CENTER, INC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e5e507a1-7881-42e0-9332-66fd874695d1"/>
+    <updated>2026-10-19T21:19:57.712359+00:00</updated>
+    <summary>Effective 2026-04-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385121&amp;filter%5BEFFECTIVE+DATE%5D=2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ae510f63-082c-43db-b849-70fccd617721</id>
+    <title>SAND HOLLOW, LLC acquires a facility in OR from EAST CASCADE RETIREMENT COMMUNITY LLC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ae510f63-082c-43db-b849-70fccd617721"/>
+    <updated>2026-10-19T21:19:57.361028+00:00</updated>
+    <summary>Effective 2026-04-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385181&amp;filter%5BEFFECTIVE+DATE%5D=2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cb4fe510-3793-4a27-bd0e-c7af51e34a77</id>
+    <title>CASCADIA OREGON OPERATIONS LLC acquires Beaverton Post Acute Care of Cascadia from BEAVERTON REHAB &amp; SPECIALTY CARE, LLC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cb4fe510-3793-4a27-bd0e-c7af51e34a77"/>
+    <updated>2026-10-12T17:44:06.946807+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: Beaverton Post Acute Care of Cascadia; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=385195&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=CASCADIA+OREGON+OPERATIONS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:81ffb866-4451-493b-828a-2ce4dec612b8</id>
+    <title>Berkadia finances 4 facilities in AL, CA, FL, OR (AL, CA, FL, OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=81ffb866-4451-493b-828a-2ce4dec612b8"/>
+    <updated>2026-10-08T14:19:59.388911+00:00</updated>
+    <summary>$39.00M financing; Source: Google Alerts (Gmail); Source link: https://seniorhousingnews.com/2026/09/08/senior-living-dealbook-agewell-retains-management-of-two-communities-pgim-provides-144m-for-acquisition/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:40bb281b-1bcf-46db-a9e3-9eb13138cd30</id>
+    <title>Cascadia Healthcare acquires 11 facilities in OR from Sapphire Health Services (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=40bb281b-1bcf-46db-a9e3-9eb13138cd30"/>
+    <updated>2026-10-08T14:18:33.982890+00:00</updated>
+    <summary>Effective 2026-12-01; Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/09/cascadia-healthcare-expanding-oregon-footprint-with-acquisition-of-sapphire-healths-nursing-home-portfolio/#:~:text=Cascadia%20Healthcare</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:eca43729-c7ea-4aaa-941f-5adf2f9436ac</id>
+    <title>Cascadia Healthcare acquires 14 facilities in OR from Ohana Ventures (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eca43729-c7ea-4aaa-941f-5adf2f9436ac"/>
+    <updated>2026-10-08T14:18:33.982890+00:00</updated>
+    <summary>Effective 2026-11-01; Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/09/cascadia-healthcare-expanding-oregon-footprint-with-acquisition-of-sapphire-healths-nursing-home-portfolio/#:~:text=Cascadia%20Healthcare</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:50092f93-45fc-4d41-98af-d4162e5bbfe5</id>
+    <title>COASTAL PROPCO MASTER, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=50092f93-45fc-4d41-98af-d4162e5bbfe5"/>
+    <updated>2026-10-05T20:57:20.087564+00:00</updated>
+    <summary>Effective 2025-10-27; Facilities: COASTAL PROPCO MASTER, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:365f3479-bb10-4fa4-8696-9eb6354e3699</id>
+    <title>CURRY VILLAGE HEALTH AND REHAB OF CASCADIA — acquisition financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=365f3479-bb10-4fa4-8696-9eb6354e3699"/>
+    <updated>2026-10-05T20:57:19.805174+00:00</updated>
+    <summary>Effective 2025-10-27; Facilities: CURRY VILLAGE HEALTH AND REHAB OF CASCADIA; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:093371a2-bd20-408c-97c9-f3739a23ff24</id>
+    <title>CARRIAGE PLACE OPCO, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=093371a2-bd20-408c-97c9-f3739a23ff24"/>
+    <updated>2026-10-05T20:57:18.950548+00:00</updated>
+    <summary>Effective 2025-12-15; Facilities: CARRIAGE PLACE OPCO, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3d95723c-613b-4ea7-b2d4-bdac7a1486cf</id>
+    <title>CARRIAGE PLACE PROPCO, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d95723c-613b-4ea7-b2d4-bdac7a1486cf"/>
+    <updated>2026-10-05T20:57:18.656231+00:00</updated>
+    <summary>Effective 2025-12-15; Facilities: CARRIAGE PLACE PROPCO, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:547a2b51-42d1-4d91-a31b-84db7cafcbcf</id>
+    <title>OHANA CANBY PROPCO, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=547a2b51-42d1-4d91-a31b-84db7cafcbcf"/>
+    <updated>2026-10-05T20:57:18.162741+00:00</updated>
+    <summary>Effective 2025-12-09; Facilities: OHANA CANBY PROPCO, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:77980aea-de13-416d-a9bd-0ac12d5c3220</id>
+    <title>OHANA CANBY OPERATIONS, LLC — UCC-1 financing (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77980aea-de13-416d-a9bd-0ac12d5c3220"/>
+    <updated>2026-10-05T20:57:17.845330+00:00</updated>
+    <summary>Effective 2025-12-09; Facilities: OHANA CANBY OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://secure.sos.state.or.us/ucc/searchHome.action</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0d136043-20bc-44a4-b6f2-a151d4e3344b</id>
+    <title>KALESTA HEALTHCARE GROUP, LLC acquires WILLOW CREEK POST ACUTE from CDK, LLC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0d136043-20bc-44a4-b6f2-a151d4e3344b"/>
+    <updated>2026-09-30T20:25:07.623511+00:00</updated>
+    <summary>Effective 2025-12-18; Facilities: WILLOW CREEK POST ACUTE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=385181&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=KALESTA+HEALTHCARE+GROUP%2C+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9fc3b30e-43e4-4f68-927c-87594f5c0179</id>
+    <title>SALEM OF CASCADIA LLC acquires a facility in OR from SOUTH SALEM REHABILITATION LLC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9fc3b30e-43e4-4f68-927c-87594f5c0179"/>
+    <updated>2026-09-22T15:57:26.911861+00:00</updated>
+    <summary>Effective 2025-12-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385234&amp;filter%5BEFFECTIVE+DATE%5D=2025-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cde1e53d-6d1b-4ab8-951b-3587e427bef5</id>
+    <title>BEND OF CASCADIA, LLC acquires a facility in OR from OHANA HARMONY HOUSE, LLC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cde1e53d-6d1b-4ab8-951b-3587e427bef5"/>
+    <updated>2026-09-22T15:57:26.883171+00:00</updated>
+    <summary>Effective 2025-12-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385253&amp;filter%5BEFFECTIVE+DATE%5D=2025-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:24f76d22-21fe-482e-a562-fd507723f332</id>
+    <title>BOUNDARY STREET SNF, LLC acquires a facility in OR from ROBISON JEWISH HOME (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=24f76d22-21fe-482e-a562-fd507723f332"/>
+    <updated>2026-09-22T15:57:25.748507+00:00</updated>
+    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385145&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:da03970f-9f19-4014-8899-6279938cfe5f</id>
+    <title>MT TABOR SNF OPERATIONS LLC acquires a facility in OR from MARQUIS COMPANIES I, INC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=da03970f-9f19-4014-8899-6279938cfe5f"/>
+    <updated>2026-09-22T15:57:25.457558+00:00</updated>
+    <summary>Effective 2025-08-04; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385141&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-04</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0d8245d1-072b-48b7-8be5-4b22c725d8a9</id>
+    <title>LAURELHURST SNF OPERATIONS LLC acquires a facility in OR from LAURELHURST OPERATIONS LLC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0d8245d1-072b-48b7-8be5-4b22c725d8a9"/>
+    <updated>2026-09-22T15:57:25.353137+00:00</updated>
+    <summary>Effective 2025-08-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385010&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:846a9511-b357-4ffd-a105-cdf6a2607d23</id>
+    <title>MAVERICKS BEACH, LLC acquires a facility in OR from MEADOW PARK HEALTH - ST HELEN LLC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=846a9511-b357-4ffd-a105-cdf6a2607d23"/>
+    <updated>2026-09-22T15:57:24.554892+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385222&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+</feed>

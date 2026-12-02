@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (VT)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=VT"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/VT.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/VT</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:90959495-3c8e-4117-b423-7ae4487a2c4a</id>
+    <title>Suncrest Communities sells Franklin County Rehab Center and 1 more · Buyer not disclosed (VT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=90959495-3c8e-4117-b423-7ae4487a2c4a"/>
+    <updated>2026-11-30T17:10:56.338723+00:00</updated>
+    <summary>Facilities: Franklin County Rehab Center, The Villa Rehab Center; $10.50M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/#:~:text=Franklin%20County%20Rehab%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:37f4e4a9-3e6c-4c2e-82b7-700e89c04eb0</id>
+    <title>CFG finances a facility in VT (VT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=37f4e4a9-3e6c-4c2e-82b7-700e89c04eb0"/>
+    <updated>2026-11-20T15:05:57.626645+00:00</updated>
+    <summary>Effective 2026-10-30; $30.00M financing; Source: Google Alerts (Gmail); Source link: https://i95business.com/releases/8312</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a436d97d-d50e-4ad7-9330-d4f9d34fd2a0</id>
+    <title>CFG finances acquisition of 2 facilities in VT (VT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a436d97d-d50e-4ad7-9330-d4f9d34fd2a0"/>
+    <updated>2026-11-19T16:54:53.707581+00:00</updated>
+    <summary>Effective 2026-09-01; $16.20M financing; Source: Google Alerts (Gmail); Source link: https://i95business.com/releases/8312</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:db5ee1cc-5f4d-4ff0-ad1f-a4db254bdf76</id>
+    <title>46 NICHOLS STREET OPCO LLC acquires a facility in VT from 46 NICHOLS ST OPERATIONS LLC (VT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db5ee1cc-5f4d-4ff0-ad1f-a4db254bdf76"/>
+    <updated>2026-09-22T15:57:25.582209+00:00</updated>
+    <summary>Effective 2024-12-18; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=475039&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-18</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e81326be-9802-4b2d-8729-d72cd90980b5</id>
+    <title>105 CHESTER ROAD OPCO LLC acquires a facility in VT from 105 CHESTER ROAD OPERATIONS LLC (VT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e81326be-9802-4b2d-8729-d72cd90980b5"/>
+    <updated>2026-09-22T15:57:25.126748+00:00</updated>
+    <summary>Effective 2024-12-18; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=475025B&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-18</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1caf79f1-8f94-4441-9283-9c6be1f165e2</id>
+    <title>1248 HOSPITAL DRIVE OPCO LLC acquires a facility in VT from 1248 HOSPITAL DRIVE OPERATIONS LLC (VT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1caf79f1-8f94-4441-9283-9c6be1f165e2"/>
+    <updated>2026-09-22T15:57:24.802846+00:00</updated>
+    <summary>Effective 2024-12-18; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=475019B&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-18</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7d59295a-8cc4-4501-8739-24bfa5773aaa</id>
+    <title>BERLIN OPERATIONS LLC acquires a facility in VT from 98 HOSPITALITY DRIVE OPERATIONS LLC (VT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7d59295a-8cc4-4501-8739-24bfa5773aaa"/>
+    <updated>2026-09-22T15:57:23.971347+00:00</updated>
+    <summary>Effective 2024-12-18; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=475020B&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-18</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:acd2c976-34ab-4c42-aa90-29106d75d9ff</id>
+    <title>300 PEARL STREET OPCO LLC acquires a facility in VT from 300 PEARL STREET OPERATIONS LLC (VT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=acd2c976-34ab-4c42-aa90-29106d75d9ff"/>
+    <updated>2026-09-22T15:57:23.892086+00:00</updated>
+    <summary>Effective 2024-12-18; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=475014B&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-18</summary>
+  </entry>
+</feed>

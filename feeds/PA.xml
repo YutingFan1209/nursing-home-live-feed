@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (PA)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:753792d1-867d-44b9-bff1-a50a69f6e81d</id>
+    <title>THREE OAKS HOSPICE, INC. acquires Three Oaks Hospice Pittsburgh (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=753792d1-867d-44b9-bff1-a50a69f6e81d"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-12-20; Facilities: Three Oaks Hospice Pittsburgh; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391641-2021-12-20</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:89fcd7ad-5a41-4ef5-96cb-4817f9e96cd2</id>
+    <title>Sale of Angelic Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=89fcd7ad-5a41-4ef5-96cb-4817f9e96cd2"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-02-01; Facilities: Angelic Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391746-2021-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fbcbfeb7-b362-47c3-a1b4-2b15b777acaf</id>
+    <title>ADVANCED HOMECARE MANAGEMENT LLC acquires Encompass Health Hospice (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fbcbfeb7-b362-47c3-a1b4-2b15b777acaf"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-11-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391784-2019-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:32514e4b-c0c9-4938-a389-2a0ee9bb634d</id>
+    <title>GEMINI ENTERPRIZES, LLP / PINNACLE HOSPICE HOLDINGS, LLC. / TAH 5906 acquires Pinnacle Hospice, Llc (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=32514e4b-c0c9-4938-a389-2a0ee9bb634d"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-07-12; Facilities: Pinnacle Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391697-2019-07-12</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fafb06d2-f663-42d7-815c-0f1f150207aa</id>
+    <title>LHC GROUP, INC acquires Geisinger Hospice (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fafb06d2-f663-42d7-815c-0f1f150207aa"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-04-01; Facilities: Geisinger Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391533-2019-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d608ca55-e41d-466e-b7f1-c23f00c925e3</id>
+    <title>UPMC acquires Upmc Somerset In Touch Hospice (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d608ca55-e41d-466e-b7f1-c23f00c925e3"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-02-01; Facilities: Upmc Somerset In Touch Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391575-2019-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:04647c55-a799-4626-8ec3-5255b3841f19</id>
+    <title>SIGNAL PA HOLDINGS, LLC acquires Personal Home Healthcare And Hospice (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=04647c55-a799-4626-8ec3-5255b3841f19"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-01-01; Facilities: Personal Home Healthcare And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391772-2019-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:33525661-4834-4363-a93d-75321e95ddae</id>
+    <title>Sale of Arcadia Hospice Of Sepa, Llc · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=33525661-4834-4363-a93d-75321e95ddae"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-12-24; Facilities: Arcadia Hospice Of Sepa, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391722-2018-12-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5be071d6-3e48-4ab6-b6be-914313649647</id>
+    <title>JUNIPER CAPITAL HOLDINGS LLC acquires Eleanor'S Garden Llc (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5be071d6-3e48-4ab6-b6be-914313649647"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-08-30; Facilities: Eleanor'S Garden Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391770-2018-08-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:51b7d402-9247-4f75-a4ee-743d6b6e5af1</id>
+    <title>Sale of Susquehanna Home Care And Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=51b7d402-9247-4f75-a4ee-743d6b6e5af1"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-08-01; Facilities: Susquehanna Home Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391513-2018-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c763b438-df7a-45c4-beb1-f1dc94d778f8</id>
+    <title>Sale of Lehigh Valley Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c763b438-df7a-45c4-beb1-f1dc94d778f8"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:302dd4ce-49f4-4533-80e2-8ab887267802</id>
+    <title>Sale of Crozer Keystone Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=302dd4ce-49f4-4533-80e2-8ab887267802"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-05-01; Facilities: Crozer Keystone Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391567-2018-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
+    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
+    <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
+    <title>Sale of Three Rivers Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dd545c13-a11d-44e1-959f-628ee41d27cc"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Three Rivers Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391670-2018-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:12e53137-b7a9-4465-9a0d-6878f395bb48</id>
+    <title>Sale of Vna Of Northwest Pa, Llc · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=12e53137-b7a9-4465-9a0d-6878f395bb48"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-01-01; Facilities: Vna Of Northwest Pa, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391510-2018-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7cb148f2-f9e0-40d6-8415-44bcf8b20a19</id>
+    <title>Sale of Covenant Home Care · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7cb148f2-f9e0-40d6-8415-44bcf8b20a19"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-12-16; Facilities: Covenant Home Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391591-2017-12-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e6ee8121-2ab7-463f-b7c0-d26e6d3a493e</id>
+    <title>Sale of Serenity Hospice to 4 individual owners (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e6ee8121-2ab7-463f-b7c0-d26e6d3a493e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-12-30; Facilities: Serenity Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391748-2016-12-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a02210ad-5f2a-4c82-8fab-80e1bc9ffa20</id>
+    <title>COMPASSUS acquires Arcadia Hospice Llc (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a02210ad-5f2a-4c82-8fab-80e1bc9ffa20"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-12-01; Facilities: Arcadia Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391740-2016-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:59f8370e-65c2-4ddd-929b-8b084f56298a</id>
+    <title>Sale of Concordia Hospice Of Washington · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=59f8370e-65c2-4ddd-929b-8b084f56298a"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-01; Facilities: Concordia Hospice Of Washington; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391519-2016-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c805c9a-f2b1-410d-bbe1-655a4b50e19e</id>
+    <title>UPMC CARLISLE acquires a facility in PA from CARLISLE HMA LLC (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c805c9a-f2b1-410d-bbe1-655a4b50e19e"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2017-07-01; Facilities: UPMC CARLISLE; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-39T058-2017-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:34a78e24-c33f-41a2-b2da-4bd707e323d9</id>
+    <title>SRS HEALTHCARE HOLDING, LLC acquires 1ST CARE PALLIATIVE AND HOSPICE SERVICES from PRIORITY LIFE CARE LLC (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=34a78e24-c33f-41a2-b2da-4bd707e323d9"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-06-06; Facilities: 1ST CARE PALLIATIVE AND HOSPICE SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-srs-healthcare-holding-llc-2025-06-06</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:351cadbb-b9d6-4477-98bd-43b3698c1728</id>
+    <title>CAPSTONE HOLDINGS, LLC acquires CAPSTONE HOLDINGS, LLC from VIAQUEST EQUITY LLC (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=351cadbb-b9d6-4477-98bd-43b3698c1728"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-01-17; Facilities: CAPSTONE HOLDINGS, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-capstone-holdings-llc-2025-01-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ab2f2a0-2639-4c4e-b17e-d78a1e838621</id>
+    <title>MARTIS PARTNERS IV, LP acquires THREE OAKS HOSPICE and 14 more from PETRA GROWTH FUND IV, L.P. (IL, KS, MI, MO, PA, SC, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9ab2f2a0-2639-4c4e-b17e-d78a1e838621"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-10-22; Facilities: THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-martis-partners-iv-lp-2024-10-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fd4f5264-adc5-4879-998e-1104cf627a78</id>
+    <title>Control change at HOSPICE OF CENTRAL PENNSYLVANIA (CHOICES HEALTHCARE) (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fd4f5264-adc5-4879-998e-1104cf627a78"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-01-01; Facilities: HOSPICE OF CENTRAL PENNSYLVANIA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-choices-healthcare-2024-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:48ec4072-9818-4b48-9a7b-b2b2dc7c127c</id>
+    <title>ADDUS HEALTHCARE INC acquires HELPING HANDS HEALTH NETWORK (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=48ec4072-9818-4b48-9a7b-b2b2dc7c127c"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-08-01; Facilities: HELPING HANDS HEALTH NETWORK; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-addus-healthcare-inc-2025-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d719b970-65a1-4f4c-81dd-5c43e81103bd</id>
+    <title>JEFFERSON HEALTH CORPORATION acquires LEHIGH VALLEY HOSPICE (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d719b970-65a1-4f4c-81dd-5c43e81103bd"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-07-01; Facilities: LEHIGH VALLEY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-jefferson-health-corporation-2025-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c0a09d32-1845-49eb-8d44-923cf3f13f41</id>
+    <title>GILCHRIST HOSPICE CARE INC acquires GILCHRIST ELDER MEDICAL CARE and 1 more (MD, PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c0a09d32-1845-49eb-8d44-923cf3f13f41"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-09-01; Facilities: GILCHRIST ELDER MEDICAL CARE, GILCHRIST ELDER MEDICAL CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-gilchrist-hospice-care-inc-2024-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf3aff3b-e64f-4d64-83b2-6fd46d5dcf0c</id>
+    <title>SOUTHERNCARE HOLDINGS, INC. acquires HEARTLAND HOSPICE and 14 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (GA, IL, PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf3aff3b-e64f-4d64-83b2-6fd46d5dcf0c"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE, HEARTLAND HOSPICE (ALLENTOWN), HEARTLAND HOSPICE (ATLANTA), HEARTLAND HOSPICE (AUGUSTA), HEARTLAND HOSPICE (CARTERSVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-southerncare-holdings-inc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9af5f3b1-7fe6-47a0-b1fb-0f6ffb7c0c04</id>
+    <title>ALLIED HEALTH CARE SERVICES acquires ALLIED SERVICES PHARMACY (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9af5f3b1-7fe6-47a0-b1fb-0f6ffb7c0c04"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-07-01; Facilities: ALLIED SERVICES PHARMACY; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-allied-health-care-services-2023-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ef930bf1-2c84-4d40-b3e1-87947235712d</id>
+    <title>CONCORDIA CARE NETWORK acquires CONCORDIA HOSPICE OF BETHLEN (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ef930bf1-2c84-4d40-b3e1-87947235712d"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-04-03; Facilities: CONCORDIA HOSPICE OF BETHLEN; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-concordia-care-network-2023-04-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c24c4a78-0520-4697-b114-f79f6a24c93d</id>
+    <title>Saber Healthcare Group acquires Bristol Health and Rehab Center and 3 more (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c24c4a78-0520-4697-b114-f79f6a24c93d"/>
+    <updated>2026-11-30T17:21:32.588809+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: Bristol Health and Rehab Center, Rose Meadows Health and Rehab Center, Terrace Health and Rehab Center, Perry Health and Rehab Center; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2025/12/skilled-nursing-dealbook-saber-expands-pennsylvania-footprint-vegas-facility-sells-for-52m/#:~:text=Bristol%20Health%20and%20Rehab%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ef807af0-7d9e-444d-9ff0-06d1845a76ed</id>
+    <title>CFG Bank finances a facility in PA (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ef807af0-7d9e-444d-9ff0-06d1845a76ed"/>
+    <updated>2026-11-30T17:10:56.338723+00:00</updated>
+    <summary>Effective 2026-07-14; $25.30M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:faa79333-b9fd-490e-a6d4-a5b437cec098</id>
+    <title>NEW ENGLAND INNOVATIVE HEALTH CARE PLLC acquires PATHWAYS HEALTHCARE from ERWINES HOME HEALTH AND HOSPICE, INC (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=faa79333-b9fd-490e-a6d4-a5b437cec098"/>
+    <updated>2026-11-24T16:47:40.394363+00:00</updated>
+    <summary>Facilities: PATHWAYS HEALTHCARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-new-england-innovative-health-care-pllc-2026-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:56904d7c-e24f-4b2a-b299-9818e41f0093</id>
+    <title>CARING HEART REHABILITATION AND NURSING CENTER — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=56904d7c-e24f-4b2a-b299-9818e41f0093"/>
+    <updated>2026-11-24T16:15:24.479064+00:00</updated>
+    <summary>Effective 2026-11-16; Facilities: CARING HEART REHABILITATION AND NURSING CENTER; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:21634e02-2d52-4e7c-b57a-147a70d0decc</id>
+    <title>ACTS RETIREMENT-LIFE COMMUNITIES INC acquires ACTS HOSPICE OF PENNSYLVANIA (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=21634e02-2d52-4e7c-b57a-147a70d0decc"/>
+    <updated>2026-11-23T15:17:38.433434+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: ACTS HOSPICE OF PENNSYLVANIA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acts-retirement-life-communities-inc-2025-12-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:46172bbc-9f03-45ec-80eb-df8dabdd1cbc</id>
+    <title>Shenango Community Living LLC to acquire Shenango on the Green from Shenango Presbyterian SeniorCare (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46172bbc-9f03-45ec-80eb-df8dabdd1cbc"/>
+    <updated>2026-11-20T18:46:47.865999+00:00</updated>
+    <summary>Effective 2026-11-01; Facilities: Shenango on the Green; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6901082&amp;IPA_PUBLIC=y#:~:text=Shenango%20on%20the%20Green</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f276c83-b89b-4ea1-8165-d156090cbb51</id>
+    <title>SABER PA HOLDINGS, LLC — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f276c83-b89b-4ea1-8165-d156090cbb51"/>
+    <updated>2026-11-12T15:16:24.004749+00:00</updated>
+    <summary>Effective 2024-09-04; Facilities: SABER PA HOLDINGS, LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fda7580e-6ae7-467d-b570-d729d7551894</id>
+    <title>THE PINES AT PHILADELPHIA REHAB AND HEALTHCARE CTR — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fda7580e-6ae7-467d-b570-d729d7551894"/>
+    <updated>2026-11-12T15:16:22.189617+00:00</updated>
+    <summary>Effective 2026-11-09; Facilities: THE PINES AT PHILADELPHIA REHAB AND HEALTHCARE CTR; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8efbfbd2-7e44-446e-bca3-addab3ae2e62</id>
+    <title>CROGHAN PIKE PROPCO LLC — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8efbfbd2-7e44-446e-bca3-addab3ae2e62"/>
+    <updated>2026-11-11T15:15:26.834941+00:00</updated>
+    <summary>Effective 2026-11-06; Facilities: CROGHAN PIKE PROPCO LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3dad4d37-d7c6-4f15-bd41-1194bd84610e</id>
+    <title>PARK AVENUE PROPCO LLC — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3dad4d37-d7c6-4f15-bd41-1194bd84610e"/>
+    <updated>2026-11-11T15:15:25.638587+00:00</updated>
+    <summary>Effective 2026-11-06; Facilities: PARK AVENUE PROPCO LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e8b566e2-30ff-4ace-99d0-04f6352f3d6e</id>
+    <title>SABER PA HOLDINGS, LLC acquires SUBURBAN WOODS HEALTH &amp; REHA (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e8b566e2-30ff-4ace-99d0-04f6352f3d6e"/>
+    <updated>2026-11-11T13:40:54.762540+00:00</updated>
+    <summary>Effective 2025-04-01; Facilities: SUBURBAN WOODS HEALTH &amp; REHA; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=395912&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=SABER+PA+HOLDINGS%2C+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b28b086b-7e67-415d-b1cf-3e1a416e9da7</id>
+    <title>EXTON OPERATOR LLC acquires EXTON POST ACUTE (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b28b086b-7e67-415d-b1cf-3e1a416e9da7"/>
+    <updated>2026-11-11T13:40:54.662802+00:00</updated>
+    <summary>Effective 2025-01-01; Facilities: EXTON POST ACUTE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=396144&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=EXTON+OPERATOR+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7c4757d1-2ee0-41d6-901e-88caad04dd91</id>
+    <title>ATHENS NURSING AND REHABILITATION CENTER — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7c4757d1-2ee0-41d6-901e-88caad04dd91"/>
+    <updated>2026-11-06T15:16:48.493424+00:00</updated>
+    <summary>Effective 2026-10-30; Facilities: ATHENS NURSING AND REHABILITATION CENTER; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dddf1805-93ad-4afb-8630-021234b6c8b9</id>
+    <title>CENTURY REALTY HOLDCO LLC — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dddf1805-93ad-4afb-8630-021234b6c8b9"/>
+    <updated>2026-10-26T17:37:42.992736+00:00</updated>
+    <summary>Effective 2025-11-18; Facilities: CENTURY REALTY HOLDCO LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:847990cd-2a95-4163-be7f-c8ed6d3a9de3</id>
+    <title>Arrowhead Post Acute LLC — acquisition financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=847990cd-2a95-4163-be7f-c8ed6d3a9de3"/>
+    <updated>2026-10-26T17:37:41.565233+00:00</updated>
+    <summary>Effective 2025-12-09; Facilities: Arrowhead Post Acute LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ab42522e-b036-440a-a5aa-8c81ea75db58</id>
+    <title>UNDERSCORE HOLDINGS LLC — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab42522e-b036-440a-a5aa-8c81ea75db58"/>
+    <updated>2026-10-26T17:37:40.011801+00:00</updated>
+    <summary>Effective 2025-10-03; Facilities: UNDERSCORE HOLDINGS LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:eddfae34-8b45-4183-a4de-ee8453d4c576</id>
+    <title>EDENBROOK AT HAMPTON — acquisition financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eddfae34-8b45-4183-a4de-ee8453d4c576"/>
+    <updated>2026-10-26T17:37:37.252496+00:00</updated>
+    <summary>Effective 2025-02-20; Facilities: EDENBROOK AT HAMPTON; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:19bcde74-1202-4694-a542-7adf19f7f693</id>
+    <title>PENN-ALLEGHENY NURSING AND REHABILITATION CENTER, LLC — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=19bcde74-1202-4694-a542-7adf19f7f693"/>
+    <updated>2026-10-26T17:37:37.244580+00:00</updated>
+    <summary>Effective 2026-04-24; Facilities: PENN-ALLEGHENY NURSING AND REHABILITATION CENTER, LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+</feed>

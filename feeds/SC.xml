@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (SC)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=SC"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/SC.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/SC</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:95e8e445-ac0f-4913-a7c2-7a1d39314901</id>
+    <title>Sale of Comfort Care Hospice · Buyer not disclosed (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=95e8e445-ac0f-4913-a7c2-7a1d39314901"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-12-01; Facilities: Comfort Care Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-421628-2018-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1da0983c-d5a1-4d93-a8f7-8ba392140c0d</id>
+    <title>Sale of Ghs Hospice Of The Foothills · Buyer not disclosed (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1da0983c-d5a1-4d93-a8f7-8ba392140c0d"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-10-01; Facilities: Ghs Hospice Of The Foothills; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-421508-2016-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b823cf62-86ca-44b2-9159-f3c89b73c4aa</id>
+    <title>EAST COOPER MEDICAL CENTER LLC acquires EAST COOPER MEDICAL CENTER from EAST COOPER COMMUNITY HOSPITAL, INC. (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b823cf62-86ca-44b2-9159-f3c89b73c4aa"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2024-02-01; Facilities: EAST COOPER MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-42T089-2024-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2d07dce8-663b-4212-8d7e-48b3834bb8ad</id>
+    <title>MEDICAL UNIVERSITY HOSPITAL AUTHORITY acquires MEDICAL UNIVERSITY HOSPITAL AUTHORITY and 1 more from LANCASTER HOSPITAL CORPORATION; QHG OF SOUTH CAROLINA INC (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2d07dce8-663b-4212-8d7e-48b3834bb8ad"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2019-03-01; Facilities: MEDICAL UNIVERSITY HOSPITAL AUTHORITY, MUSC HEALTH LANCASTER REHABILITATION CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-42T091-2019-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:44ba1e40-a89b-4c83-9ef4-4f76cb1c6959</id>
+    <title>PRISMA HEALTH-UPSTATE acquires PRISMA HEALTH ROGER C PEACE REHABILITATION from GREENVILLE HEALTH SYSTEM (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=44ba1e40-a89b-4c83-9ef4-4f76cb1c6959"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2016-10-01; Facilities: PRISMA HEALTH ROGER C PEACE REHABILITATION; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-42T078-2016-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:be153da4-b665-4aa9-81f8-3eafe29a3cb6</id>
+    <title>ACG BUYER, INC. acquires AGAPE CARE SOUTH CAROLINA II and 1 more from REP AGP III, L.P. (MO, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=be153da4-b665-4aa9-81f8-3eafe29a3cb6"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-07-25; Facilities: AGAPE CARE SOUTH CAROLINA II, ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-acg-buyer-inc-2025-07-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ab2f2a0-2639-4c4e-b17e-d78a1e838621</id>
+    <title>MARTIS PARTNERS IV, LP acquires THREE OAKS HOSPICE and 14 more from PETRA GROWTH FUND IV, L.P. (IL, KS, MI, MO, PA, SC, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9ab2f2a0-2639-4c4e-b17e-d78a1e838621"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-10-22; Facilities: THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-martis-partners-iv-lp-2024-10-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2838739b-fa45-4f72-8c02-f9f70c8437ad</id>
+    <title>Control change at ABBEVILLE COUNTY MEMORIAL HOSPITAL (SELF REGIONAL HEALTHCARE) (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2838739b-fa45-4f72-8c02-f9f70c8437ad"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2023-10-01; Facilities: ABBEVILLE COUNTY MEMORIAL HOSPITAL; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-self-regional-healthcare-2023-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2093ea14-4f0a-4647-974b-5a1f991f0e13</id>
+    <title>MO HOSPICE INVESTMENTS, LLC acquires EPIC CARE HEALTH LLC (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2093ea14-4f0a-4647-974b-5a1f991f0e13"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-08-29; Facilities: EPIC CARE HEALTH LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-mo-hospice-investments-llc-2025-08-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:676ffffa-5d85-4f04-9a4b-79dcc0e00895</id>
+    <title>ACG ACQUISITION LLC acquires ACG HOSPICE and 14 more from LEGACY NATIONAL HOSPICE, LLC (AL, GA, LA, NC, OK, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=676ffffa-5d85-4f04-9a4b-79dcc0e00895"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-07-25; Facilities: ACG HOSPICE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-07-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25829e15-f268-48d6-a38b-eb84d929b737</id>
+    <title>American Healthcare REIT acquires 6 facilities in GA, SC (GA, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25829e15-f268-48d6-a38b-eb84d929b737"/>
+    <updated>2026-11-30T17:14:10.578193+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/05/american-healthcare-reit-trilogys-ma-strategy-integrated-nursing-home-al-campuses-drive-margins/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5fd09c13-3455-4366-917c-8f65fc3cce86</id>
+    <title>CFG Bank finances a facility in SC (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5fd09c13-3455-4366-917c-8f65fc3cce86"/>
+    <updated>2026-11-30T17:10:56.338723+00:00</updated>
+    <summary>Effective 2026-06-22; $20.80M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:39c361f3-d518-4553-a17f-ba9869a3b638</id>
+    <title>InvestSouth sells to Interim HealthCare (GA, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=39c361f3-d518-4553-a17f-ba9869a3b638"/>
+    <updated>2026-11-30T16:45:54.833299+00:00</updated>
+    <summary>Source: Hospice News; Source link: https://hospicenews.com/2026/01/16/interim-healthcare-acquires-its-second-largest-franchise/#:~:text=InvestSouth</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8daef0d4-d209-47b7-9b2a-41f9ce362eb3</id>
+    <title>SCGA HOSPICE INVESTMENTS LLC acquires ST. JOSEPH HOSPICE, LLC and 1 more from ST. JOSEPH HOLDINGS OF CSRA, LLC (GA, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8daef0d4-d209-47b7-9b2a-41f9ce362eb3"/>
+    <updated>2026-11-23T15:17:42.784810+00:00</updated>
+    <summary>Effective 2026-04-15; Facilities: ST. JOSEPH HOSPICE, LLC, ST. JOSEPH HOSPICE, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-scga-hospice-investments-llc-2026-04-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25b197e1-5dcc-4a2a-a425-0f100ddcf149</id>
+    <title>UNIVERSITY HEALTH SERVICES,INC acquires TRINITY HOSPICE and 1 more from EASTERN GEORGIA PARTNERSHIP LLC (GA, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25b197e1-5dcc-4a2a-a425-0f100ddcf149"/>
+    <updated>2026-11-23T15:17:38.144857+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: TRINITY HOSPICE, TRINITY HOSPICE OF AIKEN; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-university-health-services-inc-2025-12-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5cff0bee-a963-4ded-a724-e644c678921d</id>
+    <title>611 E HAMPTON SC OPCO LLC acquires a facility in SC from ANDERSON SC OPCO LLC (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5cff0bee-a963-4ded-a724-e644c678921d"/>
+    <updated>2026-10-19T21:19:57.810341+00:00</updated>
+    <summary>Effective 2025-12-31; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=425047&amp;filter%5BEFFECTIVE+DATE%5D=2025-12-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c832712a-1a03-4719-a762-80f552015fb1</id>
+    <title>National HealthCare acquires 5 facilities in TN, SC from National Health (TN, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c832712a-1a03-4719-a762-80f552015fb1"/>
+    <updated>2026-10-08T14:21:50.325113+00:00</updated>
+    <summary>Effective 2026-06-01; $50.50M; Source: Google Alerts (Gmail); Source link: https://www.stocktitan.net/sec-filings/NHC/8-k.html</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:186d7bcd-799f-4413-9ec1-dd50bf30727c</id>
+    <title>Kauhale Health acquires The Pines at Bluffton (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=186d7bcd-799f-4413-9ec1-dd50bf30727c"/>
+    <updated>2026-10-08T14:18:44.472259+00:00</updated>
+    <summary>Facilities: The Pines at Bluffton; Source: Google Alerts (Gmail); Source link: https://seniorhousingnews.com/2026/10/01/in-the-pipeline-touchmark-starts-work-in-alaska-cedarhurst-hits-milestones-in-illinois-kansas/#:~:text=The%20Pines%20at%20Bluffton</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a0129027-58b6-471e-99ea-b95751ee89cf</id>
+    <title>Sale of Aiken Rehabilitation and Care Center to a New York-based investor (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a0129027-58b6-471e-99ea-b95751ee89cf"/>
+    <updated>2026-10-08T14:18:12.818383+00:00</updated>
+    <summary>Facilities: Aiken Rehabilitation and Care Center; Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/08/skilled-nursing-dealbook-houston-nursing-home-sells-for-15m-multistate-provider-gets-30m-in-financing/#:~:text=Aiken%20Rehabilitation%20and%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9d694d27-5bbe-4ba4-8739-743eb8249d54</id>
+    <title>CC LIVING HOLDING COMPANY LLC acquires Broad Creek Care Center (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9d694d27-5bbe-4ba4-8739-743eb8249d54"/>
+    <updated>2026-09-30T20:25:07.681722+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: Broad Creek Care Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=425351&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=CC+LIVING+HOLDING+COMPANY+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3fd9b03b-48de-42f3-9da5-ed718af28838</id>
+    <title>ONE EQUITY PARTNERS VII LP acquires Greenwood Transitional Rehabilitation Unit (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3fd9b03b-48de-42f3-9da5-ed718af28838"/>
+    <updated>2026-09-30T20:25:07.561651+00:00</updated>
+    <summary>Effective 2025-11-18; Facilities: Greenwood Transitional Rehabilitation Unit; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=425388&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=ONE+EQUITY+PARTNERS+VII+LP</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e4d6278c-4902-4188-9902-7553406e1614</id>
+    <title>GEORGETOWN OPERATIONS LLC acquires a facility in SC from OAK HOLLOW OF GEORGETOWN REHABILITATION CENTER LLC (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4d6278c-4902-4188-9902-7553406e1614"/>
+    <updated>2026-09-22T15:57:26.235833+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=425048&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:44877d00-17bc-4b37-bd26-eaf60ec9bd56</id>
+    <title>SUMTER OPERATIONS LLC acquires a facility in SC from OAK HOLLOW OF SUMTER REHABILITATION CENTER, LLC (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=44877d00-17bc-4b37-bd26-eaf60ec9bd56"/>
+    <updated>2026-09-22T15:57:26.220642+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=425310&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fe7f4278-aeb6-4b08-8547-72fc8acf7bcd</id>
+    <title>515 WARLEY OPCO LLC acquires a facility in SC from HERITAGE HOME OF FLORENCE, INC (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fe7f4278-aeb6-4b08-8547-72fc8acf7bcd"/>
+    <updated>2026-09-22T15:57:25.976704+00:00</updated>
+    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=425154&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:505fce74-0e85-45f0-baff-45b04524ed58</id>
+    <title>STATE OF SOUTH CAROLINA COMPTROLLER GENERAL acquires 4 facilities in SC from SOUTH CAROLINA DEPT OF MENTAL HEALTH ACCOUNTING OFFICE (SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=505fce74-0e85-45f0-baff-45b04524ed58"/>
+    <updated>2026-09-22T15:57:25.839548+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=425003&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b0bf54ff-ebd6-4370-a681-375c7d4febbb</id>
+    <title>NHC/Op, L.P acquires 35 facilities in AL, FL, KS, KY, MO, OH, SC, TN, VA from National Health Investors (AL, FL, KS, KY, MO, OH, SC, TN, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b0bf54ff-ebd6-4370-a681-375c7d4febbb"/>
+    <updated>2026-08-11T02:27:47.938764+00:00</updated>
+    <summary>Effective 2026-07-01; $560.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/877860/000087786026000200/ex991-q22026earningsrelease.htm#:~:text=NHC%2FOp%2C%20L.P</summary>
+  </entry>
+</feed>

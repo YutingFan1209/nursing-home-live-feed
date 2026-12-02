@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (WI)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=WI"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WI.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WI</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:ae3d1480-0edb-4b7b-8539-87508d204e44</id>
+    <title>Sale of Compassus Milwaukee Metro · Buyer not disclosed (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ae3d1480-0edb-4b7b-8539-87508d204e44"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-01; Facilities: Compassus Milwaukee Metro; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-521561-2021-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4c332271-44da-47af-a7ac-3cc82a9b2f23</id>
+    <title>KKR AMERICAS FUND XII LP acquires Generations Hospice (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4c332271-44da-47af-a7ac-3cc82a9b2f23"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-29; Facilities: Generations Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-521590-2021-06-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:adb29528-1ac0-4f00-a655-7339d7aa0b9c</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires Preceptor Hospice (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=adb29528-1ac0-4f00-a655-7339d7aa0b9c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-06-01; Facilities: Preceptor Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-521593-2019-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:008edec6-bf89-480a-b2a0-9e738070c279</id>
+    <title>Sale of Beloit Regional Hospice · Buyer not disclosed (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=008edec6-bf89-480a-b2a0-9e738070c279"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-01-01; Facilities: Beloit Regional Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-521525-2016-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee7e9a45-1fa7-4fe6-a03f-452386a61cbf</id>
+    <title>MCHS HOSPITALS INC acquires MARSHFIELD MEDICAL CENTER REHAB UNIT from ST JOSEPHS HOSPITAL OF MARSHFIELD INC (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ee7e9a45-1fa7-4fe6-a03f-452386a61cbf"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2017-07-01; Facilities: MARSHFIELD MEDICAL CENTER REHAB UNIT; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-52T037-2017-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cedd156b-2219-4b69-9542-7e0e2caeda12</id>
+    <title>Control change at ASCENSION ALL SAINTS HOSPITAL (ASCENSION WISCONSIN, INC) (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cedd156b-2219-4b69-9542-7e0e2caeda12"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: ASCENSION ALL SAINTS HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#control-ascension-wisconsin-inc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ca8bb871-f230-4029-9bf4-56dcedfbb63b</id>
+    <title>Control change at THEDACARE REGIONAL MEDICAL CENTER-NEENAH INC (FROEDTERT HEALTH INC) (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ca8bb871-f230-4029-9bf4-56dcedfbb63b"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Effective 2024-01-01; Facilities: THEDACARE REGIONAL MEDICAL CENTER-NEENAH INC, THEDACARE REGIONAL MEDICAL CENTER-NEENAH INC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#control-froedtert-health-inc-2024-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd9066e6-eeb0-418c-b76f-55ee86221a48</id>
+    <title>PARTNERS GROUP ACCESS PF 882 LP acquires ST CROIX HOSPICE LOMBARD and 32 more from HIG HALCYON SMA-EQUITY LP (IA, IL, IN, KS, MI, MN, MO, NE, SD, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd9066e6-eeb0-418c-b76f-55ee86221a48"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b7cf3be7-65b0-4efc-9f86-33d9fd16d7ef</id>
+    <title>Control change at THEDACARE AT HOME (FROEDTERT THEDACARE HEALTH, INC.) (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7cf3be7-65b0-4efc-9f86-33d9fd16d7ef"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-01-01; Facilities: THEDACARE AT HOME; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-froedtert-thedacare-health-inc-2024-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:75fe5a0e-9b05-4a41-b4d4-edd37d5322c4</id>
+    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (MILWAUKEE) and 5 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75fe5a0e-9b05-4a41-b4d4-edd37d5322c4"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HEARTLAND HOSPICE (MILWAUKEE), HEARTLAND HOSPICE (GREEN BAY), HEARTLAND HOSPICE (FOND DU LAC), HEARTLAND HOSPICE (MADISON), HEARTLAND HOSPICE (CENTRAL WI); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2024-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
+    <title>HOSPICE ACQUISITION COMPANY - OHIO, LLC acquires GRACE HOSPICE and 4 more from US MEDICAL MANAGEMENT LLC (MI, OH, TX, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23724b1f-db7c-4ba8-a1ba-0b5ce0266269"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-05-23; Facilities: GRACE HOSPICE, GRACE HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-ohio-llc-2025-05-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1358cc0f-f553-4a5f-8cd8-c3119f1deb90</id>
+    <title>The Ensign Group acquires Portage County Health Care Center from Portage County (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1358cc0f-f553-4a5f-8cd8-c3119f1deb90"/>
+    <updated>2026-11-30T17:21:04.634460+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: Portage County Health Care Center; $2.70M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2025/12/reputation-vs-affordability-inside-the-sale-of-a-county-owned-nursing-home-to-ensign-amid-protests/#:~:text=Portage%20County%20Health%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:da47ab47-4f97-4c4c-b9fd-b9143e583c9e</id>
+    <title>STCH MCHS WI ACQUISITIONCO LLC acquires ST CROIX HOSPICE and 1 more from MAYO CLINIC HEALTH SYSTEM-NORTHWEST WISCONSIN REGION INC; MAYO CLINIC HEALTH SYSTEM-SOUTHWEST WISCONSIN REGION, INC. (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=da47ab47-4f97-4c4c-b9fd-b9143e583c9e"/>
+    <updated>2026-11-24T16:47:40.215707+00:00</updated>
+    <summary>Effective 2025-09-01; Facilities: ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-stch-mchs-wi-acquisitionco-llc-2025-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e4eea3b5-0350-490a-99b6-18e47582c822</id>
+    <title>PC WCM OPCO HOLDCO LLC acquires Complete Care at Maple Grove LLC (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4eea3b5-0350-490a-99b6-18e47582c822"/>
+    <updated>2026-11-11T13:40:54.713482+00:00</updated>
+    <summary>Effective 2025-02-28; Facilities: Complete Care at Maple Grove LLC; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=525276&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=PC+WCM+OPCO+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1f79ed56-37eb-4f5b-a49f-3dc74a7a745e</id>
+    <title>LTC Properties acquires a facility in WI (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1f79ed56-37eb-4f5b-a49f-3dc74a7a745e"/>
+    <updated>2026-11-04T14:59:18.060466+00:00</updated>
+    <summary>Effective 2026-09-01; $40.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2ce53ade-caef-4d8a-97f0-cb7b4a1c8a73</id>
+    <title>UW Health acquires Beaver Dam Medical Center from Sanford Health's Marshfield Clinic Health System (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2ce53ade-caef-4d8a-97f0-cb7b4a1c8a73"/>
+    <updated>2026-11-04T14:57:03.762771+00:00</updated>
+    <summary>Effective 2026-11-01; Facilities: Beaver Dam Medical Center; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/11/skilled-nursing-dealbook-uw-health-adds-medical-center-with-nursing-facility-126-bed-colorado-facility-sold/#:~:text=Beaver%20Dam%20Medical%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:816f4674-5513-4327-a2ea-a5692f13ae31</id>
+    <title>DOVE HEALTHCARE - WEST EAU CLAIRE — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=816f4674-5513-4327-a2ea-a5692f13ae31"/>
+    <updated>2026-10-27T20:21:43.230011+00:00</updated>
+    <summary>Effective 2024-01-03; Facilities: DOVE HEALTHCARE - WEST EAU CLAIRE; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c1b04644-8d16-420e-bee8-6e1b38b3ab76</id>
+    <title>Resolve at West Allis Respiratory and Rehab — UCC-1 financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c1b04644-8d16-420e-bee8-6e1b38b3ab76"/>
+    <updated>2026-10-27T20:21:42.433686+00:00</updated>
+    <summary>Effective 2026-03-24; Facilities: Resolve at West Allis Respiratory and Rehab; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ec9b3e02-dc1d-488e-ba2f-98551cc104f5</id>
+    <title>DOVE HEALTHCARE - SPOONER — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ec9b3e02-dc1d-488e-ba2f-98551cc104f5"/>
+    <updated>2026-10-27T20:21:42.367833+00:00</updated>
+    <summary>Effective 2024-05-07; Facilities: DOVE HEALTHCARE - SPOONER; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:05417665-9af1-4c47-94be-3e49e48b4d24</id>
+    <title>DOVE HEALTHCARE - SOUTH EAU CLAIRE — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=05417665-9af1-4c47-94be-3e49e48b4d24"/>
+    <updated>2026-10-27T20:21:42.348392+00:00</updated>
+    <summary>Effective 2024-01-03; Facilities: DOVE HEALTHCARE - SOUTH EAU CLAIRE; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c1e141de-1f5a-47cc-8048-984c23541acf</id>
+    <title>Serenity Spring Senior Living at Scandia Village — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c1e141de-1f5a-47cc-8048-984c23541acf"/>
+    <updated>2026-10-27T20:21:42.330611+00:00</updated>
+    <summary>Effective 2024-01-30; Facilities: Serenity Spring Senior Living at Scandia Village; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f7f73edb-d05f-41cb-a760-c75ad0ee6d04</id>
+    <title>SHELL LAKE HEALTH CARE CENTER — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f7f73edb-d05f-41cb-a760-c75ad0ee6d04"/>
+    <updated>2026-10-27T20:21:42.316668+00:00</updated>
+    <summary>Effective 2021-09-22; Facilities: SHELL LAKE HEALTH CARE CENTER; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a5ae4cb2-ab4b-4e23-8214-aac40bbe22c7</id>
+    <title>CARE AND REHAB - CUMBERLAND — UCC-1 financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5ae4cb2-ab4b-4e23-8214-aac40bbe22c7"/>
+    <updated>2026-10-27T20:21:41.541809+00:00</updated>
+    <summary>Effective 2021-12-09; Facilities: CARE AND REHAB - CUMBERLAND; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c4f3de96-412e-4014-be29-367b23f33f39</id>
+    <title>Samaritan Nursing and Rehab — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4f3de96-412e-4014-be29-367b23f33f39"/>
+    <updated>2026-10-27T20:21:41.531001+00:00</updated>
+    <summary>Effective 2024-07-17; Facilities: Samaritan Nursing and Rehab; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bc6cd694-820a-43e0-a433-01a6066c7df6</id>
+    <title>DOVE HEALTHCARE - RICE LAKE — UCC-1 financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bc6cd694-820a-43e0-a433-01a6066c7df6"/>
+    <updated>2026-10-27T20:21:41.502733+00:00</updated>
+    <summary>Effective 2026-05-26; Facilities: DOVE HEALTHCARE - RICE LAKE; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:63b617aa-56c0-4557-bfd2-35b3999b51f4</id>
+    <title>HERITAGE LAKESIDE — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=63b617aa-56c0-4557-bfd2-35b3999b51f4"/>
+    <updated>2026-10-27T20:21:41.478466+00:00</updated>
+    <summary>Effective 2020-12-15; Facilities: HERITAGE LAKESIDE; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25a2f1d8-436e-4a59-b510-51cc26819f32</id>
+    <title>DOVE HEALTHCARE - REGIONAL VENT CENTER — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25a2f1d8-436e-4a59-b510-51cc26819f32"/>
+    <updated>2026-10-27T20:21:41.465524+00:00</updated>
+    <summary>Effective 2024-01-03; Facilities: DOVE HEALTHCARE - REGIONAL VENT CENTER; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5446ba37-bcaa-4460-b577-0562a7526416</id>
+    <title>Edenbrook of Platteville — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5446ba37-bcaa-4460-b577-0562a7526416"/>
+    <updated>2026-10-27T20:21:41.444097+00:00</updated>
+    <summary>Effective 2023-07-05; Facilities: Edenbrook of Platteville; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:58fe08dd-f161-4e0c-bb32-171d3e275541</id>
+    <title>DOVE HEALTHCARE - OSSEO — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=58fe08dd-f161-4e0c-bb32-171d3e275541"/>
+    <updated>2026-10-27T20:21:41.399201+00:00</updated>
+    <summary>Effective 2024-01-03; Facilities: DOVE HEALTHCARE - OSSEO; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1aada73-7cc2-4e2b-9121-4f3dbc8d784d</id>
+    <title>Medical Suites at Oak Creek (The) — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1aada73-7cc2-4e2b-9121-4f3dbc8d784d"/>
+    <updated>2026-10-27T20:21:41.352229+00:00</updated>
+    <summary>Effective 2024-06-03; Facilities: Medical Suites at Oak Creek (The); Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0eaf6999-0fbf-4b77-85a9-ecb7aa591a40</id>
+    <title>Wisconsin Rapids Health Services — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0eaf6999-0fbf-4b77-85a9-ecb7aa591a40"/>
+    <updated>2026-10-27T20:21:41.339049+00:00</updated>
+    <summary>Effective 2019-12-03; Facilities: Wisconsin Rapids Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2609ee23-8810-4761-b186-448555014fb9</id>
+    <title>Wisconsin Dells Health Services — UCC-3 amendment (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2609ee23-8810-4761-b186-448555014fb9"/>
+    <updated>2026-10-27T20:21:40.054508+00:00</updated>
+    <summary>Effective 2017-11-08; Facilities: Wisconsin Dells Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:08beafd2-84e0-4470-8060-507ad06161a7</id>
+    <title>NSH WILLIAMS BAY-SHERWOOD LLC — UCC-1 financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08beafd2-84e0-4470-8060-507ad06161a7"/>
+    <updated>2026-10-27T20:21:38.894681+00:00</updated>
+    <summary>Effective 2019-11-08; Facilities: NSH WILLIAMS BAY-SHERWOOD LLC; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4679c3e8-f0c6-4da9-8a66-62fd97464fbe</id>
+    <title>WILLIAMS BAY HEALTH SERVICES — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4679c3e8-f0c6-4da9-8a66-62fd97464fbe"/>
+    <updated>2026-10-27T20:21:38.886597+00:00</updated>
+    <summary>Effective 2019-12-03; Facilities: WILLIAMS BAY HEALTH SERVICES; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b757ad35-2f8f-47ac-a369-3a2c721b7e10</id>
+    <title>WAUSAU MANOR HEALTH SERVICES — UCC-3 amendment (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b757ad35-2f8f-47ac-a369-3a2c721b7e10"/>
+    <updated>2026-10-27T20:21:38.869693+00:00</updated>
+    <summary>Effective 2017-09-29; Facilities: WAUSAU MANOR HEALTH SERVICES; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5f5f16e2-4d7c-42c1-905f-8c0d75cfed53</id>
+    <title>Hamilton Health Services — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5f5f16e2-4d7c-42c1-905f-8c0d75cfed53"/>
+    <updated>2026-10-27T20:21:38.279734+00:00</updated>
+    <summary>Effective 2019-12-03; Facilities: Hamilton Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5b37b268-71e5-4677-bf67-bf308fa87436</id>
+    <title>NSH TWO RIVERS- NORTHLAND LLC — UCC-1 financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5b37b268-71e5-4677-bf67-bf308fa87436"/>
+    <updated>2026-10-27T20:21:37.136679+00:00</updated>
+    <summary>Effective 2019-11-08; Facilities: NSH TWO RIVERS- NORTHLAND LLC; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:35187aad-7a4e-4e44-88d4-d3ca4e25710f</id>
+    <title>Sunrise Health Services — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=35187aad-7a4e-4e44-88d4-d3ca4e25710f"/>
+    <updated>2026-10-27T20:21:37.089333+00:00</updated>
+    <summary>Effective 2017-09-29; Facilities: Sunrise Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:750ff1a9-142b-4705-b36f-d9130dc2e72a</id>
+    <title>LAKE COUNTRY HEALTH SERVICES — UCC-3 amendment (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=750ff1a9-142b-4705-b36f-d9130dc2e72a"/>
+    <updated>2026-10-27T20:21:37.057163+00:00</updated>
+    <summary>Effective 2017-09-29; Facilities: LAKE COUNTRY HEALTH SERVICES; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:990ab1d0-c49c-445b-958f-9a293761bdf0</id>
+    <title>NSH STEVENS POINT-RIVER VIEW LLC — UCC-1 financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=990ab1d0-c49c-445b-958f-9a293761bdf0"/>
+    <updated>2026-10-27T20:21:35.835874+00:00</updated>
+    <summary>Effective 2019-12-03; Facilities: NSH STEVENS POINT-RIVER VIEW LLC; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cff12549-cf1c-4f99-82fd-298b0892503c</id>
+    <title>NSH STEVENS POINT-MANOR LLC — UCC-1 financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cff12549-cf1c-4f99-82fd-298b0892503c"/>
+    <updated>2026-10-27T20:21:35.279104+00:00</updated>
+    <summary>Effective 2019-11-08; Facilities: NSH STEVENS POINT-MANOR LLC; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ed426af1-da6e-41db-bfcf-9c675a5dc151</id>
+    <title>WILLOWCREST HEALTH SERVICES — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ed426af1-da6e-41db-bfcf-9c675a5dc151"/>
+    <updated>2026-10-27T20:21:35.235839+00:00</updated>
+    <summary>Effective 2017-09-29; Facilities: WILLOWCREST HEALTH SERVICES; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f167a348-905e-42c6-8561-7854b2073d5d</id>
+    <title>Soldiers Grove Health Services — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f167a348-905e-42c6-8561-7854b2073d5d"/>
+    <updated>2026-10-27T20:21:35.209874+00:00</updated>
+    <summary>Effective 2018-01-31; Facilities: Soldiers Grove Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8768b719-e735-44fe-854b-15721477b3d2</id>
+    <title>Sheboygan Health Services — UCC-3 amendment (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8768b719-e735-44fe-854b-15721477b3d2"/>
+    <updated>2026-10-27T20:21:35.200406+00:00</updated>
+    <summary>Effective 2017-11-08; Facilities: Sheboygan Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:79acfa5d-5b74-42ef-8be6-105b11973693</id>
+    <title>Evergreen Health Services — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=79acfa5d-5b74-42ef-8be6-105b11973693"/>
+    <updated>2026-10-27T20:21:35.168147+00:00</updated>
+    <summary>Effective 2019-11-08; Facilities: Evergreen Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:95b71887-e2ca-4f9a-9f02-b516a5ce7a28</id>
+    <title>Birch Hill Health Services — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=95b71887-e2ca-4f9a-9f02-b516a5ce7a28"/>
+    <updated>2026-10-27T20:21:35.148602+00:00</updated>
+    <summary>Effective 2019-12-03; Facilities: Birch Hill Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a1cfe5c5-1664-4dfb-944d-c5c7318aba08</id>
+    <title>RIB LAKE HEALTH SERVICES — UCC-3 amendment (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a1cfe5c5-1664-4dfb-944d-c5c7318aba08"/>
+    <updated>2026-10-27T20:21:35.104298+00:00</updated>
+    <summary>Effective 2017-11-08; Facilities: RIB LAKE HEALTH SERVICES; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c8dc0dca-9798-4cd9-92b7-817baae61b59</id>
+    <title>Heritage Health Services — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c8dc0dca-9798-4cd9-92b7-817baae61b59"/>
+    <updated>2026-10-27T20:21:35.047618+00:00</updated>
+    <summary>Effective 2017-09-29; Facilities: Heritage Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7ad1c2b0-13c2-4cf6-9b0c-9ffd7c4dc042</id>
+    <title>Plymouth Health Services — acquisition financing (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ad1c2b0-13c2-4cf6-9b0c-9ffd7c4dc042"/>
+    <updated>2026-10-27T20:21:34.046247+00:00</updated>
+    <summary>Effective 2019-11-08; Facilities: Plymouth Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
+  </entry>
+</feed>

@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (WA)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=WA"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WA.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WA</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:a01b7a64-f8ae-40bd-bf2b-a14466924655</id>
+    <title>Sale of Central Washington Hospital Homecare Services · Buyer not disclosed (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a01b7a64-f8ae-40bd-bf2b-a14466924655"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-01; Facilities: Central Washington Hospital Homecare Services; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-501516-2016-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:54665a2e-d660-4ab4-bcad-80ce3f20f1d1</id>
+    <title>PROVIDENCE HEALTH &amp; SERVICES- WASHINGTON acquires PROVIDENCE ST LUKES REHABILITATION MEDICAL CENTER from INLAND NORTHWEST HEALTH SERVICES (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=54665a2e-d660-4ab4-bcad-80ce3f20f1d1"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2021-01-01; Facilities: PROVIDENCE ST LUKES REHABILITATION MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-503025-2021-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:41c3dc97-6885-406a-8f61-0533b0070de9</id>
+    <title>LOURDES HOSPITAL LLC acquires LOURDES HEALTH from OUR LADY OF LOURDES HEALTH CENTER (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=41c3dc97-6885-406a-8f61-0533b0070de9"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2018-09-01; Facilities: LOURDES HEALTH; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-50R337-2018-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2d1bffdc-4376-4d30-9411-aac288d0642f</id>
+    <title>Control change at PROVIDENCE HOSPICE SPOKANE (FC COMPASSUS LLC) (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2d1bffdc-4376-4d30-9411-aac288d0642f"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-05-01; Facilities: PROVIDENCE HOSPICE SPOKANE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-fc-compassus-llc-2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d252f470-dcb6-45e6-bfe0-e3724ad64ece</id>
+    <title>CP SNOHOMISH CO WA HOLDINGS LLC acquires PROVIDENCE AT HOME WITH COMPASSUS, SNOHOMISH COUNTY from PROVIDENCE HEALTH &amp; SERVICES - WASHINGTON (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d252f470-dcb6-45e6-bfe0-e3724ad64ece"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-02-27; Facilities: PROVIDENCE AT HOME WITH COMPASSUS, SNOHOMISH COUNTY; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cp-snohomish-co-wa-holdings-llc-2025-02-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1bcb279c-ce5b-44d5-bc50-67aa568dc96f</id>
+    <title>CP SOUND WA HOLDINGS LLC acquires PROVIDENCE AT HOME WITH COMPASSUS, PUGET SOUND SOUTH from PROVIDENCE HEALTH &amp; SERVICES - WASHINGTON (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1bcb279c-ce5b-44d5-bc50-67aa568dc96f"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-02-27; Facilities: PROVIDENCE AT HOME WITH COMPASSUS, PUGET SOUND SOUTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cp-sound-wa-holdings-llc-2025-02-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a009009b-99fb-4de5-bff3-19aa180ffb73</id>
+    <title>US Healthcare Group acquires Supersonic Portfolio (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a009009b-99fb-4de5-bff3-19aa180ffb73"/>
+    <updated>2026-11-30T17:20:32.773629+00:00</updated>
+    <summary>Effective 2025-12-08; Facilities: Supersonic Portfolio; $43.50M; $43.50M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-intelycare-acquires-carerev-to-create-workforce-staffing-powerhouse-for-clinical-labor-3-snf-washington-portfolio-sold/#:~:text=Supersonic%20Portfolio</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:eace4148-60a9-46ac-b52d-0e100aea364f</id>
+    <title>Sale of Arcadia Medical Resort of Parkside (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eace4148-60a9-46ac-b52d-0e100aea364f"/>
+    <updated>2026-11-30T17:17:18.337450+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: Arcadia Medical Resort of Parkside; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-welltower-affiliated-nursing-homes-sell-for-82-4m-multi-state-deal-secures-51-2m-in-financing/#:~:text=Arcadia%20Medical%20Resort%20of%20Parkside</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:107ec775-c2bf-4265-a3bd-3e5753ff83d0</id>
+    <title>CFG Bank finances acquisition of a facility in WA (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=107ec775-c2bf-4265-a3bd-3e5753ff83d0"/>
+    <updated>2026-11-30T17:10:56.338723+00:00</updated>
+    <summary>Effective 2026-08-04; $9.30M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:93c0f41a-86eb-40ea-bd31-e461dccb324c</id>
+    <title>Control change at Heart to Heart Hospice (Heart to Heart Hospice) (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93c0f41a-86eb-40ea-bd31-e461dccb324c"/>
+    <updated>2026-11-25T15:31:47.304370+00:00</updated>
+    <summary>Facilities: Heart to Heart Hospice; Source: Washington DOH Certificate of Need Projects; Source link: https://doh.wa.gov/licenses-permits-and-certificates/facilities-z/certificate-need/project-status#project-DOR27-08</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:952c3054-3f87-4000-bfb9-ced30e048952</id>
+    <title>SUNBRIDGE HEALTHCARE LLC sells Columbia Crest Post Acute · Buyer not disclosed (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=952c3054-3f87-4000-bfb9-ced30e048952"/>
+    <updated>2026-11-16T18:13:47.049291+00:00</updated>
+    <summary>Facilities: Columbia Crest Post Acute; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/NHPubLookup.aspx#licensee-505320-licence-1766</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9b04d906-dc72-4682-8032-4986e6adc188</id>
+    <title>Hyatt Family Facilities sells Emerson Health &amp; Rehabilitation · Buyer not disclosed (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9b04d906-dc72-4682-8032-4986e6adc188"/>
+    <updated>2026-11-12T15:43:38.268040+00:00</updated>
+    <summary>Facilities: Emerson Health &amp; Rehabilitation; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/NHPubLookup.aspx#licensee-505441-licence-1762</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c837d243-4b3a-475a-bbbb-cd7e343777eb</id>
+    <title>Hyatt Family Facilities sells Landmark Care and Rehabilitation · Buyer not disclosed (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c837d243-4b3a-475a-bbbb-cd7e343777eb"/>
+    <updated>2026-11-12T15:43:38.261938+00:00</updated>
+    <summary>Facilities: Landmark Care and Rehabilitation; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/NHPubLookup.aspx#licensee-505086-licence-1760</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d74e5bf5-53ab-4254-8673-4621fccc036f</id>
+    <title>Hyatt Family Facilities sells Soundview Rehabilitation and Health Care · Buyer not disclosed (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d74e5bf5-53ab-4254-8673-4621fccc036f"/>
+    <updated>2026-11-12T15:43:38.255927+00:00</updated>
+    <summary>Facilities: Soundview Rehabilitation and Health Care; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/NHPubLookup.aspx#licensee-505216-licence-1759</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:921bc1b9-ff85-4891-a60f-e2983f913504</id>
+    <title>Parkside Care LLC acquires Parkside Care from Prest Op LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=921bc1b9-ff85-4891-a60f-e2983f913504"/>
+    <updated>2026-11-12T15:43:38.231834+00:00</updated>
+    <summary>Facilities: Parkside Care; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/NHPubLookup.aspx#licensee-505401-licence-1748</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e766e90e-2551-4ec3-87a1-c2dadd3dd91e</id>
+    <title>Kapalua Beach, LLC acquires Bellevue Post Acute from EVERGREEN WASHINGTON HEALTHCARE GREENWOOD, L.L.C. (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e766e90e-2551-4ec3-87a1-c2dadd3dd91e"/>
+    <updated>2026-11-11T13:26:07.502128+00:00</updated>
+    <summary>Effective 2025-06-01; Facilities: Bellevue Post Acute; Source: Washington DSHS Nursing Home Locator; Source link: https://doh.wa.gov/sites/default/files/2025-06/CN25-28.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:edf4a571-d9a1-4086-9db7-f3ca342e8e3c</id>
+    <title>Wailea Beach LLC acquires Sequim Bay Post Acute (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=edf4a571-d9a1-4086-9db7-f3ca342e8e3c"/>
+    <updated>2026-11-11T13:26:07.493617+00:00</updated>
+    <summary>Effective 2025-06-01; Facilities: Sequim Bay Post Acute; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/RCSForms/NH/1732/enforcement%20letters/2026/Sequim%20Bay%20Post%20Acute%20COOC%20Hx%20Ltr%20E%20prior%20E%2010%2026%2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6ee4aeea-84db-443b-be30-b9b8f407e25b</id>
+    <title>Malibu Beach LLC acquires Port Washington Post Acute (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6ee4aeea-84db-443b-be30-b9b8f407e25b"/>
+    <updated>2026-11-11T13:26:07.474632+00:00</updated>
+    <summary>Effective 2025-06-01; Facilities: Port Washington Post Acute; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/RCSForms/NH/1730/enforcement%20letters/2026/Port%20Washington%20Post%20Acute%20COOC%20Hx%20Ltr%20G%20prior%20D%20prior%20E%20Prior%20D%20prior%20F%20prior%20D%20GG%20w%20CF%209%2016%2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2baf50ca-6c2b-47a8-bf9a-f9a508a784fe</id>
+    <title>Willow Springs SNF Operations LLC acquires Apple Valley Health &amp; Rehabilitation from WILLOW SPRINGS CARE (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2baf50ca-6c2b-47a8-bf9a-f9a508a784fe"/>
+    <updated>2026-11-10T18:28:56.920453+00:00</updated>
+    <summary>Facilities: Apple Valley Health &amp; Rehabilitation; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/RCSForms/NH/1763/enforcement%20letters/2026/Apple%20Valley%20Health%20%20Rehabilitation%20G%20w%20CF%2010%208%2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:552640d3-84c2-459a-8e27-4064b23d6af7</id>
+    <title>Shuksan SNF Operations LLC acquires Rock Hill Health &amp; Rehabilitation from Hyatt Family Facilities (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=552640d3-84c2-459a-8e27-4064b23d6af7"/>
+    <updated>2026-11-10T18:28:56.906330+00:00</updated>
+    <summary>Facilities: Rock Hill Health &amp; Rehabilitation; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/RCSForms/NH/1761/enforcement%20letters/2026/Rock%20Hill%20Health%20%20Rehabilitation%20COOC%20Hx%20Ltr%20D%20prior%20F%20LSC%20OOC%207%2015%2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a8a3c0a7-0906-4c6e-a86f-63a86daeb1bc</id>
+    <title>Kaanapali Beach, LLC acquires Puyallup Post Acute from PUYALLUP CARE CENTER, INC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a8a3c0a7-0906-4c6e-a86f-63a86daeb1bc"/>
+    <updated>2026-11-10T18:28:56.880468+00:00</updated>
+    <summary>Facilities: Puyallup Post Acute; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/RCSForms/NH/1755/enforcement%20letters/2026/Puyallup%20Post%20Acute%20FP%20without%20CF%2010%2014%2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7061beb0-39a4-4320-bcb2-cd25bdf317fa</id>
+    <title>WILLAPA HARBOR CARE LLC acquires a facility in WA from WILLAPA NURSING &amp; REHAB LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7061beb0-39a4-4320-bcb2-cd25bdf317fa"/>
+    <updated>2026-10-19T21:19:56.907503+00:00</updated>
+    <summary>Effective 2025-05-21; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505349&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0623ab4a-987f-498c-8f45-d3cafe7df9fc</id>
+    <title>The Ensign Group acquires 4 facilities in WA (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0623ab4a-987f-498c-8f45-d3cafe7df9fc"/>
+    <updated>2026-10-05T21:09:23.808319+00:00</updated>
+    <summary>Effective 2026-10-01; Source: Google Alerts (Gmail); Source link: https://www.investing.com/news/company-news/ensign-group-acquires-20-healthcare-facilities-across-four-states-93CH-4929354#:~:text=The%20Ensign%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:76f8a7b5-5af9-44fd-870a-805a358d0c4b</id>
+    <title>AVALON HOLDCO EQUITIES, L.L.C. acquires Avalon Healthcare Bellingham from AVALON HOLDING INC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76f8a7b5-5af9-44fd-870a-805a358d0c4b"/>
+    <updated>2026-09-30T20:25:07.677195+00:00</updated>
+    <summary>Effective 2026-04-15; Facilities: Avalon Healthcare Bellingham; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=505296&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=AVALON+HOLDCO+EQUITIES%2C+L.L.C.</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e6c6b5e9-9489-426f-93c0-b6dce9de2f86</id>
+    <title>LUNA VEGA HEALTHCARE LLC acquires a facility in WA from PROVIDENCE HEALTH &amp; SERVICES WASHINGTON (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e6c6b5e9-9489-426f-93c0-b6dce9de2f86"/>
+    <updated>2026-09-22T15:57:25.761429+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505418&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:54d32138-e2e3-4edb-b8e3-407587b57f89</id>
+    <title>RENTON SNF HEALTHCARE LLC acquires a facility in WA from MISSION HEALTHCARE AT BELLEVUE JOINT VENTURE (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=54d32138-e2e3-4edb-b8e3-407587b57f89"/>
+    <updated>2026-09-22T15:57:25.639697+00:00</updated>
+    <summary>Effective 2025-01-10; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505532&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a5b47b25-380f-470b-b305-fc9aaeb5a25a</id>
+    <title>WOODARD SNF OPERATIONS LLC acquires a facility in WA from PROVIDENCE HEALTH &amp; SERVICES WASHINGTON (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5b47b25-380f-470b-b305-fc9aaeb5a25a"/>
+    <updated>2026-09-22T15:57:25.555484+00:00</updated>
+    <summary>Effective 2025-04-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505387&amp;filter%5BEFFECTIVE+DATE%5D=2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4eaa194b-0d81-42de-8b45-3b338754593a</id>
+    <title>FH SNF OPERATIONS LLC acquires a facility in WA from FOSS HOME &amp; VILLAGE (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4eaa194b-0d81-42de-8b45-3b338754593a"/>
+    <updated>2026-09-22T15:57:25.274744+00:00</updated>
+    <summary>Effective 2025-04-22; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505416&amp;filter%5BEFFECTIVE+DATE%5D=2025-04-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7329c324-b2cc-4dd6-902b-49ec588b9735</id>
+    <title>FIR LANE CARE LLC acquires a facility in WA from FIR LANE HEALTH-SHELTON,LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7329c324-b2cc-4dd6-902b-49ec588b9735"/>
+    <updated>2026-09-22T15:57:25.121120+00:00</updated>
+    <summary>Effective 2025-05-21; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505230&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a33bde84-3172-4136-9825-c806babf4b12</id>
+    <title>DOHENY BEACH, LLC acquires a facility in WA from OTHELLO NURSING &amp; REHAB LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a33bde84-3172-4136-9825-c806babf4b12"/>
+    <updated>2026-09-22T15:57:25.115661+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505255&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:292a79d5-1ab3-48f5-8801-fae32f2de5b4</id>
+    <title>WESTWARDS BEACH, LLC acquires a facility in WA from PULLMAN NURSING &amp; REHAB LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=292a79d5-1ab3-48f5-8801-fae32f2de5b4"/>
+    <updated>2026-09-22T15:57:25.110186+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505246&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6b05f53f-4204-4b67-b447-4d1f02305446</id>
+    <title>THREE RIVERS CARE LLC acquires a facility in WA from RIVERSIDE NURSING - CENTRALIA LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6b05f53f-4204-4b67-b447-4d1f02305446"/>
+    <updated>2026-09-22T15:57:25.036569+00:00</updated>
+    <summary>Effective 2025-05-21; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505536&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e7bb64f2-fd0e-4bc4-b3b5-fc05c2856c9c</id>
+    <title>SPOKANE FALLS CARE LLC acquires a facility in WA from FRANKLIN HILLS HEALTH - SPOKANE, LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e7bb64f2-fd0e-4bc4-b3b5-fc05c2856c9c"/>
+    <updated>2026-09-22T15:57:24.917365+00:00</updated>
+    <summary>Effective 2025-05-21; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505024&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5faf3aa4-15fe-49b4-b7b6-1a01d16613b6</id>
+    <title>AURORA VALLEY CARE LLC acquires a facility in WA from GARDENS ON UNIVERSITY- SPOKANE VALLEY, LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5faf3aa4-15fe-49b4-b7b6-1a01d16613b6"/>
+    <updated>2026-09-22T15:57:24.870568+00:00</updated>
+    <summary>Effective 2025-05-21; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505114&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3b624019-a1ed-428b-9396-6d2b9036f336</id>
+    <title>CARDIFF BEACH, LLC acquires a facility in WA from CRESTWOOD CONVALESCENT - PORT ANGELES, LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b624019-a1ed-428b-9396-6d2b9036f336"/>
+    <updated>2026-09-22T15:57:24.831367+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505185&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:40878780-da67-45a0-bf64-ae23579ece74</id>
+    <title>RINCON BEACH, LLC acquires a facility in WA from BREMERTON HEALTH, LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=40878780-da67-45a0-bf64-ae23579ece74"/>
+    <updated>2026-09-22T15:57:24.820061+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505123&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d944f658-f1ba-49e6-8256-49eba0aa0e94</id>
+    <title>SALT CREEK BEACH, LLC acquires a facility in WA from ALDERCREST HEALTH - EDMONDS, LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d944f658-f1ba-49e6-8256-49eba0aa0e94"/>
+    <updated>2026-09-22T15:57:24.814481+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505236&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d9bbab9a-3802-452e-ad4a-9ac64159f41a</id>
+    <title>LAST EMPIRE HEALTHCARE LLC acquires a facility in WA from PROVIDENCE HEALTH &amp; SERVICES - WASHINGTON (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d9bbab9a-3802-452e-ad4a-9ac64159f41a"/>
+    <updated>2026-09-22T15:57:24.330499+00:00</updated>
+    <summary>Effective 2025-03-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505414&amp;filter%5BEFFECTIVE+DATE%5D=2025-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:750667ed-131d-4368-bf3b-3ad1f7a09bdb</id>
+    <title>CASCADES AT THORNTON CREEK LLC acquires a facility in WA from SAINT ANNE CORPORATION (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=750667ed-131d-4368-bf3b-3ad1f7a09bdb"/>
+    <updated>2026-09-22T15:55:49.620510+00:00</updated>
+    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505417B&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:480458c7-a8a7-40e0-9c5f-cfe9d0461456</id>
+    <title>AVALON HEALTHCARE - TACOMA LLC acquires a facility in WA from HERITAGE REHAB, LLC (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=480458c7-a8a7-40e0-9c5f-cfe9d0461456"/>
+    <updated>2026-09-22T15:55:49.541295+00:00</updated>
+    <summary>Effective 2025-03-12; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=505183&amp;filter%5BEFFECTIVE+DATE%5D=2025-03-12</summary>
+  </entry>
+</feed>

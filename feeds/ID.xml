@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (ID)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=ID"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ID.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ID</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:f1b75744-9dc8-4ddd-8397-d0cb7c544edc</id>
+    <title>ZAMWELL GROUP LLC acquires If Hospice Opco Llc (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1b75744-9dc8-4ddd-8397-d0cb7c544edc"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2022-01-31; Facilities: If Hospice Opco Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-131566-2022-01-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:21ba4f97-b9f4-4431-a1d4-53b57f3726d3</id>
+    <title>Sale of St Joseph Regional Medical Center Hospice · Buyer not disclosed (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=21ba4f97-b9f4-4431-a1d4-53b57f3726d3"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-05-01; Facilities: St Joseph Regional Medical Center Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-131528-2017-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:74f67438-82a8-4576-bd55-595ef405e97c</id>
+    <title>Sale of River City Hospice · Buyer not disclosed (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=74f67438-82a8-4576-bd55-595ef405e97c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-12-23; Facilities: River City Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-131561-2016-12-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:86b7e53f-8d43-4170-96ff-de75ce760d31</id>
+    <title>Sale of Alliance Hospice Of Idaho · Buyer not disclosed (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=86b7e53f-8d43-4170-96ff-de75ce760d31"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-12-21; Facilities: Alliance Hospice Of Idaho; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-131544-2016-12-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7c126981-9ae6-46c6-ae00-c5694453ac5d</id>
+    <title>Sale of Avalon Hospice · Buyer not disclosed (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7c126981-9ae6-46c6-ae00-c5694453ac5d"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-01-29; Facilities: Avalon Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-131569-2016-01-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf2268d5-02f3-4ca5-90c2-c53379f81648</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOSPICE and 40 more from DEERFIELD MANAGEMENT COMPANY LP (AK, AL, AR, AZ, GA, ID, LA, MS, MT, NM, TN, TX, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf2268d5-02f3-4ca5-90c2-c53379f81648"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:83035601-7b3d-4b59-b1b5-35675ca79bb1</id>
+    <title>DLB LEGACY LLC acquires TERRACE HOSPICE from TERRACE HOLDINGS LLC (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=83035601-7b3d-4b59-b1b5-35675ca79bb1"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-01-28; Facilities: TERRACE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-dlb-legacy-llc-2025-01-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:11302d29-2fcb-461c-84dc-834e8477a1ce</id>
+    <title>LHM MAN HHH LLC acquires ASPEN RIDGE HOSPICE and 10 more from NEW AHC HOLDINGS, LLC (AZ, CO, ID, KS, MO, NM, NV, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11302d29-2fcb-461c-84dc-834e8477a1ce"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-07-01; Facilities: ASPEN RIDGE HOSPICE, AHC HOME HEALTH OF ARIZONA, LLC, AHC HOME HEALTH OF LAS VEGAS LLC, AHC HOME HEALTH OF COEUR D ALENE LLC, AHC HOME HEALTH OF KANSAS CITY LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lhm-man-hhh-llc-2024-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c707c97c-3c55-4436-9713-cfe9d4a7408b</id>
+    <title>THE PENNANT GROUP INC acquires BLUEBIRD HOSPICE LLC from CASCADIA HHH JV, LLC (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c707c97c-3c55-4436-9713-cfe9d4a7408b"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2023-06-16; Facilities: BLUEBIRD HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-the-pennant-group-inc-2023-06-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd7e039d-bd90-49e5-ba16-874eeb5ac7a9</id>
+    <title>HOPESPRING PARTNERS LLC acquires DOCTOR'S HOSPICE OF IDAHO LLC (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd7e039d-bd90-49e5-ba16-874eeb5ac7a9"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-11-01; Facilities: DOCTOR'S HOSPICE OF IDAHO LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hopespring-partners-llc-2024-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c4b973f0-3179-476a-a1a1-030e2760cd94</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires HORIZON HOSPICE WEST from NORTHWEST HOSPICE, LLC (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4b973f0-3179-476a-a1a1-030e2760cd94"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-08-01; Facilities: HORIZON HOSPICE WEST; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2024-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2d069a46-9be5-4c69-b51f-136739f5206d</id>
+    <title>EDGEWOOD OPCO LLC acquires ONESOURCE HPC LLC from HBB INVESTMENTS LLC (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2d069a46-9be5-4c69-b51f-136739f5206d"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-06-01; Facilities: ONESOURCE HPC LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-edgewood-opco-llc-2023-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7bcfec56-5d70-4646-8254-3c874e7b11a2</id>
+    <title>ASPEN HEALTHCARE MIDCO HOLDINGS LLC acquires ASPEN HOSPICE and 3 more from LIAHONA INC (AZ, ID, TX, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7bcfec56-5d70-4646-8254-3c874e7b11a2"/>
+    <updated>2026-11-23T15:17:37.675563+00:00</updated>
+    <summary>Effective 2025-12-15; Facilities: ASPEN HOSPICE, ASPEN HOME HEALTH AND HOSPICE, UTAH HOME HEALTH AND HOSPICE LLC, ASPEN HOSPICE AND PALLIATIVE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-aspen-healthcare-midco-holdings-llc-2025-12-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:93581692-a97e-4dca-9d06-323b27c40eee</id>
+    <title>RMC ENTERPRISES LLC acquires Sunterra Springs Riverview and 3 more (ID, MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93581692-a97e-4dca-9d06-323b27c40eee"/>
+    <updated>2026-11-11T13:40:54.755914+00:00</updated>
+    <summary>Effective 2025-04-01; Facilities: Sunterra Springs Riverview, SUNTERRA SPRINGS INDEPENDENCE, SUNTERRA SPRINGS SPRINGFIELD, SUNTERRA SPRINGS DARDENNE PRAIRIE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=135139&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=RMC+ENTERPRISES+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:680fbfd6-2be2-4cff-999f-3b67fe453f7c</id>
+    <title>TANABELL HEALTH SERVICES, INC. — UCC-1 financing (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=680fbfd6-2be2-4cff-999f-3b67fe453f7c"/>
+    <updated>2026-10-21T15:45:22.393802+00:00</updated>
+    <summary>Effective 2025-04-02; Facilities: TANABELL HEALTH SERVICES, INC.; Source: State UCC-1 Filings; Source link: https://sosbiz.idaho.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3b50d8a0-399e-4547-80b1-694a362c67ce</id>
+    <title>CASCADIA HEALTHCARE, LLC — UCC-1 financing (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b50d8a0-399e-4547-80b1-694a362c67ce"/>
+    <updated>2026-10-21T15:45:21.933720+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: CASCADIA HEALTHCARE, LLC; Source: State UCC-1 Filings; Source link: https://sosbiz.idaho.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e8923c8a-5ef8-4703-91ba-dad71ad3164b</id>
+    <title>Bingham Memorial Skilled Nursing &amp; Rehabilitation — UCC-1 financing (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e8923c8a-5ef8-4703-91ba-dad71ad3164b"/>
+    <updated>2026-10-21T15:45:20.992218+00:00</updated>
+    <summary>Effective 2026-02-15; Facilities: Bingham Memorial Skilled Nursing &amp; Rehabilitation; Source: State UCC-1 Filings; Source link: https://sosbiz.idaho.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:886e584e-d8e8-47e0-8383-4ab9474671cb</id>
+    <title>RUSSET RIDGE HEALTHCARE LLC acquires a facility in ID from BOISE NURSING AND REHAB CENTER LLC (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=886e584e-d8e8-47e0-8383-4ab9474671cb"/>
+    <updated>2026-09-22T15:57:25.735510+00:00</updated>
+    <summary>Effective 2025-07-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=135098&amp;filter%5BEFFECTIVE+DATE%5D=2025-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5d438466-b237-487a-9801-a75cbcf52155</id>
+    <title>MASON PARK HEALTHCARE, INC. acquires a facility in ID from SILVER RIDGE CARE LLC (ID)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5d438466-b237-487a-9801-a75cbcf52155"/>
+    <updated>2026-09-22T15:57:24.635728+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=135042&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+</feed>

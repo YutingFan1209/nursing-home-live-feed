@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (AL)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AL"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:e465973f-babd-4732-adca-121ed69cc690</id>
+    <title>REHABILITATION HOSPITAL OF NORTH ALABAMA, LLC acquires ENCOMPASS HEALTH REHABILITATION HOSPITAL OF NORTH ALABAMA from REBOUND LLC (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e465973f-babd-4732-adca-121ed69cc690"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2019-06-01; Facilities: ENCOMPASS HEALTH REHABILITATION HOSPITAL OF NORTH ALABAMA; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-013029-2019-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6eb81111-0a15-49b2-a63d-2e9c7150a749</id>
+    <title>ORLANDO HEALTH INC acquires BAPTIST HEALTH BROOKWOOD HOSPITAL from TENET HEALTHCARE CORPORATION (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6eb81111-0a15-49b2-a63d-2e9c7150a749"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Effective 2024-10-01; Facilities: BAPTIST HEALTH BROOKWOOD HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-orlando-health-inc-2024-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf2268d5-02f3-4ca5-90c2-c53379f81648</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOSPICE and 40 more from DEERFIELD MANAGEMENT COMPANY LP (AK, AL, AR, AZ, GA, ID, LA, MS, MT, NM, TN, TX, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf2268d5-02f3-4ca5-90c2-c53379f81648"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:64e956f7-a798-4e7a-9f1d-47a7e385db7c</id>
+    <title>LINDEN CAPITAL PARTNERS V LP acquires GEORGIA HOSPICE CARE and 4 more from REP AGP HOLDCO, LLC (AL, GA, KS, MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=64e956f7-a798-4e7a-9f1d-47a7e385db7c"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-07-25; Facilities: GEORGIA HOSPICE CARE, ACG HOSPICE, ACG HOSPICE, ACG HOSPICE, ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-linden-capital-partners-v-lp-2025-07-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e9e6ca5f-2c7c-4980-82be-03166e343da9</id>
+    <title>ACG ACQUISITION LLC acquires ACG HOSPICE from FAMILY HOSPICE GROUP, LLC (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e9e6ca5f-2c7c-4980-82be-03166e343da9"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-11-18; Facilities: ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-11-18</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f6b76e49-e322-4a80-939a-155b8000b3f5</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires ALABAMA HOSPICE CARE OF JASPER from ALABAMA HEALTH CARE GROUP LLC (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f6b76e49-e322-4a80-939a-155b8000b3f5"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: ALABAMA HOSPICE CARE OF JASPER; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:676ffffa-5d85-4f04-9a4b-79dcc0e00895</id>
+    <title>ACG ACQUISITION LLC acquires ACG HOSPICE and 14 more from LEGACY NATIONAL HOSPICE, LLC (AL, GA, LA, NC, OK, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=676ffffa-5d85-4f04-9a4b-79dcc0e00895"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-07-25; Facilities: ACG HOSPICE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-07-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:98536032-6722-49f6-8b82-8dcd1e37594e</id>
+    <title>ACG INTERMEDIARY LLC acquires ACG HOSPICE and 1 more (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=98536032-6722-49f6-8b82-8dcd1e37594e"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-08-23; Facilities: ACG HOSPICE, ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-intermediary-llc-2024-08-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4cc04845-dd80-4a67-b900-d3331d85fc8e</id>
+    <title>VITAS HOSPICE SERVICES, LLC acquires ROTO-ROOTER, INC from COVENANT HEALTH AND COMMUNITY SERVICES INC (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4cc04845-dd80-4a67-b900-d3331d85fc8e"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-04-17; Facilities: ROTO-ROOTER, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-vitas-hospice-services-llc-2024-04-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:829847ab-d886-4e5a-951f-5f30aec54f4b</id>
+    <title>ACG ACQUISITION LLC acquires ACG HOSPICE (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=829847ab-d886-4e5a-951f-5f30aec54f4b"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-06-21; Facilities: ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2023-06-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:abf816ef-b58b-4a5c-85de-32a1dbe243ad</id>
+    <title>Cascade Capital Group — new owner in IL, MO, TN, LA, MS, AL, GA (IL, MO, TN, LA, MS, AL, GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=abf816ef-b58b-4a5c-85de-32a1dbe243ad"/>
+    <updated>2026-11-30T17:21:58.525914+00:00</updated>
+    <summary>$545.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2025/12/7-state-skilled-nursing-portfolio-sells-for-545-million/#:~:text=Cascade%20Capital%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a28b37c4-277f-4167-b956-fbb36bc7dd74</id>
+    <title>Capital Funding Group finances acquisition of 4 facilities in CO, AL, AZ (CO, AL, AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a28b37c4-277f-4167-b956-fbb36bc7dd74"/>
+    <updated>2026-11-30T17:17:18.337450+00:00</updated>
+    <summary>Effective 2026-02-02; $51.20M; $51.20M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-welltower-affiliated-nursing-homes-sell-for-82-4m-multi-state-deal-secures-51-2m-in-financing/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8e6b0a8b-f5eb-4165-bad5-a03d5eb7057b</id>
+    <title>Sale of 11 facilities in AL (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8e6b0a8b-f5eb-4165-bad5-a03d5eb7057b"/>
+    <updated>2026-11-30T17:13:08.028774+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:05768782-a3da-43a5-abbd-429a06262114</id>
+    <title>AHR Hoover AL SH TRS Sub, LLC acquires Crossings at Riverchase Memory Care from Hoover Operations, LLC (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=05768782-a3da-43a5-abbd-429a06262114"/>
+    <updated>2026-11-25T15:38:44.122622+00:00</updated>
+    <summary>Effective 2026-11-17; Facilities: Crossings at Riverchase Memory Care; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2027/CO2027-004%20Crossings%20at%20Riverchase%20Memory%20Care%20117-S5928%20-%20CHOW%20App%2011.10.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c9eccdfc-9137-4900-a977-dacbd5498e35</id>
+    <title>Danberry at Inverness acquires Specialty Care at Danberry at Inverness (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c9eccdfc-9137-4900-a977-dacbd5498e35"/>
+    <updated>2026-11-25T15:38:31.443377+00:00</updated>
+    <summary>Effective 2026-09-23; Facilities: Specialty Care at Danberry at Inverness; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-080%20Complete%209.23.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:36d4178a-7e84-4c71-b99e-ee148bcc493a</id>
+    <title>H&amp;P Holdings Murray House acquires Murray House Assisted Living from Benevolent Home of the Episcopal Diocese of the Central Gulf Coast (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36d4178a-7e84-4c71-b99e-ee148bcc493a"/>
+    <updated>2026-11-25T15:38:27.654791+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: Murray House Assisted Living; $0.55M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-035%20Complete%201.29.2026.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:df5ed740-3e0e-40d9-b906-d8056d5f0381</id>
+    <title>The Haven at Autumn Cove Memory Care takes over operations of Autumn Cove Memory Care (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=df5ed740-3e0e-40d9-b906-d8056d5f0381"/>
+    <updated>2026-11-25T15:38:23.515344+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: Autumn Cove Memory Care; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-025%20Complete%2012.1.2025.pdf#page=4</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e2921cf3-3796-431a-9264-7b462498a4c0</id>
+    <title>C1 O Partners acquires Truewood by Merrill, Riverchase SCALF from River Highlands (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e2921cf3-3796-431a-9264-7b462498a4c0"/>
+    <updated>2026-11-25T15:38:20.028847+00:00</updated>
+    <summary>Effective 2026-05-04; Facilities: Truewood by Merrill, Riverchase SCALF; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-056%20Complete%204.28.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e8cd0617-e3c6-40d0-9791-9acca0082e9c</id>
+    <title>Sale of Sonrise Specialty Care Assisted Living · Buyer not disclosed (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e8cd0617-e3c6-40d0-9791-9acca0082e9c"/>
+    <updated>2026-11-25T15:38:16.186984+00:00</updated>
+    <summary>Effective 2026-04-23; Facilities: Sonrise Specialty Care Assisted Living; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-055%20Sonrise%20Specialty%20Care%20Assisted%20Living%20091-S4601%20-%20Revised%20CHOW%20App%204.23.2026.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d225455f-7304-43b6-b310-00bde71c6780</id>
+    <title>5001 Old Montgomery Highway Property Company LLC acquires Pathways Memory Care of Tuscaloosa from Tuscaloosa Senior Services (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d225455f-7304-43b6-b310-00bde71c6780"/>
+    <updated>2026-11-25T15:38:13.524181+00:00</updated>
+    <summary>Effective 2026-04-30; Facilities: Pathways Memory Care of Tuscaloosa; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-053%20Pathways%20Memory%20Care%20of%20Tuscaloosa%20125-S6305%20-%20CHOW%20App%203.16.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25c9f986-01bf-4f67-8139-e53046c9a637</id>
+    <title>385 West Oxmoor Road Propco LLC acquires Pathways Memory Care of Birmingham from Birmingham Senior Services (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25c9f986-01bf-4f67-8139-e53046c9a637"/>
+    <updated>2026-11-25T15:38:09.021044+00:00</updated>
+    <summary>Effective 2026-04-30; Facilities: Pathways Memory Care of Birmingham; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-052%20Pathways%20Memory%20Care%20of%20Birmingham%20073-S3722%20-%20CHOW%20App%203.16.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0d644373-c57c-4fd0-a318-7192431a183a</id>
+    <title>Sale of Morning Pointe of Tuscaloosa SCALF · Buyer not disclosed (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0d644373-c57c-4fd0-a318-7192431a183a"/>
+    <updated>2026-11-25T15:38:02.211820+00:00</updated>
+    <summary>Effective 2026-03-20; Facilities: Morning Pointe of Tuscaloosa SCALF; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-050%20Morning%20Pointe%20of%20Tuscaloosa%20SCALF%20125-S6303%20-%20Revised%20CHOW%20pages%203.20.2026.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5b506689-d003-47eb-b89f-fd7cea3de88e</id>
+    <title>(AL) Birmingham - 700 Corporate Ridge Rd acquires The Ridge at Grandeview SCALF from Grande View Operating (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5b506689-d003-47eb-b89f-fd7cea3de88e"/>
+    <updated>2026-11-25T15:37:59.478781+00:00</updated>
+    <summary>Effective 2026-04-15; Facilities: The Ridge at Grandeview SCALF; $4.60M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-032%20The%20Ridge%20at%20Grandview%20SCALF%20117-S3733%20-%20Revised%20CHOW%20App%20Pages%204.14.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ba1bf8e7-5748-41d4-9fd9-433976cca168</id>
+    <title>Mobile AL Realty acquires Kauhale Heritage Woods Specialty Care Assisted Living from Heritage Woods RE (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ba1bf8e7-5748-41d4-9fd9-433976cca168"/>
+    <updated>2026-11-25T15:37:53.454495+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: Kauhale Heritage Woods Specialty Care Assisted Living; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-029%20Kauhale%20Heritage%20Woods%20Specialty%20Care%20Assisted%20Living%20097-S4911%20-%20CHOW%20App%2011.21.2025.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:27c5a75d-1d03-4fda-82d1-45c176c6ece5</id>
+    <title>Mobile 2 AL Realty acquires Kauhale Port City Specialty Care Assisted Living from Regency RE (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=27c5a75d-1d03-4fda-82d1-45c176c6ece5"/>
+    <updated>2026-11-25T15:37:48.584836+00:00</updated>
+    <summary>Effective 2025-12-05; Facilities: Kauhale Port City Specialty Care Assisted Living; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-028%20Complete%2012.5.2025.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f611d281-d348-42a7-b0f3-ec86c324cf60</id>
+    <title>Control change at Legacy Hospice of the East, LLC (Legacy Hospice of the East) (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f611d281-d348-42a7-b0f3-ec86c324cf60"/>
+    <updated>2026-11-25T15:37:42.390709+00:00</updated>
+    <summary>Effective 2025-11-10; Facilities: Legacy Hospice of the East, LLC; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-024%20Complete%2012.11.2025.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:707035b0-3a05-4a6f-89a0-ecfb1bb259e1</id>
+    <title>BRISTOL HOSPICE, L.L.C. acquires DAYSPRING HOSPICE, LLC from FAMILY HOSPICE GROUP, LLC (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=707035b0-3a05-4a6f-89a0-ecfb1bb259e1"/>
+    <updated>2026-11-23T15:17:36.293294+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: DAYSPRING HOSPICE, LLC, DaySpring Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-bristol-hospice-l-l-c-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0c938541-0c30-4587-b38a-40c1ff8144b2</id>
+    <title>AT HOME HOLDINGS, INC. acquires VITALCARING GROUP and 22 more from TRADITIONS HEALTH, LLC (AL, AZ, CA, LA, MS, NV, OK, OR, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0c938541-0c30-4587-b38a-40c1ff8144b2"/>
+    <updated>2026-11-23T15:17:36.249926+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-at-home-holdings-inc-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a810c24c-2d7f-44a5-9354-c2a474782093</id>
+    <title>SOUTHSTONE HEALTHCARE LLC acquires THE HEALTHCARE CENTER OF EASTVIEW (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a810c24c-2d7f-44a5-9354-c2a474782093"/>
+    <updated>2026-11-11T13:40:54.790056+00:00</updated>
+    <summary>Effective 2025-05-01; Facilities: THE HEALTHCARE CENTER OF EASTVIEW; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=015014&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=SOUTHSTONE+HEALTHCARE+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b76eba27-05f3-406e-99c2-7df5eb577010</id>
+    <title>LTC Properties acquires Residences at Wellpoint from DMK Development (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b76eba27-05f3-406e-99c2-7df5eb577010"/>
+    <updated>2026-11-04T14:59:18.060466+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: Residences at Wellpoint; $70.95M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5f492f4b-6c39-4e9d-a22c-28ed2a03e02e</id>
+    <title>Huntsville SNF Property Holdings acquires Pathways Intentional Memory Care - Huntsville and 1 more from Huntsville Investors (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5f492f4b-6c39-4e9d-a22c-28ed2a03e02e"/>
+    <updated>2026-10-13T18:06:38.905774+00:00</updated>
+    <summary>Effective 2026-11-01; Facilities: Pathways Intentional Memory Care - Huntsville, Regency Health Care and Rehabilitation Center; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2027/CO2027-002%20Regency%20Health%20Care%20and%20Rehabilitation%20089-N0010%20-%20CHOW%20App%2010.1.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e2a90666-6b18-42f4-be79-7fad73d1da8f</id>
+    <title>ALABAMA SEVEN SNF OPCO HOLDINGS LLC acquires BIRMINGHAM NURSING AND REHABILITATION CTR LLC and 8 more from FLORENCE NURSING AND REHABILITATION CENTER LLC (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e2a90666-6b18-42f4-be79-7fad73d1da8f"/>
+    <updated>2026-10-12T17:44:04.490889+00:00</updated>
+    <summary>Effective 2025-10-31; Facilities: BIRMINGHAM NURSING AND REHABILITATION CTR LLC, Birmingham Nursing and Rehabilitation Center East, Eight Mile Nursing and Rehabilitation Center, Elba Nursing and Rehabilitation Center, FLORENCE NURSING AND REHABILITATION CTR,  LLC; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=015083&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=ALABAMA+SEVEN+SNF+OPCO+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3e3b86ca-8e0a-49a5-a0c8-80b3937404b3</id>
+    <title>Sale of a facility in AL to a West Coast owner (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3e3b86ca-8e0a-49a5-a0c8-80b3937404b3"/>
+    <updated>2026-10-08T14:21:08.691429+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://seniorhousingnews.com/2026/06/08/senior-living-dealbook-trustwell-assumes-management-of-new-community-12-oaks-jv-makes-kansas-acquisition/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:81ffb866-4451-493b-828a-2ce4dec612b8</id>
+    <title>Berkadia finances 4 facilities in AL, CA, FL, OR (AL, CA, FL, OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=81ffb866-4451-493b-828a-2ce4dec612b8"/>
+    <updated>2026-10-08T14:19:59.388911+00:00</updated>
+    <summary>$39.00M financing; Source: Google Alerts (Gmail); Source link: https://seniorhousingnews.com/2026/09/08/senior-living-dealbook-agewell-retains-management-of-two-communities-pgim-provides-144m-for-acquisition/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:636f8793-c424-4b7c-9ef8-13be19b83dbb</id>
+    <title>MELB OPCO MANAGER LLC acquires LYNWOOD REHABILITATION AND HEALTHCARE CENTER (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=636f8793-c424-4b7c-9ef8-13be19b83dbb"/>
+    <updated>2026-09-30T20:25:07.571487+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: LYNWOOD REHABILITATION AND HEALTHCARE CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=015434&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=MELB+OPCO+MANAGER+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8aa4f140-6dfe-4455-a43b-a309ee8fc67a</id>
+    <title>SouthCare Health and Rehab of Vernon acquires Generations of Vernon from Generations of Vernon (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8aa4f140-6dfe-4455-a43b-a309ee8fc67a"/>
+    <updated>2026-09-30T16:06:40.846188+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: Generations of Vernon; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2025/CO2025-062%20Complete%2010.10.2025.pdf#page=3</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:16f8046c-564c-435f-9d83-6893f55b06a5</id>
+    <title>SouthCare Health and Rehab of Red Bay acquires Generations of Red Bay from Generations of Red Bay (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=16f8046c-564c-435f-9d83-6893f55b06a5"/>
+    <updated>2026-09-30T16:06:40.731274+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: Generations of Red Bay; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2025/CO2025-061%20Complete%2010.10.2025.pdf#page=3</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:74443ef0-808f-42c0-9956-c7b7339a11d8</id>
+    <title>555 B PropCo acquires Lafayette Nursing Home from Lafayette Nursing Home (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=74443ef0-808f-42c0-9956-c7b7339a11d8"/>
+    <updated>2026-09-30T16:06:40.699644+00:00</updated>
+    <summary>Effective 2026-08-31; Facilities: Lafayette Nursing Home; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-076%20Lafayette%20Nursing%20Home%20017-N0003%20-%20CHOW%20App%207.23.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e33193f2-3456-4c02-a637-e4be5d46cebb</id>
+    <title>1050 Convalescent Realty acquires Arabella Health &amp; Wellness of Vernon Opco LLC from Arabella Health &amp; Wellness of Vernon (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e33193f2-3456-4c02-a637-e4be5d46cebb"/>
+    <updated>2026-09-30T16:06:40.647033+00:00</updated>
+    <summary>Effective 2026-06-24; Facilities: Arabella Health &amp; Wellness of Vernon Opco LLC; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-070%20Complete%206.16.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:80dc562b-8ccf-43c3-9527-8be810013b18</id>
+    <title>106 10th Realty acquires Arabella Health &amp; Wellness of Red Bay Opco LLC from Arabella Health &amp; Wellness of Red Bay (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dc562b-8ccf-43c3-9527-8be810013b18"/>
+    <updated>2026-09-30T16:06:40.592144+00:00</updated>
+    <summary>Effective 2026-06-24; Facilities: Arabella Health &amp; Wellness of Red Bay Opco LLC; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-069%20Complete%206.12.2026.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0fed008-a6ca-45a9-a29b-a52d11240fcb</id>
+    <title>200 Alabama Avenue Opco acquires Cypress Cove Post Acute from SunBridge Healthcare (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0fed008-a6ca-45a9-a29b-a52d11240fcb"/>
+    <updated>2026-09-30T16:06:40.535347+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: Cypress Cove Post Acute, Cypress Cove Center; $0.47M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-068%20Complete%206.29.2026.pdf#page=5</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd33bc34-4796-4f89-b95e-6b11437fc18d</id>
+    <title>211-213 Ana Drive Operations LLC acquires Glenwood Post Acute from 211-213 Ana Drive Opco (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd33bc34-4796-4f89-b95e-6b11437fc18d"/>
+    <updated>2026-09-30T16:06:40.483422+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: Glenwood Post Acute, Glenwood Center; $0.98M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-067%20Complete%206.29.2026.pdf#page=5</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:720eeb5d-3a5d-48c6-acee-3ef30f5971db</id>
+    <title>1350 14th Avenue SE Opco acquires River City Center from SunBridge Healthcare (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=720eeb5d-3a5d-48c6-acee-3ef30f5971db"/>
+    <updated>2026-09-30T16:06:40.427211+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: River City Center, River City Post Acute; $2.32M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-066%20Complete%206.29.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4009b2a5-0299-4b28-8c7c-d0546639cd62</id>
+    <title>813 Keller Lane Opco acquires Keller Landing Post Acute from SunBridge Healthcare (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4009b2a5-0299-4b28-8c7c-d0546639cd62"/>
+    <updated>2026-09-30T16:06:40.369690+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: Keller Landing Post Acute, Keller Landing; $0.20M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-065%20Complete%206.29.2026.pdf#page=5</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d83b6a4-82fb-4b95-bae0-53b6e44dd1f9</id>
+    <title>280 Mount Hebron Road Opco acquires Merry Wood Lodge from SunBridge Healthcare (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1d83b6a4-82fb-4b95-bae0-53b6e44dd1f9"/>
+    <updated>2026-09-30T16:06:40.288556+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: Merry Wood Lodge, Merry Wood Post Acute; $1.12M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-064%20Complete%206.29.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8909b619-8f83-4947-af4c-e42779334bb4</id>
+    <title>500 John Aldridge Drive Opco acquires Cottage Shoals Post Acute from SunBridge Healthcare (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8909b619-8f83-4947-af4c-e42779334bb4"/>
+    <updated>2026-09-30T16:06:40.232349+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: Cottage Shoals Post Acute, Cottage of the Shoals; $1.05M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-063%20Complete%206.29.2026.pdf#page=5</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d756a98-cd81-4590-8216-407c5bc171c2</id>
+    <title>420 Dean Lane Opco acquires Magnolia Ridge Post Acute from SunBridge Gardendale Health Care Center (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1d756a98-cd81-4590-8216-407c5bc171c2"/>
+    <updated>2026-09-30T16:06:40.174980+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: Magnolia Ridge Post Acute, Magnolia Ridge; $0.11M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-062%20Complete%206.29.2026.pdf#page=5</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:de9e5304-5f22-4561-ac67-9737349c8c24</id>
+    <title>Cloverdale SNF Property Holdings acquires Cloverdale Rehabilitation and Nursing Center from Scottsboro Nursing Home (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=de9e5304-5f22-4561-ac67-9737349c8c24"/>
+    <updated>2026-09-30T16:06:40.131389+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: Cloverdale Rehabilitation and Nursing Center; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-061%20Cloverdale%20Rehabilitation%20and%20Nursing%20Center%20071-N0003%20-%20CHOW%20App%205.27.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c099fad3-55d5-4e9a-b02f-7ec4cc921e3f</id>
+    <title>Redmont Property acquires Arabella Health &amp; Wellness of Birmingham from Arabella Health &amp; Wellness of Bessemer (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c099fad3-55d5-4e9a-b02f-7ec4cc921e3f"/>
+    <updated>2026-09-30T16:06:40.037846+00:00</updated>
+    <summary>Effective 2026-03-31; Facilities: Arabella Health &amp; Wellness of Birmingham; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-047%20Complete%203.3.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:37f6fd41-73f6-434a-90bf-3e64ab736263</id>
+    <title>Northgate Property acquires Ridgeway Rehabilitation &amp; Senior Living from Magnolia Ridge Rehabilitation and Senior Living (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=37f6fd41-73f6-434a-90bf-3e64ab736263"/>
+    <updated>2026-09-30T16:06:39.954146+00:00</updated>
+    <summary>Effective 2026-03-31; Facilities: Ridgeway Rehabilitation &amp; Senior Living; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-046%20Complete%203.3.2026.pdf#page=1</summary>
+  </entry>
+</feed>

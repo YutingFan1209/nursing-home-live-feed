@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (IN)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IN"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:05c88d29-1f95-494d-9623-11e8cb5313d9</id>
+    <title>Sale of Main Street Hospice, Llc · Buyer not disclosed (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=05c88d29-1f95-494d-9623-11e8cb5313d9"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-11-30; Facilities: Main Street Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151540-2020-11-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:deb4c2a6-8687-4f2f-b7de-c0ba90da2601</id>
+    <title>INDIANA HOSPICE DFW, LLC acquires Heart To Heart Hospice Of Eastern Indiana Llc (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=deb4c2a6-8687-4f2f-b7de-c0ba90da2601"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-03-15; Facilities: Heart To Heart Hospice Of Eastern Indiana Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151561-2020-03-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d65af3b0-6a36-4332-9e0c-530faf96770b</id>
+    <title>ZOHAR HEALTHCARE LLC acquires Intrepid Usa Hospice and 2 more (IN, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d65af3b0-6a36-4332-9e0c-530faf96770b"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-07-31; Facilities: Intrepid Usa Hospice, Intrepid Usa Hospice, Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151613-2019-07-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25535cd9-eaa0-4846-b2c4-316441132033</id>
+    <title>Sale of Main Street Hospice, Llc to 2 individual owners (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25535cd9-eaa0-4846-b2c4-316441132033"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-08-10; Facilities: Main Street Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151540-2018-08-10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ac9bd98a-cd26-4cf9-8c3d-ab93299f65e3</id>
+    <title>ABISHAI III LP / COVENANT ASSET AND INVESTMENT SERVICES LP / DRJ LP and others acquires Alpha Hospice,  Llc (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ac9bd98a-cd26-4cf9-8c3d-ab93299f65e3"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-09-30; Facilities: Alpha Hospice,  Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151619-2017-09-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2bae0bee-87c8-46b8-b53f-298355355d87</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2bae0bee-87c8-46b8-b53f-298355355d87"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151613-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7b7b3315-c847-4c68-864c-a8a939ce5b58</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7b7b3315-c847-4c68-864c-a8a939ce5b58"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151618-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2c629dd5-1c92-4450-a66f-adb78a247205</id>
+    <title>UNION HOSPITAL INC acquires TERRE HAUTE REGIONAL HOSPITAL from TERRE HAUTE REGIONAL HOSPITAL LP (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2c629dd5-1c92-4450-a66f-adb78a247205"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2025-12-13; Facilities: TERRE HAUTE REGIONAL HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-15T046-2025-12-13</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:03bea62c-6513-4919-b31e-16cf13a26d5f</id>
+    <title>SPC CAPITAL, INC. acquires SHREVEPORT REHABILITATION HOSPITAL, LLC and 2 more from M2123, LLC (FL, IN, LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03bea62c-6513-4919-b31e-16cf13a26d5f"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2025-07-28; Facilities: SHREVEPORT REHABILITATION HOSPITAL, LLC, NOBIS REHABILITATION PARTNERS, LLC, INDIANAPOLIS REHABILITATION HOSPITAL, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-spc-capital-inc-2025-07-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0efba682-d5ed-436e-8f73-9bf3bb736280</id>
+    <title>SELECT MEDICAL CORPORATION acquires SELECT MEDICAL REHABILITATION HOSPITAL AT LUTHERAN HOSPITAL from HMA-TRI HOLDINGS LLC (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0efba682-d5ed-436e-8f73-9bf3bb736280"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2023-09-01; Facilities: SELECT MEDICAL REHABILITATION HOSPITAL AT LUTHERAN HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-select-medical-corporation-2023-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a79e45b5-8984-4061-b271-74af4374541b</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 17 more from KIA IX (HH) INVESTOR, L.P. (IL, IN, LA, MI, MO, OH, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a79e45b5-8984-4061-b271-74af4374541b"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-06-29; Facilities: ELARA CARING, ELARA CARING XXIV, ELARA CARING I, ELARA CARING XIV, ELARA CARING; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6de487ad-0dd5-473e-b33f-e851fe14a514</id>
+    <title>REVELSTOKE CAPITAL PARTNERS FUND II, L.P. acquires TRADITIONS HEALTH and 4 more from GBHHC HOLDING CORPORATION (IL, IN, OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6de487ad-0dd5-473e-b33f-e851fe14a514"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-revelstoke-capital-partners-fund-ii-l-p-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd9066e6-eeb0-418c-b76f-55ee86221a48</id>
+    <title>PARTNERS GROUP ACCESS PF 882 LP acquires ST CROIX HOSPICE LOMBARD and 32 more from HIG HALCYON SMA-EQUITY LP (IA, IL, IN, KS, MI, MN, MO, NE, SD, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd9066e6-eeb0-418c-b76f-55ee86221a48"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2465d4ea-c9ce-4abf-96de-32598a03600b</id>
+    <title>CRESSEY &amp; COMPANY FUND VII LP acquires PARADIGM HEALTH and 1 more from HAVENCREST HEALTHCARE PARTNERS, L.P. (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2465d4ea-c9ce-4abf-96de-32598a03600b"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-05-06; Facilities: PARADIGM HEALTH, PARADIGM HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-cressey-company-fund-vii-lp-2025-05-06</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:71a1a5e2-29df-4afe-9311-3a907e541527</id>
+    <title>MSJL, LLC acquires LUMINARY HOSPICE from CARDINAL HOSPICE OF INDIANA LLC (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71a1a5e2-29df-4afe-9311-3a907e541527"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-04-01; Facilities: LUMINARY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-msjl-llc-2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:75d899e2-0dae-4676-8077-0b23f0ccd704</id>
+    <title>Control change at HOSPARUS SOUTHERN INDIANA (EVERENT HEALTH INC) (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75d899e2-0dae-4676-8077-0b23f0ccd704"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-04-01; Facilities: HOSPARUS SOUTHERN INDIANA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-everent-health-inc-2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e8a5fa3a-00d5-4168-9e17-0637952ea891</id>
+    <title>Control change at CHERISH HOSPICE (CHERISH IN MANAGEMENT, LLC) (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e8a5fa3a-00d5-4168-9e17-0637952ea891"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-10-01; Facilities: CHERISH HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-cherish-in-management-llc-2024-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0da37b42-1909-4abe-80e3-c298dd37bbef</id>
+    <title>CARING HEALTH EQUITY HOLDING, LLC acquires CARELINE HOSPICE (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0da37b42-1909-4abe-80e3-c298dd37bbef"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-09-04; Facilities: CARELINE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-caring-health-equity-holding-llc-2024-09-04</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e7f39b57-b9ee-41b0-951d-7497aa6225cb</id>
+    <title>CURO HEALTH SERVICES HOLDINGS, INC acquires HEARTLAND HOSPICE (NW INDIANA) from HEARTLAND HOSPICE SERVICES LLC (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e7f39b57-b9ee-41b0-951d-7497aa6225cb"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HEARTLAND HOSPICE (NW INDIANA); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-curo-health-services-holdings-inc-2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cd23afcf-d873-4f87-8f28-2961a8e5602f</id>
+    <title>DUNES ACQUISITION CO., LLC acquires DUNES HOSPICE LLC (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd23afcf-d873-4f87-8f28-2961a8e5602f"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-06-17; Facilities: DUNES HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-dunes-acquisition-co-llc-2025-06-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2683ba36-f70f-446d-b9ce-c3ea528ef81b</id>
+    <title>SUBURBAN HEALTH AT HOME, INC acquires SUBURBAN HOSPICE from HANCOCK REGIONAL HOSPITAL (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2683ba36-f70f-446d-b9ce-c3ea528ef81b"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-11-01; Facilities: SUBURBAN HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-suburban-health-at-home-inc-2024-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:95293b0e-6c25-42f6-b4f4-0d4053417275</id>
+    <title>SHH HOLDCO, INC. acquires PHYSIOCARE HOSPICE LLC (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=95293b0e-6c25-42f6-b4f4-0d4053417275"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-12-01; Facilities: PHYSIOCARE HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-shh-holdco-inc-2023-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b8b3dab-9846-4253-9bee-8242f2b027dd</id>
+    <title>CURO HEALTH SERVICES HOLDINGS, INC acquires HEARTLAND HOSPICE (TUCSON) and 6 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (AZ, IN, MO, NC, NM)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b8b3dab-9846-4253-9bee-8242f2b027dd"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (TUCSON), HEARTLAND HOSPICE (FT WAYNE), HEARTLAND HOSPICE (INDIANAPOLIS), HEARTLAND HOSPICE (KANSAS CITY), HEARTLAND HOSPICE (ST LOUIS); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-curo-health-services-holdings-inc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:655b0054-050f-4971-99d5-779c4204a128</id>
+    <title>Trilogy Health Services acquires 14 facilities in IN, OH (IN, OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=655b0054-050f-4971-99d5-779c4204a128"/>
+    <updated>2026-11-30T17:23:27.298393+00:00</updated>
+    <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2025/12/17/trilogy-health-services-acquires-kingston-healthcare-14-senior-living-communities/#:~:text=Trilogy%20Health%20Services</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7fbc64b1-bb03-406f-93e5-aea0255cecef</id>
+    <title>Omega Healthcare Investors acquires 2 facilities in IN (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7fbc64b1-bb03-406f-93e5-aea0255cecef"/>
+    <updated>2026-11-30T17:15:01.000458+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/omegas-gourmand-sees-nursing-home-sector-investments-as-long-term-secular-plays-amid-communicare-divestments/#:~:text=Omega%20Healthcare%20Investors</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
+    <title>Traditions Health sells to The Care Team (IL, IN, OH, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94dd7b98-87f7-4d49-b698-428df83e08fa"/>
+    <updated>2026-11-30T16:47:18.009552+00:00</updated>
+    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fc4e362b-b904-48f3-9706-1a983ad7a64d</id>
+    <title>Good Samaritan Hospital sells to CommonSpirit Health at Home (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fc4e362b-b904-48f3-9706-1a983ad7a64d"/>
+    <updated>2026-11-30T16:46:44.552614+00:00</updated>
+    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/22/hospice-ma-sees-strongest-quarter-since-2021/#:~:text=CommonSpirit%20Health%20at%20Home</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:51db32f0-027a-48e4-ac6b-3b6a84dbbf5e</id>
+    <title>Control change at facility (Center for Hospice Care) (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=51db32f0-027a-48e4-ac6b-3b6a84dbbf5e"/>
+    <updated>2026-11-30T16:42:52.739408+00:00</updated>
+    <summary>Source: Hospice News; Source link: https://hospicenews.com/2026/07/31/center-for-hospice-care-vna-hospice-nwi-affiliate/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0b638bfd-a558-40f9-a498-e7063dcc062c</id>
+    <title>Strawberry Fields REIT to acquire a facility in IN (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0b638bfd-a558-40f9-a498-e7063dcc062c"/>
+    <updated>2026-11-06T00:00:00+00:00</updated>
+    <summary>$15.00M; Source: Google Alerts (Gmail); Source link: https://easternherald.com/press-release/strawberry-fields-reit-announces-third-quarter-2026-operating-results/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:10e4b70b-1323-4c5b-9c1d-9963940211f2</id>
+    <title>NORTHWEST REHABILITATION AND HEALTHCARE CENTER LLC — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=10e4b70b-1323-4c5b-9c1d-9963940211f2"/>
+    <updated>2026-10-29T14:48:13.419302+00:00</updated>
+    <summary>Effective 2026-10-08; Facilities: NORTHWEST REHABILITATION AND HEALTHCARE CENTER LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b8493548-5751-45d6-a41e-e17ff77541cc</id>
+    <title>Northwest Indiana Holdco LLC — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b8493548-5751-45d6-a41e-e17ff77541cc"/>
+    <updated>2026-10-29T14:48:12.091626+00:00</updated>
+    <summary>Effective 2026-10-08; Facilities: Northwest Indiana Holdco LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:019adc1c-d94f-46f0-9816-0c0969a1e0eb</id>
+    <title>SAINT ANTHONY — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=019adc1c-d94f-46f0-9816-0c0969a1e0eb"/>
+    <updated>2026-10-29T14:48:09.632174+00:00</updated>
+    <summary>Effective 2026-10-13; Facilities: SAINT ANTHONY; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c158c8ce-2a9c-4b4a-ad43-eaaf4daf30a6</id>
+    <title>MAJESTIC CARE OF BEDFORD — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c158c8ce-2a9c-4b4a-ad43-eaaf4daf30a6"/>
+    <updated>2026-10-29T14:48:07.215139+00:00</updated>
+    <summary>Effective 2026-10-13; Facilities: MAJESTIC CARE OF BEDFORD, MAJESTIC CARE OF BLOOMINGTON; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e014ce17-4742-4930-8cbc-46195e8dd1d6</id>
+    <title>MAJESTIC CARE OF CARMEL — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e014ce17-4742-4930-8cbc-46195e8dd1d6"/>
+    <updated>2026-10-29T14:48:05.453319+00:00</updated>
+    <summary>Effective 2026-09-29; Facilities: MAJESTIC CARE OF CARMEL, MAJESTIC CARE OF SOUTHPORT; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d566767-a6aa-4568-9a2c-899800b5fe21</id>
+    <title>MAJESTIC CARE OF GOSHEN — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1d566767-a6aa-4568-9a2c-899800b5fe21"/>
+    <updated>2026-10-29T14:48:04.390338+00:00</updated>
+    <summary>Effective 2026-09-03; Facilities: MAJESTIC CARE OF GOSHEN; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:61a7e8a2-182a-41c1-8315-fd161900f579</id>
+    <title>Majestic Child Care of Crown Point LLC — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=61a7e8a2-182a-41c1-8315-fd161900f579"/>
+    <updated>2026-10-29T14:47:55.920734+00:00</updated>
+    <summary>Effective 2025-02-11; Facilities: Majestic Child Care of Crown Point LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:897353be-b053-4d2c-a6b6-dbe291f82b70</id>
+    <title>MAJESTIC CARE OF CONNERSVILLE — acquisition financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=897353be-b053-4d2c-a6b6-dbe291f82b70"/>
+    <updated>2026-10-29T14:47:53.084958+00:00</updated>
+    <summary>Effective 2026-04-15; Facilities: MAJESTIC CARE OF CONNERSVILLE; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bf301c2f-cf4d-49b1-adbe-3e3a1b238626</id>
+    <title>ENVIVE OF BROOKVILLE — acquisition financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bf301c2f-cf4d-49b1-adbe-3e3a1b238626"/>
+    <updated>2026-10-29T14:47:50.830898+00:00</updated>
+    <summary>Effective 2025-01-17; Facilities: ENVIVE OF BROOKVILLE; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:adca3917-3132-4e0d-bae1-15bf51cc4424</id>
+    <title>ENVIVE OF LIBERTY — acquisition financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=adca3917-3132-4e0d-bae1-15bf51cc4424"/>
+    <updated>2026-10-29T14:47:49.871229+00:00</updated>
+    <summary>Effective 2025-01-17; Facilities: ENVIVE OF LIBERTY; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6be8dd5e-b228-4141-a80b-ac16c551c902</id>
+    <title>ENVIVE OF MUNCIE — acquisition financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6be8dd5e-b228-4141-a80b-ac16c551c902"/>
+    <updated>2026-10-29T14:47:48.885536+00:00</updated>
+    <summary>Effective 2025-01-02; Facilities: ENVIVE OF MUNCIE; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:847d06cf-4a87-4c3f-ae70-e07924a7e4c0</id>
+    <title>Trilogy Healthcare of Greenville, LLC — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=847d06cf-4a87-4c3f-ae70-e07924a7e4c0"/>
+    <updated>2026-10-29T14:47:44.724764+00:00</updated>
+    <summary>Effective 2025-03-05; Facilities: Trilogy Healthcare of Greenville, LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:64de90b5-7bdb-4003-b0cc-d0a839d23db7</id>
+    <title>ESPECIALLY KIDZ HEALTH &amp; REHAB — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=64de90b5-7bdb-4003-b0cc-d0a839d23db7"/>
+    <updated>2026-10-29T14:47:43.389247+00:00</updated>
+    <summary>Effective 2026-08-05; Facilities: ESPECIALLY KIDZ HEALTH &amp; REHAB; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c4e6ab34-15f9-4647-9e17-478f5f52f25f</id>
+    <title>Landmark-Boulders of Indianapolis, LTD., L.P. — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4e6ab34-15f9-4647-9e17-478f5f52f25f"/>
+    <updated>2026-10-29T14:47:41.826677+00:00</updated>
+    <summary>Effective 2026-08-26; Facilities: Landmark-Boulders of Indianapolis, LTD., L.P.; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:00b97a41-c8ef-47b7-9064-da10091ccd6d</id>
+    <title>ARBOR TRACE HEALTH &amp; LIVING COMMUNITY — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=00b97a41-c8ef-47b7-9064-da10091ccd6d"/>
+    <updated>2026-10-29T14:47:40.475565+00:00</updated>
+    <summary>Effective 2026-08-26; Facilities: ARBOR TRACE HEALTH &amp; LIVING COMMUNITY; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:db45d627-613c-4a31-8af7-33d1153bbefd</id>
+    <title>GREENWOOD MEADOWS — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db45d627-613c-4a31-8af7-33d1153bbefd"/>
+    <updated>2026-10-29T14:47:39.364221+00:00</updated>
+    <summary>Effective 2026-08-19; Facilities: GREENWOOD MEADOWS; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7432d6c3-c2da-4a2f-b0b4-566729a5c4e3</id>
+    <title>ALPHA HOME - A WATERS COMMUNITY — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7432d6c3-c2da-4a2f-b0b4-566729a5c4e3"/>
+    <updated>2026-10-29T14:28:17.099951+00:00</updated>
+    <summary>Effective 2026-06-18; Facilities: ALPHA HOME - A WATERS COMMUNITY, WATERS OF CASTLETON SKILLED NURSING FACILITY, THE, WATERS OF CHESTERFIELD SKILLED NURSING FACILITY, WATERS OF COLUMBIA CITY SKILLED NURSING FACILITY, WATERS OF FORT WAYNE SKILLED NURSING FACILITY, THE; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:278cc824-634d-443e-985f-9c09524b9c51</id>
+    <title>EUSON LINDSAY HEALTH HOLDINGS LLC — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=278cc824-634d-443e-985f-9c09524b9c51"/>
+    <updated>2026-10-29T14:28:12.924886+00:00</updated>
+    <summary>Effective 2025-06-16; Facilities: EUSON LINDSAY HEALTH HOLDINGS LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b5ed28c7-9584-4d76-b99e-9d5d1d88bce0</id>
+    <title>IGNITE MEDICAL RESORT CHESTERTON — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b5ed28c7-9584-4d76-b99e-9d5d1d88bce0"/>
+    <updated>2026-10-29T14:28:10.827303+00:00</updated>
+    <summary>Effective 2026-03-25; Facilities: IGNITE MEDICAL RESORT CHESTERTON, IGNITE MEDICAL RESORT CROWN POINT LLC, IGNITE MEDICAL RESORT DYER LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:74927071-7d70-4b65-b15b-d529a9cf8120</id>
+    <title>Sale of Northwest Manor (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=74927071-7d70-4b65-b15b-d529a9cf8120"/>
+    <updated>2026-10-21T14:54:23.481349+00:00</updated>
+    <summary>Facilities: Northwest Manor; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/10/skilled-nursing-dealbook-midwest-nursing-home-deals-mark-owner-exit-and-regional-expansion/#:~:text=Northwest%20Manor</summary>
+  </entry>
+</feed>

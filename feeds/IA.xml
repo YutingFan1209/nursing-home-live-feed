@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (IA)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IA"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:8e7150c3-99c7-4822-87e1-80df5e3ba6cc</id>
+    <title>Accura Healthcare of South Des Moines LLC acquires Via of South Des Moines (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8e7150c3-99c7-4822-87e1-80df5e3ba6cc"/>
+    <updated>2026-12-02T15:49:19.634582+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: Via of South Des Moines, Accura Healthcare of Des Moines; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1598643835#:~:text=Via%20of%20South%20Des%20Moines</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:58f476bc-886f-4341-8650-52a3c69476f2</id>
+    <title>Accura Healthcare of Ottumwa LLC acquires Vista Woods (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=58f476bc-886f-4341-8650-52a3c69476f2"/>
+    <updated>2026-12-02T15:49:19.617064+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: Vista Woods, Accura Healthcare of Ottumwa, Vista Woods Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1255296240#:~:text=Vista%20Woods</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0f9dd469-4fd0-497e-ab5d-f26bfe71e03b</id>
+    <title>Campbell Street Services (OPCO Dayton, IA, LLC) acquires Grandview Health Care Center from Premier Estates 502, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f9dd469-4fd0-497e-ab5d-f26bfe71e03b"/>
+    <updated>2026-12-02T15:49:19.599299+00:00</updated>
+    <summary>Effective 2025-02-01; Facilities: Grandview Health Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1386473239#:~:text=Grandview%20Health%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b6ad9217-d35e-4e0e-bc6a-cb6c85c90739</id>
+    <title>Campbell Street Services (OPCO Marion, IA, LLC) acquires Winslow House Care Center from WH Operations, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6ad9217-d35e-4e0e-bc6a-cb6c85c90739"/>
+    <updated>2026-12-02T15:49:19.582103+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: Winslow House Care Center, Winslow Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1316815731#:~:text=Winslow%20House%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3cb6e959-4b1e-4738-a79a-1914a1e3b0d8</id>
+    <title>4210 Hickman Rd Opco LLC acquires Calvin Community from Calvin Community (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3cb6e959-4b1e-4738-a79a-1914a1e3b0d8"/>
+    <updated>2026-12-02T15:49:19.564187+00:00</updated>
+    <summary>Effective 2026-08-01; Facilities: Calvin Community; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1275464174#:~:text=4210%20Hickman%20Rd%20Opco%20LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:706704ee-881d-4a06-8c48-92883b9bfcc8</id>
+    <title>Pleasant Valley Opco LLC acquires Aspire of Pleasant Valley from Riverview SNF Operator LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=706704ee-881d-4a06-8c48-92883b9bfcc8"/>
+    <updated>2026-12-02T15:49:19.546965+00:00</updated>
+    <summary>Effective 2026-07-15; Facilities: Aspire of Pleasant Valley, River Valley Nursing and Rehabilitation; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1457297269#:~:text=Aspire%20of%20Pleasant%20Valley</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b1f504a2-5fc7-4d73-b077-5196dd004a8d</id>
+    <title>EMY Healthcare (Northbrook Opco, LLC) acquires Northbrook Healthcare and Rehabilitation Center from Erez Healthcare Group LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b1f504a2-5fc7-4d73-b077-5196dd004a8d"/>
+    <updated>2026-12-02T15:49:19.529801+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: Northbrook Healthcare and Rehabilitation Center, Northbrook Healthcare and Rehabilitation; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1255298980#:~:text=Northbrook%20Healthcare%20and%20Rehabilitation%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0c432d12-0421-4464-a054-e257a3bda19d</id>
+    <title>EMY Healthcare (Hiawatha Opco LLC) acquires Hiawatha Care Center from Hiawatha Care Center Inc (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0c432d12-0421-4464-a054-e257a3bda19d"/>
+    <updated>2026-12-02T15:49:19.512787+00:00</updated>
+    <summary>Effective 2026-06-01; Facilities: Hiawatha Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1780547232#:~:text=Hiawatha%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d6787613-86fe-42a1-961c-3e951f6bb3c1</id>
+    <title>Fairway Landings Senior Living LLC acquires Caring Acres Nursing and Rehab Center from Anew Healthcare Operations - Anita LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d6787613-86fe-42a1-961c-3e951f6bb3c1"/>
+    <updated>2026-12-02T15:49:19.495214+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: Caring Acres Nursing and Rehab Center, Fairway Landing Senior Living; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1780516344#:~:text=Caring%20Acres%20Nursing%20and%20Rehab%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b94ac4ac-f238-4c3e-8191-94ec6ea5b83b</id>
+    <title>Foxglove Wellness and Rehabilitation LLC acquires Stone Cottage Care Center from Stone Cottage Care Center LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b94ac4ac-f238-4c3e-8191-94ec6ea5b83b"/>
+    <updated>2026-12-02T15:49:19.477822+00:00</updated>
+    <summary>Effective 2026-10-06; Facilities: Stone Cottage Care Center, Foxglove Wellness and Rehabilitation; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1033044607#:~:text=Stone%20Cottage%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:29460f19-5d01-4322-98e3-cedd2063ad3d</id>
+    <title>Eagle Ridge Nursing and Rehabilitation LLC acquires Harvest Acres Nursing &amp; Rehab from Harvest Acres Nursing and Rehab, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=29460f19-5d01-4322-98e3-cedd2063ad3d"/>
+    <updated>2026-12-02T15:49:19.460109+00:00</updated>
+    <summary>Effective 2026-10-06; Facilities: Harvest Acres Nursing &amp; Rehab, Eagle Ridge Nursing and Rehabilitation; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1851227698#:~:text=Harvest%20Acres%20Nursing%20%26%20Rehab</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3b2c115a-505e-4f37-9061-d43c62510a0c</id>
+    <title>Westridge Opco, LLC acquires West Ridge Care Center (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b2c115a-505e-4f37-9061-d43c62510a0c"/>
+    <updated>2026-12-02T15:49:19.441546+00:00</updated>
+    <summary>Effective 2026-04-01; Facilities: West Ridge Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1447100896#:~:text=West%20Ridge%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e25e1c4d-389a-42d8-a62a-7533cc857e85</id>
+    <title>Osage Opco LLC acquires Osage Rehab &amp; Health Care Center from OPCO Osage IA LLC (Campbell Street Services) (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e25e1c4d-389a-42d8-a62a-7533cc857e85"/>
+    <updated>2026-12-02T15:49:19.423615+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: Osage Rehab &amp; Health Care Center, Osage Ridge Care Center; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1407772932#:~:text=Osage%20Rehab%20%26%20Health%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b1ae6d3-2767-472d-9fac-5706d6a47c80</id>
+    <title>Cedar Falls Opco LLC acquires Cedar Falls Health Care Center from OPCO Cedar Falls, IA, LLC (Campbell Street Services) (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b1ae6d3-2767-472d-9fac-5706d6a47c80"/>
+    <updated>2026-12-02T15:49:19.385488+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: Cedar Falls Health Care Center, Hudson Healthcare &amp; Rehabilitation; Source: Iowa DIAL records request 26-5151 (nursing home ownership changes); Source link: https://npiregistry.cms.hhs.gov/provider-view/1992621429#:~:text=Cedar%20Falls%20Health%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:145a7ec5-d44f-47b2-8932-ede67b903371</id>
+    <title>TNH OPERATIONS, LLC sells The New Homestead Care Center · Buyer not disclosed (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=145a7ec5-d44f-47b2-8932-ede67b903371"/>
+    <updated>2026-12-01T17:37:11.066454+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: The New Homestead Care Center; Source: Iowa DIAL Health Facility Database; Source link: https://dia-hfd.iowa.gov/Home/PublicEntityDetails?recordid=716</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4030b04a-9b1f-48a5-af25-e44f218f0d97</id>
+    <title>Sale of Everystep · Buyer not disclosed (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4030b04a-9b1f-48a5-af25-e44f218f0d97"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161563-2019-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f9019433-339a-4324-9264-00661643857a</id>
+    <title>Sale of Everystep · Buyer not disclosed (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f9019433-339a-4324-9264-00661643857a"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161500-2019-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee4df995-c281-4752-8b68-b545ca38b8b5</id>
+    <title>Sale of Everystep · Buyer not disclosed (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ee4df995-c281-4752-8b68-b545ca38b8b5"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161574-2019-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:efa8cbe6-ae77-483e-ad0b-0f51978013f6</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires Gateway Hospice (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=efa8cbe6-ae77-483e-ad0b-0f51978013f6"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-01; Facilities: Gateway Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161556-2016-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd9066e6-eeb0-418c-b76f-55ee86221a48</id>
+    <title>PARTNERS GROUP ACCESS PF 882 LP acquires ST CROIX HOSPICE LOMBARD and 32 more from HIG HALCYON SMA-EQUITY LP (IA, IL, IN, KS, MI, MN, MO, NE, SD, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd9066e6-eeb0-418c-b76f-55ee86221a48"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5b7d2c03-8e37-410f-b642-cc5dfd91cded</id>
+    <title>TRINITY HEALTH CORPORATION acquires MERCYONE HOSPICE from CHI NATIONAL HOME CARE, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5b7d2c03-8e37-410f-b642-cc5dfd91cded"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: MERCYONE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-trinity-health-corporation-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:aeb01a40-a2e1-4333-8061-9f03245562dd</id>
+    <title>TRINITY HOME HEALTH SERVICES acquires ABOVE &amp; BEYOND HOSPICE CARE from ABOVE &amp; BEYOND HOME HEALTH CARE INC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aeb01a40-a2e1-4333-8061-9f03245562dd"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: ABOVE &amp; BEYOND HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-trinity-home-health-services-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:da1082ae-9dcd-4b52-a950-2d55b4c264f3</id>
+    <title>ACCURA HEALTHCARE OF CARLISLE LLC acquires a facility in IA from PACIFICA HEALTH SERVICES LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=da1082ae-9dcd-4b52-a950-2d55b4c264f3"/>
+    <updated>2026-10-19T21:19:58.350605+00:00</updated>
+    <summary>Effective 2026-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165255&amp;filter%5BEFFECTIVE+DATE%5D=2026-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b4c2364e-16d7-4350-8288-5f419765ea5b</id>
+    <title>OPCO OAKLAND, IA, LLC acquires a facility in IA from OAKLAND HEALTHCARE MANAGEMENT (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b4c2364e-16d7-4350-8288-5f419765ea5b"/>
+    <updated>2026-10-19T21:19:58.125532+00:00</updated>
+    <summary>Effective 2025-11-03; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165230&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1af4ac2b-1b1e-45d2-9755-d4c8a51a4e4a</id>
+    <title>OPCO BETTENDORF, IA, LLC acquires a facility in IA from BETTENDORF HEALTHCARE MANAGEMENT LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1af4ac2b-1b1e-45d2-9755-d4c8a51a4e4a"/>
+    <updated>2026-10-19T21:19:58.035928+00:00</updated>
+    <summary>Effective 2025-11-03; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165280&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:50449c2b-bd2d-4929-a1dd-fcace3bfc425</id>
+    <title>OPCO WELLMAN IA LLC acquires a facility in IA from PARKVIEW HEALTHCARE MANAGEMENT (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=50449c2b-bd2d-4929-a1dd-fcace3bfc425"/>
+    <updated>2026-10-19T21:19:57.460571+00:00</updated>
+    <summary>Effective 2025-11-03; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165234&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f90f889a-a609-410b-a071-ae33a05da3b7</id>
+    <title>OPCO ADEL, IA, LLC acquires a facility in IA from ADEL HEALTHCARE MANAGEMENT LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f90f889a-a609-410b-a071-ae33a05da3b7"/>
+    <updated>2026-10-19T21:19:57.440945+00:00</updated>
+    <summary>Effective 2025-11-03; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165555&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e84406d2-991c-4499-b98b-6bac321bdf2d</id>
+    <title>OPCO LENOX IA LLC acquires a facility in IA from PREMIER ESTATES 507, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e84406d2-991c-4499-b98b-6bac321bdf2d"/>
+    <updated>2026-10-19T21:19:57.340485+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165235&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:817469b8-f52d-468f-bf00-3caf657a1003</id>
+    <title>LTC Properties acquires a facility in IA (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=817469b8-f52d-468f-bf00-3caf657a1003"/>
+    <updated>2026-10-13T18:06:38.827184+00:00</updated>
+    <summary>$24.00M; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.streetinsider.com/Corporate+News/LTC+Properties+adds+%2495+million+in+two+senior+housing+acquisitions/27178707.html#:~:text=LTC%20Properties</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ce104462-2255-4bf6-b11e-ab42fcd1eaa5</id>
+    <title>ESTHERVILLE OPCO LLC acquires a facility in IA from ESTHERVILLE SNF OPERATOR LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ce104462-2255-4bf6-b11e-ab42fcd1eaa5"/>
+    <updated>2026-09-22T15:57:27.160660+00:00</updated>
+    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165523&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b5e9c88-124a-48d4-aec7-ca4aea95cb8d</id>
+    <title>CHAPTERS COUNCIL BLUFFS OPCO LLC acquires a facility in IA from RISEN SON CHRISTIAN VILLAGE (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b5e9c88-124a-48d4-aec7-ca4aea95cb8d"/>
+    <updated>2026-09-22T15:57:26.999728+00:00</updated>
+    <summary>Effective 2025-02-05; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165466&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ac02295d-410b-49ac-974c-a9a9f5547039</id>
+    <title>OPCO HIGH ROAD NORWALK IA LLC acquires a facility in IA from DSM HEALTHCARE MANAGEMENT (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ac02295d-410b-49ac-974c-a9a9f5547039"/>
+    <updated>2026-09-22T15:57:26.992653+00:00</updated>
+    <summary>Effective 2025-11-03; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165399&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1fef5fb-13c4-4d6c-af49-52956a9c3cfb</id>
+    <title>CRESTVIEW OPCO LLC acquires a facility in IA from CRESTVIEW NURSING AND REHABILITATION, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1fef5fb-13c4-4d6c-af49-52956a9c3cfb"/>
+    <updated>2026-09-22T15:57:26.956452+00:00</updated>
+    <summary>Effective 2025-09-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165463&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:143d0be5-3063-4eb3-aec0-11cf33800c7f</id>
+    <title>OPCO IOWA CITY IA LLC acquires a facility in IA from PREMIER ESTATES 506, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=143d0be5-3063-4eb3-aec0-11cf33800c7f"/>
+    <updated>2026-09-22T15:57:26.696643+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165198&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6291aae3-35ec-4577-af25-410c21658682</id>
+    <title>NORTHWEST IOWA HOSPITAL CORPORATION acquires a facility in IA from MERCY HEALTH SERVICES-IOWA CORP (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6291aae3-35ec-4577-af25-410c21658682"/>
+    <updated>2026-09-22T15:57:26.436673+00:00</updated>
+    <summary>Effective 2025-09-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165620&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b0ceeea8-b7a0-45cc-b5df-af6a832ca17e</id>
+    <title>ST ANTHONY SENIOR SERVICES LLC acquires a facility in IA from ST ANTHONY REGIONAL HOSPITAL AND NURSING HOME (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b0ceeea8-b7a0-45cc-b5df-af6a832ca17e"/>
+    <updated>2026-09-22T15:57:26.296648+00:00</updated>
+    <summary>Effective 2025-07-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165796&amp;filter%5BEFFECTIVE+DATE%5D=2025-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5b3bbd55-11b0-4d9e-a19a-7e2e5aa7a77b</id>
+    <title>CANFIELD RIVER HEALTHCARE LLC acquires a facility in IA from WILLS CORPORATION (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5b3bbd55-11b0-4d9e-a19a-7e2e5aa7a77b"/>
+    <updated>2026-09-22T15:57:25.869075+00:00</updated>
+    <summary>Effective 2025-08-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165570&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:30fd829d-510e-401f-a314-8c5ff38fedf4</id>
+    <title>OPCO SHENANDOAH IA LLC acquires a facility in IA from PREMIER ESTATES 509 LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=30fd829d-510e-401f-a314-8c5ff38fedf4"/>
+    <updated>2026-09-22T15:57:25.755047+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165531&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3bcaf04a-8df9-481a-8cea-52a48453ad7a</id>
+    <title>ACCURA HEALTHCARE OF TOLEDO LLC acquires a facility in IA from PREMIER ESTATES OF TOLEDO, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3bcaf04a-8df9-481a-8cea-52a48453ad7a"/>
+    <updated>2026-09-22T15:57:25.411869+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165450&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cbbd9d9d-cc96-4c5f-8f51-44b1139aeebf</id>
+    <title>OPCO GRUNDY CENTER IA LLC acquires a facility in IA from PREMIER ESTATES 504, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cbbd9d9d-cc96-4c5f-8f51-44b1139aeebf"/>
+    <updated>2026-09-22T15:57:25.384256+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165241&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:593302ea-28d2-494c-b507-476bac675419</id>
+    <title>OPCO CEDAR FALLS IA LLC acquires a facility in IA from PREMIER ESTATES 511 LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=593302ea-28d2-494c-b507-476bac675419"/>
+    <updated>2026-09-22T15:57:25.233974+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165197&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:22ed9521-9840-4ad8-8a5d-e06a17f848dd</id>
+    <title>OPCO HULL IA LLC acquires a facility in IA from PREMIER ESTATES 505, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=22ed9521-9840-4ad8-8a5d-e06a17f848dd"/>
+    <updated>2026-09-22T15:57:25.214567+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165248&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:006d0f6a-b346-4b6b-a59c-534933a48948</id>
+    <title>OPCO 19TH ST SIOUX CITY IA LLC acquires a facility in IA from PREMIER ESTATES 510, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=006d0f6a-b346-4b6b-a59c-534933a48948"/>
+    <updated>2026-09-22T15:57:25.194127+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165174&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b4958f46-2100-4537-bd9c-fcfb7e6b2b37</id>
+    <title>ACCURA HEALTHCARE OF ONAWA LLC acquires a facility in IA from ELMWOOD CARE CENTER LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b4958f46-2100-4537-bd9c-fcfb7e6b2b37"/>
+    <updated>2026-09-22T15:57:24.837438+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165256&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1639de8e-1a38-4de4-a703-15ed791f8196</id>
+    <title>ACCURA HEALTHCARE OF MUSCATINE LLC acquires a facility in IA from PREMIER ESTATES OF MUSCATINE, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1639de8e-1a38-4de4-a703-15ed791f8196"/>
+    <updated>2026-09-22T15:57:24.825314+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165578&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2a096b24-7716-4213-b98a-cf7d994af735</id>
+    <title>GRAND MEADOWS SENIOR LIVING &amp; HEALTH CARE LLC acquires a facility in IA from MARTIN LUTHER HOME CORPORATION (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2a096b24-7716-4213-b98a-cf7d994af735"/>
+    <updated>2026-09-22T15:57:24.779230+00:00</updated>
+    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165618&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2653466c-d56b-4693-9da1-395291f50270</id>
+    <title>HENRY COUNTY SOLDIERS' AND SAILORS' MEMORIAL HOSPITAL acquires a facility in IA from HENRY COUNTY HEALTH CENTER INC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2653466c-d56b-4693-9da1-395291f50270"/>
+    <updated>2026-09-22T15:57:24.725401+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165147&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ab7c8d74-514a-4764-8c6f-2498554cbf1c</id>
+    <title>VALLEY VISTA FOR NURSING AND REHABILITATION LLC acquires a facility in IA from OPCO NEWTON IA LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab7c8d74-514a-4764-8c6f-2498554cbf1c"/>
+    <updated>2026-09-22T15:57:24.604644+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165427&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:58b02d73-e393-4553-bf55-964fdc9a8af9</id>
+    <title>ACCURA HEALTHCARE OF NEW HAMPTON, LLC acquires a facility in IA from NEW HAMPTON CARE CENTER LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=58b02d73-e393-4553-bf55-964fdc9a8af9"/>
+    <updated>2026-09-22T15:57:24.591918+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165302&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+</feed>

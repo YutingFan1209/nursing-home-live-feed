@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (MA)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MA"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MA.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MA</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:61fd106b-a490-4e43-bbed-aa9bd5c73adc</id>
+    <title>Sale of Hopehealth Hospice &amp; Palliative Care · Buyer not disclosed (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=61fd106b-a490-4e43-bbed-aa9bd5c73adc"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-12-01; Facilities: Hopehealth Hospice &amp; Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-221512-2019-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:435992db-76b9-4904-883a-ac309efb1080</id>
+    <title>Sale of Metrowest Homecare And Hospice, An Amedisys Compan · Buyer not disclosed (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=435992db-76b9-4904-883a-ac309efb1080"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-05-01; Facilities: Metrowest Homecare And Hospice, An Amedisys Compan; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-221504-2017-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:570b834c-d93d-41bf-a604-06315b81797d</id>
+    <title>Sale of Middlesex East Visiting Nurse Hospice · Buyer not disclosed (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=570b834c-d93d-41bf-a604-06315b81797d"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Middlesex East Visiting Nurse Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-221541-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d0c2c563-1316-41a1-961f-816ee79c9501</id>
+    <title>Sale of Trinity Hospice, Llc to 4 individual owners (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d0c2c563-1316-41a1-961f-816ee79c9501"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-06-01; Facilities: Trinity Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-221577-2016-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:564545d3-be33-4513-9a9a-2d4b8760f41c</id>
+    <title>LITTLE FALLS VENTURES, LLC acquires TRINITY HOSPICE LLC (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=564545d3-be33-4513-9a9a-2d4b8760f41c"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-06-01; Facilities: TRINITY HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-little-falls-ventures-llc-2024-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e99c9e93-3da8-4e51-81cf-e214c4b80440</id>
+    <title>Control change at 11 facilities in MA (Next Step Healthcare) (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e99c9e93-3da8-4e51-81cf-e214c4b80440"/>
+    <updated>2026-11-30T17:19:14.914146+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/02/next-step-properties-placed-in-receivership-icare-tasked-with-interim-operations/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bb45f5d5-d97d-4537-9ba0-c530f78c5341</id>
+    <title>MONTICELLOAM finances acquisition of a facility in MA (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bb45f5d5-d97d-4537-9ba0-c530f78c5341"/>
+    <updated>2026-11-30T17:13:08.028774+00:00</updated>
+    <summary>$36.50M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ac18543a-0ae1-4b11-8336-64214683c87c</id>
+    <title>Sale of 8 facilities in MA (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ac18543a-0ae1-4b11-8336-64214683c87c"/>
+    <updated>2026-11-30T17:13:08.028774+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:453d8307-0e4a-4598-a650-5f7abc7a018d</id>
+    <title>Sale of 5 facilities in MA (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=453d8307-0e4a-4598-a650-5f7abc7a018d"/>
+    <updated>2026-11-30T17:13:08.028774+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4c28ec86-f539-4ae8-b679-4ef7243819a3</id>
+    <title>MORRIS HEALTH MANAGEMENT LLC acquires LONGWOOD HOSPICE from LONGWOOD HOSPICE LLC (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4c28ec86-f539-4ae8-b679-4ef7243819a3"/>
+    <updated>2026-11-24T16:47:40.229863+00:00</updated>
+    <summary>Facilities: LONGWOOD HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-morris-health-management-llc-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:718acfca-a18e-49b9-b375-66cc776ff44e</id>
+    <title>CARE ALTERNATIVES HOSPICE SERVICES, LLC acquires AUTUMN HOSPICE from VILLAGE HOSPICE LLC (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=718acfca-a18e-49b9-b375-66cc776ff44e"/>
+    <updated>2026-11-23T15:17:41.892371+00:00</updated>
+    <summary>Effective 2026-03-19; Facilities: AUTUMN HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-care-alternatives-hospice-services-llc-2026-03-19</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:24798d77-9292-4998-8f94-c0b62d50537a</id>
+    <title>Heritage Healthcare Consulting to acquire 9 facilities in MA from Vantage Care (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=24798d77-9292-4998-8f94-c0b62d50537a"/>
+    <updated>2026-11-23T14:47:01.223528+00:00</updated>
+    <summary>Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.bostonglobe.com/2026/11/23/metro/massachusetts-nursing-homes-transfer-sell/#:~:text=Heritage%20Healthcare%20Consulting</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9d638427-6c20-4b69-82f7-6f130e42b5b5</id>
+    <title>ACH OPCO LLC acquires Westfield Rehabilitation and Health Center (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9d638427-6c20-4b69-82f7-6f130e42b5b5"/>
+    <updated>2026-11-11T13:40:54.838071+00:00</updated>
+    <summary>Effective 2025-05-07; Facilities: Westfield Rehabilitation and Health Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=225383&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=ACH+OPCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ab6eb23f-2db1-476f-98fd-f42537686c41</id>
+    <title>Brandon Woods of Dartmouth — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab6eb23f-2db1-476f-98fd-f42537686c41"/>
+    <updated>2026-11-06T15:49:46.891216+00:00</updated>
+    <summary>Effective 2025-09-04; Facilities: Brandon Woods of Dartmouth; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8891f59a-4317-44fc-a31a-9e281f065a3f</id>
+    <title>Brighton Post Acute Care — acquisition financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8891f59a-4317-44fc-a31a-9e281f065a3f"/>
+    <updated>2026-11-06T15:49:46.371356+00:00</updated>
+    <summary>Effective 2025-09-30; Facilities: Brighton Post Acute Care; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b3b60bb-0d8d-4b2d-90ee-1c13ce54b26f</id>
+    <title>PC 1364 MAIN ST LLC — acquisition financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b3b60bb-0d8d-4b2d-90ee-1c13ce54b26f"/>
+    <updated>2026-11-06T15:49:45.795537+00:00</updated>
+    <summary>Effective 2026-03-31; Facilities: PC 1364 MAIN ST LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a3f7d521-4c38-4680-9fdf-f3af1c89a7fd</id>
+    <title>FALL RIVER JEWISH HOME — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a3f7d521-4c38-4680-9fdf-f3af1c89a7fd"/>
+    <updated>2026-11-06T15:49:45.483375+00:00</updated>
+    <summary>Effective 2026-03-31; Facilities: FALL RIVER JEWISH HOME; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2576e86f-6925-4b08-9d17-6cbd83e80dd5</id>
+    <title>OC Milford Gardens LLC — acquisition financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2576e86f-6925-4b08-9d17-6cbd83e80dd5"/>
+    <updated>2026-11-06T15:49:44.160949+00:00</updated>
+    <summary>Effective 2026-03-31; Facilities: OC Milford Gardens LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c6310ec8-8d0c-46de-a6b9-9cfcef0a6cc0</id>
+    <title>STEVEN V RASO — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c6310ec8-8d0c-46de-a6b9-9cfcef0a6cc0"/>
+    <updated>2026-11-06T15:49:42.739421+00:00</updated>
+    <summary>Effective 2024-12-20; Facilities: STEVEN V RASO; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:65e4423a-9d59-415b-9384-a15be59df4fc</id>
+    <title>BENTLEY REAL ESTATE HOLDINGS, LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=65e4423a-9d59-415b-9384-a15be59df4fc"/>
+    <updated>2026-11-06T15:49:42.351347+00:00</updated>
+    <summary>Effective 2024-12-20; Facilities: BENTLEY REAL ESTATE HOLDINGS, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:97bd5530-a532-4dc2-904e-9a84d323e810</id>
+    <title>BENTLEY HEALTH GROUP, LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97bd5530-a532-4dc2-904e-9a84d323e810"/>
+    <updated>2026-11-06T15:49:42.082637+00:00</updated>
+    <summary>Effective 2024-12-20; Facilities: BENTLEY HEALTH GROUP, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:919108e6-f956-495e-b36d-e881128d6f89</id>
+    <title>FALL RIVER JEWISH HOME — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=919108e6-f956-495e-b36d-e881128d6f89"/>
+    <updated>2026-11-06T15:49:41.280166+00:00</updated>
+    <summary>Effective 2026-03-31; Facilities: FALL RIVER JEWISH HOME; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6cca3125-e4bf-4cc4-8743-7b4f140637ea</id>
+    <title>FALL RIVER JEWISH HOME — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6cca3125-e4bf-4cc4-8743-7b4f140637ea"/>
+    <updated>2026-11-06T15:49:40.893854+00:00</updated>
+    <summary>Effective 2026-01-16; Facilities: FALL RIVER JEWISH HOME; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a5fd7bf6-6e7d-487e-aff5-788c937ede83</id>
+    <title>OC Milford Gardens LLC — acquisition financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5fd7bf6-6e7d-487e-aff5-788c937ede83"/>
+    <updated>2026-11-06T15:49:40.671285+00:00</updated>
+    <summary>Effective 2025-06-27; Facilities: OC Milford Gardens LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:360c6b64-d77f-4ca8-839d-eaf16ace18d2</id>
+    <title>HAMPDEN POST ACUTE — acquisition financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=360c6b64-d77f-4ca8-839d-eaf16ace18d2"/>
+    <updated>2026-11-06T15:49:40.390309+00:00</updated>
+    <summary>Effective 2025-05-28; Facilities: HAMPDEN POST ACUTE; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9cfecf6b-1dbf-4208-ad8d-6a6c4d7d648f</id>
+    <title>PALM SPRINGS POST ACUTE — acquisition financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9cfecf6b-1dbf-4208-ad8d-6a6c4d7d648f"/>
+    <updated>2026-11-06T15:49:40.038017+00:00</updated>
+    <summary>Effective 2025-05-28; Facilities: PALM SPRINGS POST ACUTE; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:903d8d61-b709-479c-9a8c-0e57c766357b</id>
+    <title>MILL BROOK OPERATOR LLC — acquisition financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=903d8d61-b709-479c-9a8c-0e57c766357b"/>
+    <updated>2026-11-06T15:49:38.993096+00:00</updated>
+    <summary>Effective 2025-04-02; Facilities: MILL BROOK OPERATOR LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c7d4fd5a-d61e-451f-9fd7-cf82350689c7</id>
+    <title>HATHORNE HILL REHABILITATION AND HEALTHCARE CENTER — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c7d4fd5a-d61e-451f-9fd7-cf82350689c7"/>
+    <updated>2026-11-06T15:49:38.986718+00:00</updated>
+    <summary>Effective 2026-08-24; Facilities: HATHORNE HILL REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:459f8b9c-4694-4908-999f-60af5c6c9f4e</id>
+    <title>Sixteen Acres Health and Rehabilitation Center LLC — acquisition financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=459f8b9c-4694-4908-999f-60af5c6c9f4e"/>
+    <updated>2026-11-06T15:49:38.598049+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: Sixteen Acres Health and Rehabilitation Center LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:483a8bb5-f486-4625-b273-fd1c2c76de13</id>
+    <title>CRYSTAL REHAB &amp; NURSING LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=483a8bb5-f486-4625-b273-fd1c2c76de13"/>
+    <updated>2026-11-06T15:49:38.580216+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: CRYSTAL REHAB &amp; NURSING LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a27dad53-b11e-4f00-afb4-2b5e71ae5968</id>
+    <title>DAVID M FISTEL MANH LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a27dad53-b11e-4f00-afb4-2b5e71ae5968"/>
+    <updated>2026-11-06T15:49:37.381089+00:00</updated>
+    <summary>Effective 2025-08-28; Facilities: DAVID M FISTEL MANH LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d94ee5ff-321f-4344-a05a-997f0c72f71c</id>
+    <title>CAROL WAY, LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d94ee5ff-321f-4344-a05a-997f0c72f71c"/>
+    <updated>2026-11-06T15:49:35.444031+00:00</updated>
+    <summary>Effective 2026-02-20; Facilities: CAROL WAY, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7b8dd3f8-f4d8-4108-b03e-a815d412219f</id>
+    <title>MA5 POINTE MANAGER, LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7b8dd3f8-f4d8-4108-b03e-a815d412219f"/>
+    <updated>2026-11-06T15:49:35.132783+00:00</updated>
+    <summary>Effective 2026-02-20; Facilities: MA5 POINTE MANAGER, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fcac5dde-fb63-44d5-bada-08982e23954a</id>
+    <title>WILMINGTON REHAB CENTER, LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fcac5dde-fb63-44d5-bada-08982e23954a"/>
+    <updated>2026-11-06T15:49:34.635799+00:00</updated>
+    <summary>Effective 2025-08-08; Facilities: WILMINGTON REHAB CENTER, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a14c292b-5567-4757-ade1-e9b27d1fc2b3</id>
+    <title>WESTDALE AVE., LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a14c292b-5567-4757-ade1-e9b27d1fc2b3"/>
+    <updated>2026-11-06T15:49:34.346807+00:00</updated>
+    <summary>Effective 2025-08-08; Facilities: WESTDALE AVE., LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:779dbf8d-0f40-4907-9fcc-08b38b6bf54b</id>
+    <title>WOODLANDS WAY LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=779dbf8d-0f40-4907-9fcc-08b38b6bf54b"/>
+    <updated>2026-11-06T15:49:33.046347+00:00</updated>
+    <summary>Effective 2024-11-06; Facilities: WOODLANDS WAY LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d82574e6-b189-43b5-a26b-5a68c4599bc4</id>
+    <title>POINTE APERION INVEST II, LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d82574e6-b189-43b5-a26b-5a68c4599bc4"/>
+    <updated>2026-11-06T15:49:32.667325+00:00</updated>
+    <summary>Effective 2024-11-06; Facilities: POINTE APERION INVEST II, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee7d7e47-3f42-40d0-a622-47b0ba542565</id>
+    <title>462 MAIN STREET OPCO, LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ee7d7e47-3f42-40d0-a622-47b0ba542565"/>
+    <updated>2026-11-06T15:49:30.289474+00:00</updated>
+    <summary>Effective 2026-10-14; Facilities: 462 MAIN STREET OPCO, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5bf4075f-be94-45bf-85d4-c7b42acf0085</id>
+    <title>BOSTON MASTER TENANT II LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5bf4075f-be94-45bf-85d4-c7b42acf0085"/>
+    <updated>2026-11-06T15:49:29.962827+00:00</updated>
+    <summary>Effective 2025-06-25; Facilities: BOSTON MASTER TENANT II LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d38dfd6b-f8fd-4703-8870-f165a690baaa</id>
+    <title>2021 WOB LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d38dfd6b-f8fd-4703-8870-f165a690baaa"/>
+    <updated>2026-11-06T15:49:29.765159+00:00</updated>
+    <summary>Effective 2025-06-25; Facilities: 2021 WOB LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:da6fb687-e4d1-48db-9476-5f0d0d3285b1</id>
+    <title>Plymouth Rehabilitation &amp; Health Care Center — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=da6fb687-e4d1-48db-9476-5f0d0d3285b1"/>
+    <updated>2026-11-06T15:49:28.677724+00:00</updated>
+    <summary>Effective 2026-07-29; Facilities: Plymouth Rehabilitation &amp; Health Care Center; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ab5f1809-8073-4f42-b48d-fca34a119673</id>
+    <title>LANESSA EXTENDED CARE — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab5f1809-8073-4f42-b48d-fca34a119673"/>
+    <updated>2026-11-06T15:49:28.315228+00:00</updated>
+    <summary>Effective 2026-04-22; Facilities: LANESSA EXTENDED CARE; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6a72a93a-102e-400d-b4b5-479c2338832f</id>
+    <title>MARLBOROUGH HILLS REHABILITATION &amp; HEALTH CARE CEN — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a72a93a-102e-400d-b4b5-479c2338832f"/>
+    <updated>2026-11-06T15:49:27.942120+00:00</updated>
+    <summary>Effective 2026-04-22; Facilities: MARLBOROUGH HILLS REHABILITATION &amp; HEALTH CARE CEN; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a68e82b9-3a3d-4f38-a865-457cd84fb966</id>
+    <title>WORCESTER PARSON SNF OPERATIONS, LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a68e82b9-3a3d-4f38-a865-457cd84fb966"/>
+    <updated>2026-11-06T15:49:27.106203+00:00</updated>
+    <summary>Effective 2026-04-22; Facilities: WORCESTER PARSON SNF OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:269a8675-7351-40ff-81bf-17077ce519a8</id>
+    <title>OXFORD REHABILITATION &amp; HEALTH CARE CENTER — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=269a8675-7351-40ff-81bf-17077ce519a8"/>
+    <updated>2026-11-06T15:49:26.683154+00:00</updated>
+    <summary>Effective 2026-04-22; Facilities: OXFORD REHABILITATION &amp; HEALTH CARE CENTER; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:565d46a7-3c10-4cdb-a800-37c44e2dbb65</id>
+    <title>Premier Healthcare at Harrington House — acquisition financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=565d46a7-3c10-4cdb-a800-37c44e2dbb65"/>
+    <updated>2026-11-06T15:49:26.676611+00:00</updated>
+    <summary>Effective 2025-08-29; Facilities: Premier Healthcare at Harrington House; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:240bfa69-42be-48ed-bbee-f5cc87aefac0</id>
+    <title>LOWELL SNF OPERATIONS, LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=240bfa69-42be-48ed-bbee-f5cc87aefac0"/>
+    <updated>2026-11-06T15:49:26.333102+00:00</updated>
+    <summary>Effective 2026-08-04; Facilities: LOWELL SNF OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:89428792-43bf-4025-967a-b6601fecda8e</id>
+    <title>Royal Middletown Nursing Center — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=89428792-43bf-4025-967a-b6601fecda8e"/>
+    <updated>2026-11-06T15:49:26.032189+00:00</updated>
+    <summary>Effective 2026-10-27; Facilities: Royal Middletown Nursing Center; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f293d991-81b5-41ad-a12f-e933d5dcba0b</id>
+    <title>MT ST, LLC — UCC-1 financing (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f293d991-81b5-41ad-a12f-e933d5dcba0b"/>
+    <updated>2026-11-06T15:49:25.571444+00:00</updated>
+    <summary>Effective 2025-12-17; Facilities: MT ST, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
+</feed>

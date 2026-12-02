@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (MS)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MS"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MS.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MS</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:cf2268d5-02f3-4ca5-90c2-c53379f81648</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOSPICE and 40 more from DEERFIELD MANAGEMENT COMPANY LP (AK, AL, AR, AZ, GA, ID, LA, MS, MT, NM, TN, TX, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf2268d5-02f3-4ca5-90c2-c53379f81648"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:df760e1e-1d85-422d-a744-8888baaf53e9</id>
+    <title>NEWCO HCH CENTRAL INC acquires HOMECARE HOSPICE NORTH LLC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=df760e1e-1d85-422d-a744-8888baaf53e9"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-01-05; Facilities: HOMECARE HOSPICE NORTH LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-newco-hch-central-inc-2024-01-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:514a555a-7da8-4e9f-b2e2-3b6fcd0fe30e</id>
+    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires a facility in MS from UNITY HOSPICE CARE LLC. (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=514a555a-7da8-4e9f-b2e2-3b6fcd0fe30e"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: ARDEN OF NORTH MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-arden-home-health-and-hospice-llc-2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a70caea3-3799-4ff6-9e40-4cf6f988b53b</id>
+    <title>PCM HOSPICE ENTERPRISES LLC acquires ST JOSEPH HOSPICE OF SOUTHWEST LOUISIANA LLC and 1 more (LA, MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a70caea3-3799-4ff6-9e40-4cf6f988b53b"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-07-18; Facilities: ST JOSEPH HOSPICE OF SOUTHWEST LOUISIANA LLC, ST JOSEPH HOSPICE OF WEST MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-pcm-hospice-enterprises-llc-2025-07-18</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c7ec6bb4-2ec4-41fe-b97c-8b90454a4466</id>
+    <title>ANVOI HOLDING COMPANY LLC acquires ANVOI MISSISSIPPI (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c7ec6bb4-2ec4-41fe-b97c-8b90454a4466"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-04-02; Facilities: ANVOI MISSISSIPPI; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-anvoi-holding-company-llc-2025-04-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2521db06-7cb7-41f8-95bc-387750a39cfd</id>
+    <title>ACG INTERMEDIARY LLC acquires ACG HOSPICE (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2521db06-7cb7-41f8-95bc-387750a39cfd"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-01-17; Facilities: ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-intermediary-llc-2025-01-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:47ec3a67-769d-43b8-87c8-bc4b32e3e1c7</id>
+    <title>BRISTOL HOSPICE, L.L.C. acquires BRISTOL HOSPICE - BROOKHAVEN (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=47ec3a67-769d-43b8-87c8-bc4b32e3e1c7"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-06-20; Facilities: BRISTOL HOSPICE - BROOKHAVEN; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-bristol-hospice-l-l-c-2024-06-20</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:26ecb980-c533-4c81-ac51-d28cef7ae96b</id>
+    <title>LEGACY OPERATING COMPANY LLC acquires HOMECARE HOSPICE, LLC and 1 more from HOMECARE HOSPICE HOLDINGS INC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=26ecb980-c533-4c81-ac51-d28cef7ae96b"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-04-01; Facilities: HOMECARE HOSPICE, LLC, HOMECARE HOSPICE SOUTH, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-legacy-operating-company-llc-2024-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:db0d5a7f-3adb-4214-8708-215851d570eb</id>
+    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires ARDEN OF SOUTH MISSISSIPPI LLC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db0d5a7f-3adb-4214-8708-215851d570eb"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-06-01; Facilities: ARDEN OF SOUTH MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-arden-home-health-and-hospice-llc-2023-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e05e2f5-4de9-4fc8-ad79-75fe7f8dcf4a</id>
+    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires ARDEN OF CENTRAL MISSISSIPPI LLC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e05e2f5-4de9-4fc8-ad79-75fe7f8dcf4a"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-05-01; Facilities: ARDEN OF CENTRAL MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-arden-home-health-and-hospice-llc-2023-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:abf816ef-b58b-4a5c-85de-32a1dbe243ad</id>
+    <title>Cascade Capital Group — new owner in IL, MO, TN, LA, MS, AL, GA (IL, MO, TN, LA, MS, AL, GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=abf816ef-b58b-4a5c-85de-32a1dbe243ad"/>
+    <updated>2026-11-30T17:21:58.525914+00:00</updated>
+    <summary>$545.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2025/12/7-state-skilled-nursing-portfolio-sells-for-545-million/#:~:text=Cascade%20Capital%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4c4fea59-77d1-4a26-b0f7-1e9209d87340</id>
+    <title>Sale of a facility in MS to the same unnamed New Jersey-based operator (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4c4fea59-77d1-4a26-b0f7-1e9209d87340"/>
+    <updated>2026-11-30T17:16:32.245378+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-nursing-homes-change-hands-in-south-carolina-florida-and-mississippi/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b16069b0-8f47-4575-b8e9-55943468ea38</id>
+    <title>Sale of Oak Grove Retirement Home · Buyer not disclosed (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b16069b0-8f47-4575-b8e9-55943468ea38"/>
+    <updated>2026-11-25T16:05:55.056432+00:00</updated>
+    <summary>Effective 2026-08-27; Facilities: Oak Grove Retirement Home; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/CON%20Weekly%20Report%20for%2023%20Oct%202026.pdf#page=10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6211a430-fdba-469b-bd5b-b49ca0266477</id>
+    <title>ACG MISSISSIPPI, LLC acquires ACG HOSPICE III and 1 more (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6211a430-fdba-469b-bd5b-b49ca0266477"/>
+    <updated>2026-11-23T15:17:42.941231+00:00</updated>
+    <summary>Effective 2026-04-30; Facilities: ACG HOSPICE III, SPECIALTY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-mississippi-llc-2026-04-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0c938541-0c30-4587-b38a-40c1ff8144b2</id>
+    <title>AT HOME HOLDINGS, INC. acquires VITALCARING GROUP and 22 more from TRADITIONS HEALTH, LLC (AL, AZ, CA, LA, MS, NV, OK, OR, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0c938541-0c30-4587-b38a-40c1ff8144b2"/>
+    <updated>2026-11-23T15:17:36.249926+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-at-home-holdings-inc-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:70486d0a-163e-423f-91c6-be3140c6bf16</id>
+    <title>KANNAPOLIS PARENTCO LLC acquires Kannapolis Health and Rehabilitation and 1 more (MS, NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=70486d0a-163e-423f-91c6-be3140c6bf16"/>
+    <updated>2026-11-11T13:40:54.844925+00:00</updated>
+    <summary>Effective 2025-06-01; Facilities: Kannapolis Health and Rehabilitation, HILLTOP MANOR HEALTH AND REHABILITATION CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=255260&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=KANNAPOLIS+PARENTCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:234e94bb-1ccf-47a0-bc73-ce4da287a6ce</id>
+    <title>Pending lease: Madison Court (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=234e94bb-1ccf-47a0-bc73-ce4da287a6ce"/>
+    <updated>2026-10-27T15:44:57.799516+00:00</updated>
+    <summary>Effective 2026-10-22; Facilities: Madison Court; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/CON%20Weekly%20Report%20for%2023%20Oct%202026.pdf#page=11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dd8ded6b-f452-4603-aa6b-f5e9618e1c4c</id>
+    <title>Pending lease: Rolling Hills Developmental Center (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dd8ded6b-f452-4603-aa6b-f5e9618e1c4c"/>
+    <updated>2026-10-27T15:44:57.795136+00:00</updated>
+    <summary>Effective 2026-10-22; Facilities: Rolling Hills Developmental Center; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/CON%20Weekly%20Report%20for%2023%20Oct%202026.pdf#page=11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:263bdbf3-46d1-4536-9ba5-c9d8d6b59e67</id>
+    <title>Pending lease: Lincoln Residential Center (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=263bdbf3-46d1-4536-9ba5-c9d8d6b59e67"/>
+    <updated>2026-10-27T15:44:57.790998+00:00</updated>
+    <summary>Effective 2026-10-22; Facilities: Lincoln Residential Center; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/CON%20Weekly%20Report%20for%2023%20Oct%202026.pdf#page=10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9db4af80-223a-4776-8931-a72bace12a23</id>
+    <title>Pending lease: Delta Manor (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9db4af80-223a-4776-8931-a72bace12a23"/>
+    <updated>2026-10-27T15:44:57.786244+00:00</updated>
+    <summary>Effective 2026-10-22; Facilities: Delta Manor; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/CON%20Weekly%20Report%20for%2023%20Oct%202026.pdf#page=10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9c738db8-5895-4b60-bdb5-abdbcd44f5b9</id>
+    <title>MISSISSIPPI COMMCARE CORPORATION A NONPROFIT CORPORATION acquires BRANDON COMMUNITY CARE CENTER and 5 more from RULEVILLE NURSING AND REHABILITATION CENTER LLC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9c738db8-5895-4b60-bdb5-abdbcd44f5b9"/>
+    <updated>2026-10-12T17:44:06.921879+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: BRANDON COMMUNITY CARE CENTER, CLEVELAND COMMUNITY CARE CENTER, Cleveland Community Care Center, MANHATTAN COMMUNITY CARE CENTER, RULEVILLE COMMUNITY CARE CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=255106&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=MISSISSIPPI+COMMCARE+CORPORATION+A+NONPROFIT+CORPORATION</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bee9f8ab-6518-4110-b5ad-0e3c98059468</id>
+    <title>Sale of Chadwick Community Care Center · Buyer not disclosed (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bee9f8ab-6518-4110-b5ad-0e3c98059468"/>
+    <updated>2026-09-30T15:33:07.091192+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: Chadwick Community Care Center; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/con-21389.pdf#page=10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fc182552-8381-4bef-a36b-60eae578b7e6</id>
+    <title>Sale of McComb Community Care Center · Buyer not disclosed (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fc182552-8381-4bef-a36b-60eae578b7e6"/>
+    <updated>2026-09-30T15:33:07.078068+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: McComb Community Care Center; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/con-21389.pdf#page=10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fa309bee-479b-4a56-827e-162129693864</id>
+    <title>Sale of Lakeland Community Care Center · Buyer not disclosed (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fa309bee-479b-4a56-827e-162129693864"/>
+    <updated>2026-09-30T15:33:07.044265+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: Lakeland Community Care Center; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/con-21389.pdf#page=10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:db83ab7b-ce48-4181-bdee-f1d90da756aa</id>
+    <title>New lease: Bedford Care Center of Marion (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db83ab7b-ce48-4181-bdee-f1d90da756aa"/>
+    <updated>2026-09-30T15:33:06.959451+00:00</updated>
+    <summary>Effective 2025-12-02; Facilities: Bedford Care Center of Marion; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/con-21517.pdf#page=10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b8be08e1-16d2-4df5-b00e-57ad14df3c6c</id>
+    <title>New lease: Arabella Health and Wellness of Meridian (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b8be08e1-16d2-4df5-b00e-57ad14df3c6c"/>
+    <updated>2026-09-30T15:33:06.933437+00:00</updated>
+    <summary>Effective 2026-01-15; Facilities: Arabella Health and Wellness of Meridian; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/con-21713.pdf#page=12</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d2d6a30-e0d2-4cb8-a599-ffd1913501eb</id>
+    <title>Sale of Bolivar Medical Center Long Term Care · Buyer not disclosed (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1d2d6a30-e0d2-4cb8-a599-ffd1913501eb"/>
+    <updated>2026-09-30T15:33:06.903973+00:00</updated>
+    <summary>Effective 2026-04-28; Facilities: Bolivar Medical Center Long Term Care; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/con-21898.pdf#page=10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ff5c3ebc-d13a-4b1b-a8a4-42f63432fe51</id>
+    <title>Pending lease: Academy Health Center, Inc. (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ff5c3ebc-d13a-4b1b-a8a4-42f63432fe51"/>
+    <updated>2026-09-30T15:31:48.392387+00:00</updated>
+    <summary>Effective 2026-09-10; Facilities: Academy Health Center, Inc.; Source: Mississippi MSDH CON Weekly Reports; Source link: https://msdh.ms.gov/resources/media/21998-CON%20Weekly%20Report%20for%20September%2018%2C%202026.pdf#page=8</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0307745f-e5ff-4d8c-a190-9b92a88c3c22</id>
+    <title>ARABELLA HEALTH &amp; WELLNESS OF MERIDIAN OPCO LLC acquires a facility in MS from LAKEVIEW HEALTHCARE INC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0307745f-e5ff-4d8c-a190-9b92a88c3c22"/>
+    <updated>2026-09-22T15:57:26.703728+00:00</updated>
+    <summary>Effective 2025-08-08; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=255166&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-08</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:19786bea-3e04-486c-81e5-58298e93cc4c</id>
+    <title>501 SOUTH LOCUST STREET OPCO LLC acquires a facility in MS from MCCOMB HEALTHCARE LLC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=19786bea-3e04-486c-81e5-58298e93cc4c"/>
+    <updated>2026-09-22T15:57:25.646008+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=255145&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4992198f-69d8-4259-a76e-229af97e1fba</id>
+    <title>555 JOHN R JUNKIN DRIVE OPCO LLC acquires a facility in MS from GLENBURNEY HEALTHCARE LLC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4992198f-69d8-4259-a76e-229af97e1fba"/>
+    <updated>2026-09-22T15:57:25.535768+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=255173&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:360c7584-4d7e-4aaf-b93e-94787f4d89bc</id>
+    <title>627 MIDDLETON ROAD OPCO LLC acquires a facility in MS from WINONA MANOR HEALTHCARE LLC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=360c7584-4d7e-4aaf-b93e-94787f4d89bc"/>
+    <updated>2026-09-22T15:57:25.497554+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=255171&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:13493af1-2aff-47d3-8580-933e63f401d1</id>
+    <title>TREND HEALTH AND REHAB OF NATCHEZ, LLC acquires a facility in MS from ADAMS COMMUNITY CARE CENTER, LLC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=13493af1-2aff-47d3-8580-933e63f401d1"/>
+    <updated>2026-09-22T15:57:25.418881+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=255169&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fd6daaa7-e296-43ef-8dba-060470af3383</id>
+    <title>1001 HOSPITAL ROAD OPCO LLC acquires a facility in MS from STARKVILLE MANOR HEALTHCARE LLC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fd6daaa7-e296-43ef-8dba-060470af3383"/>
+    <updated>2026-09-22T15:57:25.327595+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=255172&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d2422323-92a7-480d-8d5c-af04beb141bc</id>
+    <title>3716 HIGHWAY 39 NORTH OPCO LLC acquires a facility in MS from RILEY HEALTHCARE LLC (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d2422323-92a7-480d-8d5c-af04beb141bc"/>
+    <updated>2026-09-22T15:57:25.221134+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=255261&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+</feed>

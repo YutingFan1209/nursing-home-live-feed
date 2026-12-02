@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (VA)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=VA"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/VA.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/VA</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:5c0bb7b9-33b9-43ce-8b74-153059b89b7c</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 4 more (IL, NE, OH, TX, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c0bb7b9-33b9-43ce-8b74-153059b89b7c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-11-30; Facilities: Traditions Health, Traditions Health, Traditions Health, Traditions Health, Traditions Hospice Of Glen Allen Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141569-2020-11-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d65af3b0-6a36-4332-9e0c-530faf96770b</id>
+    <title>ZOHAR HEALTHCARE LLC acquires Intrepid Usa Hospice and 2 more (IN, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d65af3b0-6a36-4332-9e0c-530faf96770b"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-07-31; Facilities: Intrepid Usa Hospice, Intrepid Usa Hospice, Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151613-2019-07-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:528cf51d-06bb-4182-9e4b-7c2a6cc0a540</id>
+    <title>ZOHAR HEALTHCARE LLC acquires Intrepid Usa Hospice (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=528cf51d-06bb-4182-9e4b-7c2a6cc0a540"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-05-31; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491610-2019-05-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6117e91c-6e15-49b6-9c70-e2590f8e4e27</id>
+    <title>HASLUP HOLDINGS LTD acquires Interim Healthcare Hospice &amp; Palliative Care (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6117e91c-6e15-49b6-9c70-e2590f8e4e27"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-10-01; Facilities: Interim Healthcare Hospice &amp; Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491603-2018-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0ee72f4a-140a-468a-b703-a29f659bc4ea</id>
+    <title>MOUNTAIN STATES HEALTH ALLIANCE acquires Ballad Health Hospice - Abingdon (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0ee72f4a-140a-468a-b703-a29f659bc4ea"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-07-01; Facilities: Ballad Health Hospice - Abingdon; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491542-2018-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dc8c39ec-82b8-4acf-bf9d-e149212213b8</id>
+    <title>Sale of Dickenson County Hospice · Buyer not disclosed (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dc8c39ec-82b8-4acf-bf9d-e149212213b8"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-06-01; Facilities: Dickenson County Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491585-2017-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3a99fa5b-64b3-4f39-acf3-8264a01a6e25</id>
+    <title>Sale of Twin County Hospice · Buyer not disclosed (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3a99fa5b-64b3-4f39-acf3-8264a01a6e25"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-04-01; Facilities: Twin County Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491531-2017-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:102222eb-1c63-4d28-b38a-5dcd31e602af</id>
+    <title>Sale of Sovah Hospice · Buyer not disclosed (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=102222eb-1c63-4d28-b38a-5dcd31e602af"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Sovah Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491605-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f510f0af-4c95-45ae-905d-6d6053042cb2</id>
+    <title>LHC GROUP, INC acquires Wythe Hospice Of Swva (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f510f0af-4c95-45ae-905d-6d6053042cb2"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Wythe Hospice Of Swva; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491521-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25a310b7-f699-499d-897c-66d992d28d4f</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25a310b7-f699-499d-897c-66d992d28d4f"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491621-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2328277c-7be7-457f-8b26-6add09d8490e</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2328277c-7be7-457f-8b26-6add09d8490e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491610-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7da09afb-a781-48ee-8736-34cec15b1d97</id>
+    <title>ZOHAR HEALTHCARE LLC acquires Intrepid Usa Hospice Chester (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7da09afb-a781-48ee-8736-34cec15b1d97"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice Chester; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491618-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f2dd1401-e0a9-435d-8ec7-3dce2119f3d7</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f2dd1401-e0a9-435d-8ec7-3dce2119f3d7"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491611-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:832ce8d3-07da-4458-bf59-cc6d9c093e45</id>
+    <title>HOSPICE PARTNERS OF AMERICA LLC acquires Hospice Of Virginia and 2 more (TX, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=832ce8d3-07da-4458-bf59-cc6d9c093e45"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-11; Facilities: Hospice Of Virginia, Alamo Hospice Of Livingston, Alamo Hospice Of Conroe; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491537-2016-05-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:129d239f-7424-49cd-8b9a-1002d0ac55f1</id>
+    <title>COASTAL VIRGINIA REHABILITATION LLC acquires RIVERSIDE REHABILITATION HOSPITAL from REHABILITATION INSTITUTE OF VIRGINIA INC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=129d239f-7424-49cd-8b9a-1002d0ac55f1"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2017-06-01; Facilities: RIVERSIDE REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-493027-2017-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2fc2fcb2-4ec8-4bfb-95f4-4384ea5bc257</id>
+    <title>UKR NEXGEN LLC acquires VIRGINIA HEALTH HOSPICE LLC from VIRGINIA HEALTH SERVICES, INC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2fc2fcb2-4ec8-4bfb-95f4-4384ea5bc257"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-09-16; Facilities: VIRGINIA HEALTH HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-ukr-nexgen-llc-2025-09-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b983512a-c09e-4c66-87fd-888a40c2246b</id>
+    <title>SG PT LLC acquires PERSONAL TOUCH HOSPICE OF VIRGINIA, INC from FELIX L GLAUBACH CHILDREN TRUST (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b983512a-c09e-4c66-87fd-888a40c2246b"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-09-01; Facilities: PERSONAL TOUCH HOSPICE OF VIRGINIA, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-sg-pt-llc-2024-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:85d39b3b-4a67-4254-8322-18fbc66402f6</id>
+    <title>HOSPICE ACQUISITION COMPANY - ILLINOIS, LLC acquires HARMONYCARES HOSPICE and 1 more from US MEDICAL MANAGEMENT LLC (IL, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=85d39b3b-4a67-4254-8322-18fbc66402f6"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-05-23; Facilities: HARMONYCARES HOSPICE, HARMONYCARES HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-illinois-llc-2025-05-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e9433ca7-4486-492f-add7-acb1f712c714</id>
+    <title>COMPASSUS BSMH RICHMOND HOSPICE HOLDCO LLC acquires BON SECOURS HOSPICE AND PALLIATIVE CARE from BON SECOURS - RICHMOND HEALTH SYSTEM (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e9433ca7-4486-492f-add7-acb1f712c714"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-04-23; Facilities: BON SECOURS HOSPICE AND PALLIATIVE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-compassus-bsmh-richmond-hospice-holdco-llc-2024-04-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ffc51590-5ecd-48b8-9355-fb5de925a0ac</id>
+    <title>RICHLANDS HOME CARE, INC. acquires ULTRA HEALTH HOSPICE (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ffc51590-5ecd-48b8-9355-fb5de925a0ac"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-01-31; Facilities: ULTRA HEALTH HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-richlands-home-care-inc-2024-01-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:da948b5a-6f55-4eff-93d6-4ff2a2a8a1b5</id>
+    <title>ACG ACQUISITION LLC acquires ACG HOSPICE from MCARDLE HEALTHCARE SERVICES LLC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=da948b5a-6f55-4eff-93d6-4ff2a2a8a1b5"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-05-15; Facilities: ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2023-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9318392f-6fd7-4eb5-b33a-f1c77c3a01cf</id>
+    <title>Larry H. Miller Senior Health acquires 6 facilities in VA from Kissito Healthcare (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9318392f-6fd7-4eb5-b33a-f1c77c3a01cf"/>
+    <updated>2026-11-30T17:20:19.397360+00:00</updated>
+    <summary>Effective 2026-01-01; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-larry-h-miller-senior-health-acquires-kissito-healthcare-4-snf-portfolio-sold/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f8657469-1d72-4a41-8a7d-f39100077de3</id>
+    <title>LTC Properties sells 4 facilities in VA · Buyer not disclosed (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f8657469-1d72-4a41-8a7d-f39100077de3"/>
+    <updated>2026-11-30T17:17:51.470806+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/02/ltc-execs-cite-private-capital-stroke-of-the-pen-risk-as-drag-on-nursing-home-investment/#:~:text=LTC%20Properties</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4ee1b010-43b4-4482-8e54-2aabc4866395</id>
+    <title>Hill Valley Healthcare acquires Lakeside Health &amp; Rehabilitation and 1 more from Welltower (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4ee1b010-43b4-4482-8e54-2aabc4866395"/>
+    <updated>2026-11-30T17:17:18.337450+00:00</updated>
+    <summary>Effective 2026-01-13; Facilities: Lakeside Health &amp; Rehabilitation, Rosedale Health &amp; Rehabilitation; $82.40M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-welltower-affiliated-nursing-homes-sell-for-82-4m-multi-state-deal-secures-51-2m-in-financing/#:~:text=Lakeside%20Health%20%26%20Rehabilitation</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
+    <title>Traditions Health sells to The Care Team (IL, IN, OH, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94dd7b98-87f7-4d49-b698-428df83e08fa"/>
+    <updated>2026-11-30T16:47:18.009552+00:00</updated>
+    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:78e7c2f6-be3d-4826-967a-41dbdbe994e2</id>
+    <title>ACSK HOSPICE INC acquires ANGELS CARE HOSPICE OF MCCOOK and 1 more from COMMUNITY HOSPITAL ASSOCIATION; HOME NURSING COMPANY, INC (NE, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=78e7c2f6-be3d-4826-967a-41dbdbe994e2"/>
+    <updated>2026-11-24T16:47:40.409017+00:00</updated>
+    <summary>Effective 2025-11-17; Facilities: ANGELS CARE HOSPICE OF MCCOOK, ANGELS CARE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-acsk-hospice-inc-2025-11-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bcd139ad-33f9-489e-bab0-42d334d99273</id>
+    <title>VIRGINIA HOLDINGS TOPCO, LLC acquires TRADITIONS HEALTH from TRADITIONS HEALTH, LLC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bcd139ad-33f9-489e-bab0-42d334d99273"/>
+    <updated>2026-11-23T15:17:36.410573+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-virginia-holdings-topco-llc-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:488a329e-5bbc-4931-90dc-5fce4703dfa1</id>
+    <title>Logos Living Capital and Viva Senior Living acquires Hidden Springs Senior Living (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=488a329e-5bbc-4931-90dc-5fce4703dfa1"/>
+    <updated>2026-11-20T18:47:11.421994+00:00</updated>
+    <summary>Facilities: Hidden Springs Senior Living; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/11/18/senior-living-dealbook-chicago-pacific-founders-completes-61-5m-sale-sri-assumes-management-of-64th-community/#:~:text=Hidden%20Springs%20Senior%20Living</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:483f0bdf-f365-4072-8b30-4092f64ac9b8</id>
+    <title>LTC Properties acquires 2 facilities in MD, VA (MD, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=483f0bdf-f365-4072-8b30-4092f64ac9b8"/>
+    <updated>2026-11-04T14:59:18.060466+00:00</updated>
+    <summary>Effective 2026-07-01; $89.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4e9827fd-d966-4598-97ac-3bb389cd0541</id>
+    <title>LANCASHIRE OPERATOR LLC acquires a facility in VA from VIRGINIA HEALTH SERVICES, INC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4e9827fd-d966-4598-97ac-3bb389cd0541"/>
+    <updated>2026-10-19T21:19:57.517804+00:00</updated>
+    <summary>Effective 2025-09-11; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495345&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:07663cc7-7a44-4ff2-ad15-7dbf821f595e</id>
+    <title>MARCELLA OPERATOR LLC acquires a facility in VA from VIRGINIA HEALTH SERVICES, INC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07663cc7-7a44-4ff2-ad15-7dbf821f595e"/>
+    <updated>2026-10-19T21:19:57.469996+00:00</updated>
+    <summary>Effective 2025-09-11; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495305&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b1fabf03-606d-41a8-95d2-0f3b841c9280</id>
+    <title>WALTER REED OPERATOR LLC acquires a facility in VA from VIRGINIA HEALTH SERVICES, INC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b1fabf03-606d-41a8-95d2-0f3b841c9280"/>
+    <updated>2026-10-19T21:19:57.104756+00:00</updated>
+    <summary>Effective 2025-09-11; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495276&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:74535827-b048-45b5-b9ad-f3223c5b8652</id>
+    <title>ATLANTIC VIEW OPERATOR LLC acquires a facility in VA from VIRGINIA HEALTH SERVICES, INC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=74535827-b048-45b5-b9ad-f3223c5b8652"/>
+    <updated>2026-10-19T21:19:57.095310+00:00</updated>
+    <summary>Effective 2025-09-11; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495286&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:335c39ed-29f6-4e7d-a407-a9aff831b0a9</id>
+    <title>Vierra Communities takes over operations of Woodside Rehab and Nursing and 1 more (MD, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=335c39ed-29f6-4e7d-a407-a9aff831b0a9"/>
+    <updated>2026-10-08T15:02:26.546371+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: Woodside Rehab and Nursing, Admiral Health and Rehab; Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/07/skilled-nursing-dealbook-four-facilities-get-27m-in-financing-5-facility-portfolio-changes-hands-in-ohio/#:~:text=Woodside%20Rehab%20and%20Nursing</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2f423015-e0ad-4223-98fb-766f100d5d7a</id>
+    <title>Prestige Healthcare acquires Colonial Heights Rehabilitation and Nursing Center and 3 more from Medical Facilities of America (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2f423015-e0ad-4223-98fb-766f100d5d7a"/>
+    <updated>2026-10-08T14:23:08.794126+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: Colonial Heights Rehabilitation and Nursing Center, Wonder City Rehabilitation and Nursing Center, Westport Rehabilitation and Nursing Center, Henrico Health and Rehabilitation Center; Source: Google Alerts (Gmail); Source link: https://www.wtvr.com/news/local-news/tri-cities/colonial-heights-rehab-nursing-center-new-owner-aug-11-2026#:~:text=Colonial%20Heights%20Rehabilitation%20and%20Nursing%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d59ee023-f879-48d9-bf66-cf3d733fe3ad</id>
+    <title>BHI finances 7 facilities in NC, VA (NC, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d59ee023-f879-48d9-bf66-cf3d733fe3ad"/>
+    <updated>2026-10-07T17:52:27.240073+00:00</updated>
+    <summary>$180.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-180m-in-financing-for-a-7-facility-portfolio-in-north-carolina-and-virginia/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e1831ae2-f8ae-46fc-99cf-c05d8414967a</id>
+    <title>MONTICELLOAM finances acquisition of 7 facilities in VA, IN (VA, IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e1831ae2-f8ae-46fc-99cf-c05d8414967a"/>
+    <updated>2026-10-07T17:52:11.409054+00:00</updated>
+    <summary>$195.70M financing; Source: Google Alerts (Gmail); Source link: https://pulse2.com/monticelloam-provides-195-7-million-financing-for-7-property-skilled-nursing-portfolio/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6570739a-b70b-45f1-9b62-e3c4d50816ae</id>
+    <title>CHOUGH HOLDINGS, LLC acquires CLARKSVILLE HEALTH &amp; REHAB CENTER (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6570739a-b70b-45f1-9b62-e3c4d50816ae"/>
+    <updated>2026-09-30T20:25:07.647827+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: CLARKSVILLE HEALTH &amp; REHAB CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=495379&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=CHOUGH+HOLDINGS%2C+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0900c813-66f7-49b8-8bb4-4c0d7b5a6349</id>
+    <title>YORK OPERATOR LLC acquires a facility in VA from VIRGINIA HEALTH SERVICES, INC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0900c813-66f7-49b8-8bb4-4c0d7b5a6349"/>
+    <updated>2026-09-22T15:57:26.689618+00:00</updated>
+    <summary>Effective 2025-09-11; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495342&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:57b95d99-efab-4f0b-91f9-c468007d29d8</id>
+    <title>LANGLEY OPERATOR LLC acquires a facility in VA from VIRGINIA HEALTH SERVICES, INC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=57b95d99-efab-4f0b-91f9-c468007d29d8"/>
+    <updated>2026-09-22T15:57:26.682890+00:00</updated>
+    <summary>Effective 2025-09-11; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495367&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:886a5349-21a9-44a1-99a8-7bb28869f854</id>
+    <title>NEWPORT OPERATOR LLC acquires a facility in VA from VIRGINIA HEALTH SERVICES, INC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=886a5349-21a9-44a1-99a8-7bb28869f854"/>
+    <updated>2026-09-22T15:57:26.443321+00:00</updated>
+    <summary>Effective 2025-09-11; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495368&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2efcedc4-a2cb-40a2-82f7-4c8267283872</id>
+    <title>83 CROSSROADS LANE OPCO LLC acquires a facility in VA from AUGUSTA FACILITY OPERATIONS, LLC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2efcedc4-a2cb-40a2-82f7-4c8267283872"/>
+    <updated>2026-09-22T15:57:26.249084+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495336&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:474be337-5d69-4667-960f-1b468998ef6d</id>
+    <title>23352 COURTHOUSE HIGHWAY OPCO LLC acquires a facility in VA from WINDSOR FACILITY OPERATIONS, LLC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=474be337-5d69-4667-960f-1b468998ef6d"/>
+    <updated>2026-09-22T15:57:26.063856+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495347&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ec62565b-a217-40eb-80ea-825d4844bf47</id>
+    <title>SOUTH HILL VA OPCO LLC acquires a facility in VA from COMMUNITY MEMORIAL HOSPITAL (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ec62565b-a217-40eb-80ea-825d4844bf47"/>
+    <updated>2026-09-22T15:57:26.030361+00:00</updated>
+    <summary>Effective 2025-04-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495177&amp;filter%5BEFFECTIVE+DATE%5D=2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7dc00c62-b01a-4c6f-af9f-dac9f4062a30</id>
+    <title>803 SOUTH MAIN STREET OPCO LLC acquires a facility in VA from WOODSTOCK FACILITY OPERATIONS, LLC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7dc00c62-b01a-4c6f-af9f-dac9f4062a30"/>
+    <updated>2026-09-22T15:57:26.023919+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495315&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:064d8bb9-18b4-43eb-aec9-6afa60992e8d</id>
+    <title>12997 NETTLES DRIVE OPCO LLC acquires a facility in VA from NEWPORT NEWS FACILITY OPERATIONS, LLC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=064d8bb9-18b4-43eb-aec9-6afa60992e8d"/>
+    <updated>2026-09-22T15:57:26.017694+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495340&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:785fa6d6-714c-4e72-8ea3-4c019031516d</id>
+    <title>FRANCIS MARION OPERATING GROUP LLC acquires a facility in VA from SMYTH COUNTY COMMUNITY HOSPITAL (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=785fa6d6-714c-4e72-8ea3-4c019031516d"/>
+    <updated>2026-09-22T15:57:25.903299+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495384&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4879db77-3465-46ee-b7c7-ef51c72ca914</id>
+    <title>237 FRANKLIN PIKE ROAD SE OPCO LLC acquires a facility in VA from SKYLINE FACILITY OPERATIONS, LLC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4879db77-3465-46ee-b7c7-ef51c72ca914"/>
+    <updated>2026-09-22T15:57:25.896804+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495348&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b1ed0627-7510-4a12-8ece-bca50fbf2281</id>
+    <title>4355 PHEASANT RIDGE ROAD OPCO LLC acquires a facility in VA from PHEASANT RIDGE FACILITY OPERATIONS, LLC (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b1ed0627-7510-4a12-8ece-bca50fbf2281"/>
+    <updated>2026-09-22T15:57:25.819795+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495325&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+</feed>

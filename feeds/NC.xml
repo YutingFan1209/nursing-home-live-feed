@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (NC)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NC"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:0ae6b0ee-9fb1-4152-bac7-4641ab382360</id>
+    <title>LHC GROUP, INC acquires Hospice Of Wilson Medical Center (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0ae6b0ee-9fb1-4152-bac7-4641ab382360"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-04-01; Facilities: Hospice Of Wilson Medical Center; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-341532-2017-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:07a37905-7949-4211-a26f-c85ff5ab3238</id>
+    <title>IN-HOME HEALTHCARE PARTNERSHIP LLC acquires Haywood Hospice And Palliative Care and 1 more (NC, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07a37905-7949-4211-a26f-c85ff5ab3238"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Haywood Hospice And Palliative Care, Highpoint Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-341550-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4a761c5d-d862-4e4c-a5bd-6f91ffff41d9</id>
+    <title>Sale of Harris Palliative Care And Hospice · Buyer not disclosed (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4a761c5d-d862-4e4c-a5bd-6f91ffff41d9"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Harris Palliative Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-341549-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:00dabc28-f404-40b9-afba-74cc0ed3bace</id>
+    <title>Sale of Hospice Of The Carolina Foothills · Buyer not disclosed (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=00dabc28-f404-40b9-afba-74cc0ed3bace"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-15; Facilities: Hospice Of The Carolina Foothills; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-341557-2016-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7946c775-0a7a-4e6e-a71e-4f3773c4a1c6</id>
+    <title>HEALTHFIELD, LLC acquires Gentiva Health Services (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7946c775-0a7a-4e6e-a71e-4f3773c4a1c6"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-03-01; Facilities: Gentiva Health Services; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-341581-2016-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7163d4fb-7fa3-44ef-900b-7fac63345d3b</id>
+    <title>NOVANT HEALTH NEW HANOVER REGIONAL MEDICAL CENTER LLC acquires NOVANT HEALTH NEW HANOVER REHABILITATION HOSPITAL from NEW HANOVER REGIONAL MEDICAL CENTER (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7163d4fb-7fa3-44ef-900b-7fac63345d3b"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2021-02-01; Facilities: NOVANT HEALTH NEW HANOVER REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-34T141-2021-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0502b2cc-9c8e-4cc2-b3fe-1f64055a2c19</id>
+    <title>CAREPARTNERS REHABILITATION HOSPITAL, LLLP acquires a facility in NC from COMMUNITY CAREPARTNERS INC (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0502b2cc-9c8e-4cc2-b3fe-1f64055a2c19"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2019-02-01; Facilities: CAREPARTNERS REHABILITATION HOSPITAL, LLLP; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-343025-2019-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6522b5d4-1ec8-417b-8c5d-d31599bb5710</id>
+    <title>THE CHARLOTTE-MECKLENBURG HOSPITAL AUTHORITY acquires ATRIUM HEALTH PINEVILLE REHAB from MERCY HOSPITAL INC (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6522b5d4-1ec8-417b-8c5d-d31599bb5710"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2019-01-01; Facilities: ATRIUM HEALTH PINEVILLE REHAB; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-34T098-2019-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bcc083d1-fced-4dbe-8d80-51903938f2ee</id>
+    <title>Control change at ATRIUM HEALTH NAVICENT REHABILITATION HOPSITAL (ADVOCATE HEALTH, INC.) (GA, NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bcc083d1-fced-4dbe-8d80-51903938f2ee"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2022-12-02; Facilities: ATRIUM HEALTH NAVICENT REHABILITATION HOPSITAL, CAROLINAS REHABILITATION; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#control-advocate-health-inc-2022-12-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:889550a0-bbf8-4238-b750-6515e793e403</id>
+    <title>AMEDISYS HOLDING LLC acquires AMEDISYS HOSPICE from TLC HEALTH CARE SERVICES LLC (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=889550a0-bbf8-4238-b750-6515e793e403"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-09-30; Facilities: AMEDISYS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-amedisys-holding-llc-2025-09-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:676ffffa-5d85-4f04-9a4b-79dcc0e00895</id>
+    <title>ACG ACQUISITION LLC acquires ACG HOSPICE and 14 more from LEGACY NATIONAL HOSPICE, LLC (AL, GA, LA, NC, OK, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=676ffffa-5d85-4f04-9a4b-79dcc0e00895"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-07-25; Facilities: ACG HOSPICE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-07-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2c8f903d-d222-4668-b975-4d344b67421c</id>
+    <title>UNIVERSITY OF NORTH CAROLINA HEALTH CARE SYSTEM acquires SECU HOSPICE HOUSE OF UNC HEALTH JOHNSTON (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2c8f903d-d222-4668-b975-4d344b67421c"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-07-05; Facilities: SECU HOSPICE HOUSE OF UNC HEALTH JOHNSTON; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-university-of-north-carolina-health-care-system-2025-07-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b8b3dab-9846-4253-9bee-8242f2b027dd</id>
+    <title>CURO HEALTH SERVICES HOLDINGS, INC acquires HEARTLAND HOSPICE (TUCSON) and 6 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (AZ, IN, MO, NC, NM)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b8b3dab-9846-4253-9bee-8242f2b027dd"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (TUCSON), HEARTLAND HOSPICE (FT WAYNE), HEARTLAND HOSPICE (INDIANAPOLIS), HEARTLAND HOSPICE (KANSAS CITY), HEARTLAND HOSPICE (ST LOUIS); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-curo-health-services-holdings-inc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8aa63724-61de-4763-af38-dfa486ff59b3</id>
+    <title>ARK Management acquires Yadkin Valley Senior Living (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8aa63724-61de-4763-af38-dfa486ff59b3"/>
+    <updated>2026-11-25T16:05:55.056432+00:00</updated>
+    <summary>Effective 2026-06-03; Facilities: Yadkin Valley Senior Living; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5235</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e4100dd4-45fd-46a1-bbb1-a6611c41ee3b</id>
+    <title>AH Cotswold Real Estate, LLC acquires Charter Senior Living of Charlotte (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4100dd4-45fd-46a1-bbb1-a6611c41ee3b"/>
+    <updated>2026-11-25T16:05:55.056432+00:00</updated>
+    <summary>Effective 2026-05-06; Facilities: Charter Senior Living of Charlotte; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5176</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8774a31f-987f-4ebf-950d-a7b6bc0e6e4e</id>
+    <title>Control change at Charter Senior Living of Fox Hollow (VOP Pinehurst,LLC) (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8774a31f-987f-4ebf-950d-a7b6bc0e6e4e"/>
+    <updated>2026-11-25T16:05:55.056432+00:00</updated>
+    <summary>Effective 2026-04-29; Facilities: Charter Senior Living of Fox Hollow; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5151</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f3c9f4f3-4e13-466a-b749-77c486c13fc5</id>
+    <title>AWSL OPCO - Magnolia Creek, LLC acquires Magnolia Creek Assisted Living (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f3c9f4f3-4e13-466a-b749-77c486c13fc5"/>
+    <updated>2026-11-25T16:05:55.056432+00:00</updated>
+    <summary>Effective 2026-03-19; Facilities: Magnolia Creek Assisted Living; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5112</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:87690884-d488-4610-9824-f9891939b991</id>
+    <title>CCJ Adult Care V LLC acquires Golden Years Rest Home (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=87690884-d488-4610-9824-f9891939b991"/>
+    <updated>2026-11-25T16:05:55.056432+00:00</updated>
+    <summary>Effective 2026-01-15; Facilities: Golden Years Rest Home; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/2026/jan/5066%20Cleveland%20Golden%20Years%20Rest%20Home%20920442%20Exemption.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e4122203-a5e1-4a94-aaae-c15bc93b95b8</id>
+    <title>Liberty Home Care and Hospice acquires Service League of Greenville Hospice House from ECU Health (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4122203-a5e1-4a94-aaae-c15bc93b95b8"/>
+    <updated>2026-11-25T15:19:34.801535+00:00</updated>
+    <summary>Effective 2026-11-01; Facilities: Service League of Greenville Hospice House; Source: Google Alerts (Gmail); Source link: https://www.wilmingtonbiz.com/health_care/2026/11/02/liberty_health_acquires_ecu_health%E2%80%99s_home_health_hospice_unit/27980#:~:text=Service%20League%20of%20Greenville%20Hospice%20House</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:11d7ba07-a704-4df7-b6c1-e70f8ba6a1b5</id>
+    <title>CFG finances 5 facilities in NC (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11d7ba07-a704-4df7-b6c1-e70f8ba6a1b5"/>
+    <updated>2026-11-20T15:05:57.626645+00:00</updated>
+    <summary>Effective 2026-09-29; $37.80M financing; Source: Google Alerts (Gmail); Source link: https://i95business.com/releases/8312</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a0d7203c-e644-47ad-b21b-2eb1d637cdf4</id>
+    <title>ETNC HOLDINGS LLC acquires Smoky Ridge Health and Rehabilitation (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a0d7203c-e644-47ad-b21b-2eb1d637cdf4"/>
+    <updated>2026-11-11T13:40:54.852476+00:00</updated>
+    <summary>Effective 2025-06-11; Facilities: Smoky Ridge Health and Rehabilitation; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=345305&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=ETNC+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:70486d0a-163e-423f-91c6-be3140c6bf16</id>
+    <title>KANNAPOLIS PARENTCO LLC acquires Kannapolis Health and Rehabilitation and 1 more (MS, NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=70486d0a-163e-423f-91c6-be3140c6bf16"/>
+    <updated>2026-11-11T13:40:54.844925+00:00</updated>
+    <summary>Effective 2025-06-01; Facilities: Kannapolis Health and Rehabilitation, HILLTOP MANOR HEALTH AND REHABILITATION CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=255260&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=KANNAPOLIS+PARENTCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:47c0fa86-8bc5-458a-8569-092602bcbb08</id>
+    <title>LIBERTY LONG TERM CARE LLC acquires Warren Hills Nursing Center and 1 more (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=47c0fa86-8bc5-458a-8569-092602bcbb08"/>
+    <updated>2026-11-11T13:40:54.769294+00:00</updated>
+    <summary>Effective 2025-04-04; Facilities: Warren Hills Nursing Center, Woodlands Nursing &amp; Rehabilitation Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=345240&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=LIBERTY+LONG+TERM+CARE+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cdb4f2ec-367f-4dc9-86a0-c01954511081</id>
+    <title>LIBERTY LONG TERM CARE LLC acquires Elizabethtown Healthcare &amp; Rehab Center (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cdb4f2ec-367f-4dc9-86a0-c01954511081"/>
+    <updated>2026-11-11T13:40:54.742209+00:00</updated>
+    <summary>Effective 2025-03-31; Facilities: Elizabethtown Healthcare &amp; Rehab Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=345210&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=LIBERTY+LONG+TERM+CARE+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d99a1607-3c71-498e-af55-603b4fb2e7d0</id>
+    <title>LIBERTY LONG TERM CARE LLC acquires Briar Creek Health Center (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d99a1607-3c71-498e-af55-603b4fb2e7d0"/>
+    <updated>2026-11-11T13:40:54.734644+00:00</updated>
+    <summary>Effective 2025-03-24; Facilities: Briar Creek Health Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=345578&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=LIBERTY+LONG+TERM+CARE+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:31a15f27-f469-4e59-89dd-a80e29fdc4f2</id>
+    <title>300-320 St. Albans Drive Opco LLC acquires The Cardinal at North Hills (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=31a15f27-f469-4e59-89dd-a80e29fdc4f2"/>
+    <updated>2026-10-21T14:54:03.110971+00:00</updated>
+    <summary>Effective 2026-08-31; Facilities: The Cardinal at North Hills; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5294</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:063b2ffb-3942-4db0-a494-0e0a59fc688a</id>
+    <title>TARBORO HEALTH AND REHABILITATION, LLC acquires a facility in NC from TARBORO CARE LLC (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=063b2ffb-3942-4db0-a494-0e0a59fc688a"/>
+    <updated>2026-10-19T21:19:57.017709+00:00</updated>
+    <summary>Effective 2024-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345510&amp;filter%5BEFFECTIVE+DATE%5D=2024-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:86ec65a8-1ede-497a-8e74-a591b0168890</id>
+    <title>Ignite Medical Resorts acquires 4 facilities in NC from Ahsnf (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=86ec65a8-1ede-497a-8e74-a591b0168890"/>
+    <updated>2026-10-08T14:24:12.944935+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/ignite-expands-into-seventh-state-with-4-snf-acquisition/#:~:text=Ignite%20Medical%20Resorts</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:09cd52c7-c7f3-4e86-a9da-e7f7a92fc98a</id>
+    <title>VIUM Capital finances acquisition of 4 facilities in NC (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=09cd52c7-c7f3-4e86-a9da-e7f7a92fc98a"/>
+    <updated>2026-10-07T17:53:38.052837+00:00</updated>
+    <summary>$68.00M financing; Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/08/skilled-nursing-dealbook-170-5m-in-financing-closed-for-7-skilled-nursing-facilities-and-portfolios/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d59ee023-f879-48d9-bf66-cf3d733fe3ad</id>
+    <title>BHI finances 7 facilities in NC, VA (NC, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d59ee023-f879-48d9-bf66-cf3d733fe3ad"/>
+    <updated>2026-10-07T17:52:27.240073+00:00</updated>
+    <summary>$180.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-180m-in-financing-for-a-7-facility-portfolio-in-north-carolina-and-virginia/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:415fde2f-1ab0-4297-9a35-9bf01f972a55</id>
+    <title>EAST CAROLINA OPERATOR HOLDINGS LLC acquires East Carolina Health and Rehabilitation Center (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=415fde2f-1ab0-4297-9a35-9bf01f972a55"/>
+    <updated>2026-09-30T20:25:07.546119+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: East Carolina Health and Rehabilitation Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=345377&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=EAST+CAROLINA+OPERATOR+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6e71d6ba-c8c9-489e-b275-eed0e2c63c59</id>
+    <title>DANA Properties, LLC acquires Heritage Meadows Long Term Care Facility (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6e71d6ba-c8c9-489e-b275-eed0e2c63c59"/>
+    <updated>2026-09-30T15:49:08.673056+00:00</updated>
+    <summary>Effective 2026-06-29; Facilities: Heritage Meadows Long Term Care Facility; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5234</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b6d3a58f-9629-40f3-a7d8-d25f5f0309ee</id>
+    <title>101 W State Street Holdings LLC acquires Pembroke Post Acute (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6d3a58f-9629-40f3-a7d8-d25f5f0309ee"/>
+    <updated>2026-09-30T15:49:08.607135+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: Pembroke Post Acute; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5167</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b41dc6b-2dc9-47ef-8f96-a0fe7c7c9dc1</id>
+    <title>Sweeten Creek Health and Rehab Center, LLC acquires Greentree Ridge Health and Rehab Center (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b41dc6b-2dc9-47ef-8f96-a0fe7c7c9dc1"/>
+    <updated>2026-09-30T15:49:08.503727+00:00</updated>
+    <summary>Effective 2026-04-02; Facilities: Greentree Ridge Health and Rehab Center; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5135</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e3e21458-0fb5-4516-9caa-70a8f4a24512</id>
+    <title>Ignite Albemarle Property, LLC acquires Ignite Medical Resort Albemarle (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e3e21458-0fb5-4516-9caa-70a8f4a24512"/>
+    <updated>2026-09-30T15:49:08.317584+00:00</updated>
+    <summary>Effective 2026-03-24; Facilities: Ignite Medical Resort Albemarle; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5123</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ea38604f-b046-4a97-9f2d-816111c4d472</id>
+    <title>Ignite South Charlotte Property, LLC acquires Sardis Oaks (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ea38604f-b046-4a97-9f2d-816111c4d472"/>
+    <updated>2026-09-30T15:49:08.241235+00:00</updated>
+    <summary>Effective 2026-03-24; Facilities: Sardis Oaks; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5119</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:47ad6bb6-acfa-4822-9b50-651923f470fc</id>
+    <title>Ignite Huntersville Property, LLC acquires Huntersville Oaks (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=47ad6bb6-acfa-4822-9b50-651923f470fc"/>
+    <updated>2026-09-30T15:49:08.169721+00:00</updated>
+    <summary>Effective 2026-03-24; Facilities: Huntersville Oaks; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5118</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:87805219-ba46-48c4-9782-04fc9fcc2756</id>
+    <title>Ignite Shelby Property, LLC acquires Cleveland Pines Nursing Center (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=87805219-ba46-48c4-9782-04fc9fcc2756"/>
+    <updated>2026-09-30T15:49:08.099003+00:00</updated>
+    <summary>Effective 2026-03-24; Facilities: Cleveland Pines Nursing Center; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5117</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:59f05020-175a-4723-9f1c-2abad41925f6</id>
+    <title>Compass Realty Kannapolis, LLC acquires Compass Healthcare and Rehab Kannapolis (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=59f05020-175a-4723-9f1c-2abad41925f6"/>
+    <updated>2026-09-30T15:49:08.019754+00:00</updated>
+    <summary>Effective 2026-03-18; Facilities: Compass Healthcare and Rehab Kannapolis; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5101</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2d5ff40f-0199-4d29-8977-6a99844f36ab</id>
+    <title>Mountain Ridge Opco LLC acquires Mountain Ridge Rehabilitation and Healthcare Center (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2d5ff40f-0199-4d29-8977-6a99844f36ab"/>
+    <updated>2026-09-30T15:49:07.934843+00:00</updated>
+    <summary>Effective 2026-01-07; Facilities: Mountain Ridge Rehabilitation and Healthcare Center; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/2026/jan/5061%20Buncombe%20Mountain%20Ridge%20Rehabilitation%20&amp;%20Healthcare%20Center%20922973%20Exemption.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0bac4ff-11c1-40b3-80fb-29c57f82d297</id>
+    <title>Premier Living and Healthcare Center LLC acquires Premier Living and Rehab Center from PREMIER LIVING AND REHAB CENTER (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0bac4ff-11c1-40b3-80fb-29c57f82d297"/>
+    <updated>2026-09-30T15:49:07.857902+00:00</updated>
+    <summary>Effective 2025-12-23; Facilities: Premier Living and Rehab Center; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/2026/jan/5065%20Premier%20Living%20and%20Rehab%20Center%20923415%20Exemption.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:61660ed9-e101-4609-9604-a2a05aa6fbc8</id>
+    <title>Rich Square Operator LLC acquires Rich Square Health Care Center (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=61660ed9-e101-4609-9604-a2a05aa6fbc8"/>
+    <updated>2026-09-30T15:49:07.722960+00:00</updated>
+    <summary>Effective 2025-10-31; Facilities: Rich Square Health Care Center; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/2025/nov/5012%20Northampton%20Rich%20Square%20Health%20Care%20Center%20070850%20Exemption.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:71656dd2-f236-4e9b-9e97-cc2bc72c2b4b</id>
+    <title>Maggie Valley Operator LLC acquires Maggie Valley Nursing and Rehabilitation (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71656dd2-f236-4e9b-9e97-cc2bc72c2b4b"/>
+    <updated>2026-09-30T15:49:07.575005+00:00</updated>
+    <summary>Effective 2025-10-31; Facilities: Maggie Valley Nursing and Rehabilitation; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/2025/nov/5011%20Haywood%20Maggie%20Valley%20Nursing%20and%20Rehabilitation%20090210%20Exemption.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1a26231f-d26a-4ce7-9a72-bd661f21df23</id>
+    <title>Durham Operator LLC acquires Durham Nursing &amp; Rehabilitation Center (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1a26231f-d26a-4ce7-9a72-bd661f21df23"/>
+    <updated>2026-09-30T15:49:07.453610+00:00</updated>
+    <summary>Effective 2025-10-31; Facilities: Durham Nursing &amp; Rehabilitation Center; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/2025/nov/5009%20Durham%20Nursing%20&amp;%20Rehabilitation%20Center%20923264%20Exemption.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bc2ae330-5397-4399-906d-c71ea47942ee</id>
+    <title>Control change at Bloomsbury at Hayes Barton Place (HBP Oberlin Senior Housing PROPCO KP6) (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bc2ae330-5397-4399-906d-c71ea47942ee"/>
+    <updated>2026-09-30T15:48:53.162219+00:00</updated>
+    <summary>Effective 2025-10-03; Facilities: Bloomsbury at Hayes Barton Place; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/2025/oct/4962_Wake_Bloomsbury_at_Hayes_Barton_PLace_200728_No_Review.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:50dda365-40ed-4354-a098-b6dd85a8d4bc</id>
+    <title>SMITHFIELD SNF OPERATIONS LLC acquires a facility in NC from SMITHFIELD MANOR, INC. (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=50dda365-40ed-4354-a098-b6dd85a8d4bc"/>
+    <updated>2026-09-22T15:57:26.317190+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345175&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:46006941-820a-4441-a63e-34e06e841124</id>
+    <title>511 WINDMILL STREET OPCO LLC acquires a facility in NC from WALNUT COVE HEALTHCARE, LLC (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46006941-820a-4441-a63e-34e06e841124"/>
+    <updated>2026-09-22T15:57:26.242510+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345089&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1a8634e8-0535-460e-a86f-ed174f07f2b4</id>
+    <title>WARSAW OPCO LLC acquires a facility in NC from RBM OPCO OF WARSAW LLC (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1a8634e8-0535-460e-a86f-ed174f07f2b4"/>
+    <updated>2026-09-22T15:57:26.110319+00:00</updated>
+    <summary>Effective 2025-07-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345252&amp;filter%5BEFFECTIVE+DATE%5D=2025-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1cc325f7-8fb9-4c22-94e6-e1f31ea6db95</id>
+    <title>6590 TRYON ROAD OPCO LLC acquires a facility in NC from CARY HEALTHCARE, LLC (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1cc325f7-8fb9-4c22-94e6-e1f31ea6db95"/>
+    <updated>2026-09-22T15:57:26.009749+00:00</updated>
+    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345403&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d28f38d0-9ebc-44af-8d08-a9cc3c71e29c</id>
+    <title>SYLVA OPERATIONS LLC acquires a facility in NC from VERO HEALTH X LLC (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d28f38d0-9ebc-44af-8d08-a9cc3c71e29c"/>
+    <updated>2026-09-22T15:57:25.957069+00:00</updated>
+    <summary>Effective 2024-11-14; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345302&amp;filter%5BEFFECTIVE+DATE%5D=2024-11-14</summary>
+  </entry>
+</feed>

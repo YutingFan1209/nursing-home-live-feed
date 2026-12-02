@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (AR)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AR"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AR.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AR</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:c6515a04-7635-4832-a7c6-4d7fe95fec2f</id>
+    <title>LHC GROUP, INC acquires Saline Memorial Hospice (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c6515a04-7635-4832-a7c6-4d7fe95fec2f"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-01-01; Facilities: Saline Memorial Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041550-2020-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:45f7d4cd-b0d4-48d0-956f-fa47725e5ce4</id>
+    <title>HEART OF HOSPICE (EPI GROUP) acquires Heart Of Hospice, Llc (AR, OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=45f7d4cd-b0d4-48d0-956f-fa47725e5ce4"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-08-01; Facilities: Heart Of Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371554-2018-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c1efdf27-4db4-408c-af27-474c6d159e1f</id>
+    <title>ADVANCED HOMECARE MANAGEMENT LLC acquires Encompass Hospice Of Texarkana and 1 more (AR, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c1efdf27-4db4-408c-af27-474c6d159e1f"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-09-01; Facilities: Encompass Hospice Of Texarkana, Encompass Hospice Of Texarkana; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041525-2016-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e31e9bc7-f094-46be-b71b-7827a2dedb42</id>
+    <title>ENHABIT INC acquires Encompass Hospice Of Texarkana (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e31e9bc7-f094-46be-b71b-7827a2dedb42"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-09-01; Facilities: Encompass Hospice Of Texarkana; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041573-2016-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:585ac63b-2a15-4dee-904f-48b1144f51c0</id>
+    <title>KINDRED HEALTHCARE acquires Kindred Hospice I (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=585ac63b-2a15-4dee-904f-48b1144f51c0"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-08-01; Facilities: Kindred Hospice I; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041539-2016-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a7ec599b-d4d6-4d7d-832c-e0b172b19893</id>
+    <title>LHC GROUP, INC acquires Summit Hospice Providers (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a7ec599b-d4d6-4d7d-832c-e0b172b19893"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-01; Facilities: Summit Hospice Providers; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041580-2016-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:841a324c-e227-4945-9b77-676dc27e9b8c</id>
+    <title>Sale of Home Health And Hospice Service Of Saline Mem Hosp · Buyer not disclosed (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=841a324c-e227-4945-9b77-676dc27e9b8c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-01; Facilities: Home Health And Hospice Service Of Saline Mem Hosp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041550-2016-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:53496c0b-d024-434c-8356-588f3cbbf33b</id>
+    <title>SARH HOLDINGS, INC acquires a facility in AR from MCSA LLC (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=53496c0b-d024-434c-8356-588f3cbbf33b"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Facilities: SOUTH ARKANSAS REGIONAL HOSPITAL LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#enrollment-sarh-holdings-inc-2023-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:91c2163e-1601-4b8e-a911-2c71e2e508f5</id>
+    <title>MERCY HOSPITAL ROGERS acquires MERCY REHABILITATION HOSPITAL NORTHWEST ARKANSAS from PARADISE CAPITAL, LLC (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=91c2163e-1601-4b8e-a911-2c71e2e508f5"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2023-09-28; Facilities: MERCY REHABILITATION HOSPITAL NORTHWEST ARKANSAS; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-mercy-hospital-rogers-2023-09-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf2268d5-02f3-4ca5-90c2-c53379f81648</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOSPICE and 40 more from DEERFIELD MANAGEMENT COMPANY LP (AK, AL, AR, AZ, GA, ID, LA, MS, MT, NM, TN, TX, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf2268d5-02f3-4ca5-90c2-c53379f81648"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:71108781-2b38-48db-9cda-8689f9947b26</id>
+    <title>PEARL HOSPICE HOLDCO LLC acquires RIVER VALLEY HOSPICE from UNITY HOSPICE CARE OF ARKANSAS LLC (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71108781-2b38-48db-9cda-8689f9947b26"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: RIVER VALLEY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-pearl-hospice-holdco-llc-2024-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:883a901f-92c0-43fe-9b1c-f2fa8bb6e2d2</id>
+    <title>ARKANSAS HOSPICE, INC. acquires a facility in AR from SHARE FOUNDATION (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=883a901f-92c0-43fe-9b1c-f2fa8bb6e2d2"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: ARKANSAS HOSPICE, INC.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-arkansas-hospice-inc-2024-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:38478957-a8ae-4727-b35d-dd7594806867</id>
+    <title>CFG Bank finances acquisition of 2 facilities in AR (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=38478957-a8ae-4727-b35d-dd7594806867"/>
+    <updated>2026-11-30T17:10:56.338723+00:00</updated>
+    <summary>Effective 2026-08-03; $22.30M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2feadb43-9e3a-466a-b0b5-773d5fea6b2a</id>
+    <title>Circle of Life to acquire Washington Regional Hospice and 1 more from Washington Regional Health System (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2feadb43-9e3a-466a-b0b5-773d5fea6b2a"/>
+    <updated>2026-11-30T16:42:00.795533+00:00</updated>
+    <summary>Facilities: Washington Regional Hospice, Willard Walker Hospice Home; Source: Hospice News; Source link: https://hospicenews.com/2026/09/24/circle-of-life-to-acquire-washington-regional-hospice/#:~:text=Washington%20Regional%20Hospice</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:008ad385-13ae-4505-8ad5-b7b1b05c889d</id>
+    <title>OZARK OPCO HOLDING LLC acquires The Blossoms at the Village Rehab &amp; Nursing Center (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=008ad385-13ae-4505-8ad5-b7b1b05c889d"/>
+    <updated>2026-11-11T13:40:54.873379+00:00</updated>
+    <summary>Effective 2025-06-30; Facilities: The Blossoms at the Village Rehab &amp; Nursing Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=045254&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=OZARK+OPCO+HOLDING+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:acc22d52-b323-4d6e-bcba-5456b6260399</id>
+    <title>3B HOLDINGS, LLC acquires Katherine's Place at Wedington (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=acc22d52-b323-4d6e-bcba-5456b6260399"/>
+    <updated>2026-11-11T13:40:54.749115+00:00</updated>
+    <summary>Effective 2025-04-01; Facilities: Katherine's Place at Wedington; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=045434&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=3B+HOLDINGS%2C+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7d6d3eca-a798-4008-ad69-a06aa334deab</id>
+    <title>MNC SOUTH, LLC acquires MANILA HEALTHCARE CENTER (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7d6d3eca-a798-4008-ad69-a06aa334deab"/>
+    <updated>2026-11-04T16:09:18.590944+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: MANILA HEALTHCARE CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=045297&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=MNC+SOUTH%2C+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:31e7d16e-471c-4b83-b270-d979e0cf3fe6</id>
+    <title>LAKE FOREST SENIOR LIVING AT MOUNTAIN HOME — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=31e7d16e-471c-4b83-b270-d979e0cf3fe6"/>
+    <updated>2026-10-26T17:08:36.168482+00:00</updated>
+    <summary>Effective 2026-10-23; Facilities: LAKE FOREST SENIOR LIVING AT MOUNTAIN HOME; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ce1a357c-783a-42e3-b495-363a916f73cf</id>
+    <title>HIGHTOWER &amp; SHEPARD GROUP PROPCO, LLC — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ce1a357c-783a-42e3-b495-363a916f73cf"/>
+    <updated>2026-10-21T15:49:23.543726+00:00</updated>
+    <summary>Effective 2025-07-21; Facilities: HIGHTOWER &amp; SHEPARD GROUP PROPCO, LLC; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:418a31f9-da7f-4183-9c5f-6bde59ceb1d3</id>
+    <title>PEACHTREE MENA LLC — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=418a31f9-da7f-4183-9c5f-6bde59ceb1d3"/>
+    <updated>2026-10-21T15:49:23.345263+00:00</updated>
+    <summary>Effective 2025-07-21; Facilities: PEACHTREE MENA LLC; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3571aed3-fa9f-4200-b523-6c5a3cd80b4c</id>
+    <title>PALM TREE HC ARKANSAS LLC — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3571aed3-fa9f-4200-b523-6c5a3cd80b4c"/>
+    <updated>2026-10-21T15:49:22.699961+00:00</updated>
+    <summary>Effective 2025-07-21; Facilities: PALM TREE HC ARKANSAS LLC; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a205b4ce-8046-41d3-bcf7-841759f6094b</id>
+    <title>THE SPRINGS BROADWAY — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a205b4ce-8046-41d3-bcf7-841759f6094b"/>
+    <updated>2026-10-21T15:49:22.244535+00:00</updated>
+    <summary>Effective 2026-07-02; Facilities: THE SPRINGS BROADWAY; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7d92a037-7d72-4063-a3b3-c21ab595cafb</id>
+    <title>THE SPRINGS OF MINE CREEK — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7d92a037-7d72-4063-a3b3-c21ab595cafb"/>
+    <updated>2026-10-21T15:49:21.519234+00:00</updated>
+    <summary>Effective 2026-07-02; Facilities: THE SPRINGS OF MINE CREEK; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:76e44e93-e23b-4a21-b77f-03d89890a69f</id>
+    <title>ARKMONT MT LLC — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76e44e93-e23b-4a21-b77f-03d89890a69f"/>
+    <updated>2026-10-21T15:49:20.896113+00:00</updated>
+    <summary>Effective 2025-07-23; Facilities: ARKMONT MT LLC; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0db6d052-8c21-4729-8a34-e3e40ec6c022</id>
+    <title>LAKE FOREST SENIOR LIVING AT HOT SPRINGS VILLAGE — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0db6d052-8c21-4729-8a34-e3e40ec6c022"/>
+    <updated>2026-10-20T18:40:02.734885+00:00</updated>
+    <summary>Effective 2026-03-30; Facilities: LAKE FOREST SENIOR LIVING AT HOT SPRINGS VILLAGE; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0456ddb-8cf0-47f7-a0c5-77338c6c1738</id>
+    <title>RED OAK REALTY HOLDINGS LLC — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0456ddb-8cf0-47f7-a0c5-77338c6c1738"/>
+    <updated>2026-10-20T18:40:02.016905+00:00</updated>
+    <summary>Effective 2025-03-04; Facilities: RED OAK REALTY HOLDINGS LLC; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0638e0dc-a564-4980-9ed3-f1e5cbc4aa26</id>
+    <title>BRYANT REALTY SNF LLC — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0638e0dc-a564-4980-9ed3-f1e5cbc4aa26"/>
+    <updated>2026-10-20T18:40:00.611738+00:00</updated>
+    <summary>Effective 2026-08-10; Facilities: BRYANT REALTY SNF LLC; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ae3d5d24-b424-4a70-b680-433e7b3c8cb2</id>
+    <title>POCAHONTAS REALTY LLC — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ae3d5d24-b424-4a70-b680-433e7b3c8cb2"/>
+    <updated>2026-10-20T18:40:00.394499+00:00</updated>
+    <summary>Effective 2026-08-11; Facilities: POCAHONTAS REALTY LLC; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:36726d35-989c-4afa-9bf0-d9d9ddf2c08f</id>
+    <title>The Blossoms at Berryville Rehab &amp; Nursing Center — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36726d35-989c-4afa-9bf0-d9d9ddf2c08f"/>
+    <updated>2026-10-20T18:39:59.632309+00:00</updated>
+    <summary>Effective 2026-09-25; Facilities: The Blossoms at Berryville Rehab &amp; Nursing Center; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e534b954-1659-4025-8a75-869a8bb529a4</id>
+    <title>DIAMOND OPCO HOLDING LLC — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e534b954-1659-4025-8a75-869a8bb529a4"/>
+    <updated>2026-10-20T18:39:58.326964+00:00</updated>
+    <summary>Effective 2026-09-25; Facilities: DIAMOND OPCO HOLDING LLC; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a967f0cf-73aa-4bed-99e6-cd139240e9da</id>
+    <title>THE BLOSSOMS AT EUREKA SPRINGS REHAB &amp; NURSING CEN — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a967f0cf-73aa-4bed-99e6-cd139240e9da"/>
+    <updated>2026-10-20T18:39:58.075849+00:00</updated>
+    <summary>Effective 2026-09-25; Facilities: THE BLOSSOMS AT EUREKA SPRINGS REHAB &amp; NURSING CEN; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d8dd52f5-8d28-481b-8bbc-60319d11f091</id>
+    <title>THE BLOSSOMS AT WHITE RIVER REHAB &amp; NURSING CENTER — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d8dd52f5-8d28-481b-8bbc-60319d11f091"/>
+    <updated>2026-10-20T18:39:57.827335+00:00</updated>
+    <summary>Effective 2026-09-25; Facilities: THE BLOSSOMS AT WHITE RIVER REHAB &amp; NURSING CENTER, THE BLOSSOMS AT VAN BUREN REHAB AND NURSING CENTER; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ab1b1854-e8f5-49b7-9222-cebe2c0b23fc</id>
+    <title>THE BLOSSOMS AT CONWAY REHAB &amp; NURSING CENTER — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab1b1854-e8f5-49b7-9222-cebe2c0b23fc"/>
+    <updated>2026-10-20T18:39:57.573422+00:00</updated>
+    <summary>Effective 2026-09-25; Facilities: THE BLOSSOMS AT CONWAY REHAB &amp; NURSING CENTER; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fd5ed24c-bafc-4ab9-acf9-25890450b2cc</id>
+    <title>The Springs Searcy — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fd5ed24c-bafc-4ab9-acf9-25890450b2cc"/>
+    <updated>2026-10-20T18:39:57.320464+00:00</updated>
+    <summary>Effective 2026-05-22; Facilities: The Springs Searcy; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4ced3064-654f-4368-bf8d-bad63f26fad7</id>
+    <title>The Springs of Avalon — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4ced3064-654f-4368-bf8d-bad63f26fad7"/>
+    <updated>2026-10-20T18:39:57.082782+00:00</updated>
+    <summary>Effective 2026-05-22; Facilities: The Springs of Avalon; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e4c29d28-bfe6-4dd9-bd98-47d03af1dbff</id>
+    <title>The Springs of Brinkley — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4c29d28-bfe6-4dd9-bd98-47d03af1dbff"/>
+    <updated>2026-10-20T18:39:56.857194+00:00</updated>
+    <summary>Effective 2026-05-07; Facilities: The Springs of Brinkley; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9bb80422-a6a5-4519-a6ea-03f59f628e85</id>
+    <title>THE SPRINGS OF EL DORADO — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9bb80422-a6a5-4519-a6ea-03f59f628e85"/>
+    <updated>2026-10-20T18:39:56.646222+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: THE SPRINGS OF EL DORADO; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cab8324b-2620-4dec-89c1-85cfb27c3933</id>
+    <title>THE SPRINGS OF HILLCREST — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cab8324b-2620-4dec-89c1-85cfb27c3933"/>
+    <updated>2026-10-20T18:39:56.404417+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: THE SPRINGS OF HILLCREST; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d7d69ee9-3f9e-4648-95bc-9d345386ae4e</id>
+    <title>The Springs Searcy — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d7d69ee9-3f9e-4648-95bc-9d345386ae4e"/>
+    <updated>2026-10-20T18:39:55.445099+00:00</updated>
+    <summary>Effective 2026-05-22; Facilities: The Springs Searcy; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:971ff35b-bbae-441d-b8f2-85f93698dc70</id>
+    <title>THE SPRINGS OF AVALON — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=971ff35b-bbae-441d-b8f2-85f93698dc70"/>
+    <updated>2026-10-20T18:39:55.197637+00:00</updated>
+    <summary>Effective 2026-05-22; Facilities: THE SPRINGS OF AVALON; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:171d410c-c594-443b-8794-44b09b957e71</id>
+    <title>THE SPRINGS BATESVILLE — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=171d410c-c594-443b-8794-44b09b957e71"/>
+    <updated>2026-10-20T18:39:54.953314+00:00</updated>
+    <summary>Effective 2026-05-22; Facilities: THE SPRINGS BATESVILLE; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:50f58ac2-eaa9-4a6a-8ad1-042082bb0958</id>
+    <title>THE SPRINGS JONESBORO — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=50f58ac2-eaa9-4a6a-8ad1-042082bb0958"/>
+    <updated>2026-10-20T18:39:54.736236+00:00</updated>
+    <summary>Effective 2026-05-22; Facilities: THE SPRINGS JONESBORO; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6bcdfd16-1502-4d2d-9775-42146ae7b7c8</id>
+    <title>THE SPRINGS MAGNOLIA — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6bcdfd16-1502-4d2d-9775-42146ae7b7c8"/>
+    <updated>2026-10-20T18:39:54.327056+00:00</updated>
+    <summary>Effective 2026-05-22; Facilities: THE SPRINGS MAGNOLIA; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5df9efa2-5d39-4d95-bc56-7c8e4c16794e</id>
+    <title>THE SPRINGS OF EL DORADO — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5df9efa2-5d39-4d95-bc56-7c8e4c16794e"/>
+    <updated>2026-10-20T18:39:53.347940+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: THE SPRINGS OF EL DORADO; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a93a3195-7191-485f-b136-8dd516c2b5e5</id>
+    <title>THE SPRINGS OF PINNACLE MOUNTAIN — UCC-1 financing (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a93a3195-7191-485f-b136-8dd516c2b5e5"/>
+    <updated>2026-10-20T18:39:53.091944+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: THE SPRINGS OF PINNACLE MOUNTAIN; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c23fbdf9-02fd-445d-8541-d03bd39c58dd</id>
+    <title>B &amp; H OPERATIONS HUNTSVILLE, LLC acquires a facility in AR from MEADOWVIEW HEALTHCARE AND REHAB (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c23fbdf9-02fd-445d-8541-d03bd39c58dd"/>
+    <updated>2026-10-19T21:19:57.781045+00:00</updated>
+    <summary>Effective 2025-06-30; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=045341&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0a013a42-3c8c-4d0e-ab52-7c526ad6cf78</id>
+    <title>New lease: 2 facilities in AR (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0a013a42-3c8c-4d0e-ab52-7c526ad6cf78"/>
+    <updated>2026-10-08T15:02:26.546371+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/07/skilled-nursing-dealbook-four-facilities-get-27m-in-financing-5-facility-portfolio-changes-hands-in-ohio/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:edf35a7e-3fc8-49ca-8706-82d732ec8167</id>
+    <title>Black Pearl Equities acquires 8 facilities in AR, OK (AR, OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=edf35a7e-3fc8-49ca-8706-82d732ec8167"/>
+    <updated>2026-10-08T14:21:57.720822+00:00</updated>
+    <summary>Effective 2026-08-31; $17.60M; $18.20M financing; Source: Google Alerts (Gmail); Source link: https://www.tipranks.com/news/company-announcements/selectis-health-completes-acquisition-transitions-to-private-ownership#:~:text=Black%20Pearl%20Equities</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0293aecc-7b17-4492-aa11-0ea787d96227</id>
+    <title>NORTH 8TH STREET OPERATING LLC acquires a facility in AR from NASHVILLE NURSING OPCO LLC (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0293aecc-7b17-4492-aa11-0ea787d96227"/>
+    <updated>2026-09-22T15:57:26.840323+00:00</updated>
+    <summary>Effective 2025-06-30; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=045342&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:608984bb-94c1-47be-96bb-99f854df80e9</id>
+    <title>S ARKANSAS AVENUE OPERATING LLC acquires a facility in AR from DIERKS HEALTH OPCO LLC (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=608984bb-94c1-47be-96bb-99f854df80e9"/>
+    <updated>2026-09-22T15:57:26.324346+00:00</updated>
+    <summary>Effective 2025-06-30; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=045346&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-30</summary>
+  </entry>
+</feed>

@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (TN)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TN"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:5ffef979-f57b-4f40-b518-2626b3563125</id>
+    <title>LHC GROUP, INC acquires Baptist Memorial Home Care &amp; Hospice and 2 more (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5ffef979-f57b-4f40-b518-2626b3563125"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-06-01; Facilities: Baptist Memorial Home Care &amp; Hospice, Baptist Homecare And Hospice, Baptist Trinity Home Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-441575-2017-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:07a37905-7949-4211-a26f-c85ff5ab3238</id>
+    <title>IN-HOME HEALTHCARE PARTNERSHIP LLC acquires Haywood Hospice And Palliative Care and 1 more (NC, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07a37905-7949-4211-a26f-c85ff5ab3238"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Haywood Hospice And Palliative Care, Highpoint Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-341550-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:30cfb1a3-1baa-4de1-b2c6-41e3bfbc2f52</id>
+    <title>CARESOUTH HEALTH SYSTEM INC acquires Encompass Hospice Of Tennessee (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=30cfb1a3-1baa-4de1-b2c6-41e3bfbc2f52"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-12-01; Facilities: Encompass Hospice Of Tennessee; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-441598-2016-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cfe61037-cdaf-43ee-83c0-b472a6d09b4a</id>
+    <title>WEST TENNESSEE REHABILITATION HOSPITAL, LLC acquires WEST TENNESSEE HEALTHCARE REHABILITATION HOSPITAL CANE CREEK, A PARTNE from REBOUND LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cfe61037-cdaf-43ee-83c0-b472a6d09b4a"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2017-07-01; Facilities: WEST TENNESSEE HEALTHCARE REHABILITATION HOSPITAL CANE CREEK, A PARTNE; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-443030-2017-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf2268d5-02f3-4ca5-90c2-c53379f81648</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOSPICE and 40 more from DEERFIELD MANAGEMENT COMPANY LP (AK, AL, AR, AZ, GA, ID, LA, MS, MT, NM, TN, TX, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf2268d5-02f3-4ca5-90c2-c53379f81648"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:682ac0cd-5c00-45f2-ac28-2ebe846a8727</id>
+    <title>THE PENNANT GROUP INC acquires SUNCREST HOSPICE and 2 more from LHC GROUP, INC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=682ac0cd-5c00-45f2-ac28-2ebe846a8727"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: SUNCREST HOSPICE, UNIVERSITY OF TN MEDICAL CENTER HOME CARE SERVICES-HOSPICE, UNIVERSITY OF TN MEDICAL CENTER HOSPICE SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-the-pennant-group-inc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:269011b1-f387-47f9-a277-6a64e7464bdb</id>
+    <title>AFAM SUB I LLC acquires TENNOVA HEALTHCARE HOSPICE from AF-CH-HH, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=269011b1-f387-47f9-a277-6a64e7464bdb"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-08-30; Facilities: TENNOVA HEALTHCARE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-afam-sub-i-llc-2024-08-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:92a35b73-2be5-4cab-8adf-829760431222</id>
+    <title>ADDUS HEALTHCARE INC acquires TENNESSEE QUALITY CARE- HOSPICE from MFO AHP LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=92a35b73-2be5-4cab-8adf-829760431222"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2023-08-01; Facilities: TENNESSEE QUALITY CARE- HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-addus-healthcare-inc-2023-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e81d833-6c08-42b3-9326-85d788a75bf1</id>
+    <title>THE HEALTH CARE AUTHORITY OF THE CITY OF HUNTSVILLE acquires LINCOLN MEDICAL HOME HEALTH AND HOSPICE from LINCOLN MEDICAL HOME HEALTH &amp; HOSPICE (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e81d833-6c08-42b3-9326-85d788a75bf1"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: LINCOLN MEDICAL HOME HEALTH AND HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-the-health-care-authority-of-the-city-of-huntsville-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:eb46027e-96cf-4110-997f-831bd7faeee2</id>
+    <title>CARE HOSPICE, INC. acquires HOSPICE OF CHATTANOOGA and 1 more from ALTUS HOSPICE OF BEAUMONT, LP; HOSPICE OF CHATTANOOGA (TN, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eb46027e-96cf-4110-997f-831bd7faeee2"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HOSPICE OF CHATTANOOGA, ALTUS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-care-hospice-inc-2023-10-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:abf816ef-b58b-4a5c-85de-32a1dbe243ad</id>
+    <title>Cascade Capital Group — new owner in IL, MO, TN, LA, MS, AL, GA (IL, MO, TN, LA, MS, AL, GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=abf816ef-b58b-4a5c-85de-32a1dbe243ad"/>
+    <updated>2026-11-30T17:21:58.525914+00:00</updated>
+    <summary>$545.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2025/12/7-state-skilled-nursing-portfolio-sells-for-545-million/#:~:text=Cascade%20Capital%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d5cf04e4-b62d-420c-b547-2680436ab4e7</id>
+    <title>New lease: facility in TN (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d5cf04e4-b62d-420c-b547-2680436ab4e7"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c2690e2-4e87-4f19-9323-0536194aa3a8</id>
+    <title>SP LCS Bellevue OpCo, LLC acquires Clarendale at Bellevue Place from Bellevue Place Operations, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c2690e2-4e87-4f19-9323-0536194aa3a8"/>
+    <updated>2026-11-30T16:19:12.739405+00:00</updated>
+    <summary>Effective 2025-12-10; Facilities: Clarendale at Bellevue Place; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2025.pdf#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:eeef4628-1e62-4b45-bd91-a77e059d8f30</id>
+    <title>Sale of Saint Paul Senior Living · Buyer not disclosed (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eeef4628-1e62-4b45-bd91-a77e059d8f30"/>
+    <updated>2026-11-30T16:19:12.690242+00:00</updated>
+    <summary>Effective 2026-02-25; Facilities: Saint Paul Senior Living; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-February2026.pdf#page=4</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0ed468fd-9247-40c7-b8ee-bb20257b963e</id>
+    <title>Sale of Canterfield of Oak Ridge · Buyer not disclosed (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0ed468fd-9247-40c7-b8ee-bb20257b963e"/>
+    <updated>2026-11-30T16:19:12.673839+00:00</updated>
+    <summary>Effective 2026-02-25; Facilities: Canterfield of Oak Ridge; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-February2026.pdf#page=4</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6fb1c2ac-1508-4fba-b187-06662ead4cba</id>
+    <title>NHI Opco Crossville, LLC acquires Spring Arbor Crossville from Dominion Crossville, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6fb1c2ac-1508-4fba-b187-06662ead4cba"/>
+    <updated>2026-11-30T16:19:12.658393+00:00</updated>
+    <summary>Effective 2026-03-25; Facilities: Spring Arbor Crossville; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-March2026.pdf#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:32ed8a3c-4fa8-41d9-b824-dd0a91b6cf79</id>
+    <title>NHI OpCo Maryville TN, LLC acquires Spring Arbor of Clover Hill from Dominion Maryville, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=32ed8a3c-4fa8-41d9-b824-dd0a91b6cf79"/>
+    <updated>2026-11-30T16:19:12.641671+00:00</updated>
+    <summary>Effective 2026-03-25; Facilities: Spring Arbor of Clover Hill; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-March2026.pdf#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7317156c-034b-49e0-bf11-6b3b682b4db8</id>
+    <title>NHI Opco Bristol, LLC acquires Spring Arbor of Bristol from Dominion Bristol, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7317156c-034b-49e0-bf11-6b3b682b4db8"/>
+    <updated>2026-11-30T16:19:12.624153+00:00</updated>
+    <summary>Effective 2026-03-25; Facilities: Spring Arbor of Bristol; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-March2026.pdf#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:86bf9bd6-65fd-4137-97f3-21e621f56dea</id>
+    <title>MCP Gallatin OpCo, LLC acquires The Capstone at Station Camp Assisted Living and Memory Care from Gallatin SLP, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=86bf9bd6-65fd-4137-97f3-21e621f56dea"/>
+    <updated>2026-11-30T16:19:12.581677+00:00</updated>
+    <summary>Effective 2026-05-27; Facilities: The Capstone at Station Camp Assisted Living and Memory Care; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-May2026.pdf#page=4</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2ad1bfa5-f769-4047-9d09-8befc77f3bd0</id>
+    <title>MFA Steadman Opco, LLC acquires Asbury Place at Steadman Hill from Spring Oak Kingsport, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2ad1bfa5-f769-4047-9d09-8befc77f3bd0"/>
+    <updated>2026-11-30T16:19:08.133706+00:00</updated>
+    <summary>Effective 2026-06-24; Facilities: Asbury Place at Steadman Hill; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-June2026.pdf#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b5e4fd3e-1905-4f40-8b94-78a9791d738d</id>
+    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires a facility in TN from UNITY HOSPICE CARE OF TENNESSEE, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b5e4fd3e-1905-4f40-8b94-78a9791d738d"/>
+    <updated>2026-11-24T16:47:40.242955+00:00</updated>
+    <summary>Facilities: ARDEN HOSPICE OF SOUTHERN TENNESSEE, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-arden-home-health-and-hospice-llc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7b8ada5d-6410-45fa-b70d-948982cd7126</id>
+    <title>BRISTOL HOSPICE, L.L.C. acquires HOPE HOSPICE &amp; PALLIATIVE CARE (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7b8ada5d-6410-45fa-b70d-948982cd7126"/>
+    <updated>2026-11-23T15:17:43.065409+00:00</updated>
+    <summary>Effective 2026-05-29; Facilities: HOPE HOSPICE &amp; PALLIATIVE CARE, Hope Hospice &amp; Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-bristol-hospice-l-l-c-2026-05-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c10caf53-1945-4f82-8c60-b9e421573578</id>
+    <title>CARE HOSPICE, INC. acquires CROSSROADS HOSPICE OF TENNESSEE, LLC from PERRY&amp;JESSICA FARMER INVESTMENTS FLP (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c10caf53-1945-4f82-8c60-b9e421573578"/>
+    <updated>2026-11-23T15:17:42.560273+00:00</updated>
+    <summary>Effective 2026-04-10; Facilities: CROSSROADS HOSPICE OF TENNESSEE, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-care-hospice-inc-2026-04-10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1a556070-4b03-41f6-a7ba-fa644a1ee06e</id>
+    <title>TN3 OPCO HOLDINGS LLC acquires Patriot Health and Rehabilitation Center (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1a556070-4b03-41f6-a7ba-fa644a1ee06e"/>
+    <updated>2026-11-11T13:40:54.670629+00:00</updated>
+    <summary>Effective 2025-01-01; Facilities: Patriot Health and Rehabilitation Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=445462&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=TN3+OPCO+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d57623ea-de05-4fc4-a6a1-a4ffda3b01dd</id>
+    <title>Sale of Woodland Post Acute, LLC · Buyer not disclosed (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d57623ea-de05-4fc4-a6a1-a4ffda3b01dd"/>
+    <updated>2026-10-27T16:10:17.089835+00:00</updated>
+    <summary>Effective 2026-05-27; Facilities: Woodland Post Acute, LLC; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-May2026.pdf#page=4</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ae2e61c7-8100-4830-863a-51a5f091a124</id>
+    <title>Sale of Hickory Grove Post Acute, LLC · Buyer not disclosed (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ae2e61c7-8100-4830-863a-51a5f091a124"/>
+    <updated>2026-10-27T16:10:17.084076+00:00</updated>
+    <summary>Effective 2026-05-27; Facilities: Hickory Grove Post Acute, LLC; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-May2026.pdf#page=4</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e5fe026-d435-4830-83ce-8ff6957e62ec</id>
+    <title>Sale of Wyndridge Health and Rehabilitation Center · Buyer not disclosed (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e5fe026-d435-4830-83ce-8ff6957e62ec"/>
+    <updated>2026-10-27T16:10:17.077839+00:00</updated>
+    <summary>Effective 2026-07-22; Facilities: Wyndridge Health and Rehabilitation Center; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-July2026.pdf#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8ff537fc-9560-4132-a378-0c35041df63a</id>
+    <title>Sale of Magnolia Ridge Care &amp; Rehabilitation, LLC · Buyer not disclosed (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8ff537fc-9560-4132-a378-0c35041df63a"/>
+    <updated>2026-10-27T16:10:17.071178+00:00</updated>
+    <summary>Effective 2026-07-22; Facilities: Magnolia Ridge Care &amp; Rehabilitation, LLC; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-July2026.pdf#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:60cf2ef9-e333-45dd-bad8-cfd7e947f23e</id>
+    <title>Hartsville Rehab and Healthcare LLC acquires Hartsville Rehab and Healthcare from Nursing Centers Unlimited Inc (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=60cf2ef9-e333-45dd-bad8-cfd7e947f23e"/>
+    <updated>2026-10-27T16:10:17.062812+00:00</updated>
+    <summary>Effective 2026-08-26; Facilities: Hartsville Rehab and Healthcare; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-August2026.pdf#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:66084b69-b176-4ac5-a0c0-0d37b5948958</id>
+    <title>Etowah Opco LLC acquires Etowah Health and Rehabilitation (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=66084b69-b176-4ac5-a0c0-0d37b5948958"/>
+    <updated>2026-10-27T16:10:16.480907+00:00</updated>
+    <summary>Effective 2026-10-28; Facilities: Etowah Health and Rehabilitation; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-October2026.pdf#page=3</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d5f0b47c-252e-4181-b487-345a4c3ee3d7</id>
+    <title>LAKESHORE HEALTH AND REHABILITATION CENTER LLC acquires a facility in TN from KNOXVILLE HEALTHCARE LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d5f0b47c-252e-4181-b487-345a4c3ee3d7"/>
+    <updated>2026-10-19T21:25:05.108984+00:00</updated>
+    <summary>Effective 2024-12-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445114&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c3e2cb9-a67f-4baf-9830-14e37b0f2244</id>
+    <title>VALLEY SPRINGS HEALTH AND REHABILITATION CENTER LLC acquires a facility in TN from OCOEE SEVIERVILLE HEALTH AND REHABILITATION CENTER, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c3e2cb9-a67f-4baf-9830-14e37b0f2244"/>
+    <updated>2026-10-19T21:19:58.402834+00:00</updated>
+    <summary>Effective 2026-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445132&amp;filter%5BEFFECTIVE+DATE%5D=2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:58b0c5b5-65ff-4ad7-9a5e-a49a8e688a3b</id>
+    <title>DUPREE SNF HEALTHCARE LLC acquires a facility in TN from CRESTVIEW HEALTH CARE AND REHABILITATION LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=58b0c5b5-65ff-4ad7-9a5e-a49a8e688a3b"/>
+    <updated>2026-10-19T21:19:58.245057+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445442&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8a3558c2-0bb9-411b-84c2-7e5379e8e261</id>
+    <title>REELFOOT HEALTHCARE AND REHAB LLC acquires a facility in TN from REELFOOT OPERATOR LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8a3558c2-0bb9-411b-84c2-7e5379e8e261"/>
+    <updated>2026-10-19T21:19:58.195247+00:00</updated>
+    <summary>Effective 2026-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445285&amp;filter%5BEFFECTIVE+DATE%5D=2026-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cec84711-c4f2-4b39-abe2-2f91128d1408</id>
+    <title>HOHENWALD SNF HEALTHCARE LLC acquires a facility in TN from LEWIS COUNTY NURSING AND REHABILITATION CENTER LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cec84711-c4f2-4b39-abe2-2f91128d1408"/>
+    <updated>2026-10-19T21:19:57.842728+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445430&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e62e2b2-5e69-4ab3-8f49-58124355d006</id>
+    <title>COOKEVILLE SNF HEALTHCARE LLC acquires a facility in TN from BETHESDA HEALTH CARE CENTER LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e62e2b2-5e69-4ab3-8f49-58124355d006"/>
+    <updated>2026-10-19T21:19:57.822651+00:00</updated>
+    <summary>Effective 2024-12-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445427&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0bd7a730-5426-4a4e-9558-ef6c6502b8a5</id>
+    <title>QUINCE SNF OPERATIONS LLC acquires a facility in TN from QUINCE NURSING AND REHABILITATION CENTER LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0bd7a730-5426-4a4e-9558-ef6c6502b8a5"/>
+    <updated>2026-10-19T21:19:57.430432+00:00</updated>
+    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445197&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ddf2ac13-3285-453f-b258-0ea7205a2198</id>
+    <title>CLARKSVILLE SNF HEALTHCARE,LLC acquires a facility in TN from CLARKSVILLE NURSING AND REHABILITATION CENTER LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ddf2ac13-3285-453f-b258-0ea7205a2198"/>
+    <updated>2026-10-19T21:19:56.947733+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445455&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0285c9f8-4efa-45dc-b6f9-bd51a3d23056</id>
+    <title>MARBLE CITY HEALTHCARE, INC. acquires a facility in TN from KNOXVILLE HEALTHCARE CENTER I, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0285c9f8-4efa-45dc-b6f9-bd51a3d23056"/>
+    <updated>2026-10-19T21:19:56.833692+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445105&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:805a306a-89fe-485d-b180-8e15fc96907e</id>
+    <title>DICKSON SNF HOLDCO LLC acquires DICKSON HEALTH AND REHAB from GBD LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=805a306a-89fe-485d-b180-8e15fc96907e"/>
+    <updated>2026-10-12T17:44:07.103339+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: DICKSON HEALTH AND REHAB; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=445477&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=DICKSON+SNF+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:da9d523a-0434-4a7d-87c2-478ad92e36da</id>
+    <title>GALLAWAY SNF HOLDCO LLC acquires GALLAWAY HEALTH AND REHAB from GALLAWAY OPERATOR LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=da9d523a-0434-4a7d-87c2-478ad92e36da"/>
+    <updated>2026-10-12T17:44:07.094271+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: GALLAWAY HEALTH AND REHAB; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=445440&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=GALLAWAY+SNF+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c832712a-1a03-4719-a762-80f552015fb1</id>
+    <title>National HealthCare acquires 5 facilities in TN, SC from National Health (TN, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c832712a-1a03-4719-a762-80f552015fb1"/>
+    <updated>2026-10-08T14:21:50.325113+00:00</updated>
+    <summary>Effective 2026-06-01; $50.50M; Source: Google Alerts (Gmail); Source link: https://www.stocktitan.net/sec-filings/NHC/8-k.html</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:238c4490-ca02-4527-bd96-ce97a5010fcb</id>
+    <title>National Health Investors acquires 6 facilities in KY, MI, TN (KY, MI, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=238c4490-ca02-4527-bd96-ce97a5010fcb"/>
+    <updated>2026-10-07T17:53:53.068228+00:00</updated>
+    <summary>Effective 2026-10-01; $107.70M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/877860/000087786026000222/ex991-q32026earningsrelease.htm#:~:text=National%20Health%20Investors</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0ce7a85f-ca27-42a3-aa43-53013bc79928</id>
+    <title>Clarion Partners acquires Vitality Living Franklin (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0ce7a85f-ca27-42a3-aa43-53013bc79928"/>
+    <updated>2026-10-07T17:52:49.500603+00:00</updated>
+    <summary>Facilities: Vitality Living Franklin; Source: Google Alerts (Gmail); Source link: https://seniorhousingnews.com/2026/07/16/senior-living-dealbook-brookdale-announces-acquisition-health-wave-partners-acquires-florida-community/#:~:text=Vitality%20Living%20Franklin</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:78f97455-04c3-4072-b936-c9d640387106</id>
+    <title>MEMPHIS 2 OPCO HOLDCO LLC acquires Delta Blues Health &amp; Rehabilitation from ALLENBROOKE NURSING AND REHABILITATION CENTER, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=78f97455-04c3-4072-b936-c9d640387106"/>
+    <updated>2026-09-30T20:25:07.551297+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: Delta Blues Health &amp; Rehabilitation; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=445485&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=MEMPHIS+2+OPCO+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:809874dc-272f-4f07-a34b-deff662db23f</id>
+    <title>ERWIN HEALTHCARE LLC acquires a facility in TN from ERWIN HEALTH CARE ASSOCIATES LTD (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=809874dc-272f-4f07-a34b-deff662db23f"/>
+    <updated>2026-09-22T15:57:27.275705+00:00</updated>
+    <summary>Effective 2025-09-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445291&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4cdf9066-10cf-4354-a621-3fbf42eb7f83</id>
+    <title>DAC OF COPPERHILL LLC acquires a facility in TN from OCOEE COPPER BASIN HEALTH AND REHABILITATION CENTER LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4cdf9066-10cf-4354-a621-3fbf42eb7f83"/>
+    <updated>2026-09-22T15:57:26.985708+00:00</updated>
+    <summary>Effective 2025-04-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445310&amp;filter%5BEFFECTIVE+DATE%5D=2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ab6362a2-f0f1-49bc-8594-51012cf5adee</id>
+    <title>GOODLETTSVILLE SNF HEALTHCARE LLC acquires a facility in TN from VANCO HEALTH CARE AND REHABILITATION LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab6362a2-f0f1-49bc-8594-51012cf5adee"/>
+    <updated>2026-09-22T15:57:26.868604+00:00</updated>
+    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445460&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dc4e08ac-972b-492c-95b4-89d0f51041da</id>
+    <title>ANTIOCH TN OPCO, LLC acquires a facility in TN from EBENEZER HOME OF TENNESSEE INC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dc4e08ac-972b-492c-95b4-89d0f51041da"/>
+    <updated>2026-09-22T15:57:26.826535+00:00</updated>
+    <summary>Effective 2025-07-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445170&amp;filter%5BEFFECTIVE+DATE%5D=2025-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8211732c-11ad-4b81-80a0-199b62871fef</id>
+    <title>FAIRFIELD GLADE OF TENNESSEE, LLC acquires a facility in TN from THE EVANGELICAL LUTHERAN GOOD SAMARITAN SOCIETY (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8211732c-11ad-4b81-80a0-199b62871fef"/>
+    <updated>2026-09-22T15:57:26.635142+00:00</updated>
+    <summary>Effective 2025-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445506&amp;filter%5BEFFECTIVE+DATE%5D=2025-10-01</summary>
+  </entry>
+</feed>

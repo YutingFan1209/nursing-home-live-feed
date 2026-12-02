@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (OH)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OH"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:ac587f72-7387-49c6-bf46-3c46db76fc44</id>
+    <title>HEALTH AT HOME-BHS, LLC acquires Brookdale Hospice Dayton (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ac587f72-7387-49c6-bf46-3c46db76fc44"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Dayton; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361672-2021-06-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f374de4b-2221-4f9e-8504-c7ccb1e2f78f</id>
+    <title>Sale of Caretenders Hospice · Buyer not disclosed (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f374de4b-2221-4f9e-8504-c7ccb1e2f78f"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Caretenders Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361658-2021-06-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c0bb7b9-33b9-43ce-8b74-153059b89b7c</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 4 more (IL, NE, OH, TX, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c0bb7b9-33b9-43ce-8b74-153059b89b7c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-11-30; Facilities: Traditions Health, Traditions Health, Traditions Health, Traditions Health, Traditions Hospice Of Glen Allen Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141569-2020-11-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:eebb8e94-be81-4b52-8ba1-7fdf9e0aa014</id>
+    <title>ADDUS HOMECARE CORPORATION acquires Miracle City Hospice, Llc (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eebb8e94-be81-4b52-8ba1-7fdf9e0aa014"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-09-25; Facilities: Miracle City Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361604-2020-09-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d13d7c68-5668-4b59-9bf7-9dd62979e239</id>
+    <title>Sale of Columbus Children'S Hospital · Buyer not disclosed (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d13d7c68-5668-4b59-9bf7-9dd62979e239"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-08-17; Facilities: Columbus Children'S Hospital; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361587-2020-08-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7805d65e-4c2d-4adc-926b-0f07c77423c9</id>
+    <title>KKR AMERICAS FUND XII LP acquires Adoration Hospice Care Ohio Llc (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7805d65e-4c2d-4adc-926b-0f07c77423c9"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-08-01; Facilities: Adoration Hospice Care Ohio Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361694-2020-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d98f1eff-5cc3-47f2-b9d0-e01bb2a6196e</id>
+    <title>OHIO LIVING HOLDINGS acquires Ohio Living Village Hospice (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d98f1eff-5cc3-47f2-b9d0-e01bb2a6196e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-07-01; Facilities: Ohio Living Village Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361655-2020-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9cbc1c1f-bb0e-4ac6-bede-e16a6b66d089</id>
+    <title>CREATIVE HOSPICE HOLDINGS LLC acquires Homestead Hospice Of Ohio, Llc (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9cbc1c1f-bb0e-4ac6-bede-e16a6b66d089"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-06-01; Facilities: Homestead Hospice Of Ohio, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361685-2020-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:faba2116-b861-4242-8dbc-129fda681742</id>
+    <title>Sale of Berger Hospice · Buyer not disclosed (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=faba2116-b861-4242-8dbc-129fda681742"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-04-01; Facilities: Berger Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361561-2019-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:53620671-477e-4705-b8f8-acbcb859c937</id>
+    <title>Sale of Harmony Hospice Care to 5 individual owners (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=53620671-477e-4705-b8f8-acbcb859c937"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-02-07; Facilities: Harmony Hospice Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361680-2019-02-07</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b1900105-1f7d-4b8d-b821-99b90ec0250c</id>
+    <title>Sale of Ohiohealth Hospice · Buyer not disclosed (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b1900105-1f7d-4b8d-b821-99b90ec0250c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-01-01; Facilities: Ohiohealth Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361516-2019-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2407c5eb-c228-4253-aae9-16249116c731</id>
+    <title>Sale of Signal Hospice Oh · Buyer not disclosed (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2407c5eb-c228-4253-aae9-16249116c731"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-10-08; Facilities: Signal Hospice Oh; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361694-2018-10-08</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:16edea3d-63f7-4e20-b1ff-eb381b7ebee5</id>
+    <title>TEXAS HOSPICE HOLDINGS, LLC acquires Asana Hospice And Palliative Care (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=16edea3d-63f7-4e20-b1ff-eb381b7ebee5"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-03-23; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361676-2018-03-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5601ff37-3069-47ea-8932-fd2d97ed5116</id>
+    <title>HEALTHSPAN PARTNERS acquires Summa Hospice (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5601ff37-3069-47ea-8932-fd2d97ed5116"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-06; Facilities: Summa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361608-2018-02-06</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9fa309e4-6b92-42bb-88ec-e165bfa7c323</id>
+    <title>Sale of Uh Hospice · Buyer not disclosed (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9fa309e4-6b92-42bb-88ec-e165bfa7c323"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-01-01; Facilities: Uh Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361549-2018-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:404229c3-e5ef-4b15-b87d-e4f45cfe0710</id>
+    <title>STONERISE AT HOME HOLDINGS LLC acquires Stonerise At Home (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=404229c3-e5ef-4b15-b87d-e4f45cfe0710"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-10-01; Facilities: Stonerise At Home; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361648-2017-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:91a19584-313a-419c-8411-77be26b7dd17</id>
+    <title>Sale of Pleasant Valley Hospice · Buyer not disclosed (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=91a19584-313a-419c-8411-77be26b7dd17"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-04-01; Facilities: Pleasant Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361637-2017-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:41db26db-7022-4d57-9056-e0792c0e5834</id>
+    <title>FC COMPASSUS LLC acquires Compassus - Phoenix and 2 more (AZ, GA, OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=41db26db-7022-4d57-9056-e0792c0e5834"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Compassus - Phoenix, Compassus Hospice And Palliative Care-Macon, Compassus - Western Ohio; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031555-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:818dd206-ca00-4277-b02c-0408ff18b496</id>
+    <title>Sale of Care At Home By Green Hills, Llc · Buyer not disclosed (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=818dd206-ca00-4277-b02c-0408ff18b496"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-12-01; Facilities: Care At Home By Green Hills, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361550-2016-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ce103cf3-7345-4fe7-aa85-72078853a4fb</id>
+    <title>Sale of Village Home Health And Hospice · Buyer not disclosed (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ce103cf3-7345-4fe7-aa85-72078853a4fb"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-01; Facilities: Village Home Health And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361655-2016-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2f130a5c-055f-429f-8a37-8df38d3de5c7</id>
+    <title>KINDRED HEALTHCARE acquires Kindred At Home - Hospice Ii (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2f130a5c-055f-429f-8a37-8df38d3de5c7"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-02-01; Facilities: Kindred At Home - Hospice Ii; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-361679-2016-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8f8a1123-9def-43bd-aaf3-8e1ca56d6fcb</id>
+    <title>OHRH, LLC acquires REUNION REHABILITATION HOSPITAL DUBLIN from DUBLIN REHABILITATION HOSPITAL, LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8f8a1123-9def-43bd-aaf3-8e1ca56d6fcb"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2023-03-28; Facilities: REUNION REHABILITATION HOSPITAL DUBLIN; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-363044-2023-03-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7333510b-11ce-43b2-b2e7-bc35b5c58993</id>
+    <title>THE TOLEDO HOSPITAL acquires FLOWER HOSPITAL from FLOWER HOSPITAL (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7333510b-11ce-43b2-b2e7-bc35b5c58993"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2018-12-02; Facilities: FLOWER HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-36T074-2018-12-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:35b571bc-3c42-4bb7-9cd6-7d2681a8c63a</id>
+    <title>CENTERRE HEALTHCARE LLC acquires LIBERTY REHABILITATION HOSPITAL and 1 more from EVEREST REHABILITATION HOSPITAL LONGVIEW LLC; EVEREST REHABILITATION HOSPITAL NORTHERN CINCINNATI LLC (OH, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=35b571bc-3c42-4bb7-9cd6-7d2681a8c63a"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Facilities: LIBERTY REHABILITATION HOSPITAL, LONGVIEW REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#enrollment-centerre-healthcare-llc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:eaa1e4df-3776-46a4-90fc-5f492bc6bc47</id>
+    <title>AKRON REGIONAL HOSPITAL LLC acquires SUMMA REHAB HOSPITAL from SUMMA HEALTH (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eaa1e4df-3776-46a4-90fc-5f492bc6bc47"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2025-09-22; Facilities: SUMMA REHAB HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-akron-regional-hospital-llc-2025-09-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a2cd1992-11ca-4e13-9339-ce32ee5e06ce</id>
+    <title>SHAVELT MANAGEMENT INVESTORS, LLC acquires CINCINNATI REHABILITATION HOSPITAL, LLC from METROMARKE REHAB PARTNERS I, LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a2cd1992-11ca-4e13-9339-ce32ee5e06ce"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2025-07-28; Facilities: CINCINNATI REHABILITATION HOSPITAL, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-shavelt-management-investors-llc-2025-07-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a79e45b5-8984-4061-b271-74af4374541b</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 17 more from KIA IX (HH) INVESTOR, L.P. (IL, IN, LA, MI, MO, OH, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a79e45b5-8984-4061-b271-74af4374541b"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-06-29; Facilities: ELARA CARING, ELARA CARING XXIV, ELARA CARING I, ELARA CARING XIV, ELARA CARING; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6de487ad-0dd5-473e-b33f-e851fe14a514</id>
+    <title>REVELSTOKE CAPITAL PARTNERS FUND II, L.P. acquires TRADITIONS HEALTH and 4 more from GBHHC HOLDING CORPORATION (IL, IN, OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6de487ad-0dd5-473e-b33f-e851fe14a514"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH, TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-revelstoke-capital-partners-fund-ii-l-p-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:baa0b92f-abd0-4395-a033-f6ac40491370</id>
+    <title>UNITEDHEALTH GROUP INCORPORATED acquires AMEDISYS HOSPICE CARE OF KENNESAW and 11 more from AMEDISYS HOSPICE, L.L.C. (GA, LA, MD, NJ, OH, RI, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=baa0b92f-abd0-4395-a033-f6ac40491370"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-08-14; Facilities: AMEDISYS HOSPICE CARE OF KENNESAW, AMEDISYS HOSPICE, BEACON HOSPICE, AN AMEDISYS COMPANY, AMEDISYS HOSPICE, MARIETTA HOME HEALTH AND HOSPICE, AN AMEDISYS PARTNER; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-unitedhealth-group-incorporated-2025-08-14</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fbeaca18-f5d0-4975-bd1d-45e87169c8b9</id>
+    <title>OTTERBEIN HOME acquires OTTERBEIN UNIVERSAL HOME HEALTH &amp; HOSPICE from GREEN HILLS FOUNDATION (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fbeaca18-f5d0-4975-bd1d-45e87169c8b9"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-12-23; Facilities: OTTERBEIN UNIVERSAL HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-otterbein-home-2024-12-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6e49eda9-8c15-43b5-868a-f7f16215837b</id>
+    <title>EXPECT EXCEPTIONAL, LLC acquires CARELINE HOSPICE from CARELINE HOLDCO LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6e49eda9-8c15-43b5-868a-f7f16215837b"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-04-11; Facilities: CARELINE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-expect-exceptional-llc-2024-04-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
+    <title>EMUNAH HOSPICE LLC acquires a facility in OH from MONTEFIORE HOME (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55bec4db-469e-4fe9-b97b-01db703e4750"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: EMUNAH HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-emunah-hospice-llc-2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:034fda96-2068-4f5c-9c2e-9d8d8e93b60b</id>
+    <title>ODYSSEY HEALTHCARE LP, LLC acquires HEARTLAND HOSPICE (SYLVANIA) from VISITING NURSE HOSPICE AND HEALTH CARE (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=034fda96-2068-4f5c-9c2e-9d8d8e93b60b"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HEARTLAND HOSPICE (SYLVANIA); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6d6a4ce7-4af1-41f6-8c15-23acd170fb75</id>
+    <title>RESIDENTIAL HEALTHCARE GROUP INC acquires RESIDENTIAL HOSPICE OF NW OH from COMFORTBROOK HOSPICE LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6a4ce7-4af1-41f6-8c15-23acd170fb75"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
+    <title>HOSPICE ACQUISITION COMPANY - OHIO, LLC acquires GRACE HOSPICE and 4 more from US MEDICAL MANAGEMENT LLC (MI, OH, TX, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23724b1f-db7c-4ba8-a1ba-0b5ce0266269"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-05-23; Facilities: GRACE HOSPICE, GRACE HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-ohio-llc-2025-05-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a5f61a77-8b86-4cff-8676-3755481a92d4</id>
+    <title>VIAQUEST HOSPICE HOLDINGS, LLC acquires VIAQUEST, INC. (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5f61a77-8b86-4cff-8676-3755481a92d4"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-01-17; Facilities: VIAQUEST, INC.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-viaquest-hospice-holdings-llc-2025-01-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f4e5e00-75bd-425b-9c2a-67ea6fd7d22d</id>
+    <title>VISITING NURSE ASSOCIATION HEALTH GROUP INC acquires VISITING NURSE ASSOCIATION OF CLEVELAND HOSPICE from VNA HEALTHCARE PARTNERS OF OHIO (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f4e5e00-75bd-425b-9c2a-67ea6fd7d22d"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-08-01; Facilities: VISITING NURSE ASSOCIATION OF CLEVELAND HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-visiting-nurse-association-health-group-inc-2024-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ded28275-83c5-4e07-824e-159f1e5ab7ae</id>
+    <title>CONSTELLATION HOSPICE OH LLC acquires CONSTELLATION HOSPICE from GCM HOSPICE OHO LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ded28275-83c5-4e07-824e-159f1e5ab7ae"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-12-29; Facilities: CONSTELLATION HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-constellation-hospice-oh-llc-2023-12-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25257cf0-9abf-47e4-8a4e-c510534147c7</id>
+    <title>ODYSSEY HEALTHCARE LP, LLC acquires HEARTLAND HOSPICE (MONTEREY) and 6 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (CA, OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25257cf0-9abf-47e4-8a4e-c510534147c7"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (MONTEREY), HEARTLAND HOSPICE (CINCINNATI), HEARTLAND HOSPICE, HEARTLAND HOSPICE, HEARTLAND HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:655b0054-050f-4971-99d5-779c4204a128</id>
+    <title>Trilogy Health Services acquires 14 facilities in IN, OH (IN, OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=655b0054-050f-4971-99d5-779c4204a128"/>
+    <updated>2026-11-30T17:23:27.298393+00:00</updated>
+    <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2025/12/17/trilogy-health-services-acquires-kingston-healthcare-14-senior-living-communities/#:~:text=Trilogy%20Health%20Services</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e70a7e35-b860-45d7-99ea-a1b8e920ab80</id>
+    <title>Sale of 4 facilities in OH to an East Coast capital group partnered (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e70a7e35-b860-45d7-99ea-a1b8e920ab80"/>
+    <updated>2026-11-30T17:20:19.397360+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-larry-h-miller-senior-health-acquires-kissito-healthcare-4-snf-portfolio-sold/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f58e1e4a-aa77-46d4-948a-b20b4b84c6be</id>
+    <title>MFA acquires Kensington Place and 2 more from Lutheran Social Services (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f58e1e4a-aa77-46d4-948a-b20b4b84c6be"/>
+    <updated>2026-11-30T17:18:56.874927+00:00</updated>
+    <summary>Facilities: Kensington Place, Lutheran Village of Ashland, The Good Shepherd Health and Rehabilitation Center; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/02/skilled-nursing-dealbook-arizona-nonprofit-sells-for-30m-plus-viventium-acquires-apploi/#:~:text=Kensington%20Place</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3b72d506-d3a4-42b2-b23a-0394594b699d</id>
+    <title>CFG Bank finances acquisition of 17 facilities in OH (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b72d506-d3a4-42b2-b23a-0394594b699d"/>
+    <updated>2026-11-30T17:10:56.338723+00:00</updated>
+    <summary>Effective 2026-06-30; $16.90M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
+    <title>Traditions Health sells to The Care Team (IL, IN, OH, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94dd7b98-87f7-4d49-b698-428df83e08fa"/>
+    <updated>2026-11-30T16:47:18.009552+00:00</updated>
+    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d5af4a37-8f43-4aef-a89d-81d7d1fd0a4e</id>
+    <title>PAINESVILLE SNF OPCO LLC — UCC-1 financing (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d5af4a37-8f43-4aef-a89d-81d7d1fd0a4e"/>
+    <updated>2026-11-24T18:40:07.506928+00:00</updated>
+    <summary>Effective 2026-11-23; Facilities: PAINESVILLE SNF OPCO LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7285334</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fb5294bc-9855-486f-85ed-cac42fe57a0a</id>
+    <title>Sale of a facility in OH to an operator holding a 12% ownership stake (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fb5294bc-9855-486f-85ed-cac42fe57a0a"/>
+    <updated>2026-11-17T15:07:32.515437+00:00</updated>
+    <summary>$2.60M; Source: Google Alerts (Gmail); Source link: https://www.bizjournals.com/dayton/news/2026/10/27/piqua-care-center-lionstone-healthcare-26m-sale.html</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:408d249d-93d6-4ee2-bdad-fcd9d54494b5</id>
+    <title>BEARCAT OPCO HOLDINGS LLC acquires LOVELAND CARE CENTER and 4 more from LOVELAND INVESTMENT GROUP LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=408d249d-93d6-4ee2-bdad-fcd9d54494b5"/>
+    <updated>2026-11-11T13:40:54.866116+00:00</updated>
+    <summary>Effective 2025-06-27; Facilities: LOVELAND CARE CENTER, BROOKWOOD CARE CENTER, Covenant Village Care Center, Arlington Pointe Care Center, ALOIS ALZHEIMER'S CARE CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=365427&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=BEARCAT+OPCO+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:36d0e7f4-b210-46d8-b53d-e1b8f72137ec</id>
+    <title>JB EAST END INVESTMENTS, LLC acquires The Enclave at Cambridge (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36d0e7f4-b210-46d8-b53d-e1b8f72137ec"/>
+    <updated>2026-11-11T13:40:54.859176+00:00</updated>
+    <summary>Effective 2025-06-15; Facilities: The Enclave at Cambridge; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=366273&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=JB+EAST+END+INVESTMENTS%2C+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2ba462b1-934d-4240-91f3-a4aa1b4d4167</id>
+    <title>AVON OPCO acquires AVON PLACE HEALTHCARE CENTER (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2ba462b1-934d-4240-91f3-a4aa1b4d4167"/>
+    <updated>2026-11-11T13:40:54.824185+00:00</updated>
+    <summary>Effective 2025-05-01; Facilities: AVON PLACE HEALTHCARE CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=365155&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=AVON+OPCO</summary>
+  </entry>
+</feed>

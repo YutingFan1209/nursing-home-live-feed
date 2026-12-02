@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (NH)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NH"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NH.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NH</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:2c0d9c7e-f497-43c8-9fcc-568500fb7dfe</id>
+    <title>Sale of Concord Regional Vna - Hospice · Buyer not disclosed (NH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2c0d9c7e-f497-43c8-9fcc-568500fb7dfe"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-04-01; Facilities: Concord Regional Vna - Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-301500-2021-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ac0448d5-57ee-426b-ac67-5a7371f4d80b</id>
+    <title>CIBC finances a facility in NH (NH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ac0448d5-57ee-426b-ac67-5a7371f4d80b"/>
+    <updated>2026-10-08T15:02:26.546371+00:00</updated>
+    <summary>$11.00M financing; Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/07/skilled-nursing-dealbook-four-facilities-get-27m-in-financing-5-facility-portfolio-changes-hands-in-ohio/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7ea54e0f-c545-4832-a4d9-8af567290ee2</id>
+    <title>BLACK MOUNTAIN II LLC acquires ALPINE HEALTHCARE CENTER and 2 more (NH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ea54e0f-c545-4832-a4d9-8af567290ee2"/>
+    <updated>2026-09-30T20:25:07.652939+00:00</updated>
+    <summary>Effective 2026-01-20; Facilities: ALPINE HEALTHCARE CENTER, BIRCH HEALTHCARE CENTER, CEDAR HEALTHCARE CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=305062&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=BLACK+MOUNTAIN+II+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b39fb922-5e01-404b-9c02-e83b4e044d32</id>
+    <title>HANOVER TERRACE LLC acquires a facility in NH from BEAR MT HANOVER LLC (NH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b39fb922-5e01-404b-9c02-e83b4e044d32"/>
+    <updated>2026-09-22T15:57:27.021670+00:00</updated>
+    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=305020&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:49602af3-8623-49c1-a777-a93e51c20c38</id>
+    <title>PREMIER OPERATOR LLC acquires a facility in NH from GREENBRIAR OPERATIONS LLC (NH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=49602af3-8623-49c1-a777-a93e51c20c38"/>
+    <updated>2026-09-22T15:57:25.529051+00:00</updated>
+    <summary>Effective 2025-06-05; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=305005&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f8f9550-38cf-421d-9a64-6ded15ab6aa8</id>
+    <title>PLEASANT VALLEY OPCO LLC acquires a facility in NH from PLEASANT VALLEY SNF LLC (NH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f8f9550-38cf-421d-9a64-6ded15ab6aa8"/>
+    <updated>2026-09-22T15:57:25.431455+00:00</updated>
+    <summary>Effective 2024-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=305039&amp;filter%5BEFFECTIVE+DATE%5D=2024-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5288622a-4f4f-472a-9fc2-b0cf11b51d78</id>
+    <title>WOODLAWN HEALTHCARE CENTER LLC acquires a facility in NH from GREENLEAF PROPERTIES, INC (NH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5288622a-4f4f-472a-9fc2-b0cf11b51d78"/>
+    <updated>2026-09-22T15:57:24.029179+00:00</updated>
+    <summary>Effective 2024-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=305097&amp;filter%5BEFFECTIVE+DATE%5D=2024-11-01</summary>
+  </entry>
+</feed>

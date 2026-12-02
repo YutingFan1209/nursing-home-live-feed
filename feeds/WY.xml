@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (WY)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=WY"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WY.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WY</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:7f71b12a-5ac6-4578-894a-478f0ec6c2f4</id>
+    <title>ADVANCED HOMECARE MANAGEMENT LLC acquires Encompass Health Hospice (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7f71b12a-5ac6-4578-894a-478f0ec6c2f4"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531508-2021-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3cf2e737-c91a-4562-900c-ba4e9d896a0c</id>
+    <title>ENCOMPASS HEALTH acquires Encompass Health Hospice (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3cf2e737-c91a-4562-900c-ba4e9d896a0c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531507-2021-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e4792389-ea59-47d2-96d9-bbe1c224828e</id>
+    <title>ENHABIT INC acquires Encompass Health Hospice and 1 more (MT, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4792389-ea59-47d2-96d9-bbe1c224828e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice, Encompass Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-271514-2021-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ed5769b9-36d6-4afc-976e-06720b22baa9</id>
+    <title>Sale of Best Home Health &amp; Hospice Llc · Buyer not disclosed (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ed5769b9-36d6-4afc-976e-06720b22baa9"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-05-14; Facilities: Best Home Health &amp; Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531522-2019-05-14</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6b6e50cc-5ec6-4442-8560-9d5d12f80db7</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires Access Hospice (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6b6e50cc-5ec6-4442-8560-9d5d12f80db7"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-09-01; Facilities: Access Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531525-2018-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf2268d5-02f3-4ca5-90c2-c53379f81648</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOSPICE and 40 more from DEERFIELD MANAGEMENT COMPANY LP (AK, AL, AR, AZ, GA, ID, LA, MS, MT, NM, TN, TX, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf2268d5-02f3-4ca5-90c2-c53379f81648"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f1edcb1-aa87-435c-8078-5e144a25a9ed</id>
+    <title>EAGLE FUND VI-A, LP acquires STILLWATER HOSPICE OF SOUTH DAKOTA and 3 more (MT, SD, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f1edcb1-aa87-435c-8078-5e144a25a9ed"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-02-27; Facilities: STILLWATER HOSPICE OF SOUTH DAKOTA, STILLWATER HOSPICE, STILLWATER HOSPICE OF NORTHERN WYOMING LLC, STILLWATER HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-eagle-fund-vi-a-lp-2026-02-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b69fb5c9-9e68-4935-8fdb-f97799af4ffd</id>
+    <title>EDGEWOOD OP CO LLC acquires CARINGEDGE HOSPICE OF CASPER LLC (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b69fb5c9-9e68-4935-8fdb-f97799af4ffd"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: CARINGEDGE HOSPICE OF CASPER LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-edgewood-op-co-llc-2025-12-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9dc62e6d-b614-4f25-b40a-c6bc2948769c</id>
+    <title>DHH LLC acquires SHARON'S HOME HEALTH &amp; HOSPICE (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9dc62e6d-b614-4f25-b40a-c6bc2948769c"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2023-12-15; Facilities: SHARON'S HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-dhh-llc-2023-12-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3f42ea54-2cf2-424c-959c-b6beb753e6ad</id>
+    <title>Sale of a facility in WY (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3f42ea54-2cf2-424c-959c-b6beb753e6ad"/>
+    <updated>2026-11-30T17:15:19.699114+00:00</updated>
+    <summary>$20.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-cfg-provides-72-4m-bridge-loan-for-9-facility-portfolio-esis-20m-record-breaking-sale-in-wyoming/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d9503f51-260b-4e95-b2a8-c14f57676498</id>
+    <title>Stillwater Hospice acquires Campbell County Health Hospice from Campbell County Health (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d9503f51-260b-4e95-b2a8-c14f57676498"/>
+    <updated>2026-11-30T16:44:00.458099+00:00</updated>
+    <summary>Effective 2026-06-01; Facilities: Campbell County Health Hospice; Source: Hospice News; Source link: https://hospicenews.com/2026/05/08/stillwater-to-acquire-campbell-county-health-hospice/#:~:text=Campbell%20County%20Health%20Hospice</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:661ac9f0-83d6-4a84-8cf1-bf753fed898f</id>
+    <title>NORTH BIG HORN HOSPITAL DISTRICT acquires a facility in WY from CASPER OPCO LLC (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=661ac9f0-83d6-4a84-8cf1-bf753fed898f"/>
+    <updated>2026-10-19T21:25:05.108984+00:00</updated>
+    <summary>Effective 2025-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=535024&amp;filter%5BEFFECTIVE+DATE%5D=2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:53e867d9-7e94-43d9-84a1-4ae396861716</id>
+    <title>NORTH BIG HORN HOSPITAL DISTRICT acquires a facility in WY from DOUGLAS CARE CENTER, LLC (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=53e867d9-7e94-43d9-84a1-4ae396861716"/>
+    <updated>2026-10-19T21:25:05.108984+00:00</updated>
+    <summary>Effective 2025-09-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=535040&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3017bd3d-f6e7-489a-a330-4d537809e28d</id>
+    <title>NORTH BIG HORN HOSPITAL DISTRICT acquires 6 facilities in WY from WIND RIVER SNF OPERATIONS, LLC (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3017bd3d-f6e7-489a-a330-4d537809e28d"/>
+    <updated>2026-09-22T15:57:26.649437+00:00</updated>
+    <summary>Effective 2025-09-30; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=535031&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5604380a-6e33-41d5-8646-e791b1b1e62b</id>
+    <title>NORTH BIG HORN HOSPITAL DISTRICT acquires 2 facilities in WY from SHERIDAN OPCO LLC (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5604380a-6e33-41d5-8646-e791b1b1e62b"/>
+    <updated>2026-09-22T15:55:49.608445+00:00</updated>
+    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=535026&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-01</summary>
+  </entry>
+</feed>

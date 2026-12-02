@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (CO)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CO"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CO.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CO</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:2f2f0ac9-9c3f-4e19-a74f-4aab3449ef7e</id>
+    <title>LHC GROUP, INC acquires At Home Hospice (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2f2f0ac9-9c3f-4e19-a74f-4aab3449ef7e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-10-01; Facilities: At Home Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061601-2020-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2effff4f-d421-43c9-b0e3-ef757243f137</id>
+    <title>Sale of Centercare Hospice Llc · Buyer not disclosed (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2effff4f-d421-43c9-b0e3-ef757243f137"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-06-01; Facilities: Centercare Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061554-2020-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:70091797-6b3b-41a4-88f4-0fe5676cadf3</id>
+    <title>Sale of Banner Hospice Of Northern Colorado · Buyer not disclosed (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=70091797-6b3b-41a4-88f4-0fe5676cadf3"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-04-08; Facilities: Banner Hospice Of Northern Colorado; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061503-2019-04-08</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e1964e9b-36cd-42b0-8abd-f69360dd6176</id>
+    <title>Sale of Colorado Palliative &amp; Hospice Care, Llc · Buyer not disclosed (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e1964e9b-36cd-42b0-8abd-f69360dd6176"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-07-01; Facilities: Colorado Palliative &amp; Hospice Care, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061600-2018-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4cb1b40e-d5e8-4583-a12c-8c146128f559</id>
+    <title>Sale of Colorado Palliative &amp; Hospice Care Of Col Spgs Llc · Buyer not disclosed (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4cb1b40e-d5e8-4583-a12c-8c146128f559"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-07-01; Facilities: Colorado Palliative &amp; Hospice Care Of Col Spgs Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061595-2018-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0045da90-7075-4ce4-b211-a2cd58dac4a2</id>
+    <title>Sale of Divine Hospice &amp; Palliative Care · Buyer not disclosed (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0045da90-7075-4ce4-b211-a2cd58dac4a2"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-05-31; Facilities: Divine Hospice &amp; Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061591-2017-05-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7cbef700-b5b4-4867-954f-fd6d75e35e91</id>
+    <title>COMPASSUS acquires Compassus Colorado Springs and 1 more (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7cbef700-b5b4-4867-954f-fd6d75e35e91"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-02-01; Facilities: Compassus Colorado Springs, Compassus Denver; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061563-2017-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9eb8581e-a8e6-4cde-abcb-0c2bc8dc4966</id>
+    <title>FRISCO HOLDING II acquires HCA HEALTHONE SPALDING REHABILITATION from HCA HOLDINGS, INC. (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9eb8581e-a8e6-4cde-abcb-0c2bc8dc4966"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2026-02-06; Facilities: HCA HEALTHONE SPALDING REHABILITATION; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-frisco-holding-ii-2026-02-06</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:078b97db-ffa9-4429-afc1-aad2675963f5</id>
+    <title>ADI HOSPITALS, LLC acquires REUNION REHABILITATION HOSPITAL DENVER (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=078b97db-ffa9-4429-afc1-aad2675963f5"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2025-12-18; Facilities: REUNION REHABILITATION HOSPITAL DENVER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-adi-hospitals-llc-2025-12-18</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b1274dcf-3732-44bb-90eb-964808d21ca3</id>
+    <title>Control change at SANGRE DE CRISTO COMMUNITY CARE (SANGRE DE CRISTO HOSPICE &amp; PALLIATIVE CARE) (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b1274dcf-3732-44bb-90eb-964808d21ca3"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-01-09; Facilities: SANGRE DE CRISTO COMMUNITY CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-sangre-de-cristo-hospice-palliative-care-2026-01-09</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c0bdcc3b-2256-42d5-8eef-81ae74b122d6</id>
+    <title>Control change at MOUNT EVANS HOME HEALTH CARE AND HOSPICE, INC. (MOUNT EVANS HOSPICE, INC.) (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c0bdcc3b-2256-42d5-8eef-81ae74b122d6"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: MOUNT EVANS HOME HEALTH CARE AND HOSPICE, INC.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-mount-evans-hospice-inc-2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f9d28cc7-d75e-4d58-91c4-aff4335162c5</id>
+    <title>Control change at TRU COMMUNITY CARE (ST PAUL'S EPISCOPAL HOME INC) (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f9d28cc7-d75e-4d58-91c4-aff4335162c5"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-07-01; Facilities: TRU COMMUNITY CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-st-paul-s-episcopal-home-inc-2025-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:11302d29-2fcb-461c-84dc-834e8477a1ce</id>
+    <title>LHM MAN HHH LLC acquires ASPEN RIDGE HOSPICE and 10 more from NEW AHC HOLDINGS, LLC (AZ, CO, ID, KS, MO, NM, NV, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11302d29-2fcb-461c-84dc-834e8477a1ce"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-07-01; Facilities: ASPEN RIDGE HOSPICE, AHC HOME HEALTH OF ARIZONA, LLC, AHC HOME HEALTH OF LAS VEGAS LLC, AHC HOME HEALTH OF COEUR D ALENE LLC, AHC HOME HEALTH OF KANSAS CITY LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lhm-man-hhh-llc-2024-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:88de2b66-8ad9-45fc-a3b6-cbe22a7bcdad</id>
+    <title>REUNION HOSPITAL HOLDINGS, LLC acquires REUNION REHABILITATION HOSPITAL DENVER from ADI DUBLIN REHAB, LLC (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=88de2b66-8ad9-45fc-a3b6-cbe22a7bcdad"/>
+    <updated>2026-11-30T17:48:12.419749+00:00</updated>
+    <summary>Effective 2023-04-26; Facilities: REUNION REHABILITATION HOSPITAL DENVER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#owner-reunion-hospital-holdings-llc-2023-04-26</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3c2b7389-098a-47c8-9cba-c0a4b1cf6d49</id>
+    <title>CHOICE ALLIANT HOSPICE, LLC acquires CHOICE HOSPICE (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3c2b7389-098a-47c8-9cba-c0a4b1cf6d49"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-11-12; Facilities: CHOICE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-choice-alliant-hospice-llc-2025-11-12</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c7c4b032-428e-43ae-9b2b-08b81fe5b737</id>
+    <title>CHI NATIONAL SERVICES LLC acquires HOSPICE MERCY from COMMONSPIRIT HEALTH (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c7c4b032-428e-43ae-9b2b-08b81fe5b737"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: HOSPICE MERCY; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-chi-national-services-llc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:818c4292-cb6a-4a85-bacf-06e13b1272fe</id>
+    <title>L &amp; M HOSPICE, LLC acquires OPTIMAL HOSPICE CARE OF COLORADO from AVIANT HEALTHCARE LLC (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=818c4292-cb6a-4a85-bacf-06e13b1272fe"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-02-20; Facilities: OPTIMAL HOSPICE CARE OF COLORADO; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-l-m-hospice-llc-2025-02-20</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2085d241-46e7-4b00-b982-17b6ccfb552a</id>
+    <title>INTEGRITY HEALTH acquires INTERMOUNTAIN HEALTH HOSPICE - DENVER from SISTERS OF CHARITY OF LEAVENWORTH HEALTH SYSTEM INC (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2085d241-46e7-4b00-b982-17b6ccfb552a"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-07-01; Facilities: INTERMOUNTAIN HEALTH HOSPICE - DENVER; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-integrity-health-2024-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:99781444-f5a1-488e-be02-65dc2e106607</id>
+    <title>AVI MANAGEMENT GROUP INC acquires SUN CARE HOSPICE INC (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=99781444-f5a1-488e-be02-65dc2e106607"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-12-23; Facilities: SUN CARE HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-avi-management-group-inc-2023-12-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:30fa334f-0402-4326-90dd-93a042c73870</id>
+    <title>TECH-FALL INDUSTRIES, LLC acquires PRO CARE HOSPICE INC (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=30fa334f-0402-4326-90dd-93a042c73870"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-12-01; Facilities: PRO CARE HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-tech-fall-industries-llc-2023-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9304aa08-69d3-4447-b6f4-2486d0e42ac4</id>
+    <title>CHOICE LUMICARE OF COLORADO LLC acquires CHOICE HOSPICE (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9304aa08-69d3-4447-b6f4-2486d0e42ac4"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-10-23; Facilities: CHOICE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-choice-lumicare-of-colorado-llc-2023-10-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6d4d995a-f598-4546-b680-ea676986e036</id>
+    <title>RMS ENTERPRISES HOLDCO LLC acquires GATEWAY HOSPICE from BRIDGE GROUP HH INC (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d4d995a-f598-4546-b680-ea676986e036"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-08-31; Facilities: GATEWAY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-rms-enterprises-holdco-llc-2023-08-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5a61ad1c-5feb-45cf-a746-be94bc0bca04</id>
+    <title>Sale of Edgewater Health and Rehabilitation and 1 more to an institutional capital buyer (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5a61ad1c-5feb-45cf-a746-be94bc0bca04"/>
+    <updated>2026-11-30T17:20:54.068169+00:00</updated>
+    <summary>Facilities: Edgewater Health and Rehabilitation, The Rehabilitation Center at Sandalwood; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-172-bed-denver-portfolio-sold-with-new-ensign-lease-80-bed-ny-facility-completes-sale/#:~:text=Edgewater%20Health%20and%20Rehabilitation</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a28b37c4-277f-4167-b956-fbb36bc7dd74</id>
+    <title>Capital Funding Group finances acquisition of 4 facilities in CO, AL, AZ (CO, AL, AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a28b37c4-277f-4167-b956-fbb36bc7dd74"/>
+    <updated>2026-11-30T17:17:18.337450+00:00</updated>
+    <summary>Effective 2026-02-02; $51.20M; $51.20M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-welltower-affiliated-nursing-homes-sell-for-82-4m-multi-state-deal-secures-51-2m-in-financing/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:405fadd7-1271-4cac-ba82-6171f3e8f2eb</id>
+    <title>National Health Investors acquires 7 facilities in CO (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=405fadd7-1271-4cac-ba82-6171f3e8f2eb"/>
+    <updated>2026-11-30T17:14:31.427744+00:00</updated>
+    <summary>Effective 2026-05-01; $106.90M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/05/nhi-may-sell-more-nursing-home-assets-open-to-offers-above-operating-partners-560m-pending-deal/#:~:text=National%20Health%20Investors</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:05fc377e-5148-48ea-bbb7-c5c02bc4b8a2</id>
+    <title>CFG Bank finances acquisition of a facility in CO (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=05fc377e-5148-48ea-bbb7-c5c02bc4b8a2"/>
+    <updated>2026-11-30T17:10:56.338723+00:00</updated>
+    <summary>Effective 2026-07-20; $16.10M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f590a76e-d539-4aed-8501-9b00f54f13c4</id>
+    <title>CFG Bank finances acquisition of a facility in CO (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f590a76e-d539-4aed-8501-9b00f54f13c4"/>
+    <updated>2026-11-30T17:10:56.338723+00:00</updated>
+    <summary>Effective 2026-06-30; $23.60M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:776f3a85-8251-42c1-951b-793a87b342c7</id>
+    <title>ADVENTIST HEALTH SYSTEM SUNBELT HEALTHCARE CORPORATION acquires ADVENTHEALTH HOSPICE (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=776f3a85-8251-42c1-951b-793a87b342c7"/>
+    <updated>2026-11-23T15:17:38.668739+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: ADVENTHEALTH HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-adventist-health-system-sunbelt-healthcare-corporation-2026-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:591cb3c8-031a-4444-9666-0cf4de321b03</id>
+    <title>PERA HCA HOLDCO LLC acquires COLORADO PALLIATIVE &amp; HOSPICE CARE OF COLORADO SPRINGS LLC and 2 more from HOSPICE CARE OF AMERICA LLC (CO, KS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=591cb3c8-031a-4444-9666-0cf4de321b03"/>
+    <updated>2026-11-23T15:17:38.012473+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: COLORADO PALLIATIVE &amp; HOSPICE CARE OF COLORADO SPRINGS LLC, COLORADO PALLIATIVE &amp; HOSPICE CARE LLC, KANSAS PALLIATIVE &amp; HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-pera-hca-holdco-llc-2025-12-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9aa159b3-bf7c-4dff-a099-bccc9043ccd2</id>
+    <title>B.S.M.C. LIMITED LIABILITY COMPANY — UCC-1 financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9aa159b3-bf7c-4dff-a099-bccc9043ccd2"/>
+    <updated>2026-11-11T14:20:03.303504+00:00</updated>
+    <summary>Effective 2026-11-02; Facilities: B.S.M.C. LIMITED LIABILITY COMPANY; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:24f8e86f-febb-42ef-bd23-873e95e9a377</id>
+    <title>BEAR CREEK SENIOR LIVING — UCC-1 financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=24f8e86f-febb-42ef-bd23-873e95e9a377"/>
+    <updated>2026-11-11T14:20:03.178375+00:00</updated>
+    <summary>Effective 2026-10-27; Facilities: BEAR CREEK SENIOR LIVING; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d977398e-45c3-4507-a2a0-78b30fe8fcd1</id>
+    <title>VENTAS REALTY LIMITED PARTNERSHIP acquires LIBERTY HEIGHTS and 1 more (CO, IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d977398e-45c3-4507-a2a0-78b30fe8fcd1"/>
+    <updated>2026-11-04T16:09:19.746987+00:00</updated>
+    <summary>Effective 2026-07-07; Facilities: LIBERTY HEIGHTS, LINCOLNWOOD PLACE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=065305&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=VENTAS+REALTY+LIMITED+PARTNERSHIP</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:61a61202-16ec-4c20-b5fd-c522b2c5cbc0</id>
+    <title>LTC Properties acquires 2 facilities in CO, NM (CO, NM)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=61a61202-16ec-4c20-b5fd-c522b2c5cbc0"/>
+    <updated>2026-11-04T14:59:18.060466+00:00</updated>
+    <summary>$72.50M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c913b0e7-063d-4411-bade-1482a8b07ce7</id>
+    <title>THORNTON CARE CENTER — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c913b0e7-063d-4411-bade-1482a8b07ce7"/>
+    <updated>2026-10-26T16:21:51.813092+00:00</updated>
+    <summary>Effective 2024-10-14; Facilities: THORNTON CARE CENTER; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fbd74902-7586-480e-9412-5cb4092399de</id>
+    <title>WELLSPRINGS CARE CENTER — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fbd74902-7586-480e-9412-5cb4092399de"/>
+    <updated>2026-10-26T16:21:51.806408+00:00</updated>
+    <summary>Effective 2024-10-14; Facilities: WELLSPRINGS CARE CENTER; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1b5de6b1-53d5-495b-8860-2e3322e4c179</id>
+    <title>CANYON VIEW CARE CENTER — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1b5de6b1-53d5-495b-8860-2e3322e4c179"/>
+    <updated>2026-10-26T16:21:51.800163+00:00</updated>
+    <summary>Effective 2024-10-14; Facilities: CANYON VIEW CARE CENTER; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a2c56fe2-3f70-478e-a070-fd7116473a08</id>
+    <title>CRESTMOOR CARE CENTER — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a2c56fe2-3f70-478e-a070-fd7116473a08"/>
+    <updated>2026-10-26T16:21:51.793706+00:00</updated>
+    <summary>Effective 2024-10-14; Facilities: CRESTMOOR CARE CENTER; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c3e0a7d8-4059-4952-bf77-08bca799ec48</id>
+    <title>ROCK CREEK REHABILITATION AND HEALTHCARE CENTER — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c3e0a7d8-4059-4952-bf77-08bca799ec48"/>
+    <updated>2026-10-26T16:21:51.761371+00:00</updated>
+    <summary>Effective 2024-08-27; Facilities: ROCK CREEK REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2d735ae3-7894-48c2-bfc8-dc29cdbb9d84</id>
+    <title>STERLING REHABILITATION AND NURSING, LLC — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2d735ae3-7894-48c2-bfc8-dc29cdbb9d84"/>
+    <updated>2026-10-26T16:21:51.754744+00:00</updated>
+    <summary>Effective 2024-08-20; Facilities: STERLING REHABILITATION AND NURSING, LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2ad3e818-5ec8-484d-aadd-3b9872dfeea9</id>
+    <title>SOUTH PLATTE REHABILITATION AND NURSING LLC — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2ad3e818-5ec8-484d-aadd-3b9872dfeea9"/>
+    <updated>2026-10-26T16:21:51.747958+00:00</updated>
+    <summary>Effective 2024-08-20; Facilities: SOUTH PLATTE REHABILITATION AND NURSING LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:24ecca40-bfa5-4024-b648-0db7ebc2c1e3</id>
+    <title>POUDRE CANYON REHABILITATION AND NURSING, LLC — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=24ecca40-bfa5-4024-b648-0db7ebc2c1e3"/>
+    <updated>2026-10-26T16:21:51.741078+00:00</updated>
+    <summary>Effective 2024-08-20; Facilities: POUDRE CANYON REHABILITATION AND NURSING, LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7059afec-3ec9-4da1-ab25-6b7e330d6b1f</id>
+    <title>KIOWA HILLS REHABILITATION AND NURSING, LLC — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7059afec-3ec9-4da1-ab25-6b7e330d6b1f"/>
+    <updated>2026-10-26T16:21:51.734403+00:00</updated>
+    <summary>Effective 2024-08-20; Facilities: KIOWA HILLS REHABILITATION AND NURSING, LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1b270a44-aade-453a-a2e4-502b4a2efa29</id>
+    <title>FOUNTAIN VIEW REHABILITATION AND NURSING LLC — UCC-1 financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1b270a44-aade-453a-a2e4-502b4a2efa29"/>
+    <updated>2026-10-26T16:21:51.727364+00:00</updated>
+    <summary>Effective 2024-08-20; Facilities: FOUNTAIN VIEW REHABILITATION AND NURSING LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:65fd721d-9e77-467e-8164-a2c94f17c646</id>
+    <title>FALCON HEIGHTS REHABILITATION AND NURSING LLC — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=65fd721d-9e77-467e-8164-a2c94f17c646"/>
+    <updated>2026-10-26T16:21:51.720311+00:00</updated>
+    <summary>Effective 2024-08-20; Facilities: FALCON HEIGHTS REHABILITATION AND NURSING LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3fee3062-55f2-4536-8663-6b8f2ca45512</id>
+    <title>CREEKSIDE VILLAGE REHABILITATION AND NURSING LLC — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3fee3062-55f2-4536-8663-6b8f2ca45512"/>
+    <updated>2026-10-26T16:21:51.713159+00:00</updated>
+    <summary>Effective 2024-08-20; Facilities: CREEKSIDE VILLAGE REHABILITATION AND NURSING LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:515028e3-c396-44a8-8c18-33481cebac38</id>
+    <title>COLONIAL REHABILITATION AND NURSING, LLC — acquisition financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=515028e3-c396-44a8-8c18-33481cebac38"/>
+    <updated>2026-10-26T16:21:51.702777+00:00</updated>
+    <summary>Effective 2024-08-20; Facilities: COLONIAL REHABILITATION AND NURSING, LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6f62ddf8-2edc-438f-8613-16c1f75f434b</id>
+    <title>Dwight Capital finances acquisition of 4 facilities in MT, CO (MT, CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6f62ddf8-2edc-438f-8613-16c1f75f434b"/>
+    <updated>2026-10-22T16:55:10.055626+00:00</updated>
+    <summary>$71.25M financing; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.morningstar.com/news/business-wire/20261022270979/dwight-capital-and-dwight-investment-management-close-607mm-in-seniors-housing-financings-during-q3-2026</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:df35d0a0-7de7-41d2-9e0a-dc90139c6f6b</id>
+    <title>GRANDVIEW HEALTH AND REHAB LLC — UCC-1 financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=df35d0a0-7de7-41d2-9e0a-dc90139c6f6b"/>
+    <updated>2026-10-21T19:29:58.198408+00:00</updated>
+    <summary>Effective 2026-09-01; Facilities: GRANDVIEW HEALTH AND REHAB LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:00d9094e-fb42-42d4-80ad-c33616b7fab1</id>
+    <title>FRANKLIN PARK HEALTH AND REHAB LLC — UCC-1 financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=00d9094e-fb42-42d4-80ad-c33616b7fab1"/>
+    <updated>2026-10-21T19:29:57.671100+00:00</updated>
+    <summary>Effective 2026-09-01; Facilities: FRANKLIN PARK HEALTH AND REHAB LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+</feed>

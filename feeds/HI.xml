@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (HI)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=HI"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/HI.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/HI</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:c96b96d2-e46a-448e-9965-f32775f946eb</id>
+    <title>PSH HM LLC acquires a facility in HI (HI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c96b96d2-e46a-448e-9965-f32775f946eb"/>
+    <updated>2026-11-16T18:13:40.852538+00:00</updated>
+    <summary>Source: Hawaii SHPDA Certificate of Need Applications; Source link: https://health.hawaii.gov/shpda/certificate-of-need-applications-and-decisions/#:~:text=26-10A</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a791df3f-b564-477c-b767-c29e653b66db</id>
+    <title>Kamakakoa dba Pacific Health Alliance acquires a facility in HI (HI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a791df3f-b564-477c-b767-c29e653b66db"/>
+    <updated>2026-10-16T18:15:51.605965+00:00</updated>
+    <summary>Source: Hawaii SHPDA Certificate of Need Applications; Source link: https://health.hawaii.gov/shpda/certificate-of-need-applications-and-decisions/#:~:text=26-08A</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:84695e99-9faa-42db-99c7-6e6ac04ef2c3</id>
+    <title>PSH Oahu LLC acquires a facility in HI (HI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84695e99-9faa-42db-99c7-6e6ac04ef2c3"/>
+    <updated>2026-10-12T21:19:45.501156+00:00</updated>
+    <summary>Source: Hawaii SHPDA Certificate of Need Applications; Source link: https://health.hawaii.gov/shpda/files/2022/11/shd2212a-1.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d5d2e9e6-4c1a-4328-9239-88335e07cf75</id>
+    <title>PSH KM LLC acquires a facility in HI (HI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d5d2e9e6-4c1a-4328-9239-88335e07cf75"/>
+    <updated>2026-10-12T21:19:45.491257+00:00</updated>
+    <summary>Source: Hawaii SHPDA Certificate of Need Applications; Source link: https://health.hawaii.gov/shpda/files/2022/11/shd2213a.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:38ffaf85-7b5b-4f57-8c01-6d86ddfc4903</id>
+    <title>PSH Pearl City LLC acquires a facility in HI (HI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=38ffaf85-7b5b-4f57-8c01-6d86ddfc4903"/>
+    <updated>2026-10-12T21:19:45.480127+00:00</updated>
+    <summary>Source: Hawaii SHPDA Certificate of Need Applications; Source link: https://health.hawaii.gov/shpda/files/2022/11/shd2214a.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6e364e08-b620-41d4-80ab-2e4c5143e92a</id>
+    <title>Hale Ola Kino by Arcadia acquires a facility in HI (HI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6e364e08-b620-41d4-80ab-2e4c5143e92a"/>
+    <updated>2026-10-12T21:19:45.467434+00:00</updated>
+    <summary>Source: Hawaii SHPDA Certificate of Need Applications; Source link: https://health.hawaii.gov/shpda/files/2022/09/shd2215a-2.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8579dbd3-0c8c-4380-8cc5-1123a7577870</id>
+    <title>Hale Nani Rehab &amp; Nursing Center LLC acquires a facility in HI (HI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8579dbd3-0c8c-4380-8cc5-1123a7577870"/>
+    <updated>2026-10-12T21:19:44.444545+00:00</updated>
+    <summary>Source: Hawaii SHPDA Certificate of Need Applications; Source link: https://health.hawaii.gov/shpda/files/2023/02/shd2224a.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:27f0dd41-fd9b-402b-8802-84ebd7bbc184</id>
+    <title>Hawaii Health Systems Corporation-Oahu Region acquires a facility in HI (HI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=27f0dd41-fd9b-402b-8802-84ebd7bbc184"/>
+    <updated>2026-10-12T21:08:36.655504+00:00</updated>
+    <summary>Source: Hawaii SHPDA Certificate of Need Applications; Source link: https://health.hawaii.gov/shpda/files/2024/07/shd2404a.pdf</summary>
+  </entry>
+</feed>

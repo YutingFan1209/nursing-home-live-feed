@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (UT)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=UT"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/UT.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/UT</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:8fd1374e-bd2b-46a0-9fbb-d207c798cd89</id>
+    <title>Sale of Ability Hospice to 4 individual owners (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8fd1374e-bd2b-46a0-9fbb-d207c798cd89"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-01-01; Facilities: Ability Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461617-2021-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bdf9178a-4258-4def-9db6-1c1f7d35cd7d</id>
+    <title>THE PENNANT GROUP INC acquires Symbii Hospice Bear River (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bdf9178a-4258-4def-9db6-1c1f7d35cd7d"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-07-01; Facilities: Symbii Hospice Bear River; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461550-2020-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:63994dc8-7626-42eb-abe9-58fe44405a74</id>
+    <title>Sale of Health Watch Hospice Of Utah Inc to 4 individual owners (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=63994dc8-7626-42eb-abe9-58fe44405a74"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-01-01; Facilities: Health Watch Hospice Of Utah Inc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461602-2020-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0cb2f3e9-3e71-480c-b4f0-1ff1061922bf</id>
+    <title>Sale of Wasatch Hospice to 2 individual owners (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0cb2f3e9-3e71-480c-b4f0-1ff1061922bf"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-08-21; Facilities: Wasatch Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461586-2019-08-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1c4b09ce-5524-4ddb-95c5-2ae473128703</id>
+    <title>Sale of Hospice For Utah, Llc · Buyer not disclosed (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1c4b09ce-5524-4ddb-95c5-2ae473128703"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-10-01; Facilities: Hospice For Utah, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461516-2018-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6a691775-e411-465d-9783-b70842df1692</id>
+    <title>IMPACT HEALTHCARE, LLC acquires A-Plus Hospice (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a691775-e411-465d-9783-b70842df1692"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-09-28; Facilities: A-Plus Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461545-2018-09-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dab1c3c8-2877-45f0-914b-3f9fba0e2183</id>
+    <title>Sale of Midas Creek Hospice · Buyer not disclosed (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dab1c3c8-2877-45f0-914b-3f9fba0e2183"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-03-31; Facilities: Midas Creek Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461617-2017-03-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a4fc1941-5088-48d2-ae93-89c9d4721001</id>
+    <title>Sale of Tender Care Hospice · Buyer not disclosed (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a4fc1941-5088-48d2-ae93-89c9d4721001"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-03-01; Facilities: Tender Care Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461556-2017-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f4d1012e-7277-4c22-a331-ccb8a04ddb87</id>
+    <title>Sale of The Lodge By Valeo · Buyer not disclosed (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f4d1012e-7277-4c22-a331-ccb8a04ddb87"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-11-01; Facilities: The Lodge By Valeo; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461517-2016-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:32220351-4434-4ff5-bf69-db0aed3b5947</id>
+    <title>Sale of Comfort Worx Hospice Of Utah, Llc · Buyer not disclosed (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=32220351-4434-4ff5-bf69-db0aed3b5947"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-08-01; Facilities: Comfort Worx Hospice Of Utah, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461615-2016-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c604abeb-b7b1-4de2-9bdf-a638b91562bd</id>
+    <title>Sale of Onecare Hospice · Buyer not disclosed (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c604abeb-b7b1-4de2-9bdf-a638b91562bd"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-06-20; Facilities: Onecare Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-461546-2016-06-20</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ccc12aa0-5a64-4f4e-927d-2209f8c2ae57</id>
+    <title>COMMONSPIRIT HEALTH acquires HOLY CROSS HOSPITAL - JORDAN VALLEY from JORDAN VALLEY MEDICAL CENTER LP (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ccc12aa0-5a64-4f4e-927d-2209f8c2ae57"/>
+    <updated>2026-12-01T15:17:56.390846+00:00</updated>
+    <summary>Facilities: HOLY CROSS HOSPITAL - JORDAN VALLEY; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#enrollment-commonspirit-health-2023-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2f95b7a9-8cda-458e-bdd0-bc62c48ef420</id>
+    <title>K-TEAM LLC acquires BRIGHTENLIFE HOSPICE from AVALON HOLDING, INC. (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2f95b7a9-8cda-458e-bdd0-bc62c48ef420"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: BRIGHTENLIFE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-k-team-llc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8a11f62c-35a2-48e6-96b3-5c853cbf8855</id>
+    <title>MARTIS PARTNERS IV, LP acquires SAGE HOSPICE AND PALLIATIVE CARE and 3 more from HIG GROWTH BUYOUTS &amp; EQUITY FUND II LP (AZ, GA, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8a11f62c-35a2-48e6-96b3-5c853cbf8855"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-06-05; Facilities: SAGE HOSPICE AND PALLIATIVE CARE, AGAPE HOSPICE CARE OF CAROLLTON, LLC, ELEVATION HOSPICE OF UTAH LLC, AGAPE HOSPICE CARE OF CLARKE COUNTY, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-martis-partners-iv-lp-2025-06-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:11302d29-2fcb-461c-84dc-834e8477a1ce</id>
+    <title>LHM MAN HHH LLC acquires ASPEN RIDGE HOSPICE and 10 more from NEW AHC HOLDINGS, LLC (AZ, CO, ID, KS, MO, NM, NV, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11302d29-2fcb-461c-84dc-834e8477a1ce"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-07-01; Facilities: ASPEN RIDGE HOSPICE, AHC HOME HEALTH OF ARIZONA, LLC, AHC HOME HEALTH OF LAS VEGAS LLC, AHC HOME HEALTH OF COEUR D ALENE LLC, AHC HOME HEALTH OF KANSAS CITY LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lhm-man-hhh-llc-2024-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cad859ea-532f-445a-b78d-2128dd85f2ed</id>
+    <title>REFINED HOSPICE LLC acquires REFINED HEALTHCARE SERVICES LLC from CHARTER HEALTHCARE OF WEST JORDAN, LLC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cad859ea-532f-445a-b78d-2128dd85f2ed"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: REFINED HEALTHCARE SERVICES LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-refined-hospice-llc-2024-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:03f77cd7-6983-48cf-9d84-e4c3e81c1202</id>
+    <title>RATHBURN HEALTHCARE LLC acquires HOSPICE FOR UTAH from HOSPICE FOR UTAH LLC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03f77cd7-6983-48cf-9d84-e4c3e81c1202"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HOSPICE FOR UTAH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-rathburn-healthcare-llc-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6da6bc11-a0a9-446e-bf1c-2788fe88bcdc</id>
+    <title>STELLAR HOSPICE SALT LAKE LLC acquires OVATION HOSPICE NORTH from INTERMOUNTAIN HOME HEALTH INC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6da6bc11-a0a9-446e-bf1c-2788fe88bcdc"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: OVATION HOSPICE NORTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-stellar-hospice-salt-lake-llc-2024-01-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3c04cc95-35ec-4f63-afc6-bd9077524e07</id>
+    <title>TL HOOPES ENTERPRISES LLC acquires SUMMIT HOSPICE ST GEORGE from SUMMIT ST GEORGE, LLC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3c04cc95-35ec-4f63-afc6-bd9077524e07"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: SUMMIT HOSPICE ST GEORGE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-tl-hoopes-enterprises-llc-2024-01-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0f5b1d66-2f16-409b-8447-f28c7a83d911</id>
+    <title>ASCEND HEALTH LLC acquires AEGIS HOSPICE (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f5b1d66-2f16-409b-8447-f28c7a83d911"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-09-01; Facilities: AEGIS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-ascend-health-llc-2025-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b4e7d0de-0f35-45c5-9b6d-88b6503dfa37</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires SYMBII DAVIS HOSPICE (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b4e7d0de-0f35-45c5-9b6d-88b6503dfa37"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-05-01; Facilities: SYMBII DAVIS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2024-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:34e26f7f-bb5e-4616-8c67-efa3b8ea255a</id>
+    <title>Uplift Hospice acquires Elevation Hospice of Utah (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=34e26f7f-bb5e-4616-8c67-efa3b8ea255a"/>
+    <updated>2026-11-25T15:14:43.891225+00:00</updated>
+    <summary>Facilities: Elevation Hospice of Utah; Source: Hospice News; Source link: https://hospicenews.com/2026/11/19/uplift-hospice-acquires-elevation-hospice-of-utah/#:~:text=Elevation%20Hospice%20of%20Utah</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e8a0afbc-ce21-47d5-b839-f433cd317825</id>
+    <title>RMC ENTERPRISES LLC acquires ROCKY MOUNTAIN HOSPICE - UTAH from VALI DIVISION OF WASATCH, INC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e8a0afbc-ce21-47d5-b839-f433cd317825"/>
+    <updated>2026-11-24T16:47:40.285168+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: ROCKY MOUNTAIN HOSPICE - UTAH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-rmc-enterprises-llc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b35f72be-a8db-4c8f-8348-e654c74d6259</id>
+    <title>MISSION HEALTH SERVICES acquires TRUE NORTH HOSPICE from ANGELS CROSSING HOME HOSPICE PLLC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b35f72be-a8db-4c8f-8348-e654c74d6259"/>
+    <updated>2026-11-24T16:47:40.200876+00:00</updated>
+    <summary>Facilities: TRUE NORTH HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-mission-health-services-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1fae47fe-5f20-4852-9aee-5bf82f25af42</id>
+    <title>INTELLIVATED HEALTH PARTNERS LLC acquires ABILITY HOSPICE (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1fae47fe-5f20-4852-9aee-5bf82f25af42"/>
+    <updated>2026-11-23T15:17:42.984846+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ABILITY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-intellivated-health-partners-llc-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b8627efe-a918-4b9e-8c9e-4abcb9687e8d</id>
+    <title>KJTM LLC acquires PEAK HOSPICE (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b8627efe-a918-4b9e-8c9e-4abcb9687e8d"/>
+    <updated>2026-11-23T15:17:38.565282+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: PEAK HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-kjtm-llc-2025-12-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7bcfec56-5d70-4646-8254-3c874e7b11a2</id>
+    <title>ASPEN HEALTHCARE MIDCO HOLDINGS LLC acquires ASPEN HOSPICE and 3 more from LIAHONA INC (AZ, ID, TX, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7bcfec56-5d70-4646-8254-3c874e7b11a2"/>
+    <updated>2026-11-23T15:17:37.675563+00:00</updated>
+    <summary>Effective 2025-12-15; Facilities: ASPEN HOSPICE, ASPEN HOME HEALTH AND HOSPICE, UTAH HOME HEALTH AND HOSPICE LLC, ASPEN HOSPICE AND PALLIATIVE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-aspen-healthcare-midco-holdings-llc-2025-12-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c0e8b091-cb8d-403a-99af-3f5b1953cec6</id>
+    <title>CFG finances acquisition of a facility in UT (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c0e8b091-cb8d-403a-99af-3f5b1953cec6"/>
+    <updated>2026-11-19T16:54:53.707581+00:00</updated>
+    <summary>Effective 2026-09-01; $8.60M financing; Source: Google Alerts (Gmail); Source link: https://i95business.com/releases/8312</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d42abb0e-c13c-40fa-b546-7c32890f38dc</id>
+    <title>CareTrust acquires 2 facilities in UT (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d42abb0e-c13c-40fa-b546-7c32890f38dc"/>
+    <updated>2026-10-08T14:18:27.924443+00:00</updated>
+    <summary>Effective 2026-08-01; $65.00M; Source: Google Alerts (Gmail); Source link: https://markets.ft.com/data/announce/detail?dockey=600-202608061621BIZWIRE_USPRX____20260806_BW392361-1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f61f3182-293e-4b8f-8e93-1fc57114aeae</id>
+    <title>ARCHSTONE HEALTHCARE LLC acquires Stonehenge of Richfield (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f61f3182-293e-4b8f-8e93-1fc57114aeae"/>
+    <updated>2026-09-30T20:25:07.556422+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: Stonehenge of Richfield; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=465173&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=ARCHSTONE+HEALTHCARE+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ca5d7a97-d3c7-4a51-bbf4-94888d0b2a6b</id>
+    <title>TRILITHON HEALTHCARE LLC acquires a facility in UT from STONEHENGE OF SOUTH JORDAN LLC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ca5d7a97-d3c7-4a51-bbf4-94888d0b2a6b"/>
+    <updated>2026-09-22T15:57:26.753886+00:00</updated>
+    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=465176&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:140d5838-ec2f-40eb-b696-254032c76e02</id>
+    <title>SARSEN HEALTHCARE LLC acquires a facility in UT from STONEHENGE OF OREM, LLC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=140d5838-ec2f-40eb-b696-254032c76e02"/>
+    <updated>2026-09-22T15:57:26.717498+00:00</updated>
+    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=465167&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bfb0cebd-0bce-49d3-a8ab-021ce92dcf83</id>
+    <title>PACS Group acquires Cooney Healthcare and Rehabilitation from Eduro Healthcare (MT, ND, NM, SD, TX, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bfb0cebd-0bce-49d3-a8ab-021ce92dcf83"/>
+    <updated>2026-06-30T14:27:56.331677+00:00</updated>
+    <summary>Facilities: Cooney Healthcare and Rehabilitation; Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
+  </entry>
+</feed>

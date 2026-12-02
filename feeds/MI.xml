@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (MI)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MI"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MI.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MI</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:a51a3000-ab77-4a61-8a7a-cf1e65ca8f58</id>
+    <title>Sale of Compassus - Upper Peninsula · Buyer not disclosed (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a51a3000-ab77-4a61-8a7a-cf1e65ca8f58"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-10-01; Facilities: Compassus - Upper Peninsula; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-231538-2020-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a7ba3d63-e31b-4e87-b82d-aaa499b9b71d</id>
+    <title>Sale of Amara Hospice to 4 individual owners (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a7ba3d63-e31b-4e87-b82d-aaa499b9b71d"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-05-14; Facilities: Amara Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-231668-2020-05-14</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:aa1b3386-a993-4cd8-8baa-d5902181b226</id>
+    <title>Sale of Oakland Hospice · Buyer not disclosed (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aa1b3386-a993-4cd8-8baa-d5902181b226"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-02-15; Facilities: Oakland Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-231664-2020-02-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b1db44a5-4d24-4d25-b7f5-b2d2ccc3b605</id>
+    <title>ASHN MIDCO LLC acquires Beaumont Hospice (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b1db44a5-4d24-4d25-b7f5-b2d2ccc3b605"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-01-01; Facilities: Beaumont Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-231574-2019-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:74668f51-13b2-4fd4-8ade-627de1b3f8a5</id>
+    <title>Sale of Advisacare Hospice Services · Buyer not disclosed (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=74668f51-13b2-4fd4-8ade-627de1b3f8a5"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-04-02; Facilities: Advisacare Hospice Services; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-231518-2018-04-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ccd73473-6bae-496c-b477-d20792482f4f</id>
+    <title>IN-HOME HEALTHCARE PARTNERSHIP LLC acquires Up Health System Home Care And Hospice Portage (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ccd73473-6bae-496c-b477-d20792482f4f"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-04-01; Facilities: Up Health System Home Care And Hospice Portage; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-231602-2017-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f26308e3-c626-459b-a4ba-d717bc99de50</id>
+    <title>Sale of Up Health System Home Care And Hospice · Buyer not disclosed (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f26308e3-c626-459b-a4ba-d717bc99de50"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-04-01; Facilities: Up Health System Home Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-231571-2017-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1b15bd95-efa3-4e35-b09d-aab522dbae37</id>
+    <title>MYMICHIGAN HEALTH acquires Midmichigan Home Care (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1b15bd95-efa3-4e35-b09d-aab522dbae37"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-02-01; Facilities: Midmichigan Home Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-231549-2016-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:01ed4d07-638d-4d9c-a595-2e41a459c754</id>
+    <title>ST JOSEPH MERCY CHELSEA INC acquires CHELSEA HOSPITAL from TRINITY HEALTH-MICHIGAN (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=01ed4d07-638d-4d9c-a595-2e41a459c754"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2018-07-01; Facilities: CHELSEA HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-23T259-2018-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a79e45b5-8984-4061-b271-74af4374541b</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 17 more from KIA IX (HH) INVESTOR, L.P. (IL, IN, LA, MI, MO, OH, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a79e45b5-8984-4061-b271-74af4374541b"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-06-29; Facilities: ELARA CARING, ELARA CARING XXIV, ELARA CARING I, ELARA CARING XIV, ELARA CARING; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd9066e6-eeb0-418c-b76f-55ee86221a48</id>
+    <title>PARTNERS GROUP ACCESS PF 882 LP acquires ST CROIX HOSPICE LOMBARD and 32 more from HIG HALCYON SMA-EQUITY LP (IA, IL, IN, KS, MI, MN, MO, NE, SD, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd9066e6-eeb0-418c-b76f-55ee86221a48"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:97d2b40f-204b-4265-bd79-801eeb80b638</id>
+    <title>Control change at HONOR HOSPICE (CARING HOSPICE FINANCE LLC) (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97d2b40f-204b-4265-bd79-801eeb80b638"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-11-01; Facilities: HONOR HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-caring-hospice-finance-llc-2024-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e36b45d8-f0f4-406d-8f33-a8e5f0bf8d95</id>
+    <title>Control change at OSF BAY DE NOC HOSPICE (OSF HEALTHCARE MINISTRIES) (IL, MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e36b45d8-f0f4-406d-8f33-a8e5f0bf8d95"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-11-01; Facilities: OSF BAY DE NOC HOSPICE, OSF SAINT ANTHONY'S HOSPICE, OSF HOSPICE, OSF HOSPICE, OSF HOSPICE-EASTERN REGION; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-osf-healthcare-ministries-2024-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ab2f2a0-2639-4c4e-b17e-d78a1e838621</id>
+    <title>MARTIS PARTNERS IV, LP acquires THREE OAKS HOSPICE and 14 more from PETRA GROWTH FUND IV, L.P. (IL, KS, MI, MO, PA, SC, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9ab2f2a0-2639-4c4e-b17e-d78a1e838621"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-10-22; Facilities: THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-martis-partners-iv-lp-2024-10-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:24ba22db-4dc5-467d-b7cd-9ea36aaa2be7</id>
+    <title>Sale of VALLEY HOSPICE CARE INC to an individual owner (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=24ba22db-4dc5-467d-b7cd-9ea36aaa2be7"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2025-11-04; Facilities: VALLEY HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-231660-2025-11-04</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6032878a-5451-48b0-af94-521dba457669</id>
+    <title>Sale of ODYSSEY HOSPICE CARE LLC to an individual owner (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6032878a-5451-48b0-af94-521dba457669"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2023-12-19; Facilities: ODYSSEY HOSPICE CARE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-231709-2023-12-19</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3d25a9e7-9d27-415d-91e4-e01d0878edf1</id>
+    <title>HOSPICE ACQUISITION COMPANY - MICHIGAN EAST, LLC acquires CROSSBRIDGE HOSPICE from US MEDICAL MANAGEMENT LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d25a9e7-9d27-415d-91e4-e01d0878edf1"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-05-23; Facilities: CROSSBRIDGE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-michigan-east-llc-2025-05-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
+    <title>HOSPICE ACQUISITION COMPANY - OHIO, LLC acquires GRACE HOSPICE and 4 more from US MEDICAL MANAGEMENT LLC (MI, OH, TX, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23724b1f-db7c-4ba8-a1ba-0b5ce0266269"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-05-23; Facilities: GRACE HOSPICE, GRACE HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-ohio-llc-2025-05-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:905cc82c-fbf5-4b18-afdd-251eeebc01cf</id>
+    <title>HERITAGE HOLDCO 2 LLC acquires AMBER HOSPICE CARE, LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=905cc82c-fbf5-4b18-afdd-251eeebc01cf"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-09-01; Facilities: AMBER HOSPICE CARE, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-heritage-holdco-2-llc-2024-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:956a0e6b-0310-45ac-b144-8cbf27531cb6</id>
+    <title>ARGYLL HEALTH INVESTMENT GROUP LLC acquires UNIVERSAL HOSPICE CARE, INC. (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=956a0e6b-0310-45ac-b144-8cbf27531cb6"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-05-29; Facilities: UNIVERSAL HOSPICE CARE, INC.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-argyll-health-investment-group-llc-2024-05-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a002b349-449b-4eff-b78f-b60367bf7d98</id>
+    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (GRAND RAPIDS) from HEARTLAND HOSPICE SERVICES LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a002b349-449b-4eff-b78f-b60367bf7d98"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-05-16; Facilities: HEARTLAND HOSPICE (GRAND RAPIDS); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2024-05-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cdfdc482-c3ea-4498-897c-bad14c19cf01</id>
+    <title>CARING HEALTH EQUITY HOLDING, LLC acquires OPTIMAL HOSPICE, OPTIMAL HOME CARE AND HOSPICE from CARING CAPITAL PARENT HOLDING COMPANY ONE, LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cdfdc482-c3ea-4498-897c-bad14c19cf01"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-03-27; Facilities: OPTIMAL HOSPICE, OPTIMAL HOME CARE AND HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-caring-health-equity-holding-llc-2024-03-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:071dadd5-7ebf-4f65-aaaf-ed83651f3abc</id>
+    <title>LIVEWELL PARTNERS HOLDINGS LLC acquires JOHN PAUL HOME HOSPICE LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=071dadd5-7ebf-4f65-aaaf-ed83651f3abc"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-02-22; Facilities: JOHN PAUL HOME HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-livewell-partners-holdings-llc-2024-02-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2a887fc3-4a60-481d-9b97-12ba381ee3e2</id>
+    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE and 8 more from ERIE WEST HOSPICE AND PALLIATIVE CARE, LTD.; HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (MI, MN, NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2a887fc3-4a60-481d-9b97-12ba381ee3e2"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE, HEARTLAND HOSPICE (SOUTHFIELD), HEARTLAND HOSPICE (ANN ARBOR), HEARTLAND HOSPICE (WEST BRANCH), HEARTLAND HOSPICE (MASON); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:180201b8-841d-4f70-8668-7d847362353f</id>
+    <title>RC HOME HEALTH VENTURE, LLC acquires CORSOCARE HOSPICE from HOMECARE NETWORK SERVICES LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=180201b8-841d-4f70-8668-7d847362353f"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-09-18; Facilities: CORSOCARE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-rc-home-health-venture-llc-2023-09-18</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fc274642-a572-4181-92d0-485d4bd44c46</id>
+    <title>a facility in MI — financing (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fc274642-a572-4181-92d0-485d4bd44c46"/>
+    <updated>2026-11-30T17:21:32.588809+00:00</updated>
+    <summary>Facilities: Beacon Hill at Eastgate; $175.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2025/12/skilled-nursing-dealbook-saber-expands-pennsylvania-footprint-vegas-facility-sells-for-52m/#:~:text=Beacon%20Hill%20at%20Eastgate</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ecd0181c-281d-4655-97e4-a0b1c859d2e5</id>
+    <title>Welltower acquires 3 facilities in MI (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ecd0181c-281d-4655-97e4-a0b1c859d2e5"/>
+    <updated>2026-11-30T17:12:34.730418+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/08/skilled-nursing-dealbook-nursing-home-portfolios-change-hands-in-michigan-new-mexico/#:~:text=Welltower</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:80eb17b9-be7e-452a-a1a2-ac0ec41bd564</id>
+    <title>LiveWell Partners acquires Michigan Community VNA Home Health and Hospice (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80eb17b9-be7e-452a-a1a2-ac0ec41bd564"/>
+    <updated>2026-11-25T15:19:41.326772+00:00</updated>
+    <summary>Facilities: Michigan Community VNA Home Health and Hospice; Source: Google Alerts (Gmail); Source link: https://ramaonhealthcare.com/livewell-partners-acquires-michigan-community-vna/#:~:text=Michigan%20Community%20VNA%20Home%20Health%20and%20Hospice</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:de83033f-2696-42b6-ac06-b35a552775b5</id>
+    <title>CHS OF MICHIGAN LLC acquires CARING HOSPICE OF MICHIGAN from LINKENZ LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=de83033f-2696-42b6-ac06-b35a552775b5"/>
+    <updated>2026-11-24T16:47:40.353238+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: CARING HOSPICE OF MICHIGAN; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-chs-of-michigan-llc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0f27eefb-84b9-4717-9a57-fa3f009a82c4</id>
+    <title>Pending sale of Windemere Park Health And Rehab Center · Buyer not disclosed (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f27eefb-84b9-4717-9a57-fa3f009a82c4"/>
+    <updated>2026-11-20T18:46:55.526390+00:00</updated>
+    <summary>Effective 2026-10-29; Facilities: Windemere Park Health And Rehab Center; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Doing-Business-with-MDHHS/Health-Care-Providers/Certificate-of-Need/CON-Eval/Activity-Reports/2026/Oct-2026/October-2026-LOIs.xlsx?rev=7beac8ccbae44f62a03f0fe6323a1a4d&amp;hash=3FE8E2FBBA7519550B6DB2922DBD5472</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1c053e5-0994-4dc8-b6b3-e96f1b5d5529</id>
+    <title>GP SNF, LLC to acquire The Rivers Health &amp; Rehab Center Of Grosse Pointe (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1c053e5-0994-4dc8-b6b3-e96f1b5d5529"/>
+    <updated>2026-11-20T18:46:55.510330+00:00</updated>
+    <summary>Effective 2026-10-08; Facilities: The Rivers Health &amp; Rehab Center Of Grosse Pointe; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Doing-Business-with-MDHHS/Health-Care-Providers/Certificate-of-Need/CON-Eval/Activity-Reports/2026/Oct-2026/October-2026-LOIs.xlsx?rev=7beac8ccbae44f62a03f0fe6323a1a4d&amp;hash=3FE8E2FBBA7519550B6DB2922DBD5472</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:180fa4d1-a618-4678-b920-d6f4449a5284</id>
+    <title>FOURINONE OPERATOR LLC acquires Medilodge of Haggerty Road and 1 more (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=180fa4d1-a618-4678-b920-d6f4449a5284"/>
+    <updated>2026-11-11T13:40:54.887255+00:00</updated>
+    <summary>Effective 2025-07-01; Facilities: Medilodge of Haggerty Road, Medilodge of Livonia; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=235351&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=FOURINONE+OPERATOR+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:116260fe-9ac8-47d1-9a38-35cf53fc58e3</id>
+    <title>OMNIA OPCO HOLDINGS LLC acquires Westland, A Villa Center and 1 more (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=116260fe-9ac8-47d1-9a38-35cf53fc58e3"/>
+    <updated>2026-11-11T13:40:54.880270+00:00</updated>
+    <summary>Effective 2025-07-01; Facilities: Westland, A Villa Center, St. Joseph's, A Villa Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=235332&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=OMNIA+OPCO+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f48f41b7-653a-48e0-a080-ee7b58dc6e98</id>
+    <title>HPAC MI LLC acquires Harbor Post Acute Center (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f48f41b7-653a-48e0-a080-ee7b58dc6e98"/>
+    <updated>2026-11-11T13:40:54.817384+00:00</updated>
+    <summary>Effective 2025-05-01; Facilities: Harbor Post Acute Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=235723&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=HPAC+MI+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:29b96c77-49b7-4cde-aaa5-870ef3901b4e</id>
+    <title>OMNIA OPCO HOLDINGS LLC acquires Father Murray, A Villa Center (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=29b96c77-49b7-4cde-aaa5-870ef3901b4e"/>
+    <updated>2026-11-11T13:40:54.698992+00:00</updated>
+    <summary>Effective 2025-02-17; Facilities: Father Murray, A Villa Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=235298&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=OMNIA+OPCO+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c617cd46-c68f-4344-9f9d-403754d69b92</id>
+    <title>National Health Investors acquires a facility in MI from Bickford (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c617cd46-c68f-4344-9f9d-403754d69b92"/>
+    <updated>2026-11-10T14:53:59.948181+00:00</updated>
+    <summary>Effective 2026-10-01; $16.80M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/877860/000087786026000222/ex991-q32026earningsrelease.htm#:~:text=National%20Health%20Investors</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a24671e8-4821-454e-83b7-df203470e4c1</id>
+    <title>SUPERIOR WOODS OPCO LLC acquires a facility in MI from MISSION POINT OF SUPERIOR WOODS LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a24671e8-4821-454e-83b7-df203470e4c1"/>
+    <updated>2026-10-19T21:19:57.914694+00:00</updated>
+    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=235596&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8da367f7-0d97-4a24-9f8a-6e20bfc1da1d</id>
+    <title>FLINT OPCO LLC acquires a facility in MI from MISSION POINT OF FLINT LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8da367f7-0d97-4a24-9f8a-6e20bfc1da1d"/>
+    <updated>2026-10-19T21:19:57.890482+00:00</updated>
+    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=235363&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:360c7c6f-7e3f-4abd-ba49-ebd3ff7e3fd5</id>
+    <title>CLARKSTON OPCO LLC acquires a facility in MI from MISSION POINT OF CLARKSTON LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=360c7c6f-7e3f-4abd-ba49-ebd3ff7e3fd5"/>
+    <updated>2026-10-19T21:19:57.881100+00:00</updated>
+    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=235461&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:97f35f33-a9ac-42eb-8b4c-486eb8e7f7f7</id>
+    <title>DOUGLAS COVE MI OPCO LLC acquires a facility in MI from DOUGLAS MI OPCO LLC (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97f35f33-a9ac-42eb-8b4c-486eb8e7f7f7"/>
+    <updated>2026-10-19T21:19:57.653307+00:00</updated>
+    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=235447&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:771a634a-bd7c-45ee-b95a-14d7afe9fd8e</id>
+    <title>Sale of Drew's Place (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=771a634a-bd7c-45ee-b95a-14d7afe9fd8e"/>
+    <updated>2026-10-07T17:53:53.068228+00:00</updated>
+    <summary>Facilities: Drew's Place; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/10/02/senior-living-dealbook-ltc-completes-160m-acquisition-nhi-invests-107-7m-in-shop-expansion/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:238c4490-ca02-4527-bd96-ce97a5010fcb</id>
+    <title>National Health Investors acquires 6 facilities in KY, MI, TN (KY, MI, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=238c4490-ca02-4527-bd96-ce97a5010fcb"/>
+    <updated>2026-10-07T17:53:53.068228+00:00</updated>
+    <summary>Effective 2026-10-01; $107.70M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/877860/000087786026000222/ex991-q32026earningsrelease.htm#:~:text=National%20Health%20Investors</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:04d3a448-7bc1-4a1e-bff2-e5b153e1fcec</id>
+    <title>New lease: West Bloomfield Health And Rehabilitation Center (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=04d3a448-7bc1-4a1e-bff2-e5b153e1fcec"/>
+    <updated>2026-09-30T15:29:33.380197+00:00</updated>
+    <summary>Effective 2025-11-13; Facilities: West Bloomfield Health And Rehabilitation Center; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Nov-2025/November-2025-LOIs.pdf?rev=59556fa731dc4aac84c36b41cfb67d42&amp;hash=C02B1EB9D44FB47EDB356BF2A23F2320#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:07bb21db-cfed-4f09-b28f-3962837b31d4</id>
+    <title>New lease: Optalis Health And Rehabilitation Of Kingsford (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07bb21db-cfed-4f09-b28f-3962837b31d4"/>
+    <updated>2026-09-30T15:29:33.328557+00:00</updated>
+    <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehabilitation Of Kingsford; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fbe58326-a003-4103-8785-9580d809e964</id>
+    <title>New lease: Optalis Health And Rehabilitation Of Allen Park (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fbe58326-a003-4103-8785-9580d809e964"/>
+    <updated>2026-09-30T15:29:33.276150+00:00</updated>
+    <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehabilitation Of Allen Park; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e0db6f2-0235-4eb3-a7fa-317199ad478f</id>
+    <title>New lease: Optalis Health And Rehabilitation Of Canton (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e0db6f2-0235-4eb3-a7fa-317199ad478f"/>
+    <updated>2026-09-30T15:29:33.227711+00:00</updated>
+    <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehabilitation Of Canton; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7a8909ba-33df-40ec-b68b-225830a6e0e6</id>
+    <title>New lease: Optalis Health And Rehab Of Dearborn Heights (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7a8909ba-33df-40ec-b68b-225830a6e0e6"/>
+    <updated>2026-09-30T15:29:33.165140+00:00</updated>
+    <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehab Of Dearborn Heights; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c09bdc63-b250-4095-b832-7bd994f20565</id>
+    <title>New lease: Optalis Health And Rehabilitation Of Grosse (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c09bdc63-b250-4095-b832-7bd994f20565"/>
+    <updated>2026-09-30T15:29:33.118964+00:00</updated>
+    <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehabilitation Of Grosse; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:802a85ba-6129-4f4b-9eea-c6272f0f9a7b</id>
+    <title>New lease: Optalis Health And Rehab Of Sterling Heights (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=802a85ba-6129-4f4b-9eea-c6272f0f9a7b"/>
+    <updated>2026-09-30T15:29:33.055559+00:00</updated>
+    <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehab Of Sterling Heights; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
+  </entry>
+</feed>

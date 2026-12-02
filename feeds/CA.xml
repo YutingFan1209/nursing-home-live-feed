@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (CA)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:661e8321-5cbb-435a-818e-f419ac317217</id>
+    <title>Sale of Brookdale Hospice · Buyer not disclosed (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=661e8321-5cbb-435a-818e-f419ac317217"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01594-2021-06-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:75880c60-8233-4f24-9e29-44d5fcb90190</id>
+    <title>Sale of St Mary High Desert Hospice · Buyer not disclosed (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75880c60-8233-4f24-9e29-44d5fcb90190"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-02-19; Facilities: St Mary High Desert Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-751625-2021-02-19</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b78f169d-8dc4-498e-823d-59926b1a65e5</id>
+    <title>Sale of Glenoaks Hospice Care to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b78f169d-8dc4-498e-823d-59926b1a65e5"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-12-01; Facilities: Glenoaks Hospice Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01750-2020-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:749d46e0-5fc0-45d1-a949-0c6219ef6226</id>
+    <title>THE PENNANT GROUP INC acquires Peaceful Heart Hospice and 1 more (CA, NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=749d46e0-5fc0-45d1-a949-0c6219ef6226"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-10-01; Facilities: Peaceful Heart Hospice, Spanish Meadows Healthcare Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551620-2020-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:686d6eb1-11a4-4300-b847-1c330cfcfeed</id>
+    <title>SCRIPPS HEALTH acquires Seaport Hospice (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=686d6eb1-11a4-4300-b847-1c330cfcfeed"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-10-01; Facilities: Seaport Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551745-2020-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d407eb12-7d87-4009-8d44-f80d4c5fb92a</id>
+    <title>Sale of Adventist Health Home Care Services · Buyer not disclosed (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d407eb12-7d87-4009-8d44-f80d4c5fb92a"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-08-24; Facilities: Adventist Health Home Care Services; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-051581-2020-08-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6334359a-421e-47d9-897f-93213faa9751</id>
+    <title>BRISTOL HOSPICE acquires Bristol Hospice - San Diego Llc (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6334359a-421e-47d9-897f-93213faa9751"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-06-09; Facilities: Bristol Hospice - San Diego Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551630-2020-06-09</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b8ce99bf-c101-45a6-9327-5a7526c0c80a</id>
+    <title>Sale of 1 Heart Hospice And Palliative Care, Inc to 3 individual owners (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b8ce99bf-c101-45a6-9327-5a7526c0c80a"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-02-03; Facilities: 1 Heart Hospice And Palliative Care, Inc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01634-2020-02-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b20bb48d-62bb-4f89-83c1-bcb1f17dc331</id>
+    <title>Sale of Seasons Hospice &amp; Palliative Care Of Ca - Oakland, · Buyer not disclosed (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b20bb48d-62bb-4f89-83c1-bcb1f17dc331"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-07-17; Facilities: Seasons Hospice &amp; Palliative Care Of Ca - Oakland,; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01539-2019-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a26e2bcd-94f7-4726-a16e-20127992155e</id>
+    <title>Sale of Brookdale Hospice, Llc · Buyer not disclosed (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a26e2bcd-94f7-4726-a16e-20127992155e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-07-02; Facilities: Brookdale Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-921750-2018-07-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:21482c55-12c1-4de5-bf9e-972e1a2eeca5</id>
+    <title>Sale of St Joseph Health Hospice Services · Buyer not disclosed (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=21482c55-12c1-4de5-bf9e-972e1a2eeca5"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-10-01; Facilities: St Joseph Health Hospice Services; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-051557-2017-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f9e4923-f704-4df9-af5b-7001d7b79863</id>
+    <title>Sale of Golden State Hospice Care · Buyer not disclosed (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f9e4923-f704-4df9-af5b-7001d7b79863"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-12-15; Facilities: Golden State Hospice Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551765-2016-12-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:800d0369-6f83-4bc2-9d2d-3cd5673b6234</id>
+    <title>Sale of Grateful Palliative Care And Hospice, Llc to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=800d0369-6f83-4bc2-9d2d-3cd5673b6234"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-11-23; Facilities: Grateful Palliative Care And Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-751757-2016-11-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7c667efb-33ef-45ca-a8d6-e8e4be1b9c38</id>
+    <title>Sale of Living Waters Hospice to 2 individual owners (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7c667efb-33ef-45ca-a8d6-e8e4be1b9c38"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-11-11; Facilities: Living Waters Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-751692-2016-11-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e1c3172c-9266-49a9-827b-28f8f17eba23</id>
+    <title>ST. JOSEPH HEALTH SYSTEM acquires Sea Crest Hospice (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e1c3172c-9266-49a9-827b-28f8f17eba23"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-06-01; Facilities: Sea Crest Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551658-2016-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:04c9b6dd-e09f-4b60-8b21-02572dcdc279</id>
+    <title>Sale of Goldberg Hospice Care, Inc · Buyer not disclosed (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=04c9b6dd-e09f-4b60-8b21-02572dcdc279"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-02-16; Facilities: Goldberg Hospice Care, Inc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-751697-2016-02-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b09feb53-36a6-4410-87cd-4fc25f260e14</id>
+    <title>S&amp;F HOSPICE COMPANY, LLC acquires Tranquil Care Hospice (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b09feb53-36a6-4410-87cd-4fc25f260e14"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-02-01; Facilities: Tranquil Care Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551536-2016-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9d681129-a296-42a4-afa7-afab43e28353</id>
+    <title>Sale of Sutter North Hospice · Buyer not disclosed (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9d681129-a296-42a4-afa7-afab43e28353"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-01-29; Facilities: Sutter North Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-051751-2016-01-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ce9d6c05-1593-41fc-86f6-d9a8ca2ebf32</id>
+    <title>ST JOSEPH HEALTH NORTHERN CALIFORNIA LLC acquires PROVIDENCE QUEEN OF THE VALLEY MEDICAL CENTER and 1 more from QUEEN OF THE VALLEY MEMORIAL HOSPITAL; SANTA ROSA MEMORIAL HOSPITAL (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ce9d6c05-1593-41fc-86f6-d9a8ca2ebf32"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2018-04-01; Facilities: PROVIDENCE QUEEN OF THE VALLEY MEDICAL CENTER, PROVIDENCE SANTA ROSA MEMORIAL HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-05T009-2018-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:35804342-3f7d-4e6f-a2b1-caa11467cbd5</id>
+    <title>Control change at REHABILITATION HOSPITAL OF SOUTHERN CALIFORNIA, LLC (ERNEST HEALTH, INC) (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=35804342-3f7d-4e6f-a2b1-caa11467cbd5"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2023-06-01; Facilities: REHABILITATION HOSPITAL OF SOUTHERN CALIFORNIA, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#control-ernest-health-inc-2023-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7f735da4-a328-4cf5-baf4-1a170165001e</id>
+    <title>BRIGADE HEALTH, INC. acquires CABRILLO HOSPICE (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7f735da4-a328-4cf5-baf4-1a170165001e"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: CABRILLO HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-brigade-health-inc-2025-10-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:877e8b89-5795-4f37-bd45-9d21c7a06905</id>
+    <title>Control change at HOSPICE OF SANTA CRUZ COUNTY (CHAPTERS HEALTH SYSTEM INC) (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=877e8b89-5795-4f37-bd45-9d21c7a06905"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: HOSPICE OF SANTA CRUZ COUNTY, HOSPICE OF THE EAST BAY; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-chapters-health-system-inc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:92d20b98-a668-42e1-9f18-9bed0fa7c21c</id>
+    <title>REDCUBE, LLC acquires HOPE HOSPICE &amp; HEALTHCARE, INC. (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=92d20b98-a668-42e1-9f18-9bed0fa7c21c"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-06-16; Facilities: HOPE HOSPICE &amp; HEALTHCARE, INC.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-redcube-llc-2025-06-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:43543ba0-eb20-48cd-888b-0881a469170f</id>
+    <title>AGAZARYAN ML HOLDINGS, INC. acquires ACACIA HOSPICE AND PALLIATIVE SERVICES (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=43543ba0-eb20-48cd-888b-0881a469170f"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-06-01; Facilities: ACACIA HOSPICE AND PALLIATIVE SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-agazaryan-ml-holdings-inc-2024-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3074e004-95d4-44fb-94ad-db8f2af4c54f</id>
+    <title>Control change at COMMUNITY HOSPICE OF THE BAY HHA (BY THE BAY HEALTH) (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3074e004-95d4-44fb-94ad-db8f2af4c54f"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-01-01; Facilities: COMMUNITY HOSPICE OF THE BAY HHA, HOPE HOSPICE, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-by-the-bay-health-2024-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e1232807-2b10-4e70-89d1-8eee1966cfd6</id>
+    <title>CND PROVIDERS INC acquires EAGLES WINGS HOSPICE, LLC (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e1232807-2b10-4e70-89d1-8eee1966cfd6"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2023-08-15; Facilities: EAGLES WINGS HOSPICE, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-cnd-providers-inc-2023-08-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d73c1ade-590b-423e-847f-5b928c4ed542</id>
+    <title>VISTRIA FUND III LP acquires MISSION HOSPICE SERVICES OF EAST BAY LLC (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d73c1ade-590b-423e-847f-5b928c4ed542"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2023-05-01; Facilities: MISSION HOSPICE SERVICES OF EAST BAY LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-vistria-fund-iii-lp-2023-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:94c9f13b-5d52-444b-8b69-e94a7a972f5e</id>
+    <title>ROCKWELL HEALTHCARE LLC — UCC-1 financing (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94c9f13b-5d52-444b-8b69-e94a7a972f5e"/>
+    <updated>2026-12-01T14:46:29.487651+00:00</updated>
+    <summary>Effective 2026-11-20; Facilities: ROCKWELL HEALTHCARE LLC; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a147f7b6-0c00-4d78-8837-a3b24cfe77ef</id>
+    <title>Sale of ANGELIC TOUCH HOSPICE to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a147f7b6-0c00-4d78-8837-a3b24cfe77ef"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: ANGELIC TOUCH HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-A11695-2026-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:18a20722-cf11-4b89-87d4-3f2d2e5f9a1f</id>
+    <title>Sale of MOUNT ZION HOSPICE CARE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=18a20722-cf11-4b89-87d4-3f2d2e5f9a1f"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2024-04-18; Facilities: MOUNT ZION HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-A11597-2024-04-18</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7de029f2-514c-48bc-9fd9-78ea28017097</id>
+    <title>Sale of FIRST UNLIMITED HOSPICE CARE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7de029f2-514c-48bc-9fd9-78ea28017097"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2024-01-01; Facilities: FIRST UNLIMITED HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B21715-2024-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:51fd5466-db81-4823-a515-41f351c042db</id>
+    <title>Sale of SYNCHRONY HOSPICE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=51fd5466-db81-4823-a515-41f351c042db"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-12-22; Facilities: SYNCHRONY HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B21512-2023-12-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f442ba44-455f-495c-bdce-31390935c3c2</id>
+    <title>Sale of SALUD HOSPICE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f442ba44-455f-495c-bdce-31390935c3c2"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-12-08; Facilities: SALUD HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41773-2023-12-08</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f480c2c5-d8b5-4f19-930b-9704b6928fbd</id>
+    <title>Sale of 5 STAR HOSPICE to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f480c2c5-d8b5-4f19-930b-9704b6928fbd"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-12-01; Facilities: 5 STAR HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31682-2023-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:aae2fa2d-c03c-48ec-b4e7-ba319afd0781</id>
+    <title>Sale of COMFORT MANAGEMENT HOSPICE to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aae2fa2d-c03c-48ec-b4e7-ba319afd0781"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-12-01; Facilities: COMFORT MANAGEMENT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51526-2023-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9211aab8-4ea6-4df7-97b2-bb91cbe8a7f3</id>
+    <title>Sale of SIGNATURE HOSPICE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9211aab8-4ea6-4df7-97b2-bb91cbe8a7f3"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-12-01; Facilities: SIGNATURE HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31639-2023-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:74ae3724-ab25-4a96-96fc-97e3c7560ff1</id>
+    <title>Sale of ULTRA CARE HOSPICE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=74ae3724-ab25-4a96-96fc-97e3c7560ff1"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-12-01; Facilities: ULTRA CARE HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31665-2023-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4e071c20-cdc2-4881-9d31-657262c1383e</id>
+    <title>Sale of A-Z HOSPICE CARE 366D 247 to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4e071c20-cdc2-4881-9d31-657262c1383e"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-28; Facilities: A-Z HOSPICE CARE 366D 247; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31708-2023-11-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e0b92cf1-c2ed-49d0-875d-a49026245cf7</id>
+    <title>Sale of TINY OASIS HOSPICE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e0b92cf1-c2ed-49d0-875d-a49026245cf7"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-21; Facilities: TINY OASIS HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41728-2023-11-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c01a8329-682d-454b-9c5d-86d7163d6ce8</id>
+    <title>Sale of LUAR HOSPICE CARE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c01a8329-682d-454b-9c5d-86d7163d6ce8"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-16; Facilities: LUAR HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51528-2023-11-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7ca71270-4086-4107-a0b3-33f47c4cfc0f</id>
+    <title>Sale of VERITY HOSPICE AND PALLIATIVE CARE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca71270-4086-4107-a0b3-33f47c4cfc0f"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-16; Facilities: VERITY HOSPICE AND PALLIATIVE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B31661-2023-11-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f12fbd9-0a62-47c1-980c-ed3206be9317</id>
+    <title>Sale of HEALTH CORNER HOSPICE to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f12fbd9-0a62-47c1-980c-ed3206be9317"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEALTH CORNER HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41600-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a09ba2f2-c276-439e-b5e0-80874818c7ed</id>
+    <title>Sale of MONTCLAIR HORIZON HOSPICE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a09ba2f2-c276-439e-b5e0-80874818c7ed"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: MONTCLAIR HORIZON HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51643-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bf1518f7-e6b5-49a2-9db1-8fefb30cbdec</id>
+    <title>Sale of CHOSEN HOSPICE CARE to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bf1518f7-e6b5-49a2-9db1-8fefb30cbdec"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: CHOSEN HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41558-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3866682b-7dfe-4a40-908c-73618ab6518c</id>
+    <title>Sale of AROUND THE CLOCK HOSPICE to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3866682b-7dfe-4a40-908c-73618ab6518c"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: AROUND THE CLOCK HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41623-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d96878a3-9f3d-4d09-9eb5-b5e279656530</id>
+    <title>Sale of PALIO HOSPICE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d96878a3-9f3d-4d09-9eb5-b5e279656530"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: PALIO HOSPICE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B41522-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4c4422c6-784f-432c-a499-f3c4d374f66d</id>
+    <title>Sale of PERENNIAL HOSPICE CARE LLC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4c4422c6-784f-432c-a499-f3c4d374f66d"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: PERENNIAL HOSPICE CARE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51670-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:271d1ad3-7710-4dca-8ed2-29a1f3da8d0c</id>
+    <title>Sale of RED LINE HOSPICE, INC. to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=271d1ad3-7710-4dca-8ed2-29a1f3da8d0c"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-10-20; Facilities: RED LINE HOSPICE, INC.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51671-2023-10-20</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:daf920f0-133d-4e92-bb4c-1f5ee4f3208f</id>
+    <title>Sale of HELPFUL HOSPICE CARE to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=daf920f0-133d-4e92-bb4c-1f5ee4f3208f"/>
+    <updated>2026-11-30T18:48:42.081457+00:00</updated>
+    <summary>Effective 2023-10-01; Facilities: HELPFUL HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-B51579-2023-10-01</summary>
+  </entry>
+</feed>

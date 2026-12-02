@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (NE)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NE"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NE.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NE</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:3c64055c-59e6-4b25-bf10-8234cacda446</id>
+    <title>AMEDISYS acquires Aseracare Hospice, An Amedisys Company (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3c64055c-59e6-4b25-bf10-8234cacda446"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-07-01; Facilities: Aseracare Hospice, An Amedisys Company; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-281503-2021-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b00e3115-01b1-4002-8aad-ac52af96a7bc</id>
+    <title>ACSK HOSPICE INC acquires Angels Care Hospice (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b00e3115-01b1-4002-8aad-ac52af96a7bc"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-03-29; Facilities: Angels Care Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-281540-2021-03-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c0bb7b9-33b9-43ce-8b74-153059b89b7c</id>
+    <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 4 more (IL, NE, OH, TX, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c0bb7b9-33b9-43ce-8b74-153059b89b7c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-11-30; Facilities: Traditions Health, Traditions Health, Traditions Health, Traditions Health, Traditions Hospice Of Glen Allen Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141569-2020-11-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5f51a37a-a2fb-4999-93df-b0826a10b2f3</id>
+    <title>Sale of Methodist Fremont Health Hospice · Buyer not disclosed (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5f51a37a-a2fb-4999-93df-b0826a10b2f3"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-10-01; Facilities: Methodist Fremont Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-281511-2018-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:183e0f6e-7eab-474f-8622-ae0935236e53</id>
+    <title>Sale of Ruralmed Home Care Resources · Buyer not disclosed (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=183e0f6e-7eab-474f-8622-ae0935236e53"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-01; Facilities: Ruralmed Home Care Resources; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-281533-2016-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd9066e6-eeb0-418c-b76f-55ee86221a48</id>
+    <title>PARTNERS GROUP ACCESS PF 882 LP acquires ST CROIX HOSPICE LOMBARD and 32 more from HIG HALCYON SMA-EQUITY LP (IA, IL, IN, KS, MI, MN, MO, NE, SD, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd9066e6-eeb0-418c-b76f-55ee86221a48"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0678e678-c03c-466f-bead-c78ad11430c7</id>
+    <title>VETTER SENIOR LIVING acquires BROOKESTONE HOME HEALTH &amp; HOSPICE from NEBRASKA PROVIDER ALLIANCE LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0678e678-c03c-466f-bead-c78ad11430c7"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: BROOKESTONE HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vetter-senior-living-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b4de015f-1c17-4da3-af46-90ce7afa9206</id>
+    <title>VETTER SENIOR LIVING acquires BROOKESTONE HOME HEALTH &amp; HOSPICE from NORTH PLATTE NEBRASKA HOSPITAL CORPORATION (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b4de015f-1c17-4da3-af46-90ce7afa9206"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: BROOKESTONE HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vetter-senior-living-2024-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fa0425e7-65dd-4436-bdba-3fb463c8f3d7</id>
+    <title>VETTER SENIOR LIVING acquires BROOKESTONE HOME HEALTH &amp; HOSPICE from REGIONAL WEST MEDICAL CENTER (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fa0425e7-65dd-4436-bdba-3fb463c8f3d7"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: BROOKESTONE HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vetter-senior-living-2024-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:05a542a2-92dd-492c-9071-cc36abe6a836</id>
+    <title>STCH SIOUXLAND NE ACQUISITIONCO LLC acquires ST CROIX HOSPICE (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=05a542a2-92dd-492c-9071-cc36abe6a836"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-10-28; Facilities: ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-stch-siouxland-ne-acquisitionco-llc-2024-10-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:164cbc84-9902-47f9-a610-bedefb8ba952</id>
+    <title>EVENTIDE NEBRASKA SENIOR LIVING LLC acquires HOSPICE OF TABITHA (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=164cbc84-9902-47f9-a610-bedefb8ba952"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-10-10; Facilities: HOSPICE OF TABITHA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-eventide-nebraska-senior-living-llc-2024-10-10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:484c0149-9bf8-4b4e-8fc8-dadada411822</id>
+    <title>Sale of Sunrise Country Manor to a regional operator (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=484c0149-9bf8-4b4e-8fc8-dadada411822"/>
+    <updated>2026-11-30T17:18:04.922563+00:00</updated>
+    <summary>Facilities: Sunrise Country Manor; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/02/skilled-nursing-dealbook-280-beds-realigned-in-ohio-as-80-bed-nebraska-nursing-home-changes-hands/#:~:text=Sunrise%20Country%20Manor</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:471e306a-a32a-4731-9336-6472a5061306</id>
+    <title>Sale of Monument Rehabilitation and Care Center to the outgoing operator (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=471e306a-a32a-4731-9336-6472a5061306"/>
+    <updated>2026-11-30T17:16:54.846128+00:00</updated>
+    <summary>Facilities: Monument Rehabilitation and Care Center; $8.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-ny-nursing-home-sells-for-75m-selectis-selling-2-facilities-to-journey-for-15-7m/#:~:text=Monument%20Rehabilitation%20and%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fb82ddee-8503-47f1-8351-b5248cc229b1</id>
+    <title>Sale of 2 facilities in NE to a Utah-based owner-operator (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fb82ddee-8503-47f1-8351-b5248cc229b1"/>
+    <updated>2026-11-30T17:13:49.940193+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/05/snn-dealbook-3g-healthcare-real-estate-assists-in-sale-of-ohio-snf-despite-buyer-collapse-medicaid-reset/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:78e7c2f6-be3d-4826-967a-41dbdbe994e2</id>
+    <title>ACSK HOSPICE INC acquires ANGELS CARE HOSPICE OF MCCOOK and 1 more from COMMUNITY HOSPITAL ASSOCIATION; HOME NURSING COMPANY, INC (NE, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=78e7c2f6-be3d-4826-967a-41dbdbe994e2"/>
+    <updated>2026-11-24T16:47:40.409017+00:00</updated>
+    <summary>Effective 2025-11-17; Facilities: ANGELS CARE HOSPICE OF MCCOOK, ANGELS CARE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-acsk-hospice-inc-2025-11-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:70ce0a76-a2cb-432e-865b-3740b8a8ef9f</id>
+    <title>SANFORD acquires GOOD SAMARITAN SOCIETY - HOSPICE from THE MARY LANNING MEMORIAL HOSPITAL ASSOCIATION (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=70ce0a76-a2cb-432e-865b-3740b8a8ef9f"/>
+    <updated>2026-11-24T16:47:36.015981+00:00</updated>
+    <summary>Facilities: GOOD SAMARITAN SOCIETY - HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-sanford-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c21fdcaa-fbf7-4275-8854-fc643c152ce5</id>
+    <title>VCG NEBRASKA BUYER, LLC acquires ST CROIX HOSPICE from TRADITIONS HEALTH, LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c21fdcaa-fbf7-4275-8854-fc643c152ce5"/>
+    <updated>2026-11-23T15:17:36.365962+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-vcg-nebraska-buyer-llc-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cd7406ae-84c5-452b-bc06-394e33dd4160</id>
+    <title>ACCURA HEALTHCARE OF O'NEILL, LLC acquires a facility in NE from ARBOR CARE CENTERS - ONEILL LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd7406ae-84c5-452b-bc06-394e33dd4160"/>
+    <updated>2026-10-19T21:25:05.108984+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=285108&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:671d5843-e4ed-4de7-a7e2-02a96f558b7a</id>
+    <title>CASCADES AT SKYVIEW LLC acquires a facility in NE from SENEX FOUNDATION OF NEBRASKA INC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=671d5843-e4ed-4de7-a7e2-02a96f558b7a"/>
+    <updated>2026-10-19T21:19:58.487504+00:00</updated>
+    <summary>Effective 2026-05-08; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=285224&amp;filter%5BEFFECTIVE+DATE%5D=2026-05-08</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e665e97-7d8a-443d-b1cc-fcf9373af1c1</id>
+    <title>MILFORD MEADOWS CARE CENTER LLC acquires a facility in NE from SUNRISE COUNTRY INC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e665e97-7d8a-443d-b1cc-fcf9373af1c1"/>
+    <updated>2026-10-19T21:19:58.297380+00:00</updated>
+    <summary>Effective 2026-02-17; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=285232&amp;filter%5BEFFECTIVE+DATE%5D=2026-02-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ae0234c3-0d11-42f1-a0a9-45d7c02eb95c</id>
+    <title>ACCURA HEALTHCARE OF FRANKLIN, LLC acquires a facility in NE from ARBOR CARE CENTERS - FRANKLIN LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ae0234c3-0d11-42f1-a0a9-45d7c02eb95c"/>
+    <updated>2026-10-19T21:19:57.047280+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=285096&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4bb1b987-c890-412e-a483-1db65f4e9227</id>
+    <title>ACCURA HEALTHCARE OF NELIGH LLC acquires a facility in NE from ARBOR CARE CENTERS - NELIGH LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4bb1b987-c890-412e-a483-1db65f4e9227"/>
+    <updated>2026-10-19T21:19:57.037309+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=285124&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c3a38ded-55b7-49f5-bf5a-f636c34a4cc6</id>
+    <title>WESTERN SKY COMMUNITY CARE CENTER INC acquires Western Sky Community Care Center Inc (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c3a38ded-55b7-49f5-bf5a-f636c34a4cc6"/>
+    <updated>2026-09-30T20:25:07.529967+00:00</updated>
+    <summary>Effective 2025-10-07; Facilities: Western Sky Community Care Center Inc; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=285308&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=WESTERN+SKY+COMMUNITY+CARE+CENTER+INC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4b783068-1415-402c-b2cc-4ce85bb418a4</id>
+    <title>ACCURA HEALTHCARE OF TEKAMAH, LLC acquires a facility in NE from ARBOR CARE CENTERS - TEKAMAH LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4b783068-1415-402c-b2cc-4ce85bb418a4"/>
+    <updated>2026-09-22T15:57:25.607523+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=285118&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5452faf7-44c4-468d-9db4-64fce49eaeba</id>
+    <title>ACCURA HEALTHCARE OF HARTINGTON, LLC acquires a facility in NE from ARBOR CARE CENTERS - HARTINGTON LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5452faf7-44c4-468d-9db4-64fce49eaeba"/>
+    <updated>2026-09-22T15:57:25.295034+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=285088&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:91ee5ac6-5b34-405a-bf12-98acdf5f69f1</id>
+    <title>ACCURA HEALTHCARE OF FULLERTON, LLC acquires a facility in NE from ARBOR CARE CENTERS - FULLERTON LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=91ee5ac6-5b34-405a-bf12-98acdf5f69f1"/>
+    <updated>2026-09-22T15:57:25.227903+00:00</updated>
+    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=285115&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e89c2186-4b26-465c-a389-e3d62f4cb4e3</id>
+    <title>ACCURA HEALTHCARE OF NORTH PLATTE LLC acquires a facility in NE from NORTH PLATTE CARE CENTER, LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e89c2186-4b26-465c-a389-e3d62f4cb4e3"/>
+    <updated>2026-09-22T15:57:24.960886+00:00</updated>
+    <summary>Effective 2025-04-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=285165&amp;filter%5BEFFECTIVE+DATE%5D=2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:167c1c30-4ead-425a-8c81-1bd1bba35824</id>
+    <title>RAVENSCROFT HEALTHCARE LLC acquires a facility in NE from FAITH REGIONAL HEALTH SERVICES (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=167c1c30-4ead-425a-8c81-1bd1bba35824"/>
+    <updated>2026-09-22T15:57:24.470886+00:00</updated>
+    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=285160&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-01</summary>
+  </entry>
+</feed>

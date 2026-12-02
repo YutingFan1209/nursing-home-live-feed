@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (AK)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AK"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AK.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AK</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:afa74678-d6b7-42d1-9e00-1df1a28fd55e</id>
+    <title>MANGUM, INC. / MANNING HEALTHCARE GROUP INC / THE OSIRIS GROUP LLC acquires Ancora Home Health &amp; Hospice (AK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=afa74678-d6b7-42d1-9e00-1df1a28fd55e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-08-31; Facilities: Ancora Home Health &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-021500-2018-08-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bf51db11-d19b-478a-ab08-31e44db046cc</id>
+    <title>Sale of Fairbanks Memorial Hospital Hospice Services · Buyer not disclosed (AK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bf51db11-d19b-478a-ab08-31e44db046cc"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Fairbanks Memorial Hospital Hospice Services; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-021507-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf2268d5-02f3-4ca5-90c2-c53379f81648</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOSPICE and 40 more from DEERFIELD MANAGEMENT COMPANY LP (AK, AL, AR, AZ, GA, ID, LA, MS, MT, NM, TN, TX, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf2268d5-02f3-4ca5-90c2-c53379f81648"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:871e4c38-420e-4251-aa6b-6072611942a5</id>
+    <title>THE OSIRIS GROUP acquires ANCORA HOME HEALTH &amp; HOSPICE from MANGUM, INC. (AK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=871e4c38-420e-4251-aa6b-6072611942a5"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-09-01; Facilities: ANCORA HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-the-osiris-group-2025-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:17613bfe-337f-4d6d-a26e-3795cb179a80</id>
+    <title>PACS Group acquires 2 facilities in AK (AK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=17613bfe-337f-4d6d-a26e-3795cb179a80"/>
+    <updated>2026-11-30T17:19:43.141725+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-pacs-expands-with-acquisitions-of-3-post-acute-operations-and-4-facility-properties/#:~:text=PACS%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b6c5462-310c-45e8-8320-430064b059a3</id>
+    <title>PACS Group acquires Ridgeway Senior Living (AK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b6c5462-310c-45e8-8320-430064b059a3"/>
+    <updated>2026-11-30T17:14:41.044612+00:00</updated>
+    <summary>Facilities: Ridgeway Senior Living; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/05/skilled-nursing-dealbook-ensign-acquires-17-texas-facilities-pacs-expands-in-alaska-with-plans-to-build-150-bed-facility/#:~:text=Ridgeway%20Senior%20Living</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7badd76d-f53e-47f3-aed9-3ce2223c7ff8</id>
+    <title>KORSIN HEALTHCARE LLC acquires 2 facilities in AK from PROVIDENCE HEALTH &amp; SERVICES WASHINGTON (AK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7badd76d-f53e-47f3-aed9-3ce2223c7ff8"/>
+    <updated>2026-09-22T15:57:24.260473+00:00</updated>
+    <summary>Effective 2025-03-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=025018&amp;filter%5BEFFECTIVE+DATE%5D=2025-03-01</summary>
+  </entry>
+</feed>

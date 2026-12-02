@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (ME)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=ME"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ME.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ME</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:b7da77d4-f40f-472b-b529-8725ff554144</id>
+    <title>Sale of Hospice Of Aroostook · Buyer not disclosed (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7da77d4-f40f-472b-b529-8725ff554144"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-01; Facilities: Hospice Of Aroostook; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201503-2016-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f9f11c1-f46f-4a82-9765-1846f7092cba</id>
+    <title>Sale of Hospice Of Eastern Maine · Buyer not disclosed (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f9f11c1-f46f-4a82-9765-1846f7092cba"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-01; Facilities: Hospice Of Eastern Maine; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201507-2016-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0e711f7b-95a5-49bb-a9d5-8059938bdf72</id>
+    <title>Sale of Hancock County Homecare &amp; Hospice · Buyer not disclosed (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0e711f7b-95a5-49bb-a9d5-8059938bdf72"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-01; Facilities: Hancock County Homecare &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201515-2016-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1172a08a-4974-4ad6-a22f-cc90b4fc967f</id>
+    <title>MAINEHEALTH CARE AT HOME (HOMEHEALTH VISITING NURSES OF SOUTHERN MAINE) acquires Homehealth Visiting Nurses Of Southern Maine (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1172a08a-4974-4ad6-a22f-cc90b4fc967f"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-01; Facilities: Homehealth Visiting Nurses Of Southern Maine; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201508-2016-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c6d0a7ff-58d7-45ab-bddf-be16c0e808d8</id>
+    <title>Sale of V N A  Home Health &amp; Hospice · Buyer not disclosed (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c6d0a7ff-58d7-45ab-bddf-be16c0e808d8"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-01; Facilities: V N A  Home Health &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201502-2016-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cd8c7a9a-85d9-41af-bc26-5f405e4cf757</id>
+    <title>Sale of Waldo County Home Health Care Services · Buyer not disclosed (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd8c7a9a-85d9-41af-bc26-5f405e4cf757"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-04-30; Facilities: Waldo County Home Health Care Services; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201509-2016-04-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c6d1c9be-0c5b-4f9f-916a-277074e96d39</id>
+    <title>Andwell Health Partners acquires Gosnell Memorial Hospice House from Hospice of Southern Maine (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c6d1c9be-0c5b-4f9f-916a-277074e96d39"/>
+    <updated>2026-11-30T16:46:12.636628+00:00</updated>
+    <summary>Effective 2026-04-01; Facilities: Gosnell Memorial Hospice House; Source: Hospice News; Source link: https://hospicenews.com/2026/01/15/andwell-health-partners-merges-with-hospice-of-southern-maine/#:~:text=Gosnell%20Memorial%20Hospice%20House</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:75f38b96-8ff8-490c-9bab-7bfd25d1aebf</id>
+    <title>Vantage Point Capital, (via LH purchaser entities, e.g., LH June Street Real Property, ; LH BRCo, ) acquires Summer Commons and 14 more from North Country Associates, and affiliated real estate/operating sellers (e.g., Sanford Senior Care Development, Russell Park Associates II, Maplecrest Limited Partnership, Schooner Holdings, ) (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75f38b96-8ff8-490c-9bab-7bfd25d1aebf"/>
+    <updated>2026-11-11T13:50:39.313706+00:00</updated>
+    <summary>Effective 2026-11-09; Facilities: Summer Commons, Russell Park Manor, Market Square, Borderview, Breakwater Commons; $232.00M; Source: Maine DHHS Certificate of Need Reviews; Source link: https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/inline-files/Letter%20of%20Intent%5B2%5D.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1a074f37-23d1-4963-8f85-757a4480a142</id>
+    <title>VOP SLS HOLDCO, LLC acquires CLOVER HEALTH CARE (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1a074f37-23d1-4963-8f85-757a4480a142"/>
+    <updated>2026-11-11T13:40:54.943772+00:00</updated>
+    <summary>Effective 2025-09-01; Facilities: CLOVER HEALTH CARE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=205063&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=VOP+SLS+HOLDCO%2C+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e7956d4a-5e9f-4626-a7c1-94ebb80dc234</id>
+    <title>CARIBOU HEALTHCARE CENTER LLC acquires a facility in ME from CARIBOU NURSING HOME INC (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e7956d4a-5e9f-4626-a7c1-94ebb80dc234"/>
+    <updated>2026-10-19T21:19:57.526979+00:00</updated>
+    <summary>Effective 2025-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=205117&amp;filter%5BEFFECTIVE+DATE%5D=2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f6a0946e-344d-488b-9c7f-bcb2e3b5a8ae</id>
+    <title>Links Healthcare Group to acquire 20 facilities in ME from First Atlantic Healthcare (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f6a0946e-344d-488b-9c7f-bcb2e3b5a8ae"/>
+    <updated>2026-10-08T14:22:01.951484+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/08/links-healthcare-to-acquire-20-maine-nursing-homes-and-assisted-living-centers-from-first-atlantic/#:~:text=Links%20Healthcare%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3d89b537-1120-418a-8c0a-6d00b8324afd</id>
+    <title>Eagle Arc Acquisitions acquires Seal Rock Health Care and 17 more from First Atlantic Healthcare, First Atlantic, and LTC (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d89b537-1120-418a-8c0a-6d00b8324afd"/>
+    <updated>2026-09-30T16:06:41.757394+00:00</updated>
+    <summary>Effective 2026-08-12; Facilities: Seal Rock Health Care, Hawthorne House, Seaside Rehabilitation, Marshall Health Care, Woodlawn Rehabilitation; $275.00M; Source: Maine DHHS Certificate of Need Reviews; Source link: https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/inline-files/LOI%20EagleLink.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0b430ac3-210b-4a41-a98e-66574050f9b1</id>
+    <title>VOP GORHAM, LLC acquires a facility in ME from GORHAM HEALTH CARE, INC (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0b430ac3-210b-4a41-a98e-66574050f9b1"/>
+    <updated>2026-09-22T15:57:26.179496+00:00</updated>
+    <summary>Effective 2025-09-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=205166&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-01</summary>
+  </entry>
+</feed>

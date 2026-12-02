@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (DE)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=DE"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/DE.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/DE</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:81805888-694d-46d6-b0bc-fcfa84a551bc</id>
+    <title>HOSPICE DEVELOPMENT COMPANY 2, LLC acquires HEARTLAND HOSPICE (NEWARK) and 2 more from HEARTLAND HOSPICE SERVICES LLC (DE, OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=81805888-694d-46d6-b0bc-fcfa84a551bc"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (NEWARK), HEARTLAND HOSPICE (SHAWNEE), HEARTLAND HOSPICE (MCALESTER); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-development-company-2-llc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:059da4a2-1139-45ae-adba-9af56cbea89a</id>
+    <title>ENCORE PORT HOLDINGS LLC acquires ENCORE AT WEST MEADOW L.L.C. (DE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=059da4a2-1139-45ae-adba-9af56cbea89a"/>
+    <updated>2026-11-04T16:09:19.684090+00:00</updated>
+    <summary>Effective 2025-12-15; Facilities: ENCORE AT WEST MEADOW L.L.C.; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=085021&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=ENCORE+PORT+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8bf57a6c-9109-4b7d-9c98-d0479f9d5d99</id>
+    <title>ENCORE AT WILMINGTON LLC acquires a facility in DE from SNH DEL TENANT LLC (DE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8bf57a6c-9109-4b7d-9c98-d0479f9d5d99"/>
+    <updated>2026-10-19T21:19:57.584121+00:00</updated>
+    <summary>Effective 2025-12-15; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=085031&amp;filter%5BEFFECTIVE+DATE%5D=2025-12-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:775f5eb8-2f7a-4b82-8dc4-8737fd17e19e</id>
+    <title>ENCORE AT WINDSOR HILLS LLC acquires a facility in DE from SNH DEL TENANT LLC (DE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=775f5eb8-2f7a-4b82-8dc4-8737fd17e19e"/>
+    <updated>2026-09-22T15:57:27.240317+00:00</updated>
+    <summary>Effective 2025-12-15; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=085060&amp;filter%5BEFFECTIVE+DATE%5D=2025-12-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2336d225-c1ca-449a-8951-3259ff48fa2d</id>
+    <title>EXCELCARE AT NEWARK LLC acquires a facility in DE from CHURCHMAN DE SNF MANAGEMENT LLC (DE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2336d225-c1ca-449a-8951-3259ff48fa2d"/>
+    <updated>2026-09-22T15:57:25.774037+00:00</updated>
+    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=085025&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d94cf7b8-e61b-4d86-a013-316faaeaebab</id>
+    <title>EXCELCARE AT LEWES LLC acquires a facility in DE from HARBOR DE SNF MANAGEMENT LLC (DE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d94cf7b8-e61b-4d86-a013-316faaeaebab"/>
+    <updated>2026-09-22T15:57:25.767740+00:00</updated>
+    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://catalog.data.gov/dataset/skilled-nursing-facility-change-of-ownership#ccn-085034001-10-01-2024</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:72d12ae9-23e2-430c-8780-41f7e580bc01</id>
+    <title>EXCELCARE AT WILMINGTON LLC acquires a facility in DE from PARKVIEW DE SNF MANAGEMENT LLC (DE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=72d12ae9-23e2-430c-8780-41f7e580bc01"/>
+    <updated>2026-09-22T15:57:24.749104+00:00</updated>
+    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://catalog.data.gov/dataset/skilled-nursing-facility-change-of-ownership#ccn-085002001-10-01-2024</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:baed946f-ed04-4f83-a797-27b7e042ad0d</id>
+    <title>EVERGREEN POST ACUTE LLC acquires a facility in DE from GREEN VALLEY SNF LLC (DE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=baed946f-ed04-4f83-a797-27b7e042ad0d"/>
+    <updated>2026-09-22T15:57:24.743474+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=085020&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9a236fda-d7fb-433f-ab66-017b874d1f39</id>
+    <title>OCEAN GROVE POST ACUTE LLC acquires a facility in DE from GREEN VALLEY TERRACE SNF LLC (DE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9a236fda-d7fb-433f-ab66-017b874d1f39"/>
+    <updated>2026-09-22T15:57:24.737846+00:00</updated>
+    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=085037&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7618cc56-1648-4d86-86b2-64ce3840514c</id>
+    <title>GEORGETOWN SNF OPERATIONS LLC acquires a facility in DE from HARRISON SENIOR LIVING OF GEORGETOWN, LLC (DE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7618cc56-1648-4d86-86b2-64ce3840514c"/>
+    <updated>2026-09-22T15:57:24.426460+00:00</updated>
+    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=085029&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-01</summary>
+  </entry>
+</feed>

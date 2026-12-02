@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (DC)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=DC"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/DC.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/DC</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:d85eca2d-9b8d-4214-a9af-163c83b5f904</id>
+    <title>Sale of 3 facilities in DC · Buyer not disclosed (DC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d85eca2d-9b8d-4214-a9af-163c83b5f904"/>
+    <updated>2026-11-30T17:20:32.773629+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-intelycare-acquires-carerev-to-create-workforce-staffing-powerhouse-for-clinical-labor-3-snf-washington-portfolio-sold/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fb4d801a-e51d-4ca7-a928-4d81959feb5a</id>
+    <title>American Healthcare REIT acquires 6 facilities in CA, DC, MD, NY, VA from Kensington Senior Living (CA, DC, MD, NY, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fb4d801a-e51d-4ca7-a928-4d81959feb5a"/>
+    <updated>2026-09-06T05:44:25.028299+00:00</updated>
+    <summary>Effective 2026-09-01; $572.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/1632970/000119312526378483/ahr-ex99_1.htm</summary>
+  </entry>
+</feed>

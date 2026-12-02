@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (NJ)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NJ"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NJ.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NJ</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:1fcf8b9e-8a0b-4a00-b5fc-644a0b1d1005</id>
+    <title>HACKENSACK MERIDIAN HEALTH acquires Hackensack Meridian Health Haven Hospice (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1fcf8b9e-8a0b-4a00-b5fc-644a0b1d1005"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-06-30; Facilities: Hackensack Meridian Health Haven Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-311532-2019-06-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e43015b9-759f-4811-ba89-a9bbe3367827</id>
+    <title>LUTHERAN SOCIAL MINISTRIES OF NEW JERSEY, INC. acquires Journey Hospice (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e43015b9-759f-4811-ba89-a9bbe3367827"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Journey Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-311581-2018-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c7ed9f9e-e240-4a95-88d8-79d3338df1f5</id>
+    <title>HACKENSACK MERIDIAN HEALTH INC acquires Vhs Hospice Services Of New Jersey (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c7ed9f9e-e240-4a95-88d8-79d3338df1f5"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-05-01; Facilities: Vhs Hospice Services Of New Jersey; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-311508-2017-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2e40052a-8a6c-48cb-9caf-933b376a17d4</id>
+    <title>Sale of Hospice Of New Jersey · Buyer not disclosed (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2e40052a-8a6c-48cb-9caf-933b376a17d4"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-10-13; Facilities: Hospice Of New Jersey; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-311540-2016-10-13</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ce793c8c-9303-4af9-8555-e1911e42e86f</id>
+    <title>LAWRENCE OPERATOR LLC acquires LAWRENCE REHABILITATION HOSPITAL from MORRIS HALL ST LAWRENCE INC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ce793c8c-9303-4af9-8555-e1911e42e86f"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2023-02-01; Facilities: LAWRENCE REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-313027-2023-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0e313f52-ab2b-44ef-8c93-fbd5127e2ecd</id>
+    <title>HMH HOSPITALS CORPORATION acquires JFK JOHNSON REHABILITATION INSTITUTE from COMMUNITY HOSPITAL GROUP INC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0e313f52-ab2b-44ef-8c93-fbd5127e2ecd"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2021-07-01; Facilities: JFK JOHNSON REHABILITATION INSTITUTE; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-31T108-2021-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:27b357a1-b862-4301-b21d-64f99909d347</id>
+    <title>HMH HOSPITALS CORPORATION acquires JOHNSON REHABILITATION INSTITUTE AT RIVERVIEW MEDICAL CENTER from MERIDIAN HOSPITALS CORPORATION (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=27b357a1-b862-4301-b21d-64f99909d347"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2018-01-01; Facilities: JOHNSON REHABILITATION INSTITUTE AT RIVERVIEW MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-31T034-2018-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:63c887ce-8e7b-461c-bca6-701c051e9a79</id>
+    <title>KESSLER INSTITUTE FOR REHABILITATION INC acquires KESSLER INSTITUTE FOR REHABILITATION from 92 BRICK ROAD OPERATING COMPANY LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=63c887ce-8e7b-461c-bca6-701c051e9a79"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2016-11-01; Facilities: KESSLER INSTITUTE FOR REHABILITATION; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-313032-2016-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4a1a57b6-e3c5-4be5-b1be-b6d407bc52a0</id>
+    <title>ENNOBLE HOSPICE NJ HOLDINGS LLC acquires ENNOBLE CARE from PETERSON PARTNERS VII, LP (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4a1a57b6-e3c5-4be5-b1be-b6d407bc52a0"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-01-09; Facilities: ENNOBLE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-ennoble-hospice-nj-holdings-llc-2026-01-09</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:baa0b92f-abd0-4395-a033-f6ac40491370</id>
+    <title>UNITEDHEALTH GROUP INCORPORATED acquires AMEDISYS HOSPICE CARE OF KENNESAW and 11 more from AMEDISYS HOSPICE, L.L.C. (GA, LA, MD, NJ, OH, RI, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=baa0b92f-abd0-4395-a033-f6ac40491370"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-08-14; Facilities: AMEDISYS HOSPICE CARE OF KENNESAW, AMEDISYS HOSPICE, BEACON HOSPICE, AN AMEDISYS COMPANY, AMEDISYS HOSPICE, MARIETTA HOME HEALTH AND HOSPICE, AN AMEDISYS PARTNER; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-unitedhealth-group-incorporated-2025-08-14</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8145be04-500a-49d1-b436-1f33d3282de6</id>
+    <title>GRACE HOLDCO LLC acquires GRACE HEALTHCARE SERVICES LLC from GRACE HS, LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8145be04-500a-49d1-b436-1f33d3282de6"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-11-04; Facilities: GRACE HEALTHCARE SERVICES LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-grace-holdco-llc-2025-11-04</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2a887fc3-4a60-481d-9b97-12ba381ee3e2</id>
+    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE and 8 more from ERIE WEST HOSPICE AND PALLIATIVE CARE, LTD.; HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (MI, MN, NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2a887fc3-4a60-481d-9b97-12ba381ee3e2"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE, HEARTLAND HOSPICE (SOUTHFIELD), HEARTLAND HOSPICE (ANN ARBOR), HEARTLAND HOSPICE (WEST BRANCH), HEARTLAND HOSPICE (MASON); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25e519fd-c996-4bcf-ab7a-ef71b2988197</id>
+    <title>FAMILY OF CARING AT TEANECK LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25e519fd-c996-4bcf-ab7a-ef71b2988197"/>
+    <updated>2026-11-02T15:22:28.497061+00:00</updated>
+    <summary>Effective 2026-10-30; Facilities: FAMILY OF CARING AT TEANECK LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9a4b0a25-a265-42c5-96c4-3d069d34fd15</id>
+    <title>THE CENTER FOR REHAB &amp; NURSING WASHINGTON TOWNSHIP — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9a4b0a25-a265-42c5-96c4-3d069d34fd15"/>
+    <updated>2026-10-26T17:06:43.336883+00:00</updated>
+    <summary>Effective 2026-10-21; Facilities: THE CENTER FOR REHAB &amp; NURSING WASHINGTON TOWNSHIP; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:84dae093-d20e-42d6-adf1-23df2440cb5c</id>
+    <title>COMPLETE CARE AT CLARK LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84dae093-d20e-42d6-adf1-23df2440cb5c"/>
+    <updated>2026-10-26T17:06:42.584557+00:00</updated>
+    <summary>Effective 2026-10-22; Facilities: COMPLETE CARE AT CLARK LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf522eda-f02c-48a1-8d6b-8b15f9dad6eb</id>
+    <title>FAMILY OF CARING AT PARK RIDGE LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf522eda-f02c-48a1-8d6b-8b15f9dad6eb"/>
+    <updated>2026-10-20T15:03:17.679256+00:00</updated>
+    <summary>Effective 2024-02-07; Facilities: FAMILY OF CARING AT PARK RIDGE LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:696b0fff-b177-4911-b821-b61e6d43d7be</id>
+    <title>FAMILY OF CARING AT PARK RIDGE LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=696b0fff-b177-4911-b821-b61e6d43d7be"/>
+    <updated>2026-10-20T15:03:17.142341+00:00</updated>
+    <summary>Effective 2024-09-18; Facilities: FAMILY OF CARING AT PARK RIDGE LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:55d13bed-e31e-4cb0-9e12-3ef085516f23</id>
+    <title>FAMILY OF CARING AT PARK RIDGE LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55d13bed-e31e-4cb0-9e12-3ef085516f23"/>
+    <updated>2026-10-20T15:03:16.623698+00:00</updated>
+    <summary>Effective 2022-06-30; Facilities: FAMILY OF CARING AT PARK RIDGE LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f3b156a8-3662-4306-8008-583a77df7461</id>
+    <title>COMPLETE CARE AT HAMILTON, LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f3b156a8-3662-4306-8008-583a77df7461"/>
+    <updated>2026-10-20T15:03:15.207871+00:00</updated>
+    <summary>Effective 2026-10-14; Facilities: COMPLETE CARE AT HAMILTON, LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3f17c186-45bb-4536-8d9a-26e40af5c216</id>
+    <title>5692 LLC acquires a facility in NJ from FOUNTAINS CCRC HOLDING LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3f17c186-45bb-4536-8d9a-26e40af5c216"/>
+    <updated>2026-10-19T21:19:57.555877+00:00</updated>
+    <summary>Effective 2024-12-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=315297&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:53f35ca2-3355-45fb-9513-b1ca7bccb6b7</id>
+    <title>TUCKERTON OPERATING, LLC acquires a facility in NJ from MEDFORD CONVALESCENT &amp; NURSING CENTER (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=53f35ca2-3355-45fb-9513-b1ca7bccb6b7"/>
+    <updated>2026-10-19T21:19:57.066277+00:00</updated>
+    <summary>Effective 2025-07-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=315176&amp;filter%5BEFFECTIVE+DATE%5D=2025-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0b426b5d-4c54-4fc2-807d-a1d961287781</id>
+    <title>FAMILY OF CARING AT PARK RIDGE LLC acquires a facility in NJ from 120-124 NOYES DRIVE OPERATING COMPANY LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0b426b5d-4c54-4fc2-807d-a1d961287781"/>
+    <updated>2026-10-19T21:19:57.057190+00:00</updated>
+    <summary>Effective 2025-04-09; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=315438&amp;filter%5BEFFECTIVE+DATE%5D=2025-04-09</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:49b674a8-d246-44d0-84c9-37414a605650</id>
+    <title>292 Applegarth Road Propco, LLC to acquire Cranbury Center from Cranbury RE, LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=49b674a8-d246-44d0-84c9-37414a605650"/>
+    <updated>2026-10-12T17:44:07.158316+00:00</updated>
+    <summary>Effective 2026-09-24; Facilities: Cranbury Center; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/documents/real-estate/cranbury-notice-of-real-property-transfer.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:29989205-af73-418f-9882-94267718f0f4</id>
+    <title>84 Cold Hill Road Propco, LLC to acquire Holly Manor Center from Holly Manor RE, LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=29989205-af73-418f-9882-94267718f0f4"/>
+    <updated>2026-10-12T17:44:07.149242+00:00</updated>
+    <summary>Effective 2026-09-24; Facilities: Holly Manor Center; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/documents/real-estate/holly-manor-notice-of-real-property-transfer.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5e0b15a0-2caa-483a-a1ac-fbf8a7b4df0c</id>
+    <title>54 Sharp Street Propco, LLC to acquire Millville Center from Millville RE, LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5e0b15a0-2caa-483a-a1ac-fbf8a7b4df0c"/>
+    <updated>2026-10-12T17:44:07.139940+00:00</updated>
+    <summary>Effective 2026-09-24; Facilities: Millville Center; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/documents/real-estate/millville-notice-of-real-property-transfer.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:03fe8369-43d6-4003-b3fb-685fa27ab466</id>
+    <title>North Cape Center Propco, LLC to acquire North Cape Center from North Cape RE, LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03fe8369-43d6-4003-b3fb-685fa27ab466"/>
+    <updated>2026-10-12T17:44:07.130450+00:00</updated>
+    <summary>Effective 2026-09-24; Facilities: North Cape Center; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/documents/real-estate/north-cape-notice-of-real-property-transfer.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f4b5b892-792c-4f3f-9d08-30adabf1c99f</id>
+    <title>COMPLETE CARE AT WEST CALDWELL LLC — acquisition financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f4b5b892-792c-4f3f-9d08-30adabf1c99f"/>
+    <updated>2026-10-02T15:21:41.836470+00:00</updated>
+    <summary>Effective 2023-06-27; Facilities: COMPLETE CARE AT WEST CALDWELL LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c3e560b2-fd0c-4153-9ed5-c30570f3ff67</id>
+    <title>10 Sterling Drive Opco acquires Accelerate Skilled Nursing and Rehab Piscataway (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c3e560b2-fd0c-4153-9ed5-c30570f3ff67"/>
+    <updated>2026-09-30T16:06:42.060727+00:00</updated>
+    <summary>Effective 2026-05-13; Facilities: Accelerate Skilled Nursing and Rehab Piscataway; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/certificate-need/ltc-transfer-ownership/public-hearing-notice-accelerate-skilled-nursing-and-rehab-piscataway.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:596a166b-4429-4035-8835-a14816b720b9</id>
+    <title>Cedar Grove Nursing and Rehabilitation acquires Alaris Health at Cedar Grove from CG Healthcare (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=596a166b-4429-4035-8835-a14816b720b9"/>
+    <updated>2026-09-30T16:06:42.046074+00:00</updated>
+    <summary>Effective 2026-06-09; Facilities: Alaris Health at Cedar Grove; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/certificate-need/ltc-transfer-ownership/cedar-grove-summary.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:64153281-f74d-4f63-8e79-c90f87b857d7</id>
+    <title>1417 Brace Road Opco acquires Silver Healthcare Center from The Silvercare (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=64153281-f74d-4f63-8e79-c90f87b857d7"/>
+    <updated>2026-09-30T16:06:42.032946+00:00</updated>
+    <summary>Effective 2026-07-07; Facilities: Silver Healthcare Center, Silver Specialty Care Center; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/certificate-need/ltc-transfer-ownership/silver-healthcare-center-application.pdf#page=7</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d34fc92d-cb54-4e40-b4b1-96c2bf299e61</id>
+    <title>Harrogate Village, Inc acquires Harrogate from Harrogate Incorporated (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d34fc92d-cb54-4e40-b4b1-96c2bf299e61"/>
+    <updated>2026-09-30T15:53:29.297235+00:00</updated>
+    <summary>Effective 2025-11-04; Facilities: Harrogate; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/documents/real-estate/Harrogate-Real-Estate-Posting-Summary.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0ff4b8de-ce7d-4c45-8ffe-ee90cfad8be3</id>
+    <title>Troy Hill Propco LLC acquires Troy Hills Center from Troy NH, LLC and Troy 1997 LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0ff4b8de-ce7d-4c45-8ffe-ee90cfad8be3"/>
+    <updated>2026-09-30T15:53:29.279162+00:00</updated>
+    <summary>Effective 2026-02-17; Facilities: Troy Hills Center; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/documents/real-estate/troy-hills-transfer-of-real-estate.pdf#page=5</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b9d368de-be2f-4b9f-9fb7-266a3ed4dd6d</id>
+    <title>Wayne Garden Realty Group LLC acquires Atrium Post Acute Care of Wayneview from Wayneview Realty, LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b9d368de-be2f-4b9f-9fb7-266a3ed4dd6d"/>
+    <updated>2026-09-30T15:53:29.255566+00:00</updated>
+    <summary>Effective 2026-02-26; Facilities: Atrium Post Acute Care of Wayneview; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/documents/real-estate/avalon-rehab-transfer-summary.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:90d1844f-890f-4a27-80e8-be32bf572961</id>
+    <title>103 Pleasant Valley Way SNF Realty LLC acquires Green Hill from Valley Hill Properties, LLC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=90d1844f-890f-4a27-80e8-be32bf572961"/>
+    <updated>2026-09-30T15:53:29.233958+00:00</updated>
+    <summary>Effective 2026-06-02; Facilities: Green Hill; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/documents/real-estate/6-2-26-green-hill-revised-real-property-notice-packet.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cac04f4b-c812-447f-a11f-047c46c6f85c</id>
+    <title>1120 Alps Road Realty LLC acquires Alps at Wayne Rehab &amp; Care Center (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cac04f4b-c812-447f-a11f-047c46c6f85c"/>
+    <updated>2026-09-30T15:52:08.676260+00:00</updated>
+    <summary>Effective 2026-06-05; Facilities: Alps at Wayne Rehab &amp; Care Center; Source: New Jersey DOH Long-Term Care Transfer of Ownership; Source link: https://www.nj.gov/health/healthfacilities/documents/real-estate/real-estate-application-summary-alps-at-wayne-2026-09-15.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1ea3dc3d-21b8-491a-bce2-9ce7f72c25f4</id>
+    <title>LAKELAND NURSING &amp; REHAB — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1ea3dc3d-21b8-491a-bce2-9ce7f72c25f4"/>
+    <updated>2026-09-22T15:15:15.096060+00:00</updated>
+    <summary>Effective 2026-09-09; Facilities: LAKELAND NURSING &amp; REHAB; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c1b5f7d0-5b23-48a4-82aa-57d4378dc2b1</id>
+    <title>ALLENDALE REHABILITATION AND HEALTHCARE CENTER — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c1b5f7d0-5b23-48a4-82aa-57d4378dc2b1"/>
+    <updated>2026-09-22T15:15:14.574948+00:00</updated>
+    <summary>Effective 2026-09-09; Facilities: ALLENDALE REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3812c1fa-6414-48a9-9c14-ad5ffd3a4aa1</id>
+    <title>Montclair Care Center — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3812c1fa-6414-48a9-9c14-ad5ffd3a4aa1"/>
+    <updated>2026-09-22T15:15:13.536915+00:00</updated>
+    <summary>Effective 2026-07-09; Facilities: Montclair Care Center; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b988fc55-a4be-4468-846d-dfcbf1139f7a</id>
+    <title>COMPLETE CARE AT MADISON, LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b988fc55-a4be-4468-846d-dfcbf1139f7a"/>
+    <updated>2026-09-22T15:15:13.042925+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: COMPLETE CARE AT MADISON, LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:930247d1-81f4-41ba-ab83-a8eb8bd9c0a9</id>
+    <title>CLOVER REST HOME — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=930247d1-81f4-41ba-ab83-a8eb8bd9c0a9"/>
+    <updated>2026-09-22T15:15:12.524222+00:00</updated>
+    <summary>Effective 2026-06-11; Facilities: CLOVER REST HOME; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:464a1c01-50a7-4e79-9b93-df131ecc5ac7</id>
+    <title>CARNEGIE POST ACUTE CARE AT PRINCETON LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=464a1c01-50a7-4e79-9b93-df131ecc5ac7"/>
+    <updated>2026-09-22T15:15:11.827210+00:00</updated>
+    <summary>Effective 2026-06-01; Facilities: CARNEGIE POST ACUTE CARE AT PRINCETON LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c8238581-36ba-483e-a4de-602374596846</id>
+    <title>EXCEL CARE AT THE PINES — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c8238581-36ba-483e-a4de-602374596846"/>
+    <updated>2026-09-22T15:15:11.363138+00:00</updated>
+    <summary>Effective 2026-05-29; Facilities: EXCEL CARE AT THE PINES; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7e835b78-006e-4feb-9400-c43b16bcc46e</id>
+    <title>COMPLETE CARE AT MONMOUTH, LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7e835b78-006e-4feb-9400-c43b16bcc46e"/>
+    <updated>2026-09-22T15:15:10.870143+00:00</updated>
+    <summary>Effective 2026-05-04; Facilities: COMPLETE CARE AT MONMOUTH, LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5b1ad83b-fb37-4e1a-9b8d-c70d044be642</id>
+    <title>MOHAWK MEADOWS — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5b1ad83b-fb37-4e1a-9b8d-c70d044be642"/>
+    <updated>2026-09-22T15:15:10.539229+00:00</updated>
+    <summary>Effective 2026-04-02; Facilities: MOHAWK MEADOWS; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:aa1e7195-1739-4380-a872-ba924b42a03f</id>
+    <title>BELLE CARE NURSING AND REHABILITATION CENTER — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aa1e7195-1739-4380-a872-ba924b42a03f"/>
+    <updated>2026-09-22T15:15:09.987509+00:00</updated>
+    <summary>Effective 2026-03-31; Facilities: BELLE CARE NURSING AND REHABILITATION CENTER; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7b420d0c-387a-44ec-bfc8-a863b60f86d5</id>
+    <title>EXCEL CARE AT DOVER — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7b420d0c-387a-44ec-bfc8-a863b60f86d5"/>
+    <updated>2026-09-22T15:15:09.396545+00:00</updated>
+    <summary>Effective 2026-03-23; Facilities: EXCEL CARE AT DOVER; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5337a23f-a3bc-4ed7-a3ad-361fe1cd55b5</id>
+    <title>FAMILY OF CARING AT TEANECK LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5337a23f-a3bc-4ed7-a3ad-361fe1cd55b5"/>
+    <updated>2026-09-22T15:15:08.834081+00:00</updated>
+    <summary>Effective 2026-03-19; Facilities: FAMILY OF CARING AT TEANECK LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2da7e696-8bcf-40e0-929f-440f194ee847</id>
+    <title>NEW VISTA NURSING &amp; REHABILITATION CTR — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2da7e696-8bcf-40e0-929f-440f194ee847"/>
+    <updated>2026-09-22T15:15:08.465818+00:00</updated>
+    <summary>Effective 2026-03-09; Facilities: NEW VISTA NURSING &amp; REHABILITATION CTR; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b16e6f7-1c5b-4533-9331-fcffee84ea5b</id>
+    <title>MOUNTAINSIDE NURSING AND REHAB BHC OPERATIONS LLC — UCC-1 financing (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b16e6f7-1c5b-4533-9331-fcffee84ea5b"/>
+    <updated>2026-09-22T15:15:07.828686+00:00</updated>
+    <summary>Effective 2026-02-20; Facilities: MOUNTAINSIDE NURSING AND REHAB BHC OPERATIONS LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
+  </entry>
+</feed>

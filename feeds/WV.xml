@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (WV)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=WV"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WV.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WV</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:2023a268-f16a-43cf-8c9d-8ec6c1d4e28b</id>
+    <title>Sale of Wvuhs Home Care · Buyer not disclosed (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2023a268-f16a-43cf-8c9d-8ec6c1d4e28b"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-01-01; Facilities: Wvuhs Home Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-511502-2021-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e291176d-5122-461b-a8b1-f95b919ce674</id>
+    <title>Sale of Journey Hospice · Buyer not disclosed (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e291176d-5122-461b-a8b1-f95b919ce674"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-10-01; Facilities: Journey Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-511510-2020-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:96a0362f-dbdb-46f2-8a91-8eaca4267a36</id>
+    <title>WHEELING REHABILITATION AND HEALTHCARE CENTER LLC acquires SENECA REHABILITATION HOSPITAL from GUARDIAN ELDER CARE AT WHEELING LLC (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=96a0362f-dbdb-46f2-8a91-8eaca4267a36"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2024-04-09; Facilities: SENECA REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-513025-2024-04-09</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9979a6b0-eb82-4b12-8a17-2968d23675ed</id>
+    <title>AMEDISYS HOLDING LLC acquires AMEDISYS HOSPICE OF BLUEFIELD (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9979a6b0-eb82-4b12-8a17-2968d23675ed"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-08-14; Facilities: AMEDISYS HOSPICE OF BLUEFIELD; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-amedisys-holding-llc-2025-08-14</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3822094f-340a-4e7f-931f-e379a37e1575</id>
+    <title>Omega Healthcare Investors to sell 6 facilities in WV · Buyer not disclosed (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3822094f-340a-4e7f-931f-e379a37e1575"/>
+    <updated>2026-11-30T17:15:01.000458+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/omegas-gourmand-sees-nursing-home-sector-investments-as-long-term-secular-plays-amid-communicare-divestments/#:~:text=Omega%20Healthcare%20Investors</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c245f99-9430-4f1d-9a91-fc150314e587</id>
+    <title>ADORATION HOSPICE CARE ACQUISITIONS, LLC acquires ADORATION HOSPICE and 1 more from WEST VIRGINIA HEALTH CARE GROUP, LLC (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c245f99-9430-4f1d-9a91-fc150314e587"/>
+    <updated>2026-11-23T15:17:36.066367+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: ADORATION HOSPICE, ADORATION HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-adoration-hospice-care-acquisitions-llc-2025-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f8179b2-df60-4349-97f0-1d5a1c74b266</id>
+    <title>Elizabeth West Virginia Realco, LLC — UCC-1 financing (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f8179b2-df60-4349-97f0-1d5a1c74b266"/>
+    <updated>2026-11-02T16:56:45.137829+00:00</updated>
+    <summary>Effective 2025-09-29; Facilities: Elizabeth West Virginia Realco, LLC; Source: State UCC-1 Filings; Source link: https://apps.wv.gov/SOS/UCC/Search</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5763f8fd-ea53-440a-8392-0e64cef24f87</id>
+    <title>EWV Holdings, LLC — UCC-1 financing (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5763f8fd-ea53-440a-8392-0e64cef24f87"/>
+    <updated>2026-11-02T16:56:45.035248+00:00</updated>
+    <summary>Effective 2025-09-29; Facilities: EWV Holdings, LLC; Source: State UCC-1 Filings; Source link: https://apps.wv.gov/SOS/UCC/Search</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:aab681d3-5cca-489e-a344-d589adad44f2</id>
+    <title>Fairmont Rehabilitation and Healthcare Center LLC — acquisition financing (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aab681d3-5cca-489e-a344-d589adad44f2"/>
+    <updated>2026-11-02T16:56:45.025667+00:00</updated>
+    <summary>Effective 2025-05-19; Facilities: Fairmont Rehabilitation and Healthcare Center LLC; Source: State UCC-1 Filings; Source link: https://apps.wv.gov/SOS/UCC/Search</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c96a4042-078d-4547-90c7-ccc0313eedf6</id>
+    <title>Sale of a facility in WV to a publicly traded REIT that already owns a nearby community (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c96a4042-078d-4547-90c7-ccc0313eedf6"/>
+    <updated>2026-10-07T17:52:49.500603+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://seniorhousingnews.com/2026/07/16/senior-living-dealbook-brookdale-announces-acquisition-health-wave-partners-acquires-florida-community/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a89f3ae3-fc9d-45dc-8ee2-444338e21bf4</id>
+    <title>CORTLAND ACRES SNF OPERATIONS LLC acquires a facility in WV from CORTLAND ACRES ASSOCIATION INC (WV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a89f3ae3-fc9d-45dc-8ee2-444338e21bf4"/>
+    <updated>2026-09-22T15:57:24.524456+00:00</updated>
+    <summary>Effective 2024-11-12; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=515063&amp;filter%5BEFFECTIVE+DATE%5D=2024-11-12</summary>
+  </entry>
+</feed>

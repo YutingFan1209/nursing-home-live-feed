@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (NY)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NY"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NY.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NY</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:6d436bd5-1ca3-4a16-b42f-e4f162d07abf</id>
+    <title>Pawling SNF LLC to acquire The Grand Rehabilitation and Nursing at Pawling from The Center for Rehabilitation and Healthcare at Dutchess, LLC (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d436bd5-1ca3-4a16-b42f-e4f162d07abf"/>
+    <updated>2026-12-01T17:37:11.186550+00:00</updated>
+    <summary>Facilities: The Grand Rehabilitation and Nursing at Pawling; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262209</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8d66beaa-b4c2-42bc-95e9-9f1fbdb237e5</id>
+    <title>ARNOT OGDEN MEDICAL CENTER acquires a facility in NY from ST. JOSEPH'S HOSPITAL (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8d66beaa-b4c2-42bc-95e9-9f1fbdb237e5"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2019-03-01; Facilities: ARNOT OGDEN MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-33T090-2019-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ce927c86-18d5-4a08-9382-6ceccbb989db</id>
+    <title>CLRNC Operating acquires Clinton Rehabilitation and Nursing Center from Clinton County (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ce927c86-18d5-4a08-9382-6ceccbb989db"/>
+    <updated>2026-11-30T17:20:54.068169+00:00</updated>
+    <summary>Facilities: Clinton Rehabilitation and Nursing Center; $5.50M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-172-bed-denver-portfolio-sold-with-new-ensign-lease-80-bed-ny-facility-completes-sale/#:~:text=Clinton%20Rehabilitation%20and%20Nursing%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:955096fd-d957-4e52-bba5-073b59049d1c</id>
+    <title>Control change at Wartburg Mount Vernon campus (ArchCare) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=955096fd-d957-4e52-bba5-073b59049d1c"/>
+    <updated>2026-11-30T17:18:43.002343+00:00</updated>
+    <summary>Facilities: Wartburg Mount Vernon campus; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/02/as-medicaid-falls-short-for-nursing-homes-some-providers-turn-to-integration-over-selling-or-closing/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:97e48d34-bafb-47d5-b430-2f378fdb6597</id>
+    <title>Excelsior Group acquires Union Plaza Care Center from Marx Development Group (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97e48d34-bafb-47d5-b430-2f378fdb6597"/>
+    <updated>2026-11-30T17:16:54.846128+00:00</updated>
+    <summary>Facilities: Union Plaza Care Center; $75.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-ny-nursing-home-sells-for-75m-selectis-selling-2-facilities-to-journey-for-15-7m/#:~:text=Union%20Plaza%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0443822f-a602-4520-91d1-6c86debcdf50</id>
+    <title>MONTICELLOAM finances acquisition of a facility in NY (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0443822f-a602-4520-91d1-6c86debcdf50"/>
+    <updated>2026-11-30T17:16:21.749070+00:00</updated>
+    <summary>$84.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-new-york-nursing-home-receives-84m-in-financing/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e6cdd4d5-364a-4a59-a5e4-7d025e00050c</id>
+    <title>Sale of a facility in NY (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e6cdd4d5-364a-4a59-a5e4-7d025e00050c"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>$7.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9c686905-bf56-460c-a558-4f926de3aef9</id>
+    <title>200th Seventh SNF Realty acquires Ellicott Center from Waterfront Land Associates (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9c686905-bf56-460c-a558-4f926de3aef9"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>Facilities: Ellicott Center; $21.43M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/#:~:text=Ellicott%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:03a98d47-a800-4bd9-bdc7-49b9312fbe8f</id>
+    <title>Kirkhaven SNF OPCO,  LLC acquires Kirkhaven Nursing &amp; Rehab from Kirkhaven Nursing &amp; Rehab (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03a98d47-a800-4bd9-bdc7-49b9312fbe8f"/>
+    <updated>2026-11-30T15:35:52.355757+00:00</updated>
+    <summary>Facilities: Kirkhaven Nursing &amp; Rehab; Source: New York DOH Health Facility List (HFIS); Source link: https://health.data.ny.gov/Health/Health-Facility-General-Information/vn5v-hh5r#licensee-335668-kirkhaven-snf-opco</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:89453290-d01c-44bf-91cc-be1803acd52c</id>
+    <title>Infinite Care and Emerald Group acquires Holliswood Center for Rehabilitation and Healthcare from Hollis Real Estate (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=89453290-d01c-44bf-91cc-be1803acd52c"/>
+    <updated>2026-11-25T14:27:04.799442+00:00</updated>
+    <summary>Facilities: Holliswood Center for Rehabilitation and Healthcare; $88.50M; $66.40M financing; Source: Google Alerts — Nursing Home Acquisition; Source link: https://commercialobserver.com/2026/11/nursing-homes-sale-infinite-care-emerald-group/#:~:text=Holliswood%20Center%20for%20Rehabilitation%20and%20Healthcare</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3ec361df-a35b-4d75-8d86-acafed4a1074</id>
+    <title>DELMAR SNF OPERATIONS ASSOCIATES, LLC — acquisition financing (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3ec361df-a35b-4d75-8d86-acafed4a1074"/>
+    <updated>2026-11-23T16:46:50.284092+00:00</updated>
+    <summary>Effective 2025-08-05; Facilities: DELMAR SNF OPERATIONS ASSOCIATES, LLC; Source: State UCC-1 Filings; Source link: https://ucc-efiling.dos.ny.gov/OnlineUCCSearch/OnlineLienInformation?lienId=3835082</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5be2a3ad-8bab-40cc-be50-c40bb8e75aeb</id>
+    <title>CFG finances acquisition of 3 facilities in NY (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5be2a3ad-8bab-40cc-be50-c40bb8e75aeb"/>
+    <updated>2026-11-19T16:54:53.707581+00:00</updated>
+    <summary>Effective 2026-09-01; $16.60M financing; Source: Google Alerts (Gmail); Source link: https://i95business.com/releases/8312</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:79da1265-d2af-4888-be19-95b5c8af4551</id>
+    <title>Beach Tree Operations to acquire Beechtree Center for Rehabilitation and Nursing from Btrnc (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=79da1265-d2af-4888-be19-95b5c8af4551"/>
+    <updated>2026-11-16T18:16:53.950257+00:00</updated>
+    <summary>Effective 2026-12-17; Facilities: Beechtree Center for Rehabilitation and Nursing; $10.50M; Source: New York PHHPC Nursing Home Establishment Approvals; Source link: https://www.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-11-19/docs/agenda.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8e97e442-245f-4687-b6bc-f03861a5d5d2</id>
+    <title>Elizabeth NY SNF Operations to acquire Elizabeth Church Manor Nursing Home from UMH Ecm (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8e97e442-245f-4687-b6bc-f03861a5d5d2"/>
+    <updated>2026-11-16T18:16:53.933881+00:00</updated>
+    <summary>Effective 2026-12-17; Facilities: Elizabeth Church Manor Nursing Home, Silver Springs at Binghamton Center for Rehabilitation and Healthcare, St. Louise Manor; $12.75M; $10.95M financing; Source: New York PHHPC Nursing Home Establishment Approvals; Source link: https://www.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-11-19/docs/agenda.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8908c80c-ecae-404d-a6aa-5063db68f319</id>
+    <title>Surf Acquisition I to acquire Saints Joachim &amp; Anne Nursing and Rehabilitation Center from Saints Joachim and Anne Nursing and Rehabilitation Center (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8908c80c-ecae-404d-a6aa-5063db68f319"/>
+    <updated>2026-11-16T18:16:53.919072+00:00</updated>
+    <summary>Effective 2026-12-17; Facilities: Saints Joachim &amp; Anne Nursing and Rehabilitation Center, Boardwalk Nursing and Rehabilitation Center; $42.50M; $35.02M financing; Source: New York PHHPC Nursing Home Establishment Approvals; Source link: https://www.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-11-19/docs/agenda.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2bfa8d90-eaef-4395-b7f1-d388fe78cb7d</id>
+    <title>Bay Shore OPCO LLC to acquire Sunrise Manor Center for Nursing and Rehabilitation from Sunrise Manor Nursing Home, Inc (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2bfa8d90-eaef-4395-b7f1-d388fe78cb7d"/>
+    <updated>2026-11-12T14:45:45.443502+00:00</updated>
+    <summary>Facilities: Sunrise Manor Center for Nursing and Rehabilitation; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262177</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3f327a23-bea7-4bdb-a0ef-593f2bc236e3</id>
+    <title>SEABURY ASSOCIATES, L.P. — UCC-1 financing (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3f327a23-bea7-4bdb-a0ef-593f2bc236e3"/>
+    <updated>2026-11-11T16:16:37.948818+00:00</updated>
+    <summary>Effective 2026-04-01; Facilities: SEABURY ASSOCIATES, L.P.; Source: State UCC-1 Filings; Source link: https://ucc-efiling.dos.ny.gov/OnlineUCCSearch/OnlineLienInformation?lienId=2143769</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:037ccd9e-bcfa-4884-9ba5-a9b3f473d001</id>
+    <title>TN3 OPCO HOLDINGS LLC — UCC-1 financing (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=037ccd9e-bcfa-4884-9ba5-a9b3f473d001"/>
+    <updated>2026-11-11T16:16:37.435835+00:00</updated>
+    <summary>Effective 2024-12-06; Facilities: TN3 OPCO HOLDINGS LLC; Source: State UCC-1 Filings; Source link: https://ucc-efiling.dos.ny.gov/OnlineUCCSearch/OnlineLienInformation?lienId=3697520</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:915b7357-dfd1-4a3b-abf0-dd7419afbbe2</id>
+    <title>NATIONAL HEALTH CARE ASSOCIATES, INC. — UCC-1 financing (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=915b7357-dfd1-4a3b-abf0-dd7419afbbe2"/>
+    <updated>2026-11-11T16:16:36.425239+00:00</updated>
+    <summary>Effective 2024-01-05; Facilities: NATIONAL HEALTH CARE ASSOCIATES, INC.; Source: State UCC-1 Filings; Source link: https://ucc-efiling.dos.ny.gov/OnlineUCCSearch/OnlineLienInformation?lienId=3562285</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:181090ab-236a-460a-bb66-487a8be47799</id>
+    <title>NATIONAL HEALTHCARE ASSOCIATES, INC. — UCC-1 financing (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=181090ab-236a-460a-bb66-487a8be47799"/>
+    <updated>2026-11-11T16:16:35.305080+00:00</updated>
+    <summary>Effective 2022-04-14; Facilities: NATIONAL HEALTHCARE ASSOCIATES, INC.; Source: State UCC-1 Filings; Source link: https://ucc-efiling.dos.ny.gov/OnlineUCCSearch/OnlineLienInformation?lienId=1337435</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c4907839-6275-4327-a3e4-0773a78fda12</id>
+    <title>FM REALTY COMPANY OF NEW YORK, LLC — UCC-1 financing (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4907839-6275-4327-a3e4-0773a78fda12"/>
+    <updated>2026-11-11T16:16:34.292542+00:00</updated>
+    <summary>Effective 2016-11-25; Facilities: FM REALTY COMPANY OF NEW YORK, LLC; Source: State UCC-1 Filings; Source link: https://ucc-efiling.dos.ny.gov/OnlineUCCSearch/OnlineLienInformation?lienId=2486649</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7ba2fcf2-5c44-4aa2-a899-82c890606b15</id>
+    <title>MOSHE DOVID GOLDSTEIN — UCC-1 financing (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ba2fcf2-5c44-4aa2-a899-82c890606b15"/>
+    <updated>2026-11-11T16:16:32.609148+00:00</updated>
+    <summary>Effective 2025-08-05; Facilities: DELMAR CENTER FOR REHABILITATION AND NURSING, GOLDEN HILL NURSING AND REHABILITATION CENTER; Source: State UCC-1 Filings; Source link: https://ucc-efiling.dos.ny.gov/OnlineUCCSearch/OnlineLienInformation?lienId=3775177</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:86838343-f9f4-4b28-aff5-a28f0891e77e</id>
+    <title>PALMER AVENUE SNF OPERATIONS HOLDINGS LLC acquires Sarah Neuman Center for Rehabilitation and Nursing (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=86838343-f9f4-4b28-aff5-a28f0891e77e"/>
+    <updated>2026-11-11T13:40:54.914515+00:00</updated>
+    <summary>Effective 2025-08-04; Facilities: Sarah Neuman Center for Rehabilitation and Nursing; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=335296&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=PALMER+AVENUE+SNF+OPERATIONS+HOLDINGS+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2a7c070a-965f-4c54-88a1-930d79c6b28b</id>
+    <title>Amsterdam Operations Associates, LLC d/b/a Amsterdam Center for Rehabilitation and Nursing to acquire Amsterdam Nursing Home Corp (1992) from Amsterdam Nursing Home Corporation (1992) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2a7c070a-965f-4c54-88a1-930d79c6b28b"/>
+    <updated>2026-11-09T19:18:14.773083+00:00</updated>
+    <summary>Facilities: Amsterdam Nursing Home Corp (1992); Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262161</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8cfe34a7-eefd-4359-9101-9dbf246c8d9c</id>
+    <title>Control change at Rego Park Nursing Home (Rego Park Nursing Home Ltd) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8cfe34a7-eefd-4359-9101-9dbf246c8d9c"/>
+    <updated>2026-11-09T19:18:14.769111+00:00</updated>
+    <summary>Facilities: Rego Park Nursing Home; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262151</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:08bbeed0-82b6-4c76-a185-8898171f58ef</id>
+    <title>Rockaway OPCO LLC to acquire Premier Nursing and Rehab Center of Far Rockaway from New Surfside Nursing Home, LLC (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08bbeed0-82b6-4c76-a185-8898171f58ef"/>
+    <updated>2026-11-09T19:18:14.758764+00:00</updated>
+    <summary>Facilities: Premier Nursing and Rehab Center of Far Rockaway; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262138</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:46cfb68d-afab-437d-b871-e98fc347e60a</id>
+    <title>Control change at Latta Road Nursing Home East (Latta Road Nursing Home East, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46cfb68d-afab-437d-b871-e98fc347e60a"/>
+    <updated>2026-11-09T19:18:14.754589+00:00</updated>
+    <summary>Facilities: Latta Road Nursing Home East; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262086</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2fdc3c85-db41-4c29-acd7-ec6a4dc8a04f</id>
+    <title>Control change at Latta Road Nursing Home West (Latta Road Nursing Home West, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2fdc3c85-db41-4c29-acd7-ec6a4dc8a04f"/>
+    <updated>2026-11-09T19:18:14.750118+00:00</updated>
+    <summary>Facilities: Latta Road Nursing Home West; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262087</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bec8b679-e129-4b5d-a2ce-737ce15ef1a2</id>
+    <title>Control change at Penfield Place (Penfield Place, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bec8b679-e129-4b5d-a2ce-737ce15ef1a2"/>
+    <updated>2026-11-09T19:18:14.745795+00:00</updated>
+    <summary>Facilities: Penfield Place; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262088</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a14b384f-7970-4cbd-b332-d13a67e8a38e</id>
+    <title>Control change at Seneca Nursing &amp; Rehabilitation Center (Seneca Nursing and Rehabilitation Center, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a14b384f-7970-4cbd-b332-d13a67e8a38e"/>
+    <updated>2026-11-09T19:18:14.741469+00:00</updated>
+    <summary>Facilities: Seneca Nursing &amp; Rehabilitation Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262089</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2f436af9-55e1-48f0-9948-cc0ef1ae5d75</id>
+    <title>Control change at The Brightonian (The Brightonian, Inc) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2f436af9-55e1-48f0-9948-cc0ef1ae5d75"/>
+    <updated>2026-11-09T19:18:14.736986+00:00</updated>
+    <summary>Facilities: The Brightonian; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262090</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d9c58775-d713-4abf-aa09-6de0463e97cb</id>
+    <title>Control change at The Hurlbut (The Hurlbut, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d9c58775-d713-4abf-aa09-6de0463e97cb"/>
+    <updated>2026-11-09T19:18:14.733231+00:00</updated>
+    <summary>Facilities: The Hurlbut; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262091</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c8660807-cdbd-4099-acba-babba6461d54</id>
+    <title>Control change at Woodside Manor Nursing Home (Woodside Manor Nursing Home Inc) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c8660807-cdbd-4099-acba-babba6461d54"/>
+    <updated>2026-11-09T19:18:14.728939+00:00</updated>
+    <summary>Facilities: Woodside Manor Nursing Home; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262092</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7910b947-1814-4bc1-bcd9-43e7c227e6de</id>
+    <title>Control change at Avon Nursing Home (Avon Nursing Home, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7910b947-1814-4bc1-bcd9-43e7c227e6de"/>
+    <updated>2026-11-09T19:18:14.724611+00:00</updated>
+    <summary>Facilities: Avon Nursing Home; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262081</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b5191ecf-ecb7-40c1-be52-96d6cd61245e</id>
+    <title>Control change at Newark Manor Nursing Home (Newark Manor Nursing Home Inc) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b5191ecf-ecb7-40c1-be52-96d6cd61245e"/>
+    <updated>2026-11-09T19:18:14.720574+00:00</updated>
+    <summary>Facilities: Newark Manor Nursing Home; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262082</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:50a242ad-cab6-4e57-9473-9e38f04b785f</id>
+    <title>Control change at Conesus Lake Nursing Home (Conesus Lake Nursing Home, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=50a242ad-cab6-4e57-9473-9e38f04b785f"/>
+    <updated>2026-11-09T19:18:14.716328+00:00</updated>
+    <summary>Facilities: Conesus Lake Nursing Home; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262083</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bcf31052-c427-44f4-b854-b9e159e3519d</id>
+    <title>Control change at Hamilton Manor Nursing Home (Hamilton Manor Nursing Home, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bcf31052-c427-44f4-b854-b9e159e3519d"/>
+    <updated>2026-11-09T19:18:14.711653+00:00</updated>
+    <summary>Facilities: Hamilton Manor Nursing Home; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262085</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8e36c0af-1d6d-4123-be73-1c849a8ba575</id>
+    <title>CC Allegany LLC acquires Absolut Center for Nursing and Rehabilitation at Allegany from Absolut Center for Nursing and Rehabilitation at Allegany, LLC (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8e36c0af-1d6d-4123-be73-1c849a8ba575"/>
+    <updated>2026-11-09T19:18:14.701575+00:00</updated>
+    <summary>Facilities: Absolut Center for Nursing and Rehabilitation at Allegany; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262037</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:068c7366-0ac6-4d97-aac4-792c7afd02e1</id>
+    <title>CC Aurora Park LLC acquires Absolut Center for Nursing and Rehabilitation at Aurora Park from Absolut Center for Nursing and Rehabilitation at Aurora Park, LLC (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=068c7366-0ac6-4d97-aac4-792c7afd02e1"/>
+    <updated>2026-11-09T19:18:14.691192+00:00</updated>
+    <summary>Facilities: Absolut Center for Nursing and Rehabilitation at Aurora Park; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262038</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:05cc5f19-537c-4953-bf5c-78b7a2ee5ad6</id>
+    <title>CC Gasport LLC acquires Absolut Center for Nursing and Rehabilitation at Gasport from Absolut Center for Nursing and Rehabilitation at Gasport, LLC (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=05cc5f19-537c-4953-bf5c-78b7a2ee5ad6"/>
+    <updated>2026-11-09T19:18:14.680937+00:00</updated>
+    <summary>Effective 2026-07-30; Facilities: Absolut Center for Nursing and Rehabilitation at Gasport; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262039</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:53a95f63-f07f-4306-980e-320cc93de6b4</id>
+    <title>CC Three Rivers LLC acquires Absolut Center for Nursing and Rehabilitation at Three Rivers from Absolut Center for Nursing and Rehabilitation at Three Rivers, LLC (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=53a95f63-f07f-4306-980e-320cc93de6b4"/>
+    <updated>2026-11-09T19:18:14.670438+00:00</updated>
+    <summary>Facilities: Absolut Center for Nursing and Rehabilitation at Three Rivers; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=262040</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:053ed9f8-9a4d-462f-a2c2-3fc116eb67f3</id>
+    <title>Sayville Acquisition I LLC acquires Good Samaritan Nursing and Rehabilitation Care Center from Good Samaritan Hospital Medical Center (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=053ed9f8-9a4d-462f-a2c2-3fc116eb67f3"/>
+    <updated>2026-11-09T19:18:14.659499+00:00</updated>
+    <summary>Facilities: Good Samaritan Nursing and Rehabilitation Care Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261289</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd52d12b-18f4-4c32-bce6-2d5ce7025f6f</id>
+    <title>West Islip Acquisition I LLC acquires Our Lady of Consolation Nursing and Rehabilitative Care Center from Our Lady of Consolation Geriatric Care Center (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd52d12b-18f4-4c32-bce6-2d5ce7025f6f"/>
+    <updated>2026-11-09T19:18:14.648993+00:00</updated>
+    <summary>Facilities: Our Lady of Consolation Nursing and Rehabilitative Care Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261290</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:51154dcb-0995-4478-a768-255d1ceff2cf</id>
+    <title>Smithtown Acquisition I LLC acquires St Catherine of Siena Nursing and Rehabilitation Care Center from Catholic Health System of Long Island, Inc. (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=51154dcb-0995-4478-a768-255d1ceff2cf"/>
+    <updated>2026-11-09T19:18:14.637532+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: St Catherine of Siena Nursing and Rehabilitation Care Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261291</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c54175aa-bc75-47bc-a166-3afa88dc7d5b</id>
+    <title>Control change at Elcor Nursing and Rehabilitation Center (Elcor Operating Company, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c54175aa-bc75-47bc-a166-3afa88dc7d5b"/>
+    <updated>2026-11-09T19:18:14.632331+00:00</updated>
+    <summary>Facilities: Elcor Nursing and Rehabilitation Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261272</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9414eeb5-5743-424a-870d-62c534c8e3f0</id>
+    <title>Chap Home Acquisition I LLC acquires Chapin Home for the Aging from Chapin Home for the Aging (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9414eeb5-5743-424a-870d-62c534c8e3f0"/>
+    <updated>2026-11-09T19:18:14.621384+00:00</updated>
+    <summary>Facilities: Chapin Home for the Aging; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261273</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ed17dd1b-8682-424e-ad37-46e562b47d94</id>
+    <title>Washington Heights Acquisition I LLC acquires Isabella Geriatric Center from Isabella Geriatric Center Inc (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ed17dd1b-8682-424e-ad37-46e562b47d94"/>
+    <updated>2026-11-09T19:18:14.610607+00:00</updated>
+    <summary>Facilities: Isabella Geriatric Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261211</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:65537e60-2790-4903-b89d-ef7d6230f401</id>
+    <title>Control change at Pinnacle Multicare Nursing and Rehabilitation Center (Bay Park Center for Nursing and Rehabilitation, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=65537e60-2790-4903-b89d-ef7d6230f401"/>
+    <updated>2026-11-09T19:18:14.605722+00:00</updated>
+    <summary>Facilities: Pinnacle Multicare Nursing and Rehabilitation Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261126</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e318893d-7444-4125-bc73-9ebc019a3718</id>
+    <title>The Fort Nursing and Rehabilitation to acquire Fort Hudson Nursing Center from Fort Hudson Nursing Center (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e318893d-7444-4125-bc73-9ebc019a3718"/>
+    <updated>2026-11-09T19:18:14.594223+00:00</updated>
+    <summary>Effective 2026-12-17; Facilities: Fort Hudson Nursing Center, The Fort Nursing and Rehabilitation; $10.00M; Source: New York PHHPC Nursing Home Establishment Approvals; Source link: https://www.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-11-19/docs/agenda.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ad6f05e0-fa25-43b9-8669-8be403a1ccf5</id>
+    <title>Control change at Beacon Rehabilitation and Nursing Center (OPOP, LLC) (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ad6f05e0-fa25-43b9-8669-8be403a1ccf5"/>
+    <updated>2026-11-09T19:18:14.589561+00:00</updated>
+    <summary>Facilities: Beacon Rehabilitation and Nursing Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261083</summary>
+  </entry>
+</feed>

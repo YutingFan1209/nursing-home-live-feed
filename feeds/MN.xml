@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (MN)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MN"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MN.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MN</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:cf9557e2-6215-4362-8303-b8cbadb5ad08</id>
+    <title>Sale of Mayo Clinic Health System - Albert Lea · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf9557e2-6215-4362-8303-b8cbadb5ad08"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Albert Lea; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241534-2021-10-04</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a1915f3f-985a-42b4-a7f4-b9b75a2bfef7</id>
+    <title>Sale of Mayo Clinic Health System - Red Wing Hospice · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a1915f3f-985a-42b4-a7f4-b9b75a2bfef7"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Red Wing Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241539-2021-10-04</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:95276d63-0f81-4667-8180-d3667e3bd34d</id>
+    <title>Sale of Mayo Clinic Health System - Austin · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=95276d63-0f81-4667-8180-d3667e3bd34d"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Austin; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241544-2021-10-04</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d430210-4a26-4240-85be-99b6696e5c65</id>
+    <title>Sale of Brookdale Hospice Minnesota · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1d430210-4a26-4240-85be-99b6696e5c65"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-22; Facilities: Brookdale Hospice Minnesota; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241593-2021-06-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fa8b4940-75c5-4110-8923-e4cce9ec04f7</id>
+    <title>ACCENTCARE, INC. acquires Accentcare Fairview Hospice - West, Llc (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fa8b4940-75c5-4110-8923-e4cce9ec04f7"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-11-02; Facilities: Accentcare Fairview Hospice - West, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241514-2020-11-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f6c12064-c4fe-4eb0-b97c-5bb107353027</id>
+    <title>HEALTHPARTNERS acquires Olivia Hospital &amp; Clinic - Hospice (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f6c12064-c4fe-4eb0-b97c-5bb107353027"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-05-01; Facilities: Olivia Hospital &amp; Clinic - Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241538-2020-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b3e7fb8f-ff90-47d3-8038-bc9eb2cb83fe</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b3e7fb8f-ff90-47d3-8038-bc9eb2cb83fe"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-05-31; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241596-2019-05-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b3f1f80a-b8fb-4f64-bbea-b961f5e15c17</id>
+    <title>CENTRACARE HEALTH SYSTEM acquires Carris Health - Redwood, Llc (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b3f1f80a-b8fb-4f64-bbea-b961f5e15c17"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-01-01; Facilities: Carris Health - Redwood, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241517-2019-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:191f1889-1243-4411-a766-f2e6fe1e000e</id>
+    <title>Sale of Mayo Clinic Health System - Red Wing Hospice · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=191f1889-1243-4411-a766-f2e6fe1e000e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-01-01; Facilities: Mayo Clinic Health System - Red Wing Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241539-2018-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:efae9071-8a08-4077-ae53-94138a1358e7</id>
+    <title>CENTRACARE HEALTH SYSTEM acquires Carris Health Llc (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=efae9071-8a08-4077-ae53-94138a1358e7"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-01-01; Facilities: Carris Health Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241509-2018-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2fa98a65-0a8d-4279-861a-10b39414b7f6</id>
+    <title>Sale of Minnesota Hospice Llc to 4 individual owners (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2fa98a65-0a8d-4279-861a-10b39414b7f6"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-11-23; Facilities: Minnesota Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241582-2016-11-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:55514eb3-e4a5-4817-89b1-8252597db5a2</id>
+    <title>Sale of Homehealth Partnership · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55514eb3-e4a5-4817-89b1-8252597db5a2"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-08-01; Facilities: Homehealth Partnership; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241537-2016-08-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:48507e1e-fb42-4814-aa71-88b89cfcbf33</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=48507e1e-fb42-4814-aa71-88b89cfcbf33"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241596-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b0c4d94c-f8f7-48ab-9b8b-df295088077d</id>
+    <title>Sale of Hospice Of The Twin Cities · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b0c4d94c-f8f7-48ab-9b8b-df295088077d"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-01-01; Facilities: Hospice Of The Twin Cities; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241533-2016-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
+    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bd9066e6-eeb0-418c-b76f-55ee86221a48</id>
+    <title>PARTNERS GROUP ACCESS PF 882 LP acquires ST CROIX HOSPICE LOMBARD and 32 more from HIG HALCYON SMA-EQUITY LP (IA, IL, IN, KS, MI, MN, MO, NE, SD, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd9066e6-eeb0-418c-b76f-55ee86221a48"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0d138a61-073d-43ef-99eb-98f936d614d8</id>
+    <title>Control change at ASPIRUS ST LUKES AT HOME HOSPICE DULUTH (ASPIRUS INC) (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0d138a61-073d-43ef-99eb-98f936d614d8"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2024-03-01; Facilities: ASPIRUS ST LUKES AT HOME HOSPICE DULUTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-aspirus-inc-2024-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8a0937b0-8b48-4b74-aa9e-7803392e5806</id>
+    <title>DL &amp; ASSOCIATES INSURANCE HOLDING, LLC; LASTING LEGACY PARTNERS, LLC sells INTERIM HEALTHCARE OF ROCHESTER to 4 individual owners (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8a0937b0-8b48-4b74-aa9e-7803392e5806"/>
+    <updated>2026-11-30T18:47:01.864219+00:00</updated>
+    <summary>Effective 2024-07-05; Facilities: INTERIM HEALTHCARE OF ROCHESTER; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-241605-2024-07-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d3a4fa29-a19a-4208-b485-3422fb513be9</id>
+    <title>MCHS ACQUISITIONCO LLC acquires ST CROIX HOSPICE (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d3a4fa29-a19a-4208-b485-3422fb513be9"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-12-23; Facilities: ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-mchs-acquisitionco-llc-2024-12-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8b6d971d-477e-47d4-89e4-de1db6f2420f</id>
+    <title>KNWM acquires KNUTE NELSON HOSPICE (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8b6d971d-477e-47d4-89e4-de1db6f2420f"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-01-01; Facilities: KNUTE NELSON HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-knwm-2024-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2a887fc3-4a60-481d-9b97-12ba381ee3e2</id>
+    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE and 8 more from ERIE WEST HOSPICE AND PALLIATIVE CARE, LTD.; HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (MI, MN, NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2a887fc3-4a60-481d-9b97-12ba381ee3e2"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE, HEARTLAND HOSPICE (SOUTHFIELD), HEARTLAND HOSPICE (ANN ARBOR), HEARTLAND HOSPICE (WEST BRANCH), HEARTLAND HOSPICE (MASON); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:65196320-f0d2-475c-94df-2540dbd33a7a</id>
+    <title>ESSENTIA HEALTH acquires ESSENTIA HEALTH ST MARYS HOSPICE AND PALLIATIVE CARE SERVICES and 1 more from ST MARYS DULUTH CLINIC HEALTH SYSTEM (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=65196320-f0d2-475c-94df-2540dbd33a7a"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-07-01; Facilities: ESSENTIA HEALTH ST MARYS HOSPICE AND PALLIATIVE CARE SERVICES, ESSENTIA HEALTH HOSPICE WEST; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-essentia-health-2023-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b8b744cd-52eb-48bb-93d6-f5dc0ab87c39</id>
+    <title>American Eagle LifeCare Corporation sells Timberdale Trace (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b8b744cd-52eb-48bb-93d6-f5dc0ab87c39"/>
+    <updated>2026-11-25T17:27:06.092740+00:00</updated>
+    <summary>Facilities: Timberdale Trace; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/11/18/senior-living-dealbook-chicago-pacific-founders-completes-61-5m-sale-sri-assumes-management-of-64th-community/#:~:text=Timberdale%20Trace</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:affa528a-c3c5-4d0a-b502-c37fa4286cea</id>
+    <title>COMPASS CARE HOLDINGS LLC acquires INTERIM HEALTHCARE OF THE TWIN CITIES, LLC (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=affa528a-c3c5-4d0a-b502-c37fa4286cea"/>
+    <updated>2026-11-23T15:17:41.597968+00:00</updated>
+    <summary>Effective 2026-03-16; Facilities: INTERIM HEALTHCARE OF THE TWIN CITIES, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-compass-care-holdings-llc-2026-03-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:12a656e3-28d4-4d5c-b04a-f97a1e518d76</id>
+    <title>Sabra Health Care acquires Waters of Excelsior from Waters Senior Living (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=12a656e3-28d4-4d5c-b04a-f97a1e518d76"/>
+    <updated>2026-11-10T14:53:59.895098+00:00</updated>
+    <summary>Facilities: Waters of Excelsior; $53.25M; Source: Google Alerts — Nursing Home Acquisition; Source link: https://finance-commerce.com/2026/11/sabra-waters-excelsior-senior-living-sale/#:~:text=Sabra%20Health%20Care</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c25314db-de2d-4106-bfff-034bea48a01a</id>
+    <title>LTC Properties acquires 4 facilities in MN (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c25314db-de2d-4106-bfff-034bea48a01a"/>
+    <updated>2026-11-04T14:59:18.060466+00:00</updated>
+    <summary>Effective 2026-10-01; $200.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:10d9acc7-dcd7-4d4e-9f40-c4e091d929a0</id>
+    <title>LTC Properties acquires 2 facilities in MN (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=10d9acc7-dcd7-4d4e-9f40-c4e091d929a0"/>
+    <updated>2026-11-04T14:59:18.060466+00:00</updated>
+    <summary>Effective 2026-09-01; $95.35M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e72bb02-f8dc-4007-8e48-8e566a3932a7</id>
+    <title>Dwight Capital — acquisition financing in OH, MN (OH, MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e72bb02-f8dc-4007-8e48-8e566a3932a7"/>
+    <updated>2026-10-22T16:55:10.055626+00:00</updated>
+    <summary>$11.40M financing; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.morningstar.com/news/business-wire/20261022270979/dwight-capital-and-dwight-investment-management-close-607mm-in-seniors-housing-financings-during-q3-2026</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ffff44d-4cbf-4a38-9d70-75b6f46462bd</id>
+    <title>PINE ISLAND OPERATIONS, LLC acquires a facility in MN from PINE HAVEN INC (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9ffff44d-4cbf-4a38-9d70-75b6f46462bd"/>
+    <updated>2026-10-19T21:19:57.027684+00:00</updated>
+    <summary>Effective 2025-09-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=245359&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b3284be0-b653-4b94-b436-f1da3b1c774e</id>
+    <title>Sale of 2 facilities in MN to a regional owner-operator (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b3284be0-b653-4b94-b436-f1da3b1c774e"/>
+    <updated>2026-10-08T14:19:37.306080+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-34m-in-financing-provided-for-deals-across-three-states-120-bed-ny-facility-sold/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6de5a0cd-64b0-482f-baa6-859174b60c7d</id>
+    <title>AVIVA River Bend — financing (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6de5a0cd-64b0-482f-baa6-859174b60c7d"/>
+    <updated>2026-10-07T17:52:49.500603+00:00</updated>
+    <summary>Facilities: AVIVA River Bend; Source: Google Alerts (Gmail); Source link: https://seniorhousingnews.com/2026/07/16/senior-living-dealbook-brookdale-announces-acquisition-health-wave-partners-acquires-florida-community/#:~:text=AVIVA%20River%20Bend</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:af4768d5-ce50-4443-9fb6-162176f84eba</id>
+    <title>CURA OF ONAMIA LLC acquires a facility in MN from MILLE LACS HEALTH SYSTEM (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=af4768d5-ce50-4443-9fb6-162176f84eba"/>
+    <updated>2026-09-22T15:57:26.499100+00:00</updated>
+    <summary>Effective 2025-07-22; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=245127&amp;filter%5BEFFECTIVE+DATE%5D=2025-07-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e2079c7e-2f8f-4368-bea4-50f05fc81605</id>
+    <title>EDENBROOK ROCHESTER WEST LLC acquires a facility in MN from NSH ROCHESTER WEST LLC (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e2079c7e-2f8f-4368-bea4-50f05fc81605"/>
+    <updated>2026-09-22T15:57:24.458807+00:00</updated>
+    <summary>Effective 2024-12-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=245306&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:af4961e3-bb8d-432b-bd96-a6f147aded31</id>
+    <title>CURA OF SAUK CENTRE LLC acquires a facility in MN from CENTRACARE HEALTH SYSTEM - SAUK CENTRE (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=af4961e3-bb8d-432b-bd96-a6f147aded31"/>
+    <updated>2026-09-22T15:57:23.981334+00:00</updated>
+    <summary>Effective 2024-10-29; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=245341&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-29</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ff533558-6d96-43ed-8e8a-2fcf93265078</id>
+    <title>SHAKOPEE CARE LLC acquires a facility in MN from QUALITY LIFE STYLES INC (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ff533558-6d96-43ed-8e8a-2fcf93265078"/>
+    <updated>2026-09-22T15:57:23.960354+00:00</updated>
+    <summary>Effective 2024-12-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=245445&amp;filter%5BEFFECTIVE+DATE%5D=2024-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1fc13c2a-5914-496b-9877-f895dcbb9966</id>
+    <title>CROSBY SENIOR SERVICES CARE CENTER acquires a facility in MN from CUYUNA REGIONAL MEDICAL CENTER (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1fc13c2a-5914-496b-9877-f895dcbb9966"/>
+    <updated>2026-09-22T15:55:49.548797+00:00</updated>
+    <summary>Effective 2024-10-15; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=245232&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-15</summary>
+  </entry>
+</feed>

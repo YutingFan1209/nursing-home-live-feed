@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nursing Home Ownership Feed (MD)</title>
+  <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MD"/>
+  <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MD.xml"/>
+  <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MD</id>
+  <updated>2026-12-02T18:38:46.548893+00:00</updated>
+  <entry>
+    <id>urn:uuid:d1c197dc-2962-4f94-9e50-c26c1cd9ccd5</id>
+    <title>Control change at HOSPICE OF THE CHESAPEAKE, INC. (CHESAPEAKE HEALTH PARTNERS, INC.) (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d1c197dc-2962-4f94-9e50-c26c1cd9ccd5"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-01; Facilities: HOSPICE OF THE CHESAPEAKE, INC., HOSPICE OF THE CHESAPEAKE, INC., HOSPICE OF THE CHESAPEAKE, INC.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-chesapeake-health-partners-inc-2025-12-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:baa0b92f-abd0-4395-a033-f6ac40491370</id>
+    <title>UNITEDHEALTH GROUP INCORPORATED acquires AMEDISYS HOSPICE CARE OF KENNESAW and 11 more from AMEDISYS HOSPICE, L.L.C. (GA, LA, MD, NJ, OH, RI, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=baa0b92f-abd0-4395-a033-f6ac40491370"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-08-14; Facilities: AMEDISYS HOSPICE CARE OF KENNESAW, AMEDISYS HOSPICE, BEACON HOSPICE, AN AMEDISYS COMPANY, AMEDISYS HOSPICE, MARIETTA HOME HEALTH AND HOSPICE, AN AMEDISYS PARTNER; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-unitedhealth-group-incorporated-2025-08-14</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c9af5ba8-687c-4de8-90c8-b4fbb035ccde</id>
+    <title>HOSPICE OF THE CHESAPEAKE, INC. acquires HOSPICE OF THE CHESAPEAKE, INC. and 1 more from CALVERT HOSPICE INC; HOSPICE OF CHARLES COUNTY INC (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c9af5ba8-687c-4de8-90c8-b4fbb035ccde"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HOSPICE OF THE CHESAPEAKE, INC., HOSPICE OF THE CHESAPEAKE, INC.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-of-the-chesapeake-inc-2025-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c0a09d32-1845-49eb-8d44-923cf3f13f41</id>
+    <title>GILCHRIST HOSPICE CARE INC acquires GILCHRIST ELDER MEDICAL CARE and 1 more (MD, PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c0a09d32-1845-49eb-8d44-923cf3f13f41"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2024-09-01; Facilities: GILCHRIST ELDER MEDICAL CARE, GILCHRIST ELDER MEDICAL CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-gilchrist-hospice-care-inc-2024-09-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:99e7f6d6-68b8-473c-99fc-5a143aab377a</id>
+    <title>ADORATION HOSPICE CARE LLC acquires REVIVAL HOMECARE AGENCY - HOSPICE (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=99e7f6d6-68b8-473c-99fc-5a143aab377a"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-08-20; Facilities: REVIVAL HOMECARE AGENCY - HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-adoration-hospice-care-llc-2023-08-20</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:091529a3-3e79-4aca-a153-edff5ca44de0</id>
+    <title>Omega Healthcare Investors sells 12 facilities in MD · Buyer not disclosed (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=091529a3-3e79-4aca-a153-edff5ca44de0"/>
+    <updated>2026-11-30T17:15:01.000458+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/omegas-gourmand-sees-nursing-home-sector-investments-as-long-term-secular-plays-amid-communicare-divestments/#:~:text=Omega%20Healthcare%20Investors</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e299b78c-8668-4453-b014-8a5c3685bf59</id>
+    <title>CommuniCare to sell 18 facilities in MD (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e299b78c-8668-4453-b014-8a5c3685bf59"/>
+    <updated>2026-11-30T17:13:26.693275+00:00</updated>
+    <summary>$500.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/05/18-communicare-communities-reportedly-change-hands-in-500m-deal/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:35a76771-f020-4f3e-9bf4-9244e249ae27</id>
+    <title>Sale of 18 facilities in MD (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=35a76771-f020-4f3e-9bf4-9244e249ae27"/>
+    <updated>2026-11-30T17:13:08.028774+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:64ce679f-d29b-41ff-bc5d-fecdb45586ff</id>
+    <title>KENSINGTON SNF HOLDCO LLC acquires Turtle Creek Rehabilitation and Wellness Center (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=64ce679f-d29b-41ff-bc5d-fecdb45586ff"/>
+    <updated>2026-11-04T16:09:19.724454+00:00</updated>
+    <summary>Effective 2026-04-01; Facilities: Turtle Creek Rehabilitation and Wellness Center; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=215043&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=KENSINGTON+SNF+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:483f0bdf-f365-4072-8b30-4092f64ac9b8</id>
+    <title>LTC Properties acquires 2 facilities in MD, VA (MD, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=483f0bdf-f365-4072-8b30-4092f64ac9b8"/>
+    <updated>2026-11-04T14:59:18.060466+00:00</updated>
+    <summary>Effective 2026-07-01; $89.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6966c1a2-180e-4a0c-9d02-6dcee4aee375</id>
+    <title>Kaplan Senior Living acquires The Cottages of Perry Hall (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6966c1a2-180e-4a0c-9d02-6dcee4aee375"/>
+    <updated>2026-10-29T14:12:56.295737+00:00</updated>
+    <summary>Facilities: The Cottages of Perry Hall; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/10/27/senior-living-dealbook-watermark-partners-for-development-opportunity-kaplan-senior-living-enters-maryland/#:~:text=The%20Cottages%20of%20Perry%20Hall</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ec1a04e4-82c7-4308-addc-a5d697817326</id>
+    <title>AUTUMN LAKE HEALTHCARE AT BIRCH MANOR — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ec1a04e4-82c7-4308-addc-a5d697817326"/>
+    <updated>2026-10-22T16:58:04.724533+00:00</updated>
+    <summary>Effective 2024-10-23; Facilities: AUTUMN LAKE HEALTHCARE AT BIRCH MANOR; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:10ac0fa8-79d2-4196-acbe-4d4ff23fc937</id>
+    <title>AUTUMN LAKE HEALTHCARE AT OAK MANOR — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=10ac0fa8-79d2-4196-acbe-4d4ff23fc937"/>
+    <updated>2026-10-22T16:58:04.472787+00:00</updated>
+    <summary>Effective 2024-10-23; Facilities: AUTUMN LAKE HEALTHCARE AT OAK MANOR; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f75a7212-3963-471d-9f39-650dd63f1799</id>
+    <title>AUTUMN LAKE HEALTHCARE AT LONG VIEW — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f75a7212-3963-471d-9f39-650dd63f1799"/>
+    <updated>2026-10-22T16:58:03.993643+00:00</updated>
+    <summary>Effective 2024-10-23; Facilities: AUTUMN LAKE HEALTHCARE AT LONG VIEW; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:66da6cc3-c64b-4658-912e-2e7aa7942946</id>
+    <title>AUTUMN LAKE HEALTHCARE AT CALVERT MANOR — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=66da6cc3-c64b-4658-912e-2e7aa7942946"/>
+    <updated>2026-10-22T16:58:03.499953+00:00</updated>
+    <summary>Effective 2024-10-23; Facilities: AUTUMN LAKE HEALTHCARE AT CALVERT MANOR; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1ab2845-f0c5-4319-baa4-ea864e2da840</id>
+    <title>AUTUMN LAKE HEALTHCARE AT RUXTON — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1ab2845-f0c5-4319-baa4-ea864e2da840"/>
+    <updated>2026-10-22T16:58:03.254369+00:00</updated>
+    <summary>Effective 2023-06-06; Facilities: AUTUMN LAKE HEALTHCARE AT RUXTON; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8ae3ae55-de76-4acf-93ff-029d422b59cc</id>
+    <title>AUTUMN LAKE HEALTHCARE AT SILVER SPRING — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8ae3ae55-de76-4acf-93ff-029d422b59cc"/>
+    <updated>2026-10-22T16:58:02.789261+00:00</updated>
+    <summary>Effective 2023-06-06; Facilities: AUTUMN LAKE HEALTHCARE AT SILVER SPRING; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c5292f1e-1d89-4c62-8a76-30e49c4ab2ff</id>
+    <title>ADVANCED REHAB AT AUTUMN LAKE HEALTHCARE — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5292f1e-1d89-4c62-8a76-30e49c4ab2ff"/>
+    <updated>2026-10-22T16:58:02.541025+00:00</updated>
+    <summary>Effective 2023-06-06; Facilities: ADVANCED REHAB AT AUTUMN LAKE HEALTHCARE; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6d6ce3e0-22f0-4489-95a1-c8f10af7b229</id>
+    <title>SYKESVILLE MD OPCO LLC — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6ce3e0-22f0-4489-95a1-c8f10af7b229"/>
+    <updated>2026-10-22T16:58:01.403848+00:00</updated>
+    <summary>Effective 2020-07-01; Facilities: SYKESVILLE MD OPCO LLC; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1cf3cc8-290b-463a-ba44-2fff43425ca2</id>
+    <title>CHAPEL HILL NURSING CENTER — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1cf3cc8-290b-463a-ba44-2fff43425ca2"/>
+    <updated>2026-10-22T16:58:01.107491+00:00</updated>
+    <summary>Effective 2019-08-12; Facilities: CHAPEL HILL NURSING CENTER; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cb39b207-faf0-4852-87ef-6b95ac9d092d</id>
+    <title>GREEN ACRES NURSING AND REHAB — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cb39b207-faf0-4852-87ef-6b95ac9d092d"/>
+    <updated>2026-10-21T21:11:44.056966+00:00</updated>
+    <summary>Effective 2024-05-17; Facilities: GREEN ACRES NURSING AND REHAB; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:66c046d9-f63f-4dd2-8a89-1f7d9a47bde1</id>
+    <title>OAKWOOD SNF LLC — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=66c046d9-f63f-4dd2-8a89-1f7d9a47bde1"/>
+    <updated>2026-10-21T21:11:43.787625+00:00</updated>
+    <summary>Effective 2021-07-13; Facilities: OAKWOOD SNF LLC; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b3f506a7-bc97-4832-9bb7-9a60d4b556a6</id>
+    <title>ORCHARD HILL REHABILITATION AND HEALTHCARE CENTER — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b3f506a7-bc97-4832-9bb7-9a60d4b556a6"/>
+    <updated>2026-10-21T21:11:43.189464+00:00</updated>
+    <summary>Effective 2023-09-29; Facilities: ORCHARD HILL REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5b258920-cb16-451c-b5b1-ee9f724613ee</id>
+    <title>ORCHARD HILL REHABILITATION AND HEALTHCARE CENTER — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5b258920-cb16-451c-b5b1-ee9f724613ee"/>
+    <updated>2026-10-21T21:11:41.605844+00:00</updated>
+    <summary>Effective 2018-07-02; Facilities: ORCHARD HILL REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:081ed43b-e3f1-42d1-a865-5526987af5bc</id>
+    <title>MEADOW PARK REHABILITATION AND HEALTHCARE CENTER — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=081ed43b-e3f1-42d1-a865-5526987af5bc"/>
+    <updated>2026-10-21T21:11:41.255095+00:00</updated>
+    <summary>Effective 2018-07-02; Facilities: MEADOW PARK REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b9ff2d7e-882d-4243-92e8-a85c8976ea2d</id>
+    <title>WESTGATE HILLS REHAB &amp; HEALTHCARE CTR — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b9ff2d7e-882d-4243-92e8-a85c8976ea2d"/>
+    <updated>2026-10-21T21:11:40.471813+00:00</updated>
+    <summary>Effective 2014-05-30; Facilities: WESTGATE HILLS REHAB &amp; HEALTHCARE CTR; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:40167b80-20f3-413a-ad84-58e26ad02a3f</id>
+    <title>Woodside Rehab &amp; Nursing — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=40167b80-20f3-413a-ad84-58e26ad02a3f"/>
+    <updated>2026-10-21T21:11:40.022729+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: Woodside Rehab &amp; Nursing; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:aa71a18d-f623-453c-b4ea-3800dbdeefb9</id>
+    <title>Complete Care at Heritage LLC — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aa71a18d-f623-453c-b4ea-3800dbdeefb9"/>
+    <updated>2026-10-21T21:11:38.641101+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: Complete Care at Heritage LLC; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a6a6996d-a365-40c6-ac37-dd6232af263d</id>
+    <title>FAIRLAND CENTER — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a6a6996d-a365-40c6-ac37-dd6232af263d"/>
+    <updated>2026-10-21T21:11:37.308731+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: FAIRLAND CENTER; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bf956452-2ad0-4701-8d85-bb077f8728da</id>
+    <title>SLIGO CREEK HEALTHCARE — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bf956452-2ad0-4701-8d85-bb077f8728da"/>
+    <updated>2026-10-21T21:11:36.848630+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: SLIGO CREEK HEALTHCARE; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ccbc8000-8cd7-4b08-90ce-f6689414245c</id>
+    <title>AUTUMN LAKE HEALTHCARE AT CATONSVILLE — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ccbc8000-8cd7-4b08-90ce-f6689414245c"/>
+    <updated>2026-10-21T21:11:36.429096+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: AUTUMN LAKE HEALTHCARE AT CATONSVILLE; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:123d521c-9bc6-43ab-a31e-b5ffc65fd55c</id>
+    <title>899 CECIL AVENUE OPERATIONS LLC — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=123d521c-9bc6-43ab-a31e-b5ffc65fd55c"/>
+    <updated>2026-10-21T21:11:34.755422+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: 899 CECIL AVENUE OPERATIONS LLC; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ee60a78-cf7c-4e76-a6d3-e05c372d2f34</id>
+    <title>AUTUMN LAKE HEALTHCARE AT LOCH RAVEN — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9ee60a78-cf7c-4e76-a6d3-e05c372d2f34"/>
+    <updated>2026-10-21T21:11:34.348310+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: AUTUMN LAKE HEALTHCARE AT LOCH RAVEN; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3ab227a5-4aab-428e-9cf1-939ef89725e3</id>
+    <title>AUTUMN LAKE HEALTHCARE AT PARKVILLE — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3ab227a5-4aab-428e-9cf1-939ef89725e3"/>
+    <updated>2026-10-21T21:11:33.941031+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: AUTUMN LAKE HEALTHCARE AT PARKVILLE; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f56f743e-efd2-4ec9-bdf3-f32e44b7b883</id>
+    <title>COMPLETE CARE AT MULTI MEDICAL CENTER LLC — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f56f743e-efd2-4ec9-bdf3-f32e44b7b883"/>
+    <updated>2026-10-21T21:11:33.554753+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: COMPLETE CARE AT MULTI MEDICAL CENTER LLC; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:254b4753-7a48-45d2-9045-fa2a3f9bfc1e</id>
+    <title>PINES NURSING AND REHAB — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=254b4753-7a48-45d2-9045-fa2a3f9bfc1e"/>
+    <updated>2026-10-21T21:11:33.094267+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: PINES NURSING AND REHAB; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:799f28e3-e958-4d5f-97fb-0fe13139359b</id>
+    <title>AUTUMN LAKE HEALTHCARE AT HOMEWOOD — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=799f28e3-e958-4d5f-97fb-0fe13139359b"/>
+    <updated>2026-10-21T21:11:32.638342+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: AUTUMN LAKE HEALTHCARE AT HOMEWOOD; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a9d27828-d526-4a5c-9fec-c3d950f2654f</id>
+    <title>SLIGO CREEK HEALTHCARE — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9d27828-d526-4a5c-9fec-c3d950f2654f"/>
+    <updated>2026-10-21T21:11:32.085098+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: SLIGO CREEK HEALTHCARE; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7d5bd3a0-e094-41d4-9570-a46b7ae3752d</id>
+    <title>SHADY GROVE NURSING AND REHABILITATION CENTER — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7d5bd3a0-e094-41d4-9570-a46b7ae3752d"/>
+    <updated>2026-10-21T21:11:31.649409+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: SHADY GROVE NURSING AND REHABILITATION CENTER; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8a7a9fe8-f2ed-49ac-bdbd-0f5c51dd98cc</id>
+    <title>AUTUMN LAKE HEALTHCARE AT GLADE VALLEY — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8a7a9fe8-f2ed-49ac-bdbd-0f5c51dd98cc"/>
+    <updated>2026-10-21T21:11:31.175127+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: AUTUMN LAKE HEALTHCARE AT GLADE VALLEY; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:eca47fb2-c64a-47ec-8e97-20d17e898ae3</id>
+    <title>700 TOLL HOUSE AVENUE OPERATIONS LLC — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eca47fb2-c64a-47ec-8e97-20d17e898ae3"/>
+    <updated>2026-10-21T21:11:30.744829+00:00</updated>
+    <summary>Effective 2012-03-30; Facilities: 700 TOLL HOUSE AVENUE OPERATIONS LLC; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4ba10163-e82d-446a-84cf-322d8dbedfad</id>
+    <title>CARROLL PARK HEALTHCARE — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4ba10163-e82d-446a-84cf-322d8dbedfad"/>
+    <updated>2026-10-21T21:11:29.834417+00:00</updated>
+    <summary>Effective 2011-05-11; Facilities: CARROLL PARK HEALTHCARE; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0c6d2fd1-b0ff-4151-a1b6-afd977a2bdd8</id>
+    <title>COMPLETE CARE AT LAPLATA LLC — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0c6d2fd1-b0ff-4151-a1b6-afd977a2bdd8"/>
+    <updated>2026-10-21T21:11:28.986126+00:00</updated>
+    <summary>Effective 2011-04-19; Facilities: COMPLETE CARE AT LAPLATA LLC; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9e2fe804-a881-4450-8a2a-9ded3fed6441</id>
+    <title>AUTUMN LAKE HEALTHCARE AT BRADFORD OAKS — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9e2fe804-a881-4450-8a2a-9ded3fed6441"/>
+    <updated>2026-10-21T21:11:27.649986+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: AUTUMN LAKE HEALTHCARE AT BRADFORD OAKS; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b43416ef-07a1-4c5d-8e71-16fb1948ca1c</id>
+    <title>GENESIS MD HOLDINGS LLC — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b43416ef-07a1-4c5d-8e71-16fb1948ca1c"/>
+    <updated>2026-10-21T21:11:27.345665+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: GENESIS MD HOLDINGS LLC; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:444baf34-001e-4519-9325-f88341b3ab8c</id>
+    <title>HAMMONDS LANE CENTER — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=444baf34-001e-4519-9325-f88341b3ab8c"/>
+    <updated>2026-10-21T21:11:24.769802+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: HAMMONDS LANE CENTER; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7997e6db-dd13-4778-9320-e0d94a652a17</id>
+    <title>AUTUMN LAKE HEALTHCARE AT CHESAPEAKE WOODS — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7997e6db-dd13-4778-9320-e0d94a652a17"/>
+    <updated>2026-10-21T21:11:23.851281+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: AUTUMN LAKE HEALTHCARE AT CHESAPEAKE WOODS; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3bbcdd85-53ea-4bf1-8e5c-dfcb1ed0173f</id>
+    <title>ADVANCED REHAB AT AUTUMN LAKE HEALTHCARE — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3bbcdd85-53ea-4bf1-8e5c-dfcb1ed0173f"/>
+    <updated>2026-10-21T21:11:23.384480+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: ADVANCED REHAB AT AUTUMN LAKE HEALTHCARE; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e9f15e32-a06d-4fb9-bf03-7bd348dc4db2</id>
+    <title>WALDORF  CENTER — acquisition financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e9f15e32-a06d-4fb9-bf03-7bd348dc4db2"/>
+    <updated>2026-10-21T21:11:22.872069+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: WALDORF  CENTER; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:04514362-6b23-4620-b2b8-0b2843153eca</id>
+    <title>AUTUMN LAKE HEALTHCARE AT SPA CREEK — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=04514362-6b23-4620-b2b8-0b2843153eca"/>
+    <updated>2026-10-21T21:11:22.463788+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: AUTUMN LAKE HEALTHCARE AT SPA CREEK; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+</feed>
