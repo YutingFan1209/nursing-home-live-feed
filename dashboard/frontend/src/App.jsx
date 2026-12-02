@@ -3,12 +3,16 @@ import { countPage, countEvent, countFilters } from "./analytics.js";
 import * as Collapsible from "@radix-ui/react-collapsible";
 import * as Tabs from "@radix-ui/react-tabs";
 import { toCsv, toXlsx, CSV_TYPE, XLSX_TYPE } from "./export.js";
-import { SOURCE_LABEL, SOURCE_COLOR, STATUS_LABEL, STATUS_COLOR, displayStatus, primaryDate, otherDate, closePassed,
+import { SOURCE_LABEL, sourceLabel, isLicenceList, SOURCE_COLOR, STATUS_LABEL, STATUS_COLOR, displayStatus, primaryDate, otherDate, closePassed,
   publication, statusMeaning, howCollected, nameOverlap, debtorParts, lenderIsKnown, uccFacilityCcn,
   realFilingNumber, uccWhyNow, mergeUccDuplicates, groupUccBatches } from "./derive.js";
 
 const FACILITY_BASE = import.meta.env.VITE_FACILITY_BASE_URL || "https://www.medicare.gov/care-compare/details/nursing-home";
 const DATA_URL = import.meta.env.BASE_URL + "deals.json";
+// Loaded after the feed shows: facility details + chain footprints, and the
+// corrections log (older exports carry both inside deals.json)
+const FACILITIES_URL = import.meta.env.BASE_URL + "facilities.json";
+const CORRECTIONS_URL = import.meta.env.BASE_URL + "corrections.json";
 
 // A bare "YYYY-MM-DD" is a calendar date. new Date() reads it as UTC
 // midnight, which in US time zones is the previous evening, so every
@@ -83,6 +87,10 @@ const SOURCE = {
   ucc:   { label: "State UCC-1",     name: "State UCC-1 filing", tip: "State UCC-1 financing statement — a record of a loan, not of a sale" },
   con:   { label: "State CON",   name: "State certificate-of-need / change-of-ownership filing", tip: "State certificate-of-need or change-of-ownership notice — filed before the deal closes" },
 };
+const LICENCE_SOURCE = { label: "State licence list", name: "State licence list (new licensee)",
+  tip: "A state's list of licensed facilities shows a new licensee here. It records the licence, not the sale itself" };
+// The source entry for a record (licence lists are state records but not filings)
+const sourceOf = (d) => isLicenceList(d) ? LICENCE_SOURCE : SOURCE[d?.source_type];
 
 // deal_type comes from scripts/export_deals.py (pipeline/deal_labels.py)
 const DEAL_TYPE = {
@@ -105,6 +113,9 @@ const STATUS = {
   on_file:     "On file",
   likely_closed: "Likely closed",
 };
+
+// Care type on the card face, for anything that isn't a nursing home
+const CARE_CHIP = { assisted_living: "Assisted living", hospice: "Hospice", rehab: "Inpatient rehab" };
 
 const FACILITY_TYPE = {
   skilled_nursing: "Skilled nursing",
@@ -222,7 +233,7 @@ const CSV_COLUMNS = [
   ["facility_type", d => d.facility_type, "skilled_nursing (includes any record with a nursing home in it), assisted_living (assisted living or memory care), hospice or rehab."],
   ["left_medicare", d => (d.left_medicare || []).join(" "), "Hospice / rehab CCNs no longer in CMS's current enrollment file: the provider has since left Medicare (closed, or its enrollment ended)."],
   ["tag", d => cardTag(d)?.label, "The tag shown on the card, if any."],
-  ["source", d => SOURCE[d.source_type]?.name || d.source_type, "Kind of source."],
+  ["source", d => sourceOf(d)?.name || d.source_type, "Kind of source."],
   ["source_name", d => d.source_name, "The specific source (feed, agency or filing system)."],
   ["source_url", d => d.source_url, "Link to the source document or search page."],
   ["source_title", d => d.source_title, "Title of the source document."],
@@ -259,13 +270,13 @@ const CSV_COLUMNS = [
   ["cms_confirmed_on", d => d.cms_confirmed_on, "Date CMS shows a new owner at a matched facility, if within 6 months of this record."],
   ["cms_new_owner", d => d.cms_event?.owner, "The new owner CMS lists, when it lists exactly one."],
   ["grouped_into", d => d.grouped_into, "If set, this record is another source for the deal with this ID, and shows on that deal's card."],
-  ["source_count", d => d.sources?.length, "Number of sources behind this record's card (including duplicates merged in the database)."],
+  ["source_count", d => sourcesOf(d).length, "Number of sources behind this record's card (including duplicates merged in the database)."],
   ["deal_value_m", d => d.deal_value_m, "Sale price in $ millions, as reported."],
   ["financing_amount_m", d => d.financing_amount_m, "Loan amount in $ millions, as reported."],
   ["display_status", d => STATUS_LABEL[displayStatus(d)], "Status as shown on the site."],
-  ["date_role", d => primaryDate(d).role, "What primary_date is: Effective (CMS records), Expected close (news of a pending deal that gives a closing date), Filed (state filings and notices, UCC-1s, SEC filings), Decision posted (Hawaii's list, which dates only the decision), or Reported (news, publication date)."],
+  ["date_role", d => primaryDate(d).role, "What primary_date is: Effective (CMS records), Expected close (news of a pending deal that gives a closing date), Filed (state filings and notices, UCC-1s, SEC filings), Decision posted (Hawaii's list, which dates only the decision), Seen on list (state licence lists: the day the list first showed the new licensee), Reported (news, publication date), or Found (the source gives no date; the day this tracker found the record)."],
   ["primary_date", d => primaryDate(d).date, "The date shown on the card, as described by date_role. The date column keeps the source's own date field."],
-  ["source_label", d => SOURCE_LABEL[d.source_type] || d.source_type, "Short source type: CMS, State CON, State UCC-1, SEC EDGAR or News."],
+  ["source_label", d => sourceLabel(d), "Short source type: CMS, State CON, State licence list, State UCC-1, SEC EDGAR or News."],
   ["publication", d => d.source_type === "rss" ? publication(d) : null, "News only: the publication, from the source URL's domain."],
 ];
 
@@ -448,6 +459,23 @@ function FacilityLink({ ccn, facilities, name }) {
   );
 }
 
+// CMS owners as [name, since, percent]; percent is missing when CMS gives none
+function OwnerList({ title, rows, empty }) {
+  return (<>
+    <h3 style={{ fontSize: 16, fontWeight: 600, margin: "10px 0 6px" }}>{title}</h3>
+    {rows?.length ? (
+      <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
+        {rows.map(([owner, start, pct], i) => (
+          <li key={i} style={{ display: "flex", gap: 10, fontSize: 14, color: "#3F4248", padding: "3px 0" }}>
+            <span style={{ color: "#5F636A", minWidth: 96, fontVariantNumeric: "tabular-nums" }}>{start ? `since ${start}` : "—"}</span>
+            <span>{shoutCase(owner)}{pct != null && <span style={{ color: "#5F636A" }}> · {+pct}%</span>}</span>
+          </li>
+        ))}
+      </ul>
+    ) : empty && <p style={{ fontSize: 14, color: "#5F636A" }}>{empty}</p>}
+  </>);
+}
+
 function FacilityPage({ ccn, facilities, allDeals, onBack }) {
   const f = facilities[ccn];
   const records = allDeals
@@ -458,23 +486,32 @@ function FacilityPage({ ccn, facilities, allDeals, onBack }) {
     <article style={{ background: "#fff", border: "1px solid #E3E0D8", borderRadius: 10, padding: "18px 20px 24px" }}>
       <button type="button" onClick={onBack} style={{ ...linkBtn, color: "#23406F", fontSize: 14 }}>← All records</button>
       <h2 style={{ fontSize: 22, fontWeight: 700, margin: "6px 0 4px" }}>{f ? smartCase(f.name) : `CCN ${ccn}`}</h2>
-      <p style={{ fontSize: 14, color: "#5F636A", marginBottom: 14 }}>
-        {[f?.city && `${smartCase(f.city)}, ${f.state}`, `CMS Certification Number ${ccn}`,
-          f?.beds && `${f.beds.toLocaleString()} certified beds`].filter(Boolean).join(" · ")}
+      <p style={{ fontSize: 14, color: "#5F636A", marginBottom: 6 }}>
+        {[f?.address && smartCase(f.address), f?.city && `${smartCase(f.city)}, ${f.state}${f.zip ? ` ${f.zip}` : ""}`,
+          `CMS Certification Number ${ccn}`, f?.beds && `${f.beds.toLocaleString()} certified beds`].filter(Boolean).join(" · ")}
         {homeUrl(ccn) && <> · <a href={homeUrl(ccn)} target="_blank" rel="noreferrer" style={{ ...lnk, fontSize: 14 }}>CMS facility profile ↗</a></>}
       </p>
+      {f && (f.ownership_type || f.stars != null || f.sff) && (
+        <div style={{ fontSize: 14, color: "#3F4248", marginBottom: 14 }}>
+          {f.ownership_type && <div>Ownership type: {f.ownership_type}</div>}
+          {(f.stars != null || f.staffing_stars != null || f.inspection_stars != null) && (
+            <div>CMS star ratings (out of 5): {[["overall", f.stars], ["staffing", f.staffing_stars],
+              ["health inspections", f.inspection_stars]].filter(([, v]) => v != null).map(([k, v]) => `${k} ${v}`).join(" · ")}</div>
+          )}
+          {f.sff && (
+            <div style={{ fontWeight: 600, color: "#8A1C1C" }}>{f.sff === "sff"
+              ? "Special Focus Facility: CMS's list of homes with a history of serious quality problems"
+              : "Special Focus Facility candidate: eligible for CMS's list of homes with serious quality problems"}</div>
+          )}
+          <div style={{ fontSize: 12, color: "#5F636A" }}>From CMS's current data, not as of any deal below.</div>
+        </div>
+      )}
 
-      <h3 style={{ fontSize: 16, fontWeight: 600, margin: "10px 0 6px" }}>Direct owners in CMS ownership data</h3>
-      {f?.owners?.length ? (
-        <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
-          {f.owners.map(([owner, start], i) => (
-            <li key={i} style={{ display: "flex", gap: 10, fontSize: 14, color: "#3F4248", padding: "3px 0" }}>
-              <span style={{ color: "#5F636A", minWidth: 96, fontVariantNumeric: "tabular-nums" }}>{start ? `since ${start}` : "—"}</span>
-              <span>{shoutCase(owner)}</span>
-            </li>
-          ))}
-        </ul>
-      ) : <p style={{ fontSize: 14, color: "#5F636A" }}>{f ? "CMS lists no direct owners for this facility (common for nonprofits)." : "No CMS details on file for this facility."}</p>}
+      <OwnerList title="Direct owners in CMS ownership data" rows={f?.owners}
+        empty={f ? "CMS lists no direct owners for this facility (common for nonprofits)." : "No CMS details on file for this facility."} />
+      {f?.indirect?.length > 0 && (
+        <OwnerList title="Indirect owners (they own the direct owners)" rows={f.indirect} />
+      )}
 
       <h3 style={{ fontSize: 16, fontWeight: 600, margin: "18px 0 6px" }}>Records in this tracker ({records.length})</h3>
       <ol style={{ listStyle: "none", padding: 0, margin: 0 }}>
@@ -484,7 +521,7 @@ function FacilityPage({ ccn, facilities, allDeals, onBack }) {
             <li key={d.id} style={{ display: "flex", gap: 10, padding: "2px 0", flexWrap: "wrap", alignItems: "center", borderTop: "1px solid #F0EEE8" }}>
               <span style={{ color: "#5F636A", minWidth: 96, fontSize: 13, fontVariantNumeric: "tabular-nums" }}>
                 {d.acquisition_date || d.created_at?.slice(0, 10)}</span>
-              <span style={{ fontSize: 13, color: "#5F636A", minWidth: 92 }}>{SOURCE[d.source_type]?.label}</span>
+              <span style={{ fontSize: 13, color: "#5F636A", minWidth: 92 }}>{sourceOf(d)?.label}</span>
               <a href={`?id=${d.id}`} style={{ ...lnkBlock, flex: "1 1 260px", color: "#1F2328", fontSize: 14 }}>
                 {headlineText(d).replace(/[A-Z][A-Z .,&'-]{3,}/g, m => shoutCase(m))}</a>
               {possible(d) ? <span style={{ fontSize: 12, color: "#4B2D6B" }}>possible home (owner has {d.possible_homes.length})</span>
@@ -497,11 +534,21 @@ function FacilityPage({ ccn, facilities, allDeals, onBack }) {
   );
 }
 
+// The sources behind a card. A card whose only source is itself has no
+// `sources` in the export; this is the entry the export would have written
+// (pipeline/deal_groups.py _source_entry)
+const sourcesOf = (d) => d.sources || [{
+  id: d.id, source_type: d.source_type, source_name: d.source_name, source_url: d.source_url,
+  source_title: d.source_title, date: d.acquisition_date || (d.created_at || "").slice(0, 10),
+  found_date: (d.created_at || "").slice(0, 10), status: d.status, licence_list: d.licence_list,
+  headline: (d.headline || []).map(([t]) => t).join(""),
+}];
+
 // Every source behind the card, plus the CMS change that confirms it, by date
 function Timeline({ deal }) {
-  const rows = (deal.sources || []).map(s => ({
+  const rows = sourcesOf(deal).map(s => ({
     date: s.date, key: s.id,
-    what: s.free_copy ? `${s.source_name} (free copy of the story)` : (SOURCE[s.source_type]?.name || s.source_name || "Source") + (s.merged ? " (merged duplicate)" : ""),
+    what: s.free_copy ? `${s.source_name} (free copy of the story)` : (sourceOf(s)?.name || s.source_name || "Source") + (s.merged ? " (merged duplicate)" : ""),
     text: s.headline || publication(s), url: s.source_url, record: s.merged || s.id === deal.id ? null : s.id,
     current: s.id === deal.id,
   }));
@@ -514,7 +561,7 @@ function Timeline({ deal }) {
   rows.sort((a, b) => (a.date || "").localeCompare(b.date || ""));
   return (
     <div style={{ marginBottom: 14 }}>
-      <div style={dl}>Sources and timeline{deal.sources?.length > 1 ? ` · ${deal.sources.length} sources for this deal` : ""}</div>
+      <div style={dl}>Sources and timeline{sourcesOf(deal).length > 1 ? ` · ${sourcesOf(deal).length} sources for this deal` : ""}</div>
       <ol style={{ listStyle: "none", padding: 0, margin: "4px 0 0" }}>
         {rows.map(r => (
           <li key={r.key} style={{ display: "flex", gap: 10, fontSize: 13, color: "#3F4248", padding: "4px 0", flexWrap: "wrap" }}>
@@ -622,7 +669,7 @@ function cardColumns(d, facilities, cmsThrough) {
     const count = d.facility_count || names.length || null;
     if (count === 1 && names.length) cols.push({ label: "Facility", ...one(ccns.length === 1 ? ccns[0] : null, names[0]) });
     else if (count === 1) cols.push({ label: "Facility", value: "Not named in source", missing: true, note: joinNote(states, price) });
-    else if (count > 1) cols.push({ label: "Facilities", value: count.toLocaleString(), note: joinNote(states, price) });
+    else if (count > 1) cols.push({ label: "Facilities", value: count.toLocaleString(), note: joinNote(states, bedsNote(d.beds), price) });
     else cols.push({ label: "Facilities", value: "Not reported", missing: true, note: joinNote(states, price) });
   }
 
@@ -631,7 +678,7 @@ function cardColumns(d, facilities, cmsThrough) {
   cols.push({ label: p.role, value: fmtFull(p.date) || "Not reported", missing: !p.date,
     note: closePassed(d) ? passedNote(d, p, cmsThrough)
       : d.assumed_closed ? `Likely closed · no confirmation yet`
-      : d.found_date ? `Found ${fmtFull(d.found_date)}` : null });
+      : d.found_date && p.role !== "Found" ? `Found ${fmtFull(d.found_date)}` : null });
   return cols;
 }
 
@@ -789,7 +836,7 @@ function UccDetails({ deal, detailsId, searchForms, facilities, chowFreshness, h
         <Row label="Lender">{lenderIsKnown(deal) ? shoutCase(deal.lender) : missingText(nj ? "Not returned by NJ's search" : "Not reported")}</Row>
         <Row label={individual ? "Filed against (individual)" : "Borrower"}>
           {deal.ucc_debtor ? shoutCase(deal.ucc_debtor) : missingText(individual ? "Name not shown" : "Not reported")}</Row>
-        <Row label="Filed">{fmtFull(primaryDate(deal).date) || missingText("Not reported")}
+        <Row label={primaryDate(deal).role}>{fmtFull(primaryDate(deal).date) || missingText("Not reported")}
           {deal.found_date && <span style={{ color: "var(--color-text-muted)" }}> · found {foundText(deal.found_date, primaryDate(deal).date)}</span>}</Row>
         <Row label={others.length ? "Filing numbers" : "Filing number"}>
           <SourceLink deal={deal} searchForms={searchForms} />
@@ -892,7 +939,7 @@ function UccFace({ deal, facilities, detailsId, expanded, onToggle }) {
       <div style={{ display: "flex", alignItems: "flex-start", gap: "4px 14px", flexWrap: "wrap" }}>
         <h2 style={{ ...uccTitleStyle, flex: "1 1 220px", minWidth: 0, paddingTop: 10 }}><UccTitle deal={deal} facilities={facilities} /></h2>
         <span style={{ display: "inline-flex", alignItems: "center", gap: 14, fontSize: "var(--font-size-sm)", color: "var(--color-text-secondary)", marginLeft: "auto" }}>
-          <span>Filed {filed || "date not reported"}</span>
+          <span>{filed ? `${primaryDate(deal).role} ${filed}` : "Filing date not reported"}</span>
           <button type="button" onClick={() => onToggle(deal.id)} aria-expanded={expanded} aria-controls={detailsId}
             style={{ ...linkBtn, color: "var(--color-link)", fontSize: "var(--font-size-sm)", textDecoration: "underline", textUnderlineOffset: 3 }}>
             {expanded ? "Hide details" : "Details"}
@@ -988,11 +1035,15 @@ export function DealCard({ deal, expanded, onToggle, searchForms, onEntity, hist
       <h2 className="nh-sr">{headlineText(deal) || DEAL_TYPE[deal.deal_type]?.label || "Record"}</h2>
       <div style={{ padding: "12px 18px" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", fontSize: 13, color: "#3F4248", minHeight: 32 }}>
-          <span style={{ display: "inline-flex", alignItems: "center", gap: 6 }} title={SOURCE[deal.source_type]?.tip}>
-            <SourceDot type={deal.source_type} />{SOURCE_LABEL[deal.source_type] || deal.source_type}
+          <span style={{ display: "inline-flex", alignItems: "center", gap: 6 }} title={sourceOf(deal)?.tip}>
+            <SourceDot type={deal.source_type} />{sourceLabel(deal)}
           </span>
           <span aria-hidden="true" style={{ color: "#6B6B6B" }}>·</span>
           <span>{typeLabel(deal)}</span>
+          {CARE_CHIP[deal.facility_type] && (
+            <span style={{ fontSize: 12, fontWeight: 600, color: "#3F4248", background: "#ECEAE4", padding: "2px 8px", borderRadius: 4 }}>
+              {CARE_CHIP[deal.facility_type]}</span>
+          )}
           <span style={{ marginLeft: "auto", display: "inline-flex", alignItems: "center", gap: 14 }}>
             <span style={{ fontWeight: 600, color: STATUS_COLOR[status] }}>{STATUS_LABEL[status] || status}</span>
             <button type="button" onClick={() => onToggle(deal.id)} aria-expanded={expanded} aria-controls={detailsId}
@@ -1103,7 +1154,7 @@ export function DealCard({ deal, expanded, onToggle, searchForms, onEntity, hist
           <Section title="Verification">
             <Row label="Status"><span style={{ fontWeight: 600, color: STATUS_COLOR[status] }}>{STATUS_LABEL[status]}</span></Row>
             <p style={{ fontSize: 14, color: "#1F2328", margin: "2px 0 4px" }}>{statusMeaning(deal)}</p>
-            <Row label="Source type">{SOURCE[deal.source_type]?.name || deal.source_type}</Row>
+            <Row label="Source type">{sourceOf(deal)?.name || deal.source_type}</Row>
             <Row label="CMS match">
               {ccns.length || deal.possible_homes?.length
                 ? (individual && deal.match_type === "multi_home" ? `Possible homes only (${deal.possible_homes.length})`
@@ -1125,7 +1176,7 @@ export function DealCard({ deal, expanded, onToggle, searchForms, onEntity, hist
           <Section title="Source documentation">
             <Row label="Original source"><SourceLink deal={deal} searchForms={searchForms} /></Row>
             <Row label="How collected">{howCollected(deal)}</Row>
-            <Row label="Sources">{deal.sources?.length || 1}</Row>
+            <Row label="Sources">{sourcesOf(deal).length}</Row>
             {(deal.sources?.length > 1 || deal.cms_event) && <Timeline deal={deal} />}
             {deal.related?.length > 0 && (
               <Row label="Related deals">
@@ -1183,6 +1234,44 @@ const MAP_NOTES = {
   hospice: "Hospice sales come almost entirely from CMS records: every state is covered, usually 3\u20136 months after closing.",
   rehab: "Inpatient rehab hospitals rarely change hands; these come from CMS records, all states.",
 };
+
+// Ownership changes by year of the card's date, per care type. Counts follow
+// which sources are collected, not the market: the note says so.
+const YEAR_CARE = [["", "Nursing homes & AL"], ["hospice", "Hospice"], ["rehab", "Inpatient rehab"]];
+
+function YearCounts({ deals }) {
+  const rows = {};
+  for (const d of deals) {
+    if (d.grouped_into || !inTab(d, "")) continue;
+    const y = (d._date || "").slice(0, 4) || "No date";
+    const k = YEAR_CARE.find(([c]) => inCare(d, c))?.[0];
+    if (k === undefined) continue;
+    rows[y] = rows[y] || {};
+    rows[y][k] = (rows[y][k] || 0) + 1;
+  }
+  const years = Object.keys(rows).sort((a, b) => b.localeCompare(a));
+  const cell = { padding: "3px 10px", textAlign: "right", fontVariantNumeric: "tabular-nums" };
+  return (
+    <div>
+      <p style={{ margin: "0 0 8px", color: "#3F4248" }}>Ownership changes on this site by year of the date each card
+        shows. These counts follow what this tracker collects, not the market: nursing home sales are covered from
+        2024 on (CMS's change-of-ownership data, plus state filings), so earlier years are mostly hospice sales from
+        CMS ownership data, and the latest months are low because CMS records lag a closing by months.</p>
+      <table style={{ borderCollapse: "collapse", fontSize: 13, color: "#1F2328" }}>
+        <thead><tr>
+          <th scope="col" style={{ ...cell, textAlign: "left" }}>Year</th>
+          {YEAR_CARE.map(([k, label]) => <th key={k} scope="col" style={cell}>{label}</th>)}
+        </tr></thead>
+        <tbody>{years.map(y => (
+          <tr key={y} style={{ borderTop: "1px solid #F0EEE8" }}>
+            <th scope="row" style={{ ...cell, textAlign: "left", fontWeight: 500 }}>{y}</th>
+            {YEAR_CARE.map(([k]) => <td key={k} style={cell}>{(rows[y][k] || 0).toLocaleString()}</td>)}
+          </tr>
+        ))}</tbody>
+      </table>
+    </div>
+  );
+}
 
 function StatesMap({ counts, selected, onPick, what, note }) {
   const [hover, setHover] = useState(null);
@@ -1360,9 +1449,10 @@ function Methodology({ chowDate, corrections, onBack }) {
         <li style={li}><strong>Non-deal liens</strong> (hidden unless you tick "Show non-deal liens"): UCC filings by equipment
           vendors, registered agents and small-business lenders, owners' personal loans, owners' bank loans more than two
           years old, and businesses that aren't nursing homes, which are rarely about a sale.</li>
-        <li style={li}><strong>Facilities covered:</strong> nursing homes, and assisted living and memory care.
-          Independent living, hospitals, records whose source doesn't say what kind of facility, and deals outside
-          the US are left out.</li>
+        <li style={li}><strong>Facilities covered:</strong> nursing homes, and assisted living and memory care, in the
+          default view; hospices and inpatient rehab hospitals under their own buttons (mostly from CMS records, which
+          often don't name the buyer). Independent living, hospitals, records whose source doesn't say what kind of
+          facility, and deals outside the US are left out.</li>
       </ul>
 
       <h3 style={h}>Status</h3>
@@ -1376,7 +1466,10 @@ function Methodology({ chowDate, corrections, onBack }) {
           as we know; the expected date is shown when the source gives one.</li>
         <li style={li}><strong>Unconfirmed:</strong> filed or reported as pending more than six months ago, and still not
           confirmed. The deal may not have closed, or CMS may not have caught up.</li>
-        <li style={li}><strong>Reported:</strong> a news report or company filing that CMS data doesn't confirm yet.</li>
+        <li style={li}><strong>Likely closed:</strong> filed or reported before closing, and its expected close date (or 90
+          days after filing, when none is given) has passed. Nothing confirms it closed yet.</li>
+        <li style={li}><strong>Reported:</strong> a state filing, a state licence list, a news report or a company filing that
+          CMS data doesn't confirm yet.</li>
       </ul>
 
       <h3 style={h}>Reading a card</h3>
@@ -1389,8 +1482,12 @@ function Methodology({ chowDate, corrections, onBack }) {
         <li style={li}><strong>Filed:</strong> the date of a state filing or notice, a UCC-1 statement or an SEC filing.
           When a state filing also gives an expected closing date, it is under Details.</li>
         <li style={li}><strong>Reported:</strong> the date a news report was published.</li>
+        <li style={li}><strong>Seen on list:</strong> the day a state licence list first showed the new licensee. The
+          sale may have closed earlier.</li>
+        <li style={li}><strong>Found:</strong> shown in place of the date when the source gives none.</li>
       </ul>
-      <p style={p}>"Found" is the day this tracker first found the record. A missing name is never filled in:
+      <p style={p}>Cards for assisted living, hospices and rehab hospitals carry a label saying so.
+        "Found" is the day this tracker first found the record. A missing name is never filled in:
         <em> Undisclosed</em> means the source says it isn't disclosed, <em>Not named in source</em> that the source
         doesn't name them, and <em>Not reported</em> that the source doesn't give it. For a filing against a person,
         <em> Possible homes</em> are the homes that person owns in CMS records; none of them is a confirmed link.</p>
@@ -1416,8 +1513,10 @@ function Methodology({ chowDate, corrections, onBack }) {
       <p style={p}>Records are matched to CMS facilities (CCNs) by the collection pipeline, or, for state filings and news,
         when a facility name is identical to exactly one CMS facility in the same state. Bed counts are CMS certified beds,
         summed across a record's facilities, and shown only when every facility in the record is matched. Each matched
-        facility has its own page listing its direct owners in CMS ownership data and every record in this tracker that
-        concerns it, including filings against an owner for whom it is only a possible home.</p>
+        facility has its own page with its address, ownership type, CMS star ratings and Special Focus Facility status
+        (as of CMS's current data, not at the time of the deal), its direct and indirect owners in CMS ownership data with
+        their ownership shares, and every record in this tracker that concerns it, including filings against an owner for
+        whom it is only a possible home.</p>
 
       <h3 style={h}>Filings against individual owners, and "possible homes"</h3>
       <p style={p}>In New York (and Ohio, when its search can run), UCC filings are also searched by the names
@@ -1434,6 +1533,9 @@ function Methodology({ chowDate, corrections, onBack }) {
         <li style={li}>CMS ownership data: monthly; used to confirm records and to find new owners.</li>
         <li style={li}>State filings (certificate-of-need and change-of-ownership notices) and state UCC-1 financing
           statements, checked state by state.</li>
+        <li style={li}>State licence lists: a state's published list of licensed facilities, compared with its previous
+          version. A new licensee at a facility is shown as a <em>State licence list</em> record; it records the licence,
+          not the sale, and the date is when the list first showed it.</li>
         <li style={li}>SEC 8-K filings of publicly traded operators and REITs; trade press and news alerts.</li>
         <li style={li}>Sources are checked when the collection runs; the time of the last check is shown at the top of the page.</li>
       </ul>
@@ -1442,6 +1544,16 @@ function Methodology({ chowDate, corrections, onBack }) {
       <p style={p}>News and UCC records are extracted and classified automatically and may contain errors: a wrong party,
         type or date. Each record links to its source; check it before citing. To report an error, use "Report an error with this record" in the record's Details, or email{" "}
         <a href={`mailto:${FEEDBACK_EMAIL}`} style={lnk}>{FEEDBACK_EMAIL}</a> with the record's permalink.</p>
+
+      <h3 style={h}>How accurate it is</h3>
+      <p style={p}>Records are checked by hand against their sources in samples. In a fresh random sample of 100 records
+        on the site (October 21, 2026), 89 were right, 6 had a wrong fact, 1 was not a deal and 4 couldn't be settled.
+        In the audit before it (116 records), all 23 CMS records and state filings were right; news extraction was the
+        weakest source. Since
+        then a fixed set of 176 hand-checked records is rescored before every update (172 right on December 2, 2026,
+        news 75 of 78); because errors found in that set were fixed, it overstates accuracy on new records. Every new
+        record from news, state filings and UCC-1s is also checked against its source by a second, automated reviewer
+        before it is published; doubtful ones are held back. CMS records are published as CMS gives them.</p>
 
       <h3 style={h}>Corrections log</h3>
       {corrections?.length ? (
@@ -1463,7 +1575,8 @@ function Methodology({ chowDate, corrections, onBack }) {
       <p style={p}>Every published version of the data is kept in the site's public repository. To cite the data as it stood
         on a given day, link that day's version of{" "}
         <a href="https://github.com/YutingFan1209/nursing-home-live-feed/commits/gh-pages/deals.json" target="_blank" rel="noreferrer" style={lnk}>deals.json</a>
-        {" "}(each entry in that history is a fixed snapshot), along with the record's permalink.</p>
+        {" "}(each entry in that history is a fixed snapshot), along with the record's permalink. A suggested
+        citation: <em>Nursing Home Ownership Changes tracker, record &lt;permalink&gt;, data as of &lt;date&gt;.</em></p>
 
       <h3 style={h}>Visit counts</h3>
       <p style={p}>The site counts page views, downloads, outbound link clicks and which filters are used, with{" "}
@@ -1490,9 +1603,40 @@ function Methodology({ chowDate, corrections, onBack }) {
 const th = { textAlign: "left", padding: "8px 10px", borderBottom: "1px solid #C9C5BB", color: "#5F636A", fontWeight: 600 };
 const td = { padding: "8px 10px", borderBottom: "1px solid #E3E0D8", verticalAlign: "top", color: "#3F4248" };
 
-function CompanyPanel({ entity, deals, onEntity, onClose }) {
+// The CMS chain behind a company: the company itself when it is a chain,
+// else the chain CMS lists over the LLC on most of its cards
+function chainFor(entity, deals, chains) {
+  const own = chains[(entity || "").toUpperCase()];
+  if (own) return [entity, own];
+  const key = normName(entity), votes = {};
+  for (const d of deals) {
+    for (const [name, group] of [[d.buyer, d.buyer_group], [d.seller, d.seller_group], [d.ucc_debtor, d.borrower_group]]) {
+      if (group && normName(name) === key) votes[group] = (votes[group] || 0) + 1;
+    }
+  }
+  const best = Object.entries(votes).sort((a, b) => b[1] - a[1])[0]?.[0];
+  return best && chains[best.toUpperCase()] ? [best, chains[best.toUpperCase()]] : null;
+}
+
+function ChainFootprint({ name, c, own }) {
+  const top = Object.entries(c.states || {}).sort((a, b) => b[1] - a[1]);
+  return (
+    <div style={{ fontSize: 13, color: "#3F4248", marginTop: 6 }}>
+      <span style={dl}>{own ? "Runs today, per CMS" : `Part of ${smartCase(name)}, which runs today, per CMS`}</span>{" "}
+      {c.homes.toLocaleString()} nursing home{c.homes !== 1 ? "s" : ""}
+      {c.beds ? ` · ${c.beds.toLocaleString()} beds` : ""}
+      {` · ${top.length} state${top.length !== 1 ? "s" : ""}`}
+      {top.length > 0 && ` (${top.slice(0, 6).map(([st, n]) => `${st} ${n}`).join(", ")}${top.length > 6 ? ", …" : ""})`}
+      {c.stars != null && ` · average overall rating ${c.stars} of 5`}
+      {c.sff > 0 && ` · ${c.sff} Special Focus Facilit${c.sff !== 1 ? "ies" : "y"}`}
+    </div>
+  );
+}
+
+function CompanyPanel({ entity, deals, chains = {}, onEntity, onClose }) {
   const roleCounts = {}, counterparties = {}, states = new Set();
   const key = normName(entity);
+  const chain = chainFor(entity, deals, chains);
   for (const d of deals) {
     for (const r of dealRoles(d, entity)) roleCounts[r] = (roleCounts[r] || 0) + 1;
     (d.states || []).forEach(st => states.add(st));
@@ -1513,6 +1657,7 @@ function CompanyPanel({ entity, deals, onEntity, onClose }) {
         {dates.length > 0 && ` · ${dates[0]} – ${dates[dates.length - 1]}`}
         {states.size > 0 && ` · ${[...states].sort().join(", ")}`}
       </div>
+      {chain && <ChainFootprint name={chain[0]} c={chain[1]} own={normName(chain[0]) === key} />}
       {top.length > 0 && (
         <div style={{ marginTop: 6, display: "flex", gap: "0 12px", flexWrap: "wrap", alignItems: "center" }}>
           <span style={dl}>Most frequent counterparties</span>
@@ -1587,7 +1732,16 @@ function readLastVisit() {
 // named views in this browser, each remembering when it was last opened so
 // it can show how many deals are new since then.
 const FILTER_PARAMS = { state: "state", dateFrom: "from", dateTo: "to", search: "q", sourceType: "source", ccnStatus: "ccn",
-  tab: "tab", refi: "refi", liens: "liens", entity: "entity", since: "since", care: "care" };
+  tab: "tab", refi: "refi", liens: "liens", entity: "entity", since: "since", care: "care", sort: "sort" };
+
+// Feed order. Default: pending deals whose date is ahead first, then the
+// card's date, newest first (the order deals.json is loaded in)
+const SORTS = [
+  { key: "", label: "Newest date" },
+  { key: "found", label: "Newest found", value: d => d.created_at || "" },
+  { key: "beds", label: "Most beds", value: d => d.beds || 0 },
+  { key: "price", label: "Largest amount", value: d => d.deal_value_m || d.financing_amount_m || 0 },
+];
 const SAVED_VIEWS_KEY = "nh-saved-views";
 
 // Links and saved views from before the tabs carry a deal type ("type=...")
@@ -1650,6 +1804,7 @@ export default function App() {
   const [liens, setLiens]         = useState(initial.liens);
   const [since, setSince]         = useState(initial.since);
   const [care, setCare]           = useState(CARE_TYPES.some(c => c.key === initial.care) ? initial.care : "");
+  const [sort, setSort]           = useState(SORTS.some(o => o.key === initial.sort) ? initial.sort : "");
   const lastVisit = useMemo(readLastVisit, []);
   const [entity, setEntity]       = useState(initial.entity);
   // ?id=<record> opens one record (a permalink); ?view=methodology the methodology page
@@ -1657,6 +1812,8 @@ export default function App() {
   const [view, setView]           = useState(() => new URLSearchParams(window.location.search).get("view") || "");
   const [facilityCcn, setFacilityCcn] = useState(() => new URLSearchParams(window.location.search).get("ccn") || "");
   const [facilities, setFacilities] = useState({});
+  const [chains, setChains] = useState({});
+  const [facilitiesLoaded, setFacilitiesLoaded] = useState(false);
   const [savedViews, setSavedViews] = useState(loadSavedViews);
   const [offset, setOffset]       = useState(0);
   const [parade, setParade]       = useState(false);
@@ -1692,20 +1849,28 @@ export default function App() {
         setAllDeals(deals);
         setSearchForms(data.ucc_search_forms || {});
         setFreshness(data.freshness || {});
-        setCorrections(data.corrections || []);
-        setFacilities(data.facilities || {});
-        // Search also finds records by their CMS facilities' names and cities
-        const fac = data.facilities || {};
-        for (const d of deals) {
-          d._facilityText = (d.ccns || []).map(c => fac[c] ? `${fac[c].name} ${fac[c].city || ""}` : "").join(" ");
-        }
+        const stamp = "?t=" + Date.now();
+        const side = (embedded, url) => embedded ? Promise.resolve(embedded)
+          : fetch(url + stamp).then(r => (r.ok ? r.json() : null)).catch(() => null);
+        side(data.corrections && { corrections: data.corrections }, CORRECTIONS_URL)
+          .then(c => setCorrections(c?.corrections || []));
+        side(data.facilities && { facilities: data.facilities }, FACILITIES_URL).then(f => {
+          const fac = f?.facilities || {};
+          setFacilities(fac);
+          setChains(f?.chains || {});
+          setFacilitiesLoaded(true);
+          // Search also finds records by their CMS facilities' names, cities,
+          // addresses and ZIP codes
+          setAllDeals(ds => ds.map(d => ({ ...d, _facilityText: (d.ccns || []).map(c => fac[c]
+            ? `${fac[c].name} ${fac[c].city || ""} ${fac[c].address || ""} ${fac[c].zip || ""}` : "").join(" ") })));
+        });
       })
       .catch(e => setLoadError(e.message))
       .finally(() => setLoading(false));
   }, []);
 
-  const currentFilters = { state, dateFrom, dateTo, search, sourceType, ccnStatus, tab, refi, liens, entity, since, care };
-  const filterDeps = [state, dateFrom, dateTo, search, sourceType, ccnStatus, tab, refi, liens, entity, since, care];
+  const currentFilters = { state, dateFrom, dateTo, search, sourceType, ccnStatus, tab, refi, liens, entity, since, care, sort };
+  const filterDeps = [state, dateFrom, dateTo, search, sourceType, ccnStatus, tab, refi, liens, entity, since, care, sort];
 
   useEffect(() => {
     if (focusId || view || facilityCcn) return;  // those pages own the URL
@@ -1769,7 +1934,7 @@ export default function App() {
     setState(f.state || ""); setDateFrom(f.dateFrom || ""); setDateTo(f.dateTo || "");
     setSearch(f.search || ""); setSourceType(f.sourceType || ""); setCcnStatus(f.ccnStatus || "");
     setTab(f.tab || ""); setRefi(f.refi || ""); setLiens(f.liens || "");
-    setEntity(f.entity || ""); setCare(f.care || ""); setOffset(0);
+    setEntity(f.entity || ""); setCare(f.care || ""); setSort(f.sort || ""); setOffset(0);
     updateSavedViews(savedViews.map(v => v.name === view.name ? { ...v, lastSeen: new Date().toISOString() } : v));
   }
 
@@ -1786,7 +1951,15 @@ export default function App() {
     () => filterDeals(allDeals, { ...currentFilters, tab: undefined }),
     [allDeals, ...filterDeps]
   );
-  const filtered = useMemo(() => filteredAnyTab.filter(d => inTab(d, tab)), [filteredAnyTab, tab]);
+  const filtered = useMemo(() => {
+    const rows = filteredAnyTab.filter(d => inTab(d, tab));
+    const by = SORTS.find(o => o.key === sort)?.value;
+    // stable sort: ties keep the default (date) order
+    return by ? rows.map((d, i) => [d, i]).sort(([a, i], [b, j]) => {
+      const x = by(a), y = by(b);
+      return (x < y ? 1 : x > y ? -1 : 0) || i - j;
+    }).map(([d]) => d) : rows;
+  }, [filteredAnyTab, tab, sort]);
   // Map shading: this tab and these filters, any state
   const stateCounts = useMemo(() => {
     if (panel !== "map") return {};
@@ -1808,7 +1981,14 @@ export default function App() {
 
   // Count line: every record in the data (the refinancing / grouped-record
   // breakdown was removed 2026-11-25, person's call)
-  const stats = useMemo(() => allDeals.length ? { total: allDeals.length } : null, [allDeals]);
+  // what the feed lists with no filters, every care type: ownership changes and
+  // financings, without merged duplicates, refinancings or non-deal liens
+  const stats = useMemo(() => {
+    if (!allDeals.length) return null;
+    const shown = filterDeals(allDeals, { care: "all" });
+    const own = shown.filter(d => inTab(d, "")).length;
+    return { total: allDeals.length, own, fin: shown.length - own };
+  }, [allDeals]);
 
   const byCcn = useMemo(() => {
     const m = new Map();
@@ -1921,7 +2101,7 @@ export default function App() {
           <div style={{ fontSize: 13, color: "#5F636A", marginTop: 4, display: "flex", gap: "0 16px", flexWrap: "wrap", alignItems: "center" }}>
             {stats && (
               <span>
-                {stats.total.toLocaleString()} records
+                {stats.own.toLocaleString()} ownership changes · {stats.fin.toLocaleString()} financings
                 {freshness.pipeline_ran_at && <span title={chowFreshness || undefined}> · updated {fmtDay(freshness.pipeline_ran_at)}</span>}
               </span>
             )}
@@ -1935,7 +2115,7 @@ export default function App() {
               <div style={{ display: "flex", gap: "0 16px", flexWrap: "wrap" }}>
                 <a href="?view=methodology" onClick={e => { e.preventDefault(); go({ view: "methodology" }); }}
                   style={{ ...lnkBlock, fontSize: 13 }}>How this works</a>
-                {stats && !view && !focusId && !facilityCcn && [["map", "Map by state"], ["schedule", "Source refresh schedule"]].map(([k, label]) => (
+                {stats && !view && !focusId && !facilityCcn && [["map", "Map by state"], ["years", "Counts by year"], ["schedule", "Source refresh schedule"]].map(([k, label]) => (
                   <button key={k} type="button" aria-expanded={panel === k} aria-controls={`nh-panel-${k}`}
                     onClick={() => setPanel(p => p === k ? "" : k)}
                     style={{ ...linkBtn, color: "#23406F", fontSize: 13 }}>{label} {panel === k ? "▴" : "▾"}</button>
@@ -1948,6 +2128,7 @@ export default function App() {
                         what={`${care === "hospice" ? "Hospice" : care === "rehab" ? "Inpatient rehab" : care === "all" ? "All"
                           : "Nursing home & assisted living"} ${tab === "financing" ? "financing records" : "ownership changes"}`}
                         onPick={(s) => { setState(s); setOffset(0); }} />
+                    : panel === "years" ? <YearCounts deals={allDeals} />
                     : <SourceSchedule freshness={freshness} />}
                 </div>
               )}
@@ -1961,7 +2142,7 @@ export default function App() {
         {view === "methodology" ? (
           <Methodology chowDate={chowFreshness && freshness.chow_file_date} corrections={corrections} onBack={() => go({})} />
         ) : facilityCcn ? (
-          loading ? <div style={{ height: 104 }} />
+          loading || !facilitiesLoaded ? <div style={{ height: 104 }} />
             : <FacilityPage ccn={facilityCcn} facilities={facilities} allDeals={allDeals} onBack={() => go({})} />
         ) : focusId ? (
           <section aria-label="Single record">
@@ -1986,7 +2167,7 @@ export default function App() {
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
             <label htmlFor="nh-search" className="nh-sr">Search</label>
             <input id="nh-search" type="search" value={search} onChange={resetPage(setSearch)}
-              placeholder="Search operator, buyer, borrower, facility or lender"
+              placeholder="Search operator, buyer, lender, facility, city or ZIP"
               style={{ ...ctl, flex: "1 1 220px", minWidth: 0 }} />
             <label htmlFor="nh-state" className="nh-sr">State</label>
             {/* Fixed width: sized to its text, it came out 1px different depending on
@@ -2091,6 +2272,13 @@ export default function App() {
               );
             })}
           </div>
+          <label style={{ marginLeft: "auto", display: "inline-flex", alignItems: "center", gap: 6, fontSize: 14, color: "#5F636A" }}>
+            Sort
+            <select value={sort} onChange={e => { setSort(e.target.value); setOffset(0); }}
+              style={{ font: "inherit", fontSize: 14, minHeight: 32, padding: "0 6px", border: "1px solid #D6D2C8", borderRadius: 6, background: "#fff", color: "#1F2328" }}>
+              {SORTS.map(o => <option key={o.key} value={o.key}>{o.label}</option>)}
+            </select>
+          </label>
         </div>
 
         {TABS.map(t => (
@@ -2130,7 +2318,7 @@ export default function App() {
         )}
 
         {entity && (
-          <CompanyPanel entity={entity} deals={filtered} onEntity={pickEntity} onClose={() => { setEntity(""); setOffset(0); }} />
+          <CompanyPanel entity={entity} deals={filtered} chains={chains} onEntity={pickEntity} onClose={() => { setEntity(""); setOffset(0); }} />
         )}
 
         {savedViews.length > 0 && (

@@ -8,6 +8,14 @@ export const SOURCE_LABEL = {
   chow: "CMS", con: "State CON", ucc: "State UCC-1", edgar: "SEC EDGAR", rss: "News",
 };
 // CSS variables from src/tokens.css
+// State licence lists (scraper/licence_lists.py): a new licensee appeared on
+// the state's list of licensed facilities. Not a filing about a sale.
+// The export flags them (licence_list); the name test covers older exports.
+const LICENCE_LIST_NAME = /\b(List|Roster|Directory|Locator|Licence Search|Facility Listing|TULIP|Health Facility Database)\b/;
+export const isLicenceList = (d) => !!d && d.source_type === "con"
+  && (d.licence_list || (LICENCE_LIST_NAME.test(d.source_name || "") && !/records request/i.test(d.source_name || "")));
+export const sourceLabel = (d) => isLicenceList(d) ? "State licence list" : (SOURCE_LABEL[d?.source_type] || d?.source_type);
+
 export const SOURCE_COLOR = {
   chow: "var(--source-chow)", con: "var(--source-con)", ucc: "var(--source-ucc)", edgar: "var(--source-edgar)", rss: "var(--source-rss)",
 };
@@ -31,6 +39,13 @@ const day = (v) => (v ? String(v).slice(0, 10) : null);
 
 // The date the card leads with, and what it is
 export function primaryDate(d) {
+  const p = sourceDate(d);
+  // No date in the source: say it's the day this tracker found the record,
+  // never pass that off as a filing or effective date
+  return p.date ? p : (d.found_date ? { role: "Found", date: day(d.found_date) } : p);
+}
+
+function sourceDate(d) {
   const published = day(d.published_at);
   switch (d.source_type) {
     case "chow":
@@ -39,7 +54,9 @@ export function primaryDate(d) {
       return { role: "Filed", date: day(d.acquisition_date) || published };
     case "con":
       // published_at is the date the state's filing or notice was posted;
-      // Hawaii's list only dates the decision
+      // Hawaii's list only dates the decision; a licence list dates the
+      // read that first showed the new licensee
+      if (isLicenceList(d)) return { role: "Seen on list", date: published || day(d.found_date) };
       return { role: d.source_name?.startsWith("Hawaii") ? "Decision posted" : "Filed", date: published };
     case "edgar":
       return { role: "Filed", date: published };
@@ -99,7 +116,10 @@ export function statusMeaning(d) {
   if (s === "unconfirmed") {
     return "Filed or reported as pending over 6 months ago, with no record of completion. Don't treat it as completed.";
   }
-  return "Reported in the news or a company filing; CMS records don't confirm it yet.";
+  if (isLicenceList(d)) return "The state's licence list shows a new licensee at this facility; CMS records don't confirm a change of ownership yet.";
+  if (d.source_type === "con") return "Filed with or posted by the state; CMS records don't confirm it yet.";
+  if (d.source_type === "edgar") return "Reported in a company's SEC filing; CMS records don't confirm it yet.";
+  return "Reported in the news; CMS records don't confirm it yet.";
 }
 
 export function howCollected(d) {

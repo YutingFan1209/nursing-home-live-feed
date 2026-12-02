@@ -45,10 +45,21 @@ def _linked_by_name(d, f) -> bool:
     return bool(f.get("city")) and re.search(rf"\b{re.escape(f['city'].upper())}\b", text) is not None
 
 
+def load_export(path: str) -> dict:
+    """deals.json plus the facility details exported beside it
+    (facilities.json; older exports carry them inside deals.json)."""
+    import os
+    export = json.load(open(path))
+    side = os.path.join(os.path.dirname(os.path.abspath(path)), "facilities.json")
+    if "facilities" not in export and os.path.exists(side):
+        export["facilities"] = json.load(open(side))["facilities"]
+    return export
+
+
 def issues(export: dict) -> list[tuple[str, str, str]]:
     """(check, deal id, detail) for every record that disagrees with itself
     or with CMS."""
-    homes = export["facilities"]
+    homes = export.get("facilities") or {}
     out = []
     latest = date.today().replace(year=date.today().year + 3).isoformat()
     by_home = defaultdict(list)
@@ -114,7 +125,7 @@ def unexcused(found, exceptions: dict):
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    found = unexcused(issues(json.load(open(sys.argv[1]))), load_exceptions())
+    found = unexcused(issues(load_export(sys.argv[1])), load_exceptions())
     for k, i, x in sorted(found):
         print(f"{k:22} {i[:8]}  {x}")
     print(f"\n{len(found)} issues")

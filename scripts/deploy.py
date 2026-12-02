@@ -6,7 +6,7 @@ Deploy a data refresh to gh-pages in one command.
     venv/bin/python3 scripts/deploy.py --dry-run  # export + checks only
 
 Steps (README "Deployment (gh-pages)"):
-  1. export deals.json + feed.xml to a temp folder
+  1. export deals.json, facilities.json, corrections.json, feed.xml and feeds/ to a temp folder
   2. scripts/predeploy_check.py: any failed check stops the deploy. There is
      no --force here on purpose: review the report, fix or put the record
      on the reviewed list, then rerun
@@ -73,6 +73,10 @@ def show_score(now: dict, before: dict | None) -> list[str]:
     if before:
         print(f"  (last deploy {before['at']}, gh-pages {before.get('commit', '?')})")
     return down
+
+
+# What scripts/export_deals.py writes next to deals.json, all published
+SITE_DATA = ["deals.json", "facilities.json", "corrections.json", "feed.xml"]
 
 
 def main() -> None:
@@ -152,9 +156,12 @@ def main() -> None:
     commit = None
     try:
         git("checkout", "-q", "gh-pages")
-        shutil.copy(deals, ROOT / "deals.json")
-        shutil.copy(out / "feed.xml", ROOT / "feed.xml")
-        git("add", "deals.json", "feed.xml")
+        for name in SITE_DATA:
+            shutil.copy(out / name, ROOT / name)
+        # one Atom feed per state; a state that dropped out loses its feed
+        shutil.rmtree(ROOT / "feeds", ignore_errors=True)
+        shutil.copytree(out / "feeds", ROOT / "feeds")
+        git("add", "-A", *SITE_DATA, "feeds")
         msg = f"Data refresh {datetime.now():%Y-%m-%d %H:%M}" + (f": {a.message}" if a.message else "")
         if run("git", "diff", "--cached", "--quiet", check=False).returncode == 0:
             print("No change from the live site; nothing to push.")

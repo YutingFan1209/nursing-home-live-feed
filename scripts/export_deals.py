@@ -49,6 +49,8 @@ from pipeline import individual_owners
 from scraper.con_ms import CON_MS_INDEX_URL
 from pipeline.cms_confirm import CmsIndex, facility_names_agree, same_facility_name
 from pipeline.deal_groups import group
+from pipeline.ucc_category import is_person
+import scraper.licence_lists as licence_lists
 
 # NY UCC filings against a person name a private individual. Tyler approved
 # showing the names (2026-10-12). False drops them from deals.json entirely
@@ -390,26 +392,59 @@ def _news_deal_type(deal: dict) -> str:
 
 def _facility_pages(cur, deals: list[dict]) -> dict:
     """CMS details for every facility a record points to, for the site's
-    facility pages (?ccn=): name, city, state, certified beds, and its
-    direct owners in CMS ownership data with start dates."""
+    facility pages (?ccn=): name, address, certified beds, ownership type,
+    CMS star ratings and Special Focus status (as of CMS's current Provider
+    Information file, no history), and its direct and indirect owners in CMS
+    ownership data with start dates and ownership percentages."""
     ccns = set()
     for d in deals:
         ccns |= set(d.get("ccns") or []) | {h["ccn"] for h in d.get("possible_homes") or []}
     ccns = sorted(c for c in ccns if c)
     out = {}
-    cur.execute("SELECT ccn, provider_name, provider_city, provider_state, bed_count FROM cms_facilities WHERE ccn = ANY(%s)",
-                (ccns,))
-    for ccn, name, city, state, beds in cur.fetchall():
-        out[ccn] = {"name": name, "city": city, "state": state, "beds": beds, "owners": []}
     cur.execute("""
-        SELECT DISTINCT ccn, owner_name, ownership_start_date FROM cms_ownership_records
-        WHERE ccn = ANY(%s) AND owner_role ILIKE '%%DIRECT OWNERSHIP%%' AND owner_role NOT ILIKE '%%INDIRECT%%'
-        ORDER BY ccn, ownership_start_date DESC NULLS LAST
+        SELECT ccn, provider_name, provider_city, provider_state, bed_count, provider_address, provider_zip,
+               ownership_type, five_star_rating, staffing_rating, health_insp_rating, sff_flag, sff_candidate_flag
+        FROM cms_facilities WHERE ccn = ANY(%s)""", (ccns,))
+    for (ccn, name, city, state, beds, address, zip_, otype,
+         stars, staffing, inspection, sff, sff_candidate) in cur.fetchall():
+        out[ccn] = {"name": name, "city": city, "state": state, "beds": beds, "owners": [], "indirect": []}
+        extra = {"address": address, "zip": (zip_ or "")[:5] or None, "ownership_type": otype,
+                 "stars": stars, "staffing_stars": staffing, "inspection_stars": inspection,
+                 "sff": "sff" if sff else ("candidate" if sff_candidate else None)}
+        out[ccn].update({k: v for k, v in extra.items() if v is not None})
+    # [name, start date, percent]; percent is None when CMS gives none
+    cur.execute("""
+        SELECT ccn, owner_name, MAX(ownership_start_date), MAX(ownership_percentage),
+               owner_role NOT ILIKE '%%INDIRECT%%' AS direct
+        FROM cms_ownership_records
+        WHERE ccn = ANY(%s) AND owner_role ILIKE '%%OWNERSHIP INTEREST%%'
+        GROUP BY ccn, owner_name, direct
+        ORDER BY ccn, MAX(ownership_percentage) DESC NULLS LAST, MAX(ownership_start_date) DESC NULLS LAST
     """, (list(out),))
-    for ccn, owner, start in cur.fetchall():
-        if len(out[ccn]["owners"]) < 12:
-            out[ccn]["owners"].append([owner, start.isoformat() if start else None])
+    for ccn, owner, start, pct, direct in cur.fetchall():
+        rows = out[ccn]["owners" if direct else "indirect"]
+        if len(rows) < 12:
+            rows.append([owner, start.isoformat() if start else None, float(pct) if pct is not None else None])
     return out
+
+
+def _chain_footprints(cur, deals: list[dict]) -> dict:
+    """What each CMS chain (affiliated entity) named on a card runs today,
+    for the site's company panel: homes, certified beds, homes per state,
+    average overall star rating and Special Focus homes. Keyed by the chain
+    name in upper case."""
+    names = {(d.get(k) or "").upper() for d in deals
+             for k in ("buyer_group", "seller_group", "borrower_group", "buyer", "seller", "ucc_debtor")} - {""}
+    cur.execute("""
+        SELECT upper(chain_name), count(*), sum(bed_count), round(avg(five_star_rating)::numeric, 1),
+               count(*) FILTER (WHERE sff_flag), json_object_agg(st, n)
+        FROM (SELECT chain_name, bed_count, five_star_rating, sff_flag, provider_state AS st,
+                     count(*) OVER (PARTITION BY chain_name, provider_state) AS n
+              FROM cms_facilities WHERE chain_name IS NOT NULL AND upper(chain_name) = ANY(%s)) f
+        GROUP BY 1""", (list(names),))
+    return {name: {"homes": homes, "beds": beds, "stars": float(stars) if stars is not None else None,
+                   "sff": sff, "states": states}
+            for name, homes, beds, stars, sff, states in cur.fetchall()}
 
 
 def _resolved_facilities(deal: dict) -> list[str]:
@@ -477,6 +512,51 @@ def _add_labels(deal: dict, cms, homes: dict) -> None:
         deal.pop("ucc_search_text", None)
 
 
+def _licence_list_sources() -> set[str]:
+    """Source names of the state licence lists (scraper/licence_lists.py):
+    cards from them mean a new licensee appeared on the list, not a filing."""
+    names = set()
+
+    def walk(o):
+        if isinstance(o, dict):
+            if isinstance(o.get("source_name"), str):
+                names.add(o["source_name"])
+            for v in o.values():
+                walk(v)
+    for k, v in vars(licence_lists).items():
+        if k.isupper():
+            walk(v)
+    return names
+
+
+# Review notes are written for the pipeline's own log; the public corrections
+# log gets neutral wording and no names of people the site doesn't show
+_NOTE_REWRITES = [
+    (re.compile(r"\(person's rule (\d{4}-\d\d-\d\d): "), r"(rule since \1: "),
+    (re.compile(r"person's rule (\d{4}-\d\d-\d\d)"), r"rule since \1"),
+    (re.compile(r"\s*\(person agreed[^)]*\)"), ""),
+    (re.compile(r"\s*\(?[Pp]erson (?:dismissed|agreed|confirmed)?\s*(\d{4}-\d\d-\d\d)\)?"), r" Reviewed \1"),
+    (re.compile(r"Approved on the checker's call"), "Approved after review"),
+]
+_APPROVAL_ONLY = re.compile(r"^\(news approval [\d-]+\) Approved after review\.?$")
+_UCC_TITLE = re.compile(r"^(UCC-1 filing: )(.+?)( / .*)$")
+
+
+def public_correction(note: str, title: str | None, on_site: bool) -> tuple[str, str | None] | None:
+    """(note, title) as shown in the public log, or None when the entry is a
+    plain approval with nothing corrected. A hidden filing against a person
+    has the person's name taken out of its title."""
+    for pat, rep in _NOTE_REWRITES:
+        note = pat.sub(rep, note)
+    note = re.sub(r"\s{2,}", " ", note).strip()
+    if _APPROVAL_ONLY.match(note):
+        return None
+    m = _UCC_TITLE.match(title or "")
+    if m and not on_site and is_person(m.group(2)):
+        title = f"{m.group(1)}an individual{m.group(3)}"
+    return note, title
+
+
 SITE_URL = "https://yutingfan1209.github.io/nursing-home-live-feed/"
 FEED_SIZE = 50
 
@@ -486,24 +566,27 @@ def _feed_title(d: dict) -> str:
     return "".join(text for text, _ in d["headline"]) + states
 
 
-def write_atom_feed(deals: list[dict], path: str, updated: str) -> None:
+def write_atom_feed(deals: list[dict], path: str, updated: str, state: str | None = None) -> None:
     """Newest-first Atom feed of what the pipeline found, so people can
     follow the site in a feed reader. Static hosting can't send per-view
     email alerts; this is the closest thing. Ordered by when a deal was
     found (created_at), not its effective date, and skips non-deal liens and
     refinancings, like the site's default view."""
     recent = sorted((d for d in deals if d.get("deal_type") not in ("non_deal_lien", "refinancing")
-                     and d.get("facility_type") in SITE_FACILITY_TYPES),
+                     and d.get("facility_type") in SITE_FACILITY_TYPES and not d.get("grouped_into")
+                     and (state is None or state in (d.get("states") or []))),
                     key=lambda d: d.get("created_at") or "", reverse=True)[:FEED_SIZE]
     entries = []
     for d in recent:
-        link = d["source_url"] if (d.get("source_url") or "").startswith("http") else SITE_URL
+        # The record's own page: it carries the source link, status and corrections
+        link = f"{SITE_URL}?id={d['id']}"
         summary = "; ".join(filter(None, [
             d.get("acquisition_date") and f"Effective {d['acquisition_date']}",
             d.get("facility_names") and f"Facilities: {', '.join(d['facility_names'][:5])}",
             d.get("deal_value_m") and f"${d['deal_value_m']}M",
             d.get("financing_amount_m") and f"${d['financing_amount_m']}M financing",
             d.get("source_name") and f"Source: {d['source_name']}",
+            (d.get("source_url") or "").startswith("http") and f"Source link: {d['source_url']}",
         ]))
         entries.append(f"""  <entry>
     <id>urn:uuid:{d['id']}</id>
@@ -515,10 +598,10 @@ def write_atom_feed(deals: list[dict], path: str, updated: str) -> None:
     with open(path, "w") as f:
         f.write(f"""<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Nursing Home Ownership Feed</title>
-  <link href="{SITE_URL}"/>
-  <link rel="self" href="{SITE_URL}feed.xml"/>
-  <id>{SITE_URL}</id>
+  <title>Nursing Home Ownership Feed{f" ({state})" if state else ""}</title>
+  <link href="{SITE_URL}{f'?state={state}' if state else ''}"/>
+  <link rel="self" href="{SITE_URL}{f'feeds/{state}.xml' if state else 'feed.xml'}"/>
+  <id>{SITE_URL}{f'feeds/{state}' if state else ''}</id>
   <updated>{updated}</updated>
 {chr(10).join(entries)}
 </feed>
@@ -826,14 +909,20 @@ def main():
             WHERE n.tag = 'correction' ORDER BY n.created_at DESC
         """)
         live_ids = {d["id"] for d in deals}
-        corrections = [{"date": c.date().isoformat(), "id": did, "note": note,
-                        "on_site": did in live_ids, "title": title}
-                       for c, did, note, stage, title in cur.fetchall()]
+        corrections = []
+        for c, did, note, stage, title in cur.fetchall():
+            shown = public_correction(note, title, did in live_ids)
+            if shown:
+                corrections.append({"date": c.date().isoformat(), "id": did, "note": shown[0],
+                                    "on_site": did in live_ids, "title": shown[1]})
 
         facilities = _facility_pages(cur, deals)
 
+        licence_sources = _licence_list_sources()
         for deal in deals:
             deal["lender"] = tidy_lender(deal.get("lender"))
+            if deal["source_type"] == "con" and deal.get("source_name") in licence_sources:
+                deal["licence_list"] = True
             if deal["source_type"] in ("rss", "edgar") and is_arranger(deal["lender"], deal.get("summary")):
                 deal["lender"] = None
         from pipeline.deal_labels import confirm_pac
@@ -859,6 +948,8 @@ def main():
             row = by_id.get(s.get("id"), d)
             s["source_url"] = record_url(s.get("source_url"), row, texts.get(s.get("source_url")))
 
+    with conn.cursor() as cur:
+        chains = _chain_footprints(cur, deals)
     conn.close()
 
     freshness = {
@@ -875,12 +966,30 @@ def main():
 
     args = [x for x in sys.argv[1:] if not x.startswith("--")]
     out_path = args[0] if args else "/tmp/deals.json"
+    # A card whose only source is itself doesn't repeat itself in `sources`
+    # (6,000+ copies); the site rebuilds that entry from the card
+    for d in deals:
+        src = d.get("sources") or []
+        if len(src) == 1 and src[0].get("id") == d["id"] and not (src[0].get("merged") or src[0].get("free_copy")):
+            del d["sources"]
+    # Facility details and the corrections log load separately, after the
+    # feed shows (site: facilities.json, corrections.json next to deals.json)
+    out_dir = os.path.dirname(os.path.abspath(out_path))
     with open(out_path, "w") as f:
-        json.dump({"deals": deals, "total": len(deals), "ucc_search_forms": ucc_search_forms, "freshness": freshness,
-                   "corrections": corrections, "facilities": facilities}, f, default=str)
+        json.dump({"deals": deals, "total": len(deals), "ucc_search_forms": ucc_search_forms, "freshness": freshness},
+                  f, default=str)
+    with open(os.path.join(out_dir, "facilities.json"), "w") as f:
+        json.dump({"facilities": facilities, "chains": chains}, f, default=str)
+    with open(os.path.join(out_dir, "corrections.json"), "w") as f:
+        json.dump({"corrections": corrections}, f, default=str)
 
     feed_path = os.path.join(os.path.dirname(os.path.abspath(out_path)), "feed.xml")
     write_atom_feed(deals, feed_path, freshness["exported_at"])
+    # One feed per state, for people who follow one state (feeds/NY.xml)
+    feeds_dir = os.path.join(os.path.dirname(feed_path), "feeds")
+    os.makedirs(feeds_dir, exist_ok=True)
+    for st in sorted({s for d in deals for s in d.get("states") or [] if re.fullmatch(r"[A-Z]{2}", s)}):
+        write_atom_feed(deals, os.path.join(feeds_dir, f"{st}.xml"), freshness["exported_at"], state=st)
 
     print(f"Exported {len(deals)} deals to {out_path} and {feed_path} (UCC search forms: {', '.join(ucc_search_forms) or 'none'})")
 

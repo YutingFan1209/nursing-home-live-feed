@@ -21,7 +21,7 @@ from collections import Counter
 sys.path.insert(0, "/Users/kitty/Projects/nursing-home-live-feed")
 from pipeline.deal_labels import CONSUMER_LENDER_RE
 from pipeline.ucc_category import is_person
-from scripts.consistency_check import issues, load_exceptions, unexcused
+from scripts.consistency_check import issues, load_exceptions, load_export, unexcused
 
 LIVE_URL = "https://yutingfan1209.github.io/nursing-home-live-feed/deals.json"
 
@@ -44,7 +44,11 @@ def headline(d):
 
 def load_live():
     with urllib.request.urlopen(f"{LIVE_URL}?t=check", timeout=60) as r:
-        return json.load(r)
+        live = json.load(r)
+    if "facilities" not in live:   # exported beside deals.json since 2026-12-02
+        with urllib.request.urlopen(f"{LIVE_URL.rsplit('/', 1)[0]}/facilities.json?t=check", timeout=60) as r:
+            live["facilities"] = json.load(r)["facilities"]
+    return live
 
 
 def check(new: dict, live: dict) -> tuple[dict, list[str]]:
@@ -103,7 +107,7 @@ if __name__ == "__main__":
             if k not in LIMITS:
                 sys.exit(f"--allow: unknown check {k!r}")
             LIMITS[k] = max(LIMITS[k], int(n))
-    counts, lines = check(json.load(open(path)), load_live())
+    counts, lines = check(load_export(path), load_live())
     print("\n".join(lines))
     over = [k for k, v in counts.items() if v > LIMITS[k]]
     if over:
