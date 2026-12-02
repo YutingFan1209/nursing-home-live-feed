@@ -506,6 +506,11 @@ def test_licence_and_tn_records_are_after_closing_not_pending():
     # Montana's notices come before closing; well over 90 days on, assumed closed
     mt = {**d, "source_url": "https://dphhs.mt.gov/x#chow-ivy-20250626", "acquisition_date": "2025-06-26"}
     assert status(mt, None, TODAY)["status"] == "likely_closed"
+    # a state's list of completed CHOWs (records request): the sale took effect
+    ia = {**d, "source_url": "https://npiregistry.cms.hhs.gov/provider-view/1992621429",
+          "source_name": "Iowa DIAL records request 26-5151 (nursing home ownership changes)"}
+    s = status(ia, None, TODAY)
+    assert s["status"] == "reported" and "completed ownership changes" in s["status_detail"]
 
 
 def test_tn_ratification_groups_with_chow_despite_holding_company_name():

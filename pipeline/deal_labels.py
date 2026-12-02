@@ -683,6 +683,10 @@ def after_closing(d: dict) -> str | None:
         return "State licence list shows a new licensee"
     if "tn.gov/hfc/" in url and "#chow-" in url:
         return "State commission ratified the change of ownership"
+    # A state's own list of completed changes of ownership, sent in reply to
+    # a records request (scripts/ingest_state_records.py, Iowa 26-5151)
+    if "records request" in (d.get("source_name") or "").lower():
+        return "State's list of completed ownership changes shows the sale"
     return None
 
 
