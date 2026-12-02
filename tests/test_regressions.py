@@ -2400,3 +2400,17 @@ def test_landlord_lien_shown_only_when_recent():
     assert not art("2108 STILLMAN STREET LLC", 1000)
     assert not art("HILLCREST RENTAL COMPANY L.P.", 1000)
     assert art("GREYSTONE FUNDING COMPANY LLC", 1000)
+
+
+def test_cms_penalties_rows_parse_fines_and_denials():
+    # matcher/penalties.py: a fine keeps its dollars, a payment denial its
+    # length in days; rows without a CCN or date are skipped
+    from matcher.penalties import _rows
+    head = ('"CMS Certification Number (CCN)","Provider Name","Penalty Date","Penalty Type","Fine ID",'
+            '"Fine Amount","Payment Denial Start Date","Payment Denial Length in Days","Processing Date"\n')
+    text = head + ('"015019","A",2024-09-01,Fine,38063,182968,,,2026-11-01\n'
+                   '"015019","A",2024-09-01,Payment Denial,,,2024-10-01,42,2026-11-01\n'
+                   '"","B",2024-09-01,Fine,1,5,,,2026-11-01\n')
+    rows = _rows(text)
+    assert rows == [("015019", "2024-09-01", "Fine", 182968.0, None, None, "2026-11-01"),
+                    ("015019", "2024-09-01", "Payment Denial", None, "2024-10-01", 42, "2026-11-01")]

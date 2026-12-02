@@ -145,6 +145,13 @@ and can't be joined to a facility's CCN or state at all.
 **Key fields:** 5-star rating, staffing rating, health inspection rating, SFF flag, SFF candidate flag, bed count, ownership type
 **Note:** `cms/fetch_cms.py` also defines a `load_care_compare` function that hits the old SODA `data.cms.gov/resource/{id}.json` API (`config.cms_carecompare_dataset`, etc.) — this is dead code, always shadowed by the `matcher.carecompare` import inside `fetch_and_load_all()`, and not the active code path.
 
+### CMS Penalties (free, since 2026-12-02)
+**Loader:** `matcher/penalties.py` (`refresh_penalties_if_stale`, called with the monthly CMS refresh in `main.py`; reloads when the stored copy is >25 days old)
+**Discovery mechanism:** metastore `.../metastore/schemas/dataset/items/g6vv-u9sr` → current `NH_Penalties_*.csv`
+**Coverage:** Every civil money penalty (fine) and Medicare payment denial CMS imposed on a nursing home in the last three years (Nov 2026 file: 14,540 rows, 6,702 homes, 2023-11 → 2026-10)
+**Stored in:** `cms_penalties` (`db/migration_add_cms_penalties.sql`), replaced whole each load
+**Used for:** Facility pages (`facilities.json` `penalties`: `[date, "fine", dollars]` / `[date, "denial", days]`), with the tracker's ownership changes marked between them
+
 ---
 
 ## Source Priority

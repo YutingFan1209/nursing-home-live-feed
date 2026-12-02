@@ -596,13 +596,33 @@ def test_party_groups_from_cms_chain():
     cms.chains = {entity_key("HARVEST ACRES NURSING AND REHAB, LLC"): Counter({"CEDAR VIEW HOLDINGS": 1}),
                   entity_key("Ensign Woodland LLC"): Counter({"ENSIGN GROUP": 1})}
     g = party_groups({"buyer": "Harvest Acres Nursing and Rehab LLC", "seller": "Osage Opco LLC"}, cms)
-    assert g == {"buyer_group": "CEDAR VIEW HOLDINGS", "seller_group": None, "borrower_group": None}
+    assert g == {"buyer_group": "CEDAR VIEW HOLDINGS", "seller_group": None, "borrower_group": None,
+                 "groups_traced": None}
     # exact legal name only: an opco named like the home is a different company
     assert party_groups({"buyer": "Harvest Acres Opco LLC"}, cms)["buyer_group"] is None
     # a UCC debtor gets the borrower's group
     assert party_groups({"source_type": "ucc", "ucc_debtor": "ENSIGN WOODLAND, L.L.C."}, cms)["borrower_group"] == "ENSIGN GROUP"
     # no CMS index, no group
     assert party_groups({"buyer": "Harvest Acres Nursing and Rehab LLC"}, None)["buyer_group"] is None
+
+
+def test_party_groups_traced_when_cms_has_none():
+    # a hand trace (TRACED_GROUPS) fills in only where CMS's chain list has
+    # nothing, and says so with its evidence
+    from collections import Counter
+    from pipeline import deal_labels
+    from pipeline.cms_confirm import CmsIndex, entity_key
+    cms = CmsIndex.__new__(CmsIndex)
+    cms.chains = {entity_key("Known Opco LLC"): Counter({"CMS CHAIN": 1})}
+    deal_labels.TRACED_GROUPS[entity_key("New Opco LLC")] = {"group": "TRACED GROUP", "evidence": "signer also signs X"}
+    deal_labels.TRACED_GROUPS[entity_key("Known Opco LLC")] = {"group": "OTHER", "evidence": "-"}
+    try:
+        g = deal_labels.party_groups({"buyer": "New Opco, LLC", "seller": "Known Opco LLC"}, cms)
+        assert g["buyer_group"] == "TRACED GROUP" and g["seller_group"] == "CMS CHAIN"
+        assert g["groups_traced"] == {"buyer": "signer also signs X"}
+    finally:
+        deal_labels.TRACED_GROUPS.pop(entity_key("New Opco LLC"))
+        deal_labels.TRACED_GROUPS.pop(entity_key("Known Opco LLC"))
 
 
 def test_iowa_licence_date_card_is_after_closing():

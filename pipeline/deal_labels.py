@@ -376,6 +376,62 @@ POSSIBLE_PARTIES = {
         "source_label": "Texas HHSC assisted living directory",
         "source_url": "https://www.hhs.texas.gov/providers/long-term-care-providers/assisted-living-facilities-alf"}},
 }
+# The group behind an operator LLC that CMS doesn't list yet (a new buyer),
+# traced by hand (user rule 2026-12-02: know who's behind every name):
+# the LLC's NPI record names a signer whose phone is also on sister homes'
+# NPI records, and CMS lists those homes under one chain. Keyed by
+# entity_key of the LLC; groups only, never a person's name. Used only when
+# CMS's own chain data has nothing for the name.
+# Traced 2026-12-02 (47 buyers).
+TRACED_GROUPS = {
+    "ACCURAHEALTHCAREOFOTTUMWA": {"group": "ACCURA HEALTHCARE", "evidence": "NPI registry (IA): the signer on its record also signs for 8 homes CMS lists under Accura Healthcare."},  # Accura Healthcare of Ottumwa LLC
+    "BERNARDSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # BERNARD SNF OPCO LLC
+    "BRIDGEWOODSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # BRIDGEWOOD SNF OPCO LLC
+    "BROOKFIELDSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # BROOKFIELD SNF OPCO LLC
+    "BRUNSWICKSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # BRUNSWICK SNF OPCO LLC
+    "CASSVILLESNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # CASSVILLE SNF OPCO LLC
+    "CEDARHAVENHEALTHCARECENTER": {"group": "CEDAR VIEW HOLDINGS", "evidence": "NPI registry (PA): the signer on its record also signs for 5 homes CMS lists under Cedar View Holdings."},  # Cedar Haven Healthcare Center LLC
+    "CEGSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # CEG SNF OPCO LLC
+    "CHARITONPARKSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # CHARITON PARK SNF OPCO LLC
+    "CRESTWOODSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # CRESTWOOD SNF OPCO LLC
+    "EASTVIEWSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # EASTVIEW SNF OPCO LLC
+    "EDGEWOODSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # EDGEWOOD SNF OPCO LLC
+    "FAIRVIEWSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # FAIR VIEW SNF OPCO LLC
+    "FORSYTHREHABILITATIONHEALTHCARECENTER": {"group": "TUTERA SENIOR LIVING & HEALTH CARE", "evidence": "NPI registry (MO): the signer on its record also signs for 6 homes CMS lists under Tutera Senior Living & Health Care."},  # FORSYTH REHABILITATION & HEALTH CARE CENTER LLC
+    "FOURSEASONSSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # FOUR SEASONS SNF OPCO LLC
+    "FRANCISPLACEOPERATOR": {"group": "AMA HOLDINGS", "evidence": "NPI registry (MO): the signer on its record also signs for 1 home CMS lists under Ama Holdings."},  # FRANCIS PLACE OPERATOR LLC
+    "GLENWOODREHABILITATIONHEALTHCARECENTER": {"group": "TUTERA SENIOR LIVING & HEALTH CARE", "evidence": "NPI registry (MO): the signer on its record also signs for 6 homes CMS lists under Tutera Senior Living & Health Care."},  # GLENWOOD REHABILITATION & HEALTH CARE CENTER LLC
+    "GPSNF": {"group": "PREFERRED CARE", "evidence": "NPI registry (MI): the signer on its record also signs for 5 homes CMS lists under Preferred Care."},  # GP SNF, LLC
+    "GRANDMANORSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # GRAND MANOR SNF OPCO LLC
+    "GREENVILLESNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # GREENVILLE SNF OPCO LLC
+    "GREGORYRIDGESNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # GREGORY RIDGE SNF OPCO LLC
+    "HARBOURWOODOPCO": {"group": "VIVO HEALTHCARE", "evidence": "NPI registry (FL): the signer on its record also signs for 2 homes CMS lists under Vivo Healthcare."},  # Harbourwood Opco LLC
+    "HERITAGESNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # HERITAGE SNF OPCO LLC
+    "HERITAGEWELLNESSREHABILITATION": {"group": "OPCO SKILLED MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 6 homes CMS lists under Opco Skilled Management."},  # HERITAGE WELLNESS & REHABILITATION LLC
+    "HIDDENLAKEOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # HIDDEN LAKE OPCO LLC
+    "HILLSIDESNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # HILLSIDE SNF OPCO LLC
+    "JEFFERSONMOHEALTHCARE": {"group": "MGM HEALTHCARE", "evidence": "NPI registry (MO): the signer on its record also signs for 10 homes CMS lists under Mgm Healthcare."},  # JEFFERSON MO HEALTHCARE LLC
+    "KIRKWOODWELLNESSREHABILITATION": {"group": "OPCO SKILLED MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 6 homes CMS lists under Opco Skilled Management."},  # KIRKWOOD WELLNESS & REHABILITATION LLC
+    "LEGENDARYSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # LEGENDARY SNF OPCO LLC
+    "MARSHALLSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # MARSHALL SNF OPCO LLC
+    "MARYVILLEREHABILITATIONHEALTHCARECENTER": {"group": "TUTERA SENIOR LIVING & HEALTH CARE", "evidence": "NPI registry (MO): the signer on its record also signs for 6 homes CMS lists under Tutera Senior Living & Health Care."},  # MARYVILLE REHABILITATION & HEALTH CARE CENTER LLC
+    "MILANSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # MILAN SNF OPCO LLC
+    "NATHANRICHARDSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # NATHAN RICHARD SNF OPCO LLC
+    "ODESSASNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # ODESSA SNF OPCO LLC
+    "OZARKMOHEALTHCARE": {"group": "MGM HEALTHCARE", "evidence": "NPI registry (MO): the signer on its record also signs for 10 homes CMS lists under Mgm Healthcare."},  # OZARK MO HEALTHCARE LLC
+    "PARKWAYSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # PARKWAY SNF OPCO LLC
+    "PORTAGEVILLESNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # PORTAGEVILLE SNF OPCO LLC
+    "RESTHAVENSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # REST HAVEN SNF OPCO LLC
+    "SARCOXIESNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # SARCOXIE SNF OPCO LLC
+    "SOUTHCOUNTYSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # SOUTH COUNTY SNF OPCO LLC
+    "SOUTHHAMPTONREHABILITATIONHEALTHCARECENTER": {"group": "TUTERA SENIOR LIVING & HEALTH CARE", "evidence": "NPI registry (MO): the signer on its record also signs for 6 homes CMS lists under Tutera Senior Living & Health Care."},  # SOUTH HAMPTON REHABILITATION & HEALTH CARE CENTER LLC
+    "STEELVILLEHEALTHCARE": {"group": "MGM HEALTHCARE", "evidence": "NPI registry (MO): the signer on its record also signs for 10 homes CMS lists under Mgm Healthcare."},  # STEELVILLE HEALTHCARE LLC
+    "STONECRESTSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # STONECREST SNF OPCO LLC
+    "STRAFFORDREHABILITATIONHEALTHCARECENTER": {"group": "TUTERA SENIOR LIVING & HEALTH CARE", "evidence": "NPI registry (MO): the signer on its record also signs for 6 homes CMS lists under Tutera Senior Living & Health Care."},  # STRAFFORD REHABILITATION & HEALTH CARE CENTER LLC
+    "WELLSVILLESNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # WELLSVILLE SNF OPCO LLC
+    "WESTVIEWSNFOPCO": {"group": "RELIANT CARE MANAGEMENT", "evidence": "NPI registry (MO): the signer on its record also signs for 13 homes CMS lists under Reliant Care Management; CMS lists Reliant Care companies as owners of 30 of the 31 Missouri homes moved to new SNF Opco licensees on 2026-06-01."},  # WESTVIEW SNF OPCO LLC
+    "WOODLANDHEALTHCARE": {"group": "MGM HEALTHCARE", "evidence": "NPI registry (MO): the signer on its record also signs for 10 homes CMS lists under Mgm Healthcare."},  # WOODLAND HEALTHCARE LLC
+}
 
 STATUS_OVERRIDES = {
     "26f92fe3-de4a-4df0-896f-185b952bf11b": ("expected", "Expected: a 2012 court ruling cleared the purchase; "
@@ -985,11 +1041,22 @@ def party_groups(d: dict, cms) -> dict:
     for buyer, seller and UCC borrower, when that LLC is a home's licensed
     company in CMS's file today (user rule 2026-12-02: know who's behind every
     name). None when the name already is the group, or a person."""
-    def group(name):
-        g = cms.group_of(name) if cms and name and not is_person(name) else None
+    from pipeline.cms_confirm import entity_key
+    traced = {}
+
+    def group(side, name):
+        if not name or is_person(name):
+            return None
+        g = cms.group_of(name) if cms else None
+        if not g and entity_key(name) in TRACED_GROUPS:
+            g = TRACED_GROUPS[entity_key(name)]["group"]
+            traced[side] = TRACED_GROUPS[entity_key(name)]["evidence"]
         return g if g and not same_party(name, g) else None
-    return {"buyer_group": group(d.get("buyer")), "seller_group": group(d.get("seller")),
-            "borrower_group": group(d.get("ucc_debtor")) if d.get("source_type") == "ucc" else None}
+    out = {"buyer_group": group("buyer", d.get("buyer")), "seller_group": group("seller", d.get("seller")),
+           "borrower_group": group("borrower", d.get("ucc_debtor")) if d.get("source_type") == "ucc" else None}
+    # Which of those came from a hand trace, with its evidence (else per CMS)
+    out["groups_traced"] = {k: v for k, v in traced.items() if out.get(f"{k}_group")} or None
+    return out
 
 
 def is_individual_filing(d: dict) -> bool:

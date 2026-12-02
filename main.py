@@ -488,6 +488,12 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
         try:
             refresh_ownership_if_stale(conn)
             refresh_provider_info_if_stale(conn)
+            try:
+                from matcher.penalties import refresh_penalties_if_stale
+                refresh_penalties_if_stale(conn)   # fines shown on facility pages
+            except Exception as e:
+                conn.rollback()
+                logger.warning(f"CMS penalties not refreshed: {e}")
             cms_owner_source_id = ensure_cms_owner_change_source(conn)
             for deal in fetch_cms_owner_change_deals(conn):
                 if not _article_exists(deal["url"], conn):

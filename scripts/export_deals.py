@@ -395,7 +395,8 @@ def _facility_pages(cur, deals: list[dict]) -> dict:
     facility pages (?ccn=): name, address, certified beds, ownership type,
     CMS star ratings and Special Focus status (as of CMS's current Provider
     Information file, no history), and its direct and indirect owners in CMS
-    ownership data with start dates and ownership percentages."""
+    ownership data with start dates and ownership percentages, and its CMS
+    fines and payment denials from the last three years."""
     ccns = set()
     for d in deals:
         ccns |= set(d.get("ccns") or []) | {h["ccn"] for h in d.get("possible_homes") or []}
@@ -425,6 +426,17 @@ def _facility_pages(cur, deals: list[dict]) -> dict:
         rows = out[ccn]["owners" if direct else "indirect"]
         if len(rows) < 12:
             rows.append([owner, start.isoformat() if start else None, float(pct) if pct is not None else None])
+    # CMS penalties, last three years (matcher/penalties.py): [date, "fine",
+    # dollars] or [date, "denial", days], newest first
+    cur.execute("SELECT to_regclass('cms_penalties') IS NOT NULL")
+    if cur.fetchone()[0]:
+        cur.execute("""
+            SELECT ccn, penalty_date, penalty_type, fine_amount, denial_days FROM cms_penalties
+            WHERE ccn = ANY(%s) ORDER BY ccn, penalty_date DESC, penalty_type""", (list(out),))
+        for ccn, when, kind, amount, days in cur.fetchall():
+            fine = kind.lower().startswith("fine")
+            value = (round(float(amount)) if amount is not None else None) if fine else days
+            out[ccn].setdefault("penalties", []).append([when.isoformat(), "fine" if fine else "denial", value])
     return out
 
 

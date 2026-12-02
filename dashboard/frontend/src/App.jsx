@@ -240,7 +240,8 @@ const CSV_COLUMNS = [
   ["buyer", d => d.buyer, "Buyer as named in the source, or CMS's when buyer_disclosure is cms."],
   ["buyer_disclosure", d => d.buyer_disclosure, "named; described (unnamed, but the source describes them); undisclosed (the source says so, or a state filing has no buyer field); not_named (the source doesn't say); cms (the source doesn't name them; CMS lists exactly one new owner, or its change-of-ownership file names the buyer)."],
   ["buyer_description", d => d.buyer_description, "How the source describes an unnamed buyer, e.g. 'a national REIT'."],
-  ["buyer_group", d => d.buyer_group, "The group behind the buyer: the chain (affiliated entity) CMS lists over the homes the buyer runs today. Only when the buyer is a home's licensed company in CMS's file."],
+  ["buyer_group", d => d.buyer_group, "The group behind the buyer: the chain (affiliated entity) CMS lists over the homes the buyer runs today. Only when the buyer is a home's licensed company in CMS's file, or, for a buyer CMS doesn't list yet, traced through the NPI registry (see group_basis)."],
+  ["group_basis", d => d.groups_traced ? "NPI registry trace: " + Object.values(d.groups_traced).join(" / ") : (d.buyer_group || d.seller_group || d.borrower_group ? "CMS chain list" : ""), "Where the group columns come from: CMS's chain list, or a trace through the NPI registry (the buyer's signer also signs for homes CMS lists under that chain), with the evidence."],
   ["possible_buyer", d => d.possible_buyer?.name, "Not in the source: a likely buyer we found in another record (e.g. a state licence list). Unconfirmed; the evidence is in the record's Details."],
   ["seller", d => d.seller, "Seller as named in the source, or CMS's when seller_disclosure is cms."],
   ["seller_disclosure", d => d.seller_disclosure, "named (the source names the seller); cms (the source doesn't, and CMS's change-of-ownership file names the seller of this facility within 6 months of the deal date); described (unnamed, but the source describes them); undisclosed (the source says the seller wasn't named)."],
@@ -476,6 +477,43 @@ function OwnerList({ title, rows, empty }) {
   </>);
 }
 
+// CMS fines and payment denials (last three years) on a facility page, newest
+// first, with each ownership change in the tracker marked in between
+// so a reader sees which penalties came before and after it
+function Penalties({ rows, sales = [] }) {
+  if (!rows?.length) return null;
+  const fines = rows.filter(r => r[1] === "fine");
+  const denials = rows.length - fines.length;
+  const total = fines.reduce((a, r) => a + (r[2] || 0), 0);
+  const items = rows.map(([date, kind, value], i) => ({ date, key: i,
+    text: kind === "fine" ? (value != null ? `Fine: $${value.toLocaleString()}` : "Fine")
+      : (value ? `Medicare payment denial: ${value} days` : "Medicare payment denial") }));
+  for (const s of [...new Set(sales)]) {
+    if (s < rows[rows.length - 1][0] || s > rows[0][0]) continue;
+    const at = items.findIndex(r => !r.sale && r.date < s);
+    items.splice(at < 0 ? items.length : at, 0, { date: s, key: "sale" + s, sale: true, text: "Ownership change in this tracker" });
+  }
+  return (
+    <div style={{ marginBottom: 14 }}>
+      <h3 style={{ fontSize: 16, fontWeight: 600, margin: "4px 0 2px" }}>CMS penalties, last three years ({rows.length})</h3>
+      <div style={{ fontSize: 13, color: "#5F636A", marginBottom: 4 }}>
+        {fines.length ? `${fines.length} fine${fines.length > 1 ? "s" : ""} totalling $${total.toLocaleString()}` : "No fines"}
+        {denials ? ` · ${denials} payment denial${denials > 1 ? "s" : ""}` : ""} · dated when CMS imposed them
+      </div>
+      <ol style={{ listStyle: "none", padding: 0, margin: 0 }}>
+        {items.map(r => (
+          <li key={r.key} style={{ display: "flex", gap: 10, fontSize: 13, padding: "2px 0",
+            color: r.sale ? "#23406F" : "#3F4248", fontWeight: r.sale ? 600 : 400,
+            borderTop: r.sale ? "1px dashed #23406F" : "1px solid #F0EEE8" }}>
+            <span style={{ color: r.sale ? "#23406F" : "#5F636A", minWidth: 96, fontVariantNumeric: "tabular-nums" }}>{r.date}</span>
+            <span>{r.text}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
 function FacilityPage({ ccn, facilities, allDeals, onBack }) {
   const f = facilities[ccn];
   const records = allDeals
@@ -506,6 +544,9 @@ function FacilityPage({ ccn, facilities, allDeals, onBack }) {
           <div style={{ fontSize: 12, color: "#5F636A" }}>From CMS's current data, not as of any deal below.</div>
         </div>
       )}
+
+      <Penalties rows={f?.penalties} sales={records.filter(d => inTab(d, "") && d.acquisition_date)
+        .map(d => d.acquisition_date).sort().reverse()} />
 
       <OwnerList title="Direct owners in CMS ownership data" rows={f?.owners}
         empty={f ? "CMS lists no direct owners for this facility (common for nonprofits)." : "No CMS details on file for this facility."} />
@@ -599,7 +640,7 @@ const missingBuyer = (d) => d.buyer_disclosure === "undisclosed" ? "Undisclosed"
 const firstPlus = (names) => names.length > 1 ? `${names[0]} +${names.length - 1}` : names[0];
 const joinNote = (...parts) => parts.filter(Boolean).join(" · ") || null;
 // The group behind an operator LLC: the chain CMS lists over its homes
-const groupNote = (g) => g ? `Part of ${smartCase(g)} per CMS` : null;
+const groupNote = (g, traced) => g ? `Part of ${smartCase(g)} ${traced ? "(traced through the NPI registry)" : "per CMS"}` : null;
 const bedsNote = (n) => n ? `${Number(n).toLocaleString()} beds` : null;
 
 // The four columns of a collapsed card: who, counterparty, where, when.
@@ -620,9 +661,9 @@ function cardColumns(d, facilities, cmsThrough) {
       : { label: "Lender", value: nj ? "Not returned by NJ's search" : "Not reported", missing: true, note: fmtM(d.financing_amount_m) });
   } else if (d.deal_type === "lease" || d.deal_type === "control_change") {
     const op = d.buyer || (d.deal_type === "control_change" ? d.operator_names?.[0] : null);
-    cols.push(op ? { label: "Operator", value: op, note: op === d.buyer ? groupNote(d.buyer_group) : null } : { label: "Operator", value: missingBuyer(d), missing: true });
+    cols.push(op ? { label: "Operator", value: op, note: op === d.buyer ? groupNote(d.buyer_group, d.groups_traced?.buyer) : null } : { label: "Operator", value: missingBuyer(d), missing: true });
   } else if (d.buyer) {
-    cols.push({ label: "Buyer", value: d.buyer, note: joinNote(d.buyer_disclosure === "cms" && "Per CMS, not the source", groupNote(d.buyer_group)) });
+    cols.push({ label: "Buyer", value: d.buyer, note: joinNote(d.buyer_disclosure === "cms" && "Per CMS, not the source", groupNote(d.buyer_group, d.groups_traced?.buyer)) });
   } else {
     cols.push({ label: "Buyer", value: missingBuyer(d), missing: true, possible: d.possible_buyer });
   }
@@ -635,7 +676,7 @@ function cardColumns(d, facilities, cmsThrough) {
     // acquisition financing: CMS's change-of-ownership file names the sale it paid for
     const sale = d.deal_type === "acquisition_financing" && d.cms_sale
       ? joinNote(d.cms_sale.seller && `Bought from ${smartCase(d.cms_sale.seller)}`, `sale ${fmtFull(d.cms_sale.date)} per CMS`) : null;
-    cols.push(d.ucc_debtor ? { label: "Borrower", value: d.ucc_debtor, note: joinNote(groupNote(d.borrower_group), sale) } : { label: "Borrower", value: "Not reported", missing: true, note: sale });
+    cols.push(d.ucc_debtor ? { label: "Borrower", value: d.ucc_debtor, note: joinNote(groupNote(d.borrower_group, d.groups_traced?.borrower), sale) } : { label: "Borrower", value: "Not reported", missing: true, note: sale });
   } else if (financing) {
     const ops = d.operator_names || [];
     cols.push(ops.length ? { label: "Borrower", value: firstPlus(ops), note: "Named as operator in source" }
@@ -646,7 +687,7 @@ function cardColumns(d, facilities, cmsThrough) {
     const seller = d.seller && d.seller !== d.buyer ? d.seller : null;
     const missingSeller = d.seller_disclosure === "undisclosed" ? "Undisclosed"
       : d.seller_disclosure === "described" && d.seller_description ? d.seller_description : "Not reported";
-    cols.push(seller ? { label, value: seller, note: joinNote(d.seller_disclosure === "cms" && "Per CMS, not the source", groupNote(d.seller_group)) }
+    cols.push(seller ? { label, value: seller, note: joinNote(d.seller_disclosure === "cms" && "Per CMS, not the source", groupNote(d.seller_group, d.groups_traced?.seller)) }
       : d.current_licensee ? { label: "Current licensee", value: d.current_licensee, note: "Per CMS; the filing names no seller" }
       : { label, value: missingSeller, missing: true, possible: d.possible_seller });
   }
@@ -1515,8 +1556,10 @@ function Methodology({ chowDate, corrections, onBack }) {
         summed across a record's facilities, and shown only when every facility in the record is matched. Each matched
         facility has its own page with its address, ownership type, CMS star ratings and Special Focus Facility status
         (as of CMS's current data, not at the time of the deal), its direct and indirect owners in CMS ownership data with
-        their ownership shares, and every record in this tracker that concerns it, including filings against an owner for
-        whom it is only a possible home.</p>
+        their ownership shares, its CMS fines and Medicare payment denials from the last three years (from CMS's monthly
+        Penalties file, dated when CMS imposed them, with this tracker's ownership changes marked among them),
+        and every record in this tracker that concerns it, including filings against an owner for whom it is only a
+        possible home.</p>
 
       <h3 style={h}>Filings against individual owners, and "possible homes"</h3>
       <p style={p}>In New York (and Ohio, when its search can run), UCC filings are also searched by the names
