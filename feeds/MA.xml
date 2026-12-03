@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MA</id>
-  <updated>2026-12-03T16:35:34.722858+00:00</updated>
+  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <entry>
+    <id>urn:uuid:5a6ad678-ef8d-4c0e-b8fa-0132c66b3b96</id>
+    <title>AccentCare to sell to Care Hospice (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5a6ad678-ef8d-4c0e-b8fa-0132c66b3b96"/>
+    <updated>2026-12-03T15:13:01.098646+00:00</updated>
+    <summary>Source: Hospice News; Source link: https://hospicenews.com/2026/12/02/care-hospice-seeks-to-acquire-accentcares-hospice-business/</summary>
+  </entry>
   <entry>
     <id>urn:uuid:61fd106b-a490-4e43-bbed-aa9bd5c73adc</id>
     <title>Sale of Hopehealth Hospice &amp; Palliative Care · Buyer not disclosed (MA)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=89428792-43bf-4025-967a-b6601fecda8e"/>
     <updated>2026-11-06T15:49:26.032189+00:00</updated>
     <summary>Effective 2026-10-27; Facilities: Royal Middletown Nursing Center; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f293d991-81b5-41ad-a12f-e933d5dcba0b</id>
-    <title>MT ST, LLC — UCC-1 financing (MA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f293d991-81b5-41ad-a12f-e933d5dcba0b"/>
-    <updated>2026-11-06T15:49:25.571444+00:00</updated>
-    <summary>Effective 2025-12-17; Facilities: MT ST, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
   </entry>
 </feed>

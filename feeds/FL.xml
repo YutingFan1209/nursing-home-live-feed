@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-03T16:35:34.722858+00:00</updated>
+  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <entry>
+    <id>urn:uuid:8a71c1cd-95cf-4e88-bab1-b9fe7e6b623b</id>
+    <title>Possible operator change: 19 FL homes · incoming SS … Community HC companies (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8a71c1cd-95cf-4e88-bab1-b9fe7e6b623b"/>
+    <updated>2026-12-03T15:12:52.682861+00:00</updated>
+    <summary>Effective 2026-11-30; Facilities: ABBEY REHABILITATION AND NURSING CENTER, BARTOW CENTER, BOCA CIEGA CENTER, BOCA RATON REHABILITATION CENTER, CARROLLWOOD CARE CENTER; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=202603730906&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=202603730906</summary>
+  </entry>
   <entry>
     <id>urn:uuid:37f62700-18db-4d72-99d7-e9b53ee37785</id>
     <title>HIGHPOINT OWNER, LLC acquires HIGHPOINT AT CAPE CORAL from FOUR MILE COVE SENIOR LIVING, LLC (FL)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d5777ba-706b-4c1d-af55-361450c09540"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-08-25; Facilities: HIGHLAND PLACE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964467-highland-place-trs</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d91a43eb-0765-46ae-9ca0-d9f9fb85e14d</id>
-    <title>SUNFLOWER SENIOR LIVING III, INC acquires a facility in FL (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d91a43eb-0765-46ae-9ca0-d9f9fb85e14d"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-21; Facilities: SUNFLOWER SENIOR LIVING III, INC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965994-sunflower-senior-living-iii</summary>
   </entry>
 </feed>

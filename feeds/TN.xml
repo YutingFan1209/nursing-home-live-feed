@@ -4,13 +4,20 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN</id>
-  <updated>2026-12-03T16:35:34.722858+00:00</updated>
+  <updated>2026-12-03T17:39:15.555192+00:00</updated>
   <entry>
     <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
     <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07882549-4701-4239-a821-3f34220aa604"/>
     <updated>2026-12-03T15:42:57.653801+00:00</updated>
     <summary>Effective 2025-11-01; Facilities: LEGACY HOSPICE OF THE SOUTH, LEGACY OPERATING COMPANY, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE OF NORTH ARKANSAS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-bain-capital-double-impact-fund-iii-l-p-2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1cf2e77b-ad08-44cf-8a7f-7926f2141b5e</id>
+    <title>Chiron Real Estate to acquire Harmony at Brentwood and 2 more (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1cf2e77b-ad08-44cf-8a7f-7926f2141b5e"/>
+    <updated>2026-12-03T15:13:01.013829+00:00</updated>
+    <summary>Facilities: Harmony at Brentwood, Harmony at Bellevue, Harmony at Mt. Juliet; $365.00M; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/02/chiron-real-estate-continues-shop-growth-strategy-with-planned-365m-3-community-deal/#:~:text=Harmony%20at%20Brentwood</summary>
   </entry>
   <entry>
     <id>urn:uuid:5ffef979-f57b-4f40-b518-2626b3563125</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab6362a2-f0f1-49bc-8594-51012cf5adee"/>
     <updated>2026-09-22T15:57:26.868604+00:00</updated>
     <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445460&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:dc4e08ac-972b-492c-95b4-89d0f51041da</id>
-    <title>ANTIOCH TN OPCO, LLC acquires a facility in TN from EBENEZER HOME OF TENNESSEE INC (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dc4e08ac-972b-492c-95b4-89d0f51041da"/>
-    <updated>2026-09-22T15:57:26.826535+00:00</updated>
-    <summary>Effective 2025-07-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445170&amp;filter%5BEFFECTIVE+DATE%5D=2025-07-01</summary>
   </entry>
 </feed>
