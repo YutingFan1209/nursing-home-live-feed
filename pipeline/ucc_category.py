@@ -49,7 +49,9 @@ TYPE_OVERRIDES = {
 FINANCING_TYPES = ("financing", "acquisition_financing", "refinancing", "operations_transfer")
 
 # A secured party that runs nursing homes, not one that lends to them
-_OPERATOR = re.compile(r"\b(OPERATING|OPERATIONS|OPCO|OPERATOR|NURSING|REHAB\w*|CARE CENTER)\b")
+# "HC" = health care: 19 FL homes 2026-11-30, each filed by an "SS <county>
+# COMMUNITY HC, LLC" (no other lender in the DB has the word, 2026-12-03)
+_OPERATOR = re.compile(r"\b(OPERATING|OPERATIONS|OPCO|OPERATOR|NURSING|REHAB\w*|CARE CENTER|HC)\b")
 _NOT_OPERATOR = re.compile(r"\b(FUND\w*|FINANC\w*|CAPITAL|MONEY|HOLDINGS|PROPCO|REALTY|PROPERTIES|BANK|"
                            r"CREDIT|LENDING|MORTGAGE|PHARMACY|OMNICARE)\b")
 # Owners added for estate planning, not a sale

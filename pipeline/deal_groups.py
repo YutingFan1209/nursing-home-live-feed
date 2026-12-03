@@ -195,6 +195,59 @@ def _group_ucc(deals: list[dict], merged: dict) -> int:
     return n
 
 
+_ROMAN = re.compile(r"^(I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|\d+)$")
+OPERATOR_GROUP_MIN = 3
+
+
+def _operator_family(lender: str | None) -> str:
+    """'SS PINELLAS VII COMMUNITY HC, LLC' -> 'SS|COMMUNITY HC': the first word
+    and the last two, the county / number in between dropped."""
+    words = [w for w in lender_key(lender).split() if not _ROMAN.match(w)]
+    return f"{words[0]}|{' '.join(words[-2:])}" if len(words) >= 4 else ""
+
+
+def _group_operator_transfers(deals: list[dict], merged: dict) -> int:
+    """One card for an incoming operator's filings against several homes on
+    one day (person's decision 2026-12-03: 19 FL homes, each filed by an
+    "SS <county> COMMUNITY HC" company on 2026-11-30, shown as one possible
+    operator change). Same state, same day, same lender family, at least
+    OPERATOR_GROUP_MIN homes."""
+    runs = {}
+    for d in deals:
+        if (d.get("source_type") == "ucc" and d.get("deal_type") == "operations_transfer"
+                and not d.get("grouped_into") and d.get("acquisition_date")):
+            fam = _operator_family(d.get("lender"))
+            if fam:
+                runs.setdefault((d.get("ucc_state"), d["acquisition_date"], fam), []).append(d)
+    n = 0
+    for (state, day, fam), run in runs.items():
+        if len(run) < OPERATOR_GROUP_MIN:
+            continue
+        run.sort(key=lambda d: ((d.get("facility_names") or [""])[0] or "").upper())
+        lead = run[0]
+        sources = [_source_entry(d) for d in run]
+        for d in run:
+            sources += [{**m, "merged": True} for m in merged.get(d["id"], [])]
+            if d is not lead:
+                d["grouped_into"] = lead["id"]
+        homes = list(dict.fromkeys(f for d in run for f in (d.get("facility_names") or [])[:1] if f))
+        first, last = fam.split("|")
+        who = f"{first} … {last.title().replace(' Hc', ' HC')} companies"
+        lead.update({
+            "sources": sources, "group_size": len(run), "facility_names": homes, "facility_count": len(homes),
+            "group_ccns": sorted({c for d in run for c in d.get("ccns") or []}),
+            "ucc_debtor": "; ".join(dict.fromkeys(d["ucc_debtor"] for d in run if d.get("ucc_debtor"))),
+            "lender": "; ".join(dict.fromkeys(d["lender"] for d in run if d.get("lender"))),
+            "headline": [["Possible operator change", ""], [f": {len(homes)} {state} homes · incoming ", "muted"],
+                         [who, ""]],
+            "ucc_narrative": (f"Each home's operating company filed a UCC-1 on {day} in favour of its own "
+                              f"{who.removesuffix(' companies')} company, a pattern that usually means an incoming "
+                              f"operator taking security from the outgoing one. The buyer group isn't named yet."),
+        })
+        n += 1
+    return n
+
+
 def _day(d):
     s = d.get("acquisition_date") or (d.get("created_at") or "")[:10]
     try:
@@ -485,6 +538,7 @@ def group(deals: list[dict], merged: dict[str, list[dict]]) -> dict:
                 if d is not lead:
                     d["grouped_into"] = lead["id"]
     n_groups += _group_ucc(deals, merged)
+    n_groups += _group_operator_transfers(deals, merged)
     _link_related(deals, find)
     for d in deals:
         if "sources" not in d:
