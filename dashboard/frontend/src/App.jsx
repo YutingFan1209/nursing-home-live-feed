@@ -163,7 +163,8 @@ const PROVIDER_BASE = { hospice: "https://www.medicare.gov/care-compare/details/
   home_health: "https://www.medicare.gov/care-compare/details/home-health",
   rehab: "https://www.medicare.gov/care-compare/details/inpatient-rehabilitation" };
 const SOURCE_TAB = { chow: "CMS", con: "CON", ucc: "UCC-1", edgar: "SEC", rss: "News" };
-const OWNERSHIP_TYPES = new Set(["ownership_change", "control_change", "lease"]);
+// a UCC "likely operations transfer" is an operator taking over: ownership tab (person's call 2026-12-03)
+const OWNERSHIP_TYPES = new Set(["ownership_change", "control_change", "lease", "operations_transfer"]);
 const TABS = [
   { key: "", label: "Ownership changes" },
   { key: "financing", label: "Financing" },
@@ -2045,11 +2046,12 @@ export default function App() {
 
   // Count line: every record in the data (the refinancing / grouped-record
   // breakdown was removed 2026-11-25, person's call)
-  // what the feed lists with no filters, every care type: ownership changes and
-  // financings, without merged duplicates, refinancings or non-deal liens
+  // every care type, without merged duplicates or non-deal liens; financings
+  // include refinancings (person's call 2026-12-03), although the Financing
+  // tab still hides them until "Show refinancings" is ticked
   const stats = useMemo(() => {
     if (!allDeals.length) return null;
-    const shown = filterDeals(allDeals, { care: "" });
+    const shown = filterDeals(allDeals, { care: "", refi: "1" });
     const own = shown.filter(d => inTab(d, "")).length;
     return { total: allDeals.length, own, fin: shown.length - own };
   }, [allDeals]);
