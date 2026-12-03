@@ -137,17 +137,27 @@ const FACILITY_TYPE = {
 // Care type: nursing homes (with assisted living) by default; hospice and
 // inpatient rehab hospitals since 2026-11-23 (first version)
 const CARE_TYPES = [
-  { key: "", label: "Nursing homes & assisted living" },
+  { key: "nh", label: "Nursing homes & assisted living" },
   { key: "hospice", label: "Hospice" },
   { key: "home_health", label: "Home health" },
   { key: "rehab", label: "Inpatient rehab" },
   { key: "outpatient_rehab", label: "Outpatient rehab" },
-  { key: "all", label: "All" },
 ];
 // home health (with hospice) and outpatient rehab since 2026-12-03 (Tyler);
 // outpatient rehab has no records yet, so its filter shows the empty state
 const PAC_TYPES = new Set(["hospice", "home_health", "rehab", "outpatient_rehab"]);
-const inCare = (d, care) => care === "all" ? true : care ? d.facility_type === care : !PAC_TYPES.has(d.facility_type);
+// care: comma-separated chip keys, "" = every care type. Chips toggle and
+// several can be on at once; nothing selected is the default (person's call
+// 2026-12-03, replacing the "All" chip and the nursing-home default)
+const careKey = d => PAC_TYPES.has(d.facility_type) ? d.facility_type : "nh";
+const careSet = care => new Set((care || "").split(",").filter(k => CARE_TYPES.some(c => c.key === k)));
+const inCare = (d, care) => { const s = careSet(care); return !s.size || s.has(careKey(d)); };
+// old links: ?care=all is everything, ?care=hospice still one type
+const careFromUrl = v => v === "all" ? "" : [...careSet(v)].join(",");
+const toggleCare = (care, key) => { const s = careSet(care); s.has(key) ? s.delete(key) : s.add(key);
+  return CARE_TYPES.map(c => c.key).filter(k => s.has(k)).join(","); };
+const careLabel = care => { const s = careSet(care);
+  return s.size ? CARE_TYPES.filter(c => s.has(c.key)).map(c => c.label).join(" + ") : "All care types"; };
 // Care Compare pages for hospice and rehab hospital CCNs
 const PROVIDER_BASE = { hospice: "https://www.medicare.gov/care-compare/details/hospice",
   home_health: "https://www.medicare.gov/care-compare/details/home-health",
@@ -1289,7 +1299,7 @@ const MAP_NOTES = {
 
 // Ownership changes by year of the card's date, per care type. Counts follow
 // which sources are collected, not the market: the note says so.
-const YEAR_CARE = [["", "Nursing homes & AL"], ["hospice", "Hospice"], ["rehab", "Inpatient rehab"]];
+const YEAR_CARE = [["nh", "Nursing homes & AL"], ["hospice", "Hospice"], ["rehab", "Inpatient rehab"]];
 
 function YearCounts({ deals }) {
   const rows = {};
@@ -1828,7 +1838,7 @@ function viewName(f) {
     f.search && `"${f.search}"`,
     f.state,
     f.sourceType && (SOURCE[f.sourceType]?.label || f.sourceType),
-    f.care && CARE_TYPES.find(c => c.key === f.care)?.label,
+    f.care && careLabel(f.care),
     f.tab === "financing" && "Financing",
     f.refi && "With refinancings",
     f.liens && "With non-deal liens",
@@ -1857,7 +1867,7 @@ export default function App() {
   const [refi, setRefi]           = useState(initial.refi);
   const [liens, setLiens]         = useState(initial.liens);
   const [since, setSince]         = useState(initial.since);
-  const [care, setCare]           = useState(CARE_TYPES.some(c => c.key === initial.care) ? initial.care : "");
+  const [care, setCare]           = useState(careFromUrl(initial.care));
   const [sort, setSort]           = useState(SORTS.some(o => o.key === initial.sort) ? initial.sort : "");
   const lastVisit = useMemo(readLastVisit, []);
   const [entity, setEntity]       = useState(initial.entity);
@@ -1988,7 +1998,7 @@ export default function App() {
     setState(f.state || ""); setDateFrom(f.dateFrom || ""); setDateTo(f.dateTo || "");
     setSearch(f.search || ""); setSourceType(f.sourceType || ""); setCcnStatus(f.ccnStatus || "");
     setTab(f.tab || ""); setRefi(f.refi || ""); setLiens(f.liens || "");
-    setEntity(f.entity || ""); setCare(f.care || ""); setSort(f.sort || ""); setOffset(0);
+    setEntity(f.entity || ""); setCare(careFromUrl(f.care)); setSort(f.sort || ""); setOffset(0);
     updateSavedViews(savedViews.map(v => v.name === view.name ? { ...v, lastSeen: new Date().toISOString() } : v));
   }
 
@@ -2027,7 +2037,7 @@ export default function App() {
     return c;
   }, [allDeals, ...filterDeps]);
   const careCounts = useMemo(() => {
-    const rest = filterDeals(allDeals, { ...currentFilters, care: "all" });
+    const rest = filterDeals(allDeals, { ...currentFilters, care: "" });
     return Object.fromEntries(CARE_TYPES.map(c => [c.key, rest.filter(d => inCare(d, c.key)).length]));
   }, [allDeals, ...filterDeps]);
   const tabCounts = useMemo(() => Object.fromEntries(TABS.map(t => [t.key, filteredAnyTab.filter(d => inTab(d, t.key)).length])),
@@ -2039,7 +2049,7 @@ export default function App() {
   // financings, without merged duplicates, refinancings or non-deal liens
   const stats = useMemo(() => {
     if (!allDeals.length) return null;
-    const shown = filterDeals(allDeals, { care: "all" });
+    const shown = filterDeals(allDeals, { care: "" });
     const own = shown.filter(d => inTab(d, "")).length;
     return { total: allDeals.length, own, fin: shown.length - own };
   }, [allDeals]);
@@ -2120,7 +2130,7 @@ export default function App() {
     });
   }
 
-  const hasFilters = state || dateFrom || dateTo || search || sourceType || ccnStatus || refi || liens || entity || since;
+  const hasFilters = care || state || dateFrom || dateTo || search || sourceType || ccnStatus || refi || liens || entity || since;
   const moreCount = [ccnStatus, dateFrom || dateTo].filter(Boolean).length;
 
   // Opening a company view replaces the other filters -- it's a profile,
@@ -2178,9 +2188,8 @@ export default function App() {
               {stats && !view && !focusId && !facilityCcn && panel && (
                 <div id={`nh-panel-${panel}`} style={{ background: "#fff", border: "1px solid #E3E0D8", borderRadius: 10, padding: "14px 16px", marginTop: 4 }}>
                   {panel === "map"
-                    ? <StatesMap counts={stateCounts} selected={state} note={MAP_NOTES[care]}
-                        what={`${care === "hospice" ? "Hospice" : care === "rehab" ? "Inpatient rehab" : care === "all" ? "All"
-                          : "Nursing home & assisted living"} ${tab === "financing" ? "financing records" : "ownership changes"}`}
+                    ? <StatesMap counts={stateCounts} selected={state} note={MAP_NOTES[care] || MAP_NOTES[careSet(care).size === 1 ? [...careSet(care)][0] : ""]}
+                        what={`${careLabel(care)} ${tab === "financing" ? "financing records" : "ownership changes"}`}
                         onPick={(s) => { setState(s); setOffset(0); }} />
                     : panel === "years" ? <YearCounts deals={allDeals} />
                     : <SourceSchedule freshness={freshness} />}
@@ -2283,9 +2292,9 @@ export default function App() {
 
         <div role="group" aria-label="Care type" style={{ display: "flex", flexWrap: "wrap", gap: 6, margin: "0 0 10px" }}>
           {CARE_TYPES.map(c => {
-            const active = care === c.key;
+            const active = careSet(care).has(c.key);
             return (
-              <button key={c.key || "nh"} type="button" aria-pressed={active} onClick={() => { setCare(c.key); setOffset(0); }}
+              <button key={c.key || "nh"} type="button" aria-pressed={active} onClick={() => { setCare(toggleCare(care, c.key)); setOffset(0); }}
                 style={{ font: "inherit", fontSize: 14, minHeight: 36, padding: "0 12px", borderRadius: 18, cursor: "pointer",
                   border: `1px solid ${active ? "#1F2328" : "#D6D2C8"}`, background: active ? "#1F2328" : "transparent",
                   color: active ? "#FFFFFF" : "#3F4248", whiteSpace: "nowrap" }}>
