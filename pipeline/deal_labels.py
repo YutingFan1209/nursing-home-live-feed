@@ -267,14 +267,19 @@ _AL_FILING_SOURCES = {
 # CMS owner-file sources that are hospice / rehab by construction
 # (scraper/pac_owner_changes.MODEL_FACILITY_TYPE)
 _MODEL_FACILITY_TYPE = {"cms_hospice_owner_change": "hospice", "cms_rehab_owner_change": "rehab",
-                        "cms_rehab_unit_owner_change": "rehab",
+                        "cms_rehab_unit_owner_change": "rehab", "cms_home_health_owner_change": "home_health",
                         "con_hospice_licence": "hospice", "con_al_licence": "assisted_living"}
 
-FACILITY_TYPES = ("skilled_nursing", "assisted_living", "hospice", "rehab", "senior_living", "hospital",
-                  "non_us", "unknown")
+# home_health joins hospice and outpatient_rehab (therapy clinic chains) is its
+# own type, apart from inpatient "rehab" (Tyler, 2026-12-03). outpatient_rehab
+# has no source yet: the type and filter exist, records come later.
+# LTACHs (long-term acute care hospitals) are intentionally out, no type,
+# pending a decision (Tyler, 2026-12-03).
+FACILITY_TYPES = ("skilled_nursing", "assisted_living", "hospice", "home_health", "rehab", "outpatient_rehab",
+                  "senior_living", "hospital", "non_us", "unknown")
 # What the site shows; the rest is left out of the export
-SITE_FACILITY_TYPES = ("skilled_nursing", "assisted_living", "hospice", "rehab")
-PAC_FACILITY_TYPES = ("hospice", "rehab")
+SITE_FACILITY_TYPES = ("skilled_nursing", "assisted_living", "hospice", "home_health", "rehab", "outpatient_rehab")
+PAC_FACILITY_TYPES = ("hospice", "home_health", "rehab", "outpatient_rehab")
 
 # News that says only "senior living" / "seniors housing" about operators or
 # homes that are assisted living / memory care (hand review 2026-11-12, from

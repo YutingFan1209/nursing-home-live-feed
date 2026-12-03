@@ -467,6 +467,32 @@ def _resolved_facilities(deal: dict) -> list[str]:
     return [] if names and names == ops else names
 
 
+# One sale covering two care types is two cards linked by deal_group_id
+# (Tyler's two-card rule, 2026-12-03); each says what the other one covers
+_CARE_NOUN = {"hospice": ("a hospice", "hospices"), "home_health": ("a home health agency", "home health agencies")}
+
+
+def _add_group_notes(deals: list[dict]) -> None:
+    groups: dict = {}
+    for d in deals:
+        if d.get("deal_group_id"):
+            groups.setdefault(d["deal_group_id"], []).append(d)
+    n = 0
+    for members in groups.values():
+        for d in members:
+            other = [x for x in members if x is not d and x["facility_type"] != d["facility_type"]]
+            parts = []
+            for care in sorted({x["facility_type"] for x in other}):
+                one, many = _CARE_NOUN.get(care, (f"a {care.replace('_', ' ')} provider", f"{care.replace('_', ' ')} providers"))
+                count = sum(x.get("facility_count") or len(x.get("provider_ccns") or []) or 1 for x in other if x["facility_type"] == care)
+                parts.append(one if count == 1 else f"{count} {many}")
+            if parts:
+                d["group_note"] = f"This deal also includes {' and '.join(parts)}."
+                d["group_with"] = [x["id"] for x in other]
+                n += 1
+    print(f"Cards linked to another care type's card of the same deal: {n}")
+
+
 def _add_labels(deal: dict, cms, homes: dict) -> None:
     """Labels from pipeline/deal_labels.py, plus where the record matched:
     match_type is single_home / multi_home / unmatched for NY filings
@@ -630,7 +656,7 @@ def main():
                 d.id, d.acquiring_entity, d.seller_entity, d.states,
                 d.facility_count, d.deal_value_m, d.financing_amount_m, d.acquisition_date,
                 d.operator_names, d.facility_names, d.created_at,
-                d.lender, d.ucc_confirmed, d.stage, d.summary, d.extraction_model,
+                d.lender, d.ucc_confirmed, d.stage, d.summary, d.extraction_model, d.deal_group_id,
                 s.source_type, s.name AS source_name,
                 a.url AS source_url, a.title AS source_title, a.published_at::date::text AS published_at,
                 uf.detail_url AS ucc_detail_url,
@@ -663,6 +689,7 @@ def main():
         for row in rows:
             deal = dict(zip(cols, row))
             deal["id"] = str(deal["id"])
+            deal["deal_group_id"] = str(deal["deal_group_id"]) if deal["deal_group_id"] else None
             deal["lender"] = clean_lender(deal["lender"])
             deal["acquisition_date"] = str(deal["acquisition_date"]) if deal["acquisition_date"] else None
             deal["created_at"] = deal["created_at"].isoformat() if deal["created_at"] else None
@@ -849,7 +876,7 @@ def main():
         enrolled = {}
         for deal in deals:
             kind = deal["facility_type"]
-            if deal.get("provider_ccns") and kind in ("hospice", "rehab"):
+            if deal.get("provider_ccns") and kind in ("hospice", "home_health", "rehab"):
                 if kind not in enrolled:
                     enrolled[kind] = enrolled_ccns(kind)
                 if enrolled[kind]:
@@ -864,6 +891,7 @@ def main():
         elif held:
             deals = [d for d in deals if d["id"] not in held]
             print(f"Held back {len(held)} new card(s) for review (python -m evals.holds)")
+        _add_group_notes(deals)
 
         # Rows pipeline/same_sale.py merged away still count as sources of
         # the deal they went into (following merges of merges)

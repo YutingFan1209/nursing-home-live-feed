@@ -115,13 +115,16 @@ const STATUS = {
 };
 
 // Care type on the card face, for anything that isn't a nursing home
-const CARE_CHIP = { assisted_living: "Assisted living", hospice: "Hospice", rehab: "Inpatient rehab" };
+const CARE_CHIP = { assisted_living: "Assisted living", hospice: "Hospice", home_health: "Home health",
+  rehab: "Inpatient rehab", outpatient_rehab: "Outpatient rehab" };
 
 const FACILITY_TYPE = {
   skilled_nursing: "Skilled nursing",
   assisted_living: "Assisted living / memory care",
   hospice:         "Hospice",
+  home_health:     "Home health agency",
   rehab:           "Inpatient rehab hospital",
+  outpatient_rehab: "Outpatient rehab / therapy",
   senior_living:   "Other senior living",
   hospital:        "Hospital",
   non_us:          "Outside the US",
@@ -136,13 +139,18 @@ const FACILITY_TYPE = {
 const CARE_TYPES = [
   { key: "", label: "Nursing homes & assisted living" },
   { key: "hospice", label: "Hospice" },
+  { key: "home_health", label: "Home health" },
   { key: "rehab", label: "Inpatient rehab" },
+  { key: "outpatient_rehab", label: "Outpatient rehab" },
   { key: "all", label: "All" },
 ];
-const PAC_TYPES = new Set(["hospice", "rehab"]);
+// home health (with hospice) and outpatient rehab since 2026-12-03 (Tyler);
+// outpatient rehab has no records yet, so its filter shows the empty state
+const PAC_TYPES = new Set(["hospice", "home_health", "rehab", "outpatient_rehab"]);
 const inCare = (d, care) => care === "all" ? true : care ? d.facility_type === care : !PAC_TYPES.has(d.facility_type);
 // Care Compare pages for hospice and rehab hospital CCNs
 const PROVIDER_BASE = { hospice: "https://www.medicare.gov/care-compare/details/hospice",
+  home_health: "https://www.medicare.gov/care-compare/details/home-health",
   rehab: "https://www.medicare.gov/care-compare/details/inpatient-rehabilitation" };
 const SOURCE_TAB = { chow: "CMS", con: "CON", ucc: "UCC-1", edgar: "SEC", rss: "News" };
 const OWNERSHIP_TYPES = new Set(["ownership_change", "control_change", "lease"]);
@@ -1099,6 +1107,9 @@ export function DealCard({ deal, expanded, onToggle, searchForms, onEntity, hist
         {deal.ucc_context?.line && (
           <p style={{ margin: "8px 0 0", fontSize: 13, color: "#3F4248" }}>{deal.ucc_context.line}</p>
         )}
+        {deal.group_note && (
+          <p data-testid="group-note" style={{ margin: "8px 0 0", fontSize: 13, color: "#3F4248" }}>{deal.group_note}</p>
+        )}
       </div>
       </>}
 
@@ -1156,7 +1167,7 @@ export function DealCard({ deal, expanded, onToggle, searchForms, onEntity, hist
               </Row>
             )}
             {deal.provider_ccns?.length > 0 && (
-              <Row label={deal.facility_type === "hospice" ? "CMS hospice record" + (deal.provider_ccns.length > 1 ? "s" : "") : "CMS hospital record" + (deal.provider_ccns.length > 1 ? "s" : "")}>
+              <Row label={`CMS ${{ hospice: "hospice", home_health: "home health" }[deal.facility_type] || "hospital"} record${deal.provider_ccns.length > 1 ? "s" : ""}`}>
                 {deal.provider_ccns.slice(0, 12).map((ccn, i) => (
                   <div key={ccn} style={{ padding: "4px 0" }}>
                     <a href={`${PROVIDER_BASE[deal.facility_type]}/${ccn}`} target="_blank" rel="noopener noreferrer" style={lnk}>

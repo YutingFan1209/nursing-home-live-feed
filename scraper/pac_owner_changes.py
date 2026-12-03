@@ -80,9 +80,20 @@ KINDS = {
         "noun": ("hospital with a rehab unit", "hospitals with a rehab unit"), "label": "Hospital All Owners file",
         "prefix": "Hospital Rehab Unit",
     },
+    # home health joins hospice "under the same umbrella" (Tyler, 2026-12-03).
+    # Same owner-file format; the enrollment file also lists each branch office
+    # under its own CCN, and only main agencies are kept (person's call
+    # 2026-12-03): an agency's sale carries its branches
+    "home_health": {
+        "owners": "Home Health Agency All Owners", "enrollments": "Home Health Agency Enrollments",
+        "source_name": "CMS Home Health Ownership Changes",
+        "source_url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners",
+        "model": "cms_home_health_owner_change", "noun": ("home health agency", "home health agencies"),
+        "label": "Home Health Agency All Owners file", "prefix": "Home Health",
+    },
 }
 MODEL_FACILITY_TYPE = {"cms_hospice_owner_change": "hospice", "cms_rehab_owner_change": "rehab",
-                       "cms_rehab_unit_owner_change": "rehab"}
+                       "cms_rehab_unit_owner_change": "rehab", "cms_home_health_owner_change": "home_health"}
 
 
 def _prefix(kind: str) -> str:
@@ -95,6 +106,8 @@ def _in_scope(kind: str, r: dict) -> bool:
         return r.get("SUBGROUP - REHABILITATION") == "Y" and is_rehab_hospital_ccn(r.get("CCN"))
     if kind == "rehab_unit":
         return r.get("SUBGROUP - REHABILITATION") == "Y" and not is_rehab_hospital_ccn(r.get("CCN"))
+    if kind == "home_health":
+        return (r.get("PRACTICE LOCATION TYPE") or "").strip().upper() != "HHA BRANCH"
     return True
 
 # 5% holders of a listed parent's shares: not buyers or sellers
@@ -1275,7 +1288,44 @@ def ensure_source(conn, kind: str) -> str:
         return cur.fetchone()[0]
 
 
-def fetch_pac_owner_change_deals(conn, kinds=("hospice", "rehab", "rehab_unit"), mark_seen: bool = True) -> list[dict]:
+# Hospice and home health cards of one sale: same buyer, dates this close
+# (Kinderhook's two CMS releases were 14 days apart, TCF's 22; 2026-12-03)
+PAIR_DAYS = 45
+PAIR_KINDS = ("hospice", "home_health")
+
+
+def link_care_pairs(conn) -> int:
+    """Link each stored home health card to the hospice card of the same sale
+    (same buyer, dates within PAIR_DAYS) by giving both the hospice deal's id
+    as deal_group_id. They stay two cards, one per care type (Tyler's
+    two-card rule, 2026-12-03). Returns the number of pairs newly linked."""
+    from pipeline.dedup import normalize_acquirer
+    models = {KINDS[k]["model"]: k for k in PAIR_KINDS}
+    with conn.cursor() as cur:
+        cur.execute("""SELECT d.id, d.extraction_model, d.acquiring_entity,
+                              COALESCE(d.acquisition_date::date, a.published_at::date), d.deal_group_id
+                       FROM deals d JOIN articles a ON a.id = d.article_id
+                       WHERE d.extraction_model = ANY(%s) AND d.stage <> 'dismissed' AND d.merged_into IS NULL""",
+                    (list(models),))
+        rows = cur.fetchall()
+        hospice: dict = {}
+        for did, model, buyer, day, _ in rows:
+            if models[model] == "hospice" and buyer and day:
+                hospice.setdefault(normalize_acquirer(buyer), []).append((day, did))
+        n = 0
+        for did, model, buyer, day, group in rows:
+            if models[model] != "home_health" or group or not buyer or not day:
+                continue
+            near = [(abs((d - day).days), h) for d, h in hospice.get(normalize_acquirer(buyer), ()) if abs((d - day).days) <= PAIR_DAYS]
+            if not near:
+                continue
+            _, h = min(near)
+            cur.execute("UPDATE deals SET deal_group_id = %s WHERE id = ANY(%s::uuid[])", (h, [str(did), str(h)]))
+            n += 1
+    return n
+
+
+def fetch_pac_owner_change_deals(conn, kinds=("hospice", "home_health", "rehab", "rehab_unit"), mark_seen: bool = True) -> list[dict]:
     """New hospice and rehab hospital owner changes as pre-extracted articles
     (source_id set) ready for process_article."""
     out, catalog = [], None

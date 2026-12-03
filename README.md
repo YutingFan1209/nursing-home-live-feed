@@ -255,6 +255,7 @@ psql "$DATABASE_URL" -f db/migration_add_field_evidence.sql
 psql "$DATABASE_URL" -f db/migration_add_article_free_copy.sql
 psql "$DATABASE_URL" -f db/migration_add_chain_name.sql
 psql "$DATABASE_URL" -f db/migration_add_cms_penalties.sql
+psql "$DATABASE_URL" -f db/migration_add_deal_group_id.sql
 
 # Python env (3.11+; runs on 3.14 — Google's API libraries dropped 3.10)
 python3 -m venv venv && source venv/bin/activate

@@ -180,8 +180,9 @@ def main() -> None:
         x["source_id"] = P.ensure_source(conn, next(k for k, v in P.KINDS.items() if v["model"] == x["extraction_model"]))
         stored += M.process_article(x, conn)
     P._mark_seen(conn, rows)
+    linked = P.link_care_pairs(conn)
     conn.commit()
-    print(f"stored {stored} deals")
+    print(f"stored {stored} deals; {linked} hospice + home health pair(s) linked")
 
 
 if __name__ == "__main__":

@@ -134,9 +134,15 @@ def find_pairs(conn, only_ids=None) -> tuple[list, list]:
                     if a < b and (only_ids is None or a in only_ids or b in only_ids):
                         candidates.setdefault((a, b), f"{kind}: {key}")
 
+    from scraper.pac_owner_changes import MODEL_FACILITY_TYPE
     auto, review = [], []
     for (a, b), reason in candidates.items():
         x, y = deals[a], deals[b]
+        tx, ty = MODEL_FACILITY_TYPE.get(x["extraction_model"]), MODEL_FACILITY_TYPE.get(y["extraction_model"])
+        if tx and ty and tx != ty:
+            # a hospice card and a home health card of one sale stay two cards,
+            # linked by deal_group_id (Tyler's two-card rule, 2026-12-03)
+            continue
         if reason.startswith("same facility name") and not set(x["states"] or []) & set(y["states"] or []):
             continue
         dx, dy = x["acquisition_date"], y["acquisition_date"]

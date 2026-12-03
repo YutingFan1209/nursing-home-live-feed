@@ -260,8 +260,10 @@ WHERE d.stage = 'confirmed'
   )
 ORDER BY d.updated_at DESC;
 
+-- home health cards collide only with each other (db/migration_add_deal_group_id.sql)
 CREATE UNIQUE INDEX IF NOT EXISTS idx_deals_semantic_dedup
-ON deals (acquiring_entity, states, acquisition_date, facility_count)
+ON deals (acquiring_entity, states, acquisition_date, facility_count,
+          (extraction_model IS NOT DISTINCT FROM 'cms_home_health_owner_change'))
 WHERE acquiring_entity IS NOT NULL
 AND acquisition_date IS NOT NULL;
 

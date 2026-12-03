@@ -334,6 +334,13 @@ def run(dry_run=False, max_articles=None, no_alerts=False, skip_ucc=False, gmail
             conn.commit()
             if merged or to_review:
                 logger.info(f"Same-sale check: {merged} merged, {to_review} pairs need review")
+            # A hospice and a home health card of the same sale: two cards,
+            # linked by deal_group_id (Tyler's two-card rule, 2026-12-03)
+            from scraper.pac_owner_changes import link_care_pairs
+            linked = link_care_pairs(conn)
+            conn.commit()
+            if linked:
+                logger.info(f"Hospice + home health: {linked} sale(s) linked as card pairs")
 
         # Step 3 — Re-check pending deals
         rechecked = recheck_pending(conn)
