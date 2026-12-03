@@ -1554,7 +1554,7 @@ def _cms_hospice_names(state: str = None) -> set[str]:
     """Hospice legal / d.b.a. names and their company owners from the newest
     cached CMS hospice files (scraper/pac_owner_changes.py keeps them in
     data/cms_pac), so UCC searches keep hospice debtors too (2026-12-03)."""
-    import csv, glob
+    import csv, glob, re
     from ucc.lender_search import norm_name
     owners = sorted(glob.glob("data/cms_pac/Hospice_All_Owners_*.csv"))
     enrolls = sorted(glob.glob("data/cms_pac/Hospice_Enrollments_*.csv"))
@@ -1572,7 +1572,11 @@ def _cms_hospice_names(state: str = None) -> set[str]:
             if r["ENROLLMENT ID"] in eids and r.get("TYPE - OWNER") == "O" \
                     and r.get("FINANCIAL INSTITUTION - OWNER") != "Y":
                 names.add(r.get("ORGANIZATION NAME - OWNER") or "")
-    return {norm_name(n) for n in names if n.strip()}
+    # a hospital or health system enrolled as a hospice under its own name
+    # (UofL Health-Louisville) would pull in all its equipment loans: keep a
+    # system-like name only when it says hospice (KY run 2026-12-03)
+    system = re.compile(r"HOSPITAL|MEDICAL|UNIVERSITY|SYSTEM|\bHEALTH\b|\bCLINIC", re.I)
+    return {norm_name(n) for n in names if n.strip() and (re.search(r"HOSPICE", n, re.I) or not system.search(n))}
 
 
 # Ownership/control roles only — excludes weaker-signal roles (ADP of the
