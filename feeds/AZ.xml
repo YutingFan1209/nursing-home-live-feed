@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AZ"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
   <entry>
     <id>urn:uuid:b526feb2-5861-4f10-a529-656744fe43ef</id>
     <title>GBHHC HOLDING CORPORATION acquires Traditions Health (AZ)</title>
@@ -48,18 +48,18 @@
     <summary>Effective 2019-12-01; Facilities: Casa De La Paz Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031529-2019-12-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:845b79e7-0400-42bc-a46b-4bc94cb95a12</id>
-    <title>TRADITIONS HEALTH acquires Traditions Health (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=845b79e7-0400-42bc-a46b-4bc94cb95a12"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-02-28; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031644-2019-02-28</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:dadff95b-988b-4671-a4e0-4835a0aca53c</id>
     <title>TRADITIONS HEALTH, LLC acquires Traditions Health (AZ)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dadff95b-988b-4671-a4e0-4835a0aca53c"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2019-02-28; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031601-2019-02-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:845b79e7-0400-42bc-a46b-4bc94cb95a12</id>
+    <title>TRADITIONS HEALTH acquires Traditions Health (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=845b79e7-0400-42bc-a46b-4bc94cb95a12"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-02-28; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031644-2019-02-28</summary>
   </entry>
   <entry>
     <id>urn:uuid:13564918-43d1-4cc7-9cf0-f0fb4cbe23e9</id>
@@ -328,6 +328,13 @@
     <summary>Effective 2023-04-14; Facilities: ASTRA HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-031698-2023-04-14</summary>
   </entry>
   <entry>
+    <id>urn:uuid:f0fb1674-b5fa-49cf-8ac6-2001e686460f</id>
+    <title>BHCM INC acquires BILLET HEALTH from AZ HOSPICE &amp; PALLIATIVE CARE SERVICES INC (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0fb1674-b5fa-49cf-8ac6-2001e686460f"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: BILLET HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-bhcm-inc-2023-07-17</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:91de58b1-c67f-4fcd-af4b-9288242fcde8</id>
     <title>AZORNA HEALTHCARE LLC acquires AZORNA HOSPICE AND PALLIATIVE CARE from PCH USA, LLC (AZ)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=91de58b1-c67f-4fcd-af4b-9288242fcde8"/>
@@ -340,13 +347,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e07ecfab-9668-48cb-97d8-b1b0d42f27a9"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-advanced-homecare-management-llc-2023-07-17</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f0fb1674-b5fa-49cf-8ac6-2001e686460f</id>
-    <title>BHCM INC acquires BILLET HEALTH from AZ HOSPICE &amp; PALLIATIVE CARE SERVICES INC (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0fb1674-b5fa-49cf-8ac6-2001e686460f"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: BILLET HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-bhcm-inc-2023-07-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:66fe08a3-a421-45aa-a9c0-1f1d25e50b58</id>

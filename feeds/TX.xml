@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TX"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
   <entry>
     <id>urn:uuid:b727dbbe-4fc4-4131-a035-4b4e47d37909</id>
     <title>SENIOR CARE CENTER MANAGEMENT, LLC acquires Pecan Bayou Nursing and Rehabilitation from Winnie Stowell Hospital District (TX)</title>
@@ -300,18 +300,18 @@
     <summary>Effective 2017-06-12; Facilities: Traditions Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671686-2017-06-12</summary>
   </entry>
   <entry>
-    <id>urn:uuid:23ebfe5c-48a7-407c-ae88-38ec1d9aa420</id>
-    <title>Sale of Heavenly Hospice · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23ebfe5c-48a7-407c-ae88-38ec1d9aa420"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-06-07; Facilities: Heavenly Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671640-2017-06-07</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:1841a931-363a-4b85-8c2d-bc31ad710d3f</id>
     <title>Sale of Ally Palliative And Hospice Care Inc · Buyer not disclosed (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1841a931-363a-4b85-8c2d-bc31ad710d3f"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2017-06-07; Facilities: Ally Palliative And Hospice Care Inc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741655-2017-06-07</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:23ebfe5c-48a7-407c-ae88-38ec1d9aa420</id>
+    <title>Sale of Heavenly Hospice · Buyer not disclosed (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23ebfe5c-48a7-407c-ae88-38ec1d9aa420"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-06-07; Facilities: Heavenly Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671640-2017-06-07</summary>
   </entry>
   <entry>
     <id>urn:uuid:1d315d57-05ae-4d32-9221-2457d3469889</id>

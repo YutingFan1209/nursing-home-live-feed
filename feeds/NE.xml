@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NE"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NE.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NE</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
   <entry>
     <id>urn:uuid:3c64055c-59e6-4b25-bf10-8234cacda446</id>
     <title>AMEDISYS acquires Aseracare Hospice, An Amedisys Company (NE)</title>
@@ -55,11 +55,11 @@
     <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
   </entry>
   <entry>
-    <id>urn:uuid:0678e678-c03c-466f-bead-c78ad11430c7</id>
-    <title>VETTER SENIOR LIVING acquires BROOKESTONE HOME HEALTH &amp; HOSPICE from NEBRASKA PROVIDER ALLIANCE LLC (NE)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0678e678-c03c-466f-bead-c78ad11430c7"/>
+    <id>urn:uuid:fa0425e7-65dd-4436-bdba-3fb463c8f3d7</id>
+    <title>VETTER SENIOR LIVING acquires BROOKESTONE HOME HEALTH &amp; HOSPICE from REGIONAL WEST MEDICAL CENTER (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fa0425e7-65dd-4436-bdba-3fb463c8f3d7"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: BROOKESTONE HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vetter-senior-living-2023-07-17</summary>
+    <summary>Facilities: BROOKESTONE HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vetter-senior-living-2024-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:b4de015f-1c17-4da3-af46-90ce7afa9206</id>
@@ -69,11 +69,11 @@
     <summary>Facilities: BROOKESTONE HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vetter-senior-living-2024-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:fa0425e7-65dd-4436-bdba-3fb463c8f3d7</id>
-    <title>VETTER SENIOR LIVING acquires BROOKESTONE HOME HEALTH &amp; HOSPICE from REGIONAL WEST MEDICAL CENTER (NE)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fa0425e7-65dd-4436-bdba-3fb463c8f3d7"/>
+    <id>urn:uuid:0678e678-c03c-466f-bead-c78ad11430c7</id>
+    <title>VETTER SENIOR LIVING acquires BROOKESTONE HOME HEALTH &amp; HOSPICE from NEBRASKA PROVIDER ALLIANCE LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0678e678-c03c-466f-bead-c78ad11430c7"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: BROOKESTONE HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vetter-senior-living-2024-10-01</summary>
+    <summary>Facilities: BROOKESTONE HOME HEALTH &amp; HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vetter-senior-living-2023-07-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:05a542a2-92dd-492c-9071-cc36abe6a836</id>

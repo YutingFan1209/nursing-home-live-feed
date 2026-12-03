@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
+  <entry>
+    <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
+    <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07882549-4701-4239-a821-3f34220aa604"/>
+    <updated>2026-12-03T15:42:57.653801+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: LEGACY HOSPICE OF THE SOUTH, LEGACY OPERATING COMPANY, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE OF NORTH ARKANSAS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-bain-capital-double-impact-fund-iii-l-p-2025-11-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:5ffef979-f57b-4f40-b518-2626b3563125</id>
     <title>LHC GROUP, INC acquires Baptist Memorial Home Care &amp; Hospice and 2 more (TN)</title>
@@ -62,18 +69,18 @@
     <summary>Effective 2023-08-01; Facilities: TENNESSEE QUALITY CARE- HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-addus-healthcare-inc-2023-08-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1e81d833-6c08-42b3-9326-85d788a75bf1</id>
-    <title>THE HEALTH CARE AUTHORITY OF THE CITY OF HUNTSVILLE acquires LINCOLN MEDICAL HOME HEALTH AND HOSPICE from LINCOLN MEDICAL HOME HEALTH &amp; HOSPICE (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e81d833-6c08-42b3-9326-85d788a75bf1"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: LINCOLN MEDICAL HOME HEALTH AND HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-the-health-care-authority-of-the-city-of-huntsville-2023-07-17</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:eb46027e-96cf-4110-997f-831bd7faeee2</id>
     <title>CARE HOSPICE, INC. acquires HOSPICE OF CHATTANOOGA and 1 more from ALTUS HOSPICE OF BEAUMONT, LP; HOSPICE OF CHATTANOOGA (TN, TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eb46027e-96cf-4110-997f-831bd7faeee2"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: HOSPICE OF CHATTANOOGA, ALTUS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-care-hospice-inc-2023-10-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e81d833-6c08-42b3-9326-85d788a75bf1</id>
+    <title>THE HEALTH CARE AUTHORITY OF THE CITY OF HUNTSVILLE acquires LINCOLN MEDICAL HOME HEALTH AND HOSPICE from LINCOLN MEDICAL HOME HEALTH &amp; HOSPICE (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e81d833-6c08-42b3-9326-85d788a75bf1"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: LINCOLN MEDICAL HOME HEALTH AND HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-the-health-care-authority-of-the-city-of-huntsville-2023-07-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:abf816ef-b58b-4a5c-85de-32a1dbe243ad</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dc4e08ac-972b-492c-95b4-89d0f51041da"/>
     <updated>2026-09-22T15:57:26.826535+00:00</updated>
     <summary>Effective 2025-07-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445170&amp;filter%5BEFFECTIVE+DATE%5D=2025-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8211732c-11ad-4b81-80a0-199b62871fef</id>
-    <title>FAIRFIELD GLADE OF TENNESSEE, LLC acquires a facility in TN from THE EVANGELICAL LUTHERAN GOOD SAMARITAN SOCIETY (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8211732c-11ad-4b81-80a0-199b62871fef"/>
-    <updated>2026-09-22T15:57:26.635142+00:00</updated>
-    <summary>Effective 2025-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445506&amp;filter%5BEFFECTIVE+DATE%5D=2025-10-01</summary>
   </entry>
 </feed>

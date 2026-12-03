@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
+  <entry>
+    <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
+    <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07882549-4701-4239-a821-3f34220aa604"/>
+    <updated>2026-12-03T15:42:57.653801+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: LEGACY HOSPICE OF THE SOUTH, LEGACY OPERATING COMPANY, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE OF NORTH ARKANSAS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-bain-capital-double-impact-fund-iii-l-p-2025-11-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:e465973f-babd-4732-adca-121ed69cc690</id>
     <title>REHABILITATION HOSPITAL OF NORTH ALABAMA, LLC acquires ENCOMPASS HEALTH REHABILITATION HOSPITAL OF NORTH ALABAMA from REBOUND LLC (AL)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c099fad3-55d5-4e9a-b02f-7ec4cc921e3f"/>
     <updated>2026-09-30T16:06:40.037846+00:00</updated>
     <summary>Effective 2026-03-31; Facilities: Arabella Health &amp; Wellness of Birmingham; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-047%20Complete%203.3.2026.pdf#page=1</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:37f6fd41-73f6-434a-90bf-3e64ab736263</id>
-    <title>Northgate Property acquires Ridgeway Rehabilitation &amp; Senior Living from Magnolia Ridge Rehabilitation and Senior Living (AL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=37f6fd41-73f6-434a-90bf-3e64ab736263"/>
-    <updated>2026-09-30T16:06:39.954146+00:00</updated>
-    <summary>Effective 2026-03-31; Facilities: Ridgeway Rehabilitation &amp; Senior Living; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-046%20Complete%203.3.2026.pdf#page=1</summary>
   </entry>
 </feed>

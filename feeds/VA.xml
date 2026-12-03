@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=VA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/VA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/VA</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
   <entry>
     <id>urn:uuid:5c0bb7b9-33b9-43ce-8b74-153059b89b7c</id>
     <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 4 more (IL, NE, OH, TX, VA)</title>
@@ -69,18 +69,18 @@
     <summary>Effective 2017-01-01; Facilities: Wythe Hospice Of Swva; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491521-2017-01-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:25a310b7-f699-499d-897c-66d992d28d4f</id>
-    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25a310b7-f699-499d-897c-66d992d28d4f"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491621-2016-07-30</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:2328277c-7be7-457f-8b26-6add09d8490e</id>
     <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2328277c-7be7-457f-8b26-6add09d8490e"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491610-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25a310b7-f699-499d-897c-66d992d28d4f</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25a310b7-f699-499d-897c-66d992d28d4f"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491621-2016-07-30</summary>
   </entry>
   <entry>
     <id>urn:uuid:7da09afb-a781-48ee-8736-34cec15b1d97</id>

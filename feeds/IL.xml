@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IL</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
   <entry>
     <id>urn:uuid:62f992de-7c61-4717-bac0-573bec315618</id>
     <title>RHH VENTURES ILLINOIS, LLC acquires Residential Hospice (IL)</title>
@@ -41,18 +41,18 @@
     <summary>Effective 2020-02-01; Facilities: Osf Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141511-2020-02-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e76f6778-002a-442f-af8b-84a9a283685e</id>
-    <title>Sale of Northwestern Medicine Home Health And Hospice · Buyer not disclosed (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e76f6778-002a-442f-af8b-84a9a283685e"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-06-01; Facilities: Northwestern Medicine Home Health And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141518-2019-06-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:b78926c5-e57a-44b0-88c8-5b36ccd321da</id>
     <title>Sale of Hospice Of Northeastern Illinois · Buyer not disclosed (IL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b78926c5-e57a-44b0-88c8-5b36ccd321da"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2019-06-01; Facilities: Hospice Of Northeastern Illinois; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141602-2019-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e76f6778-002a-442f-af8b-84a9a283685e</id>
+    <title>Sale of Northwestern Medicine Home Health And Hospice · Buyer not disclosed (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e76f6778-002a-442f-af8b-84a9a283685e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-06-01; Facilities: Northwestern Medicine Home Health And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141518-2019-06-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:5c06977f-7ffc-40bd-8c4a-87d9e3cdc82a</id>
@@ -83,6 +83,13 @@
     <summary>Effective 2026-05-01; Facilities: OLYMPIA FIELDS HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T172-2026-05-01</summary>
   </entry>
   <entry>
+    <id>urn:uuid:4eecabbf-189a-45c3-876f-9b7ce3377023</id>
+    <title>SAINT JOSEPH HOSPITAL - ELGIN LLC acquires SAINT JOSEPH HOSPITAL from PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4eecabbf-189a-45c3-876f-9b7ce3377023"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T217-2025-03-01</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6</id>
     <title>RESURRECTION MEDICAL CENTER - CHICAGO LLC acquires RESURRECTION MEDICAL CENTER from PRESENCE CHICAGO HOSPITALS NETWORK (IL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6"/>
@@ -95,13 +102,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bc780b2f-2383-4a87-826d-177a6c72c37b"/>
     <updated>2026-12-01T16:05:35.567555+00:00</updated>
     <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T007-2025-03-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4eecabbf-189a-45c3-876f-9b7ce3377023</id>
-    <title>SAINT JOSEPH HOSPITAL - ELGIN LLC acquires SAINT JOSEPH HOSPITAL from PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4eecabbf-189a-45c3-876f-9b7ce3377023"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T217-2025-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:d26d704c-be94-4738-bd83-91f4798a6ce7</id>

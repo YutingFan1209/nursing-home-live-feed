@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MO"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
+  <entry>
+    <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
+    <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07882549-4701-4239-a821-3f34220aa604"/>
+    <updated>2026-12-03T15:42:57.653801+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: LEGACY HOSPICE OF THE SOUTH, LEGACY OPERATING COMPANY, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE OF NORTH ARKANSAS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-bain-capital-double-impact-fund-iii-l-p-2025-11-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:f9c59444-7a85-454d-838c-0757b8e6d1fb</id>
     <title>Sale of Catholic Community Hospice · Buyer not disclosed (MO)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9fbcc87c-2105-48e0-a559-375c74e8355c"/>
     <updated>2026-10-27T22:04:22.820122+00:00</updated>
     <summary>Effective 2026-06-01; Facilities: CEDARGATE HEALTH CARE CENTER; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:eb95b320-bb86-4745-9ee7-626cc4a3e4c1</id>
-    <title>BUTLER REHAB AND HEALTHCARE CENTER — UCC-1 financing (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eb95b320-bb86-4745-9ee7-626cc4a3e4c1"/>
-    <updated>2026-10-27T22:04:11.871792+00:00</updated>
-    <summary>Effective 2026-03-16; Facilities: BUTLER REHAB AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
   </entry>
 </feed>

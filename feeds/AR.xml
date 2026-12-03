@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AR"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AR.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AR</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
+  <entry>
+    <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
+    <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07882549-4701-4239-a821-3f34220aa604"/>
+    <updated>2026-12-03T15:42:57.653801+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: LEGACY HOSPICE OF THE SOUTH, LEGACY OPERATING COMPANY, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE OF NORTH ARKANSAS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-bain-capital-double-impact-fund-iii-l-p-2025-11-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:c6515a04-7635-4832-a7c6-4d7fe95fec2f</id>
     <title>LHC GROUP, INC acquires Saline Memorial Hospice (AR)</title>
@@ -41,18 +48,18 @@
     <summary>Effective 2016-08-01; Facilities: Kindred Hospice I; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041539-2016-08-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:a7ec599b-d4d6-4d7d-832c-e0b172b19893</id>
-    <title>LHC GROUP, INC acquires Summit Hospice Providers (AR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a7ec599b-d4d6-4d7d-832c-e0b172b19893"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-07-01; Facilities: Summit Hospice Providers; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041580-2016-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:841a324c-e227-4945-9b77-676dc27e9b8c</id>
     <title>Sale of Home Health And Hospice Service Of Saline Mem Hosp · Buyer not disclosed (AR)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=841a324c-e227-4945-9b77-676dc27e9b8c"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-07-01; Facilities: Home Health And Hospice Service Of Saline Mem Hosp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041550-2016-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a7ec599b-d4d6-4d7d-832c-e0b172b19893</id>
+    <title>LHC GROUP, INC acquires Summit Hospice Providers (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a7ec599b-d4d6-4d7d-832c-e0b172b19893"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-01; Facilities: Summit Hospice Providers; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041580-2016-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:53496c0b-d024-434c-8356-588f3cbbf33b</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0293aecc-7b17-4492-aa11-0ea787d96227"/>
     <updated>2026-09-22T15:57:26.840323+00:00</updated>
     <summary>Effective 2025-06-30; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=045342&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-30</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:608984bb-94c1-47be-96bb-99f854df80e9</id>
-    <title>S ARKANSAS AVENUE OPERATING LLC acquires a facility in AR from DIERKS HEALTH OPCO LLC (AR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=608984bb-94c1-47be-96bb-99f854df80e9"/>
-    <updated>2026-09-22T15:57:26.324346+00:00</updated>
-    <summary>Effective 2025-06-30; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=045346&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-30</summary>
   </entry>
 </feed>

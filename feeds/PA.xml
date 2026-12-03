@@ -4,7 +4,42 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
+  <entry>
+    <id>urn:uuid:049228b8-49f2-43d8-aaf8-38b152a40a2d</id>
+    <title>Pending sale of Woodland Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=049228b8-49f2-43d8-aaf8-38b152a40a2d"/>
+    <updated>2026-12-03T15:12:48.592504+00:00</updated>
+    <summary>Effective 2026-12-03; Facilities: Woodland Park Rehabilitation &amp; Healthcare Center LLC, Embassy of Woodland Park; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Woodland-Park-Rehabilitation-Healthcare-Center-LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0db6eabb-9216-4e07-857e-3df3ea6ba936</id>
+    <title>Pending sale of Hillsdale Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0db6eabb-9216-4e07-857e-3df3ea6ba936"/>
+    <updated>2026-12-03T15:12:48.579179+00:00</updated>
+    <summary>Effective 2026-12-03; Facilities: Hillsdale Park Rehabilitation &amp; Healthcare Center LLC, Embassy of Hillsdale Park; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Hillsdale-Park-Rehabilitation-Healthcare-Center-LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ef3cf9ec-a4fd-4b05-868f-c6c612444266</id>
+    <title>Pending sale of Hearthside Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ef3cf9ec-a4fd-4b05-868f-c6c612444266"/>
+    <updated>2026-12-03T15:12:48.572676+00:00</updated>
+    <summary>Effective 2026-12-03; Facilities: Hearthside Rehabilitation &amp; Healthcare Center LLC, Embassy of Hearthside; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Hearthside-Rehabilitation-Healthcare-Center-LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f1f8a37-4b1d-45fe-b0f2-aa0986c494e1</id>
+    <title>Sharon Rehabilitation &amp; Healthcare Center LLC to acquire Sharon Rehabilitation &amp; Healthcare Center from Clepper Manor (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f1f8a37-4b1d-45fe-b0f2-aa0986c494e1"/>
+    <updated>2026-12-03T15:12:48.544850+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: Sharon Rehabilitation &amp; Healthcare Center; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6946785&amp;IPA_PUBLIC=y#:~:text=Sharon%20Rehabilitation%20%26%20Healthcare%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d96ab8a4-4b95-48ed-b742-68f05f7fbb39</id>
+    <title>Hermitage Rehabilitation &amp; Healthcare Center LLC to acquire Hermitage Rehabilitation &amp; Healthcare Center from Hermitage Nursing and Rehabilitation (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d96ab8a4-4b95-48ed-b742-68f05f7fbb39"/>
+    <updated>2026-12-03T15:12:44.293059+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: Hermitage Rehabilitation &amp; Healthcare Center; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6946787&amp;IPA_PUBLIC=y#:~:text=Hermitage%20Rehabilitation%20%26%20Healthcare%20Center</summary>
+  </entry>
   <entry>
     <id>urn:uuid:753792d1-867d-44b9-bff1-a50a69f6e81d</id>
     <title>THREE OAKS HOSPICE, INC. acquires Three Oaks Hospice Pittsburgh (PA)</title>
@@ -76,18 +111,18 @@
     <summary>Effective 2018-08-01; Facilities: Susquehanna Home Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391513-2018-08-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:302dd4ce-49f4-4533-80e2-8ab887267802</id>
-    <title>Sale of Crozer Keystone Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=302dd4ce-49f4-4533-80e2-8ab887267802"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-05-01; Facilities: Crozer Keystone Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391567-2018-05-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:c763b438-df7a-45c4-beb1-f1dc94d778f8</id>
     <title>Sale of Lehigh Valley Hospice · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c763b438-df7a-45c4-beb1-f1dc94d778f8"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:302dd4ce-49f4-4533-80e2-8ab887267802</id>
+    <title>Sale of Crozer Keystone Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=302dd4ce-49f4-4533-80e2-8ab887267802"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-05-01; Facilities: Crozer Keystone Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391567-2018-05-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
@@ -97,18 +132,18 @@
     <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
-    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
     <title>Sale of Three Rivers Hospice · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dd545c13-a11d-44e1-959f-628ee41d27cc"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-02-01; Facilities: Three Rivers Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391670-2018-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
+    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:12e53137-b7a9-4465-9a0d-6878f395bb48</id>
@@ -287,7 +322,7 @@
   </entry>
   <entry>
     <id>urn:uuid:8efbfbd2-7e44-446e-bca3-addab3ae2e62</id>
-    <title>CROGHAN PIKE PROPCO LLC — UCC-1 financing (PA)</title>
+    <title>CROGHAN PIKE PROPCO LLC — acquisition financing (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8efbfbd2-7e44-446e-bca3-addab3ae2e62"/>
     <updated>2026-11-11T15:15:26.834941+00:00</updated>
     <summary>Effective 2026-11-06; Facilities: CROGHAN PIKE PROPCO LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
@@ -319,40 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7c4757d1-2ee0-41d6-901e-88caad04dd91"/>
     <updated>2026-11-06T15:16:48.493424+00:00</updated>
     <summary>Effective 2026-10-30; Facilities: ATHENS NURSING AND REHABILITATION CENTER; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:dddf1805-93ad-4afb-8630-021234b6c8b9</id>
-    <title>CENTURY REALTY HOLDCO LLC — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dddf1805-93ad-4afb-8630-021234b6c8b9"/>
-    <updated>2026-10-26T17:37:42.992736+00:00</updated>
-    <summary>Effective 2025-11-18; Facilities: CENTURY REALTY HOLDCO LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:847990cd-2a95-4163-be7f-c8ed6d3a9de3</id>
-    <title>Arrowhead Post Acute LLC — acquisition financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=847990cd-2a95-4163-be7f-c8ed6d3a9de3"/>
-    <updated>2026-10-26T17:37:41.565233+00:00</updated>
-    <summary>Effective 2025-12-09; Facilities: Arrowhead Post Acute LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ab42522e-b036-440a-a5aa-8c81ea75db58</id>
-    <title>UNDERSCORE HOLDINGS LLC — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab42522e-b036-440a-a5aa-8c81ea75db58"/>
-    <updated>2026-10-26T17:37:40.011801+00:00</updated>
-    <summary>Effective 2025-10-03; Facilities: UNDERSCORE HOLDINGS LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:eddfae34-8b45-4183-a4de-ee8453d4c576</id>
-    <title>EDENBROOK AT HAMPTON — acquisition financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=eddfae34-8b45-4183-a4de-ee8453d4c576"/>
-    <updated>2026-10-26T17:37:37.252496+00:00</updated>
-    <summary>Effective 2025-02-20; Facilities: EDENBROOK AT HAMPTON; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:19bcde74-1202-4694-a542-7adf19f7f693</id>
-    <title>PENN-ALLEGHENY NURSING AND REHABILITATION CENTER, LLC — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=19bcde74-1202-4694-a542-7adf19f7f693"/>
-    <updated>2026-10-26T17:37:37.244580+00:00</updated>
-    <summary>Effective 2026-04-24; Facilities: PENN-ALLEGHENY NURSING AND REHABILITATION CENTER, LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
   </entry>
 </feed>

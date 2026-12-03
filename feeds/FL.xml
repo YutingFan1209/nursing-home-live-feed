@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-02T19:29:26.943831+00:00</updated>
+  <updated>2026-12-03T16:35:34.722858+00:00</updated>
+  <entry>
+    <id>urn:uuid:37f62700-18db-4d72-99d7-e9b53ee37785</id>
+    <title>HIGHPOINT OWNER, LLC acquires HIGHPOINT AT CAPE CORAL from FOUR MILE COVE SENIOR LIVING, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=37f62700-18db-4d72-99d7-e9b53ee37785"/>
+    <updated>2026-12-03T15:12:48.619686+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: HIGHPOINT AT CAPE CORAL; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969575-highpoint-owner</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:aa297156-2456-4229-a859-b006f624e2ec</id>
+    <title>LAKE CATHERINE HOLDINGS LLC acquires GARDENS NURSING AND REHAB CENTER from MIAMI OPCO LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aa297156-2456-4229-a859-b006f624e2ec"/>
+    <updated>2026-12-03T15:12:48.599421+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: GARDENS NURSING AND REHAB CENTER; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28435</summary>
+  </entry>
   <entry>
     <id>urn:uuid:ca927f98-cb80-4c4b-983e-ec8738db36e7</id>
     <title>TALLAHASSEE OPCO 1, LLC acquires DISCOVERY VILLAGE TALLAHASSEE from KAPG TALLAHASSEE SENIOR HOUSING OPCO, LLC (FL)</title>
@@ -90,18 +104,18 @@
     <summary>Facilities: HEARTLAND HOSPICE (JACKSONVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e341241a-214e-4ca3-9da7-7a4475347559</id>
-    <title>VITAS HOSPICE SERVICES, LLC acquires ROTO-ROOTER, INC from COVENANT HOSPICE, INC. (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e341241a-214e-4ca3-9da7-7a4475347559"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ROTO-ROOTER, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vitas-hospice-services-llc-2025-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:77528d8f-38bf-41b5-8dd0-81986362a9f8</id>
     <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (BROWARD) from HCR MANOR CARE SERVICES OF FLORIDA III, LLC (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77528d8f-38bf-41b5-8dd0-81986362a9f8"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: HEARTLAND HOSPICE (BROWARD); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e341241a-214e-4ca3-9da7-7a4475347559</id>
+    <title>VITAS HOSPICE SERVICES, LLC acquires ROTO-ROOTER, INC from COVENANT HOSPICE, INC. (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e341241a-214e-4ca3-9da7-7a4475347559"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: ROTO-ROOTER, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vitas-hospice-services-llc-2025-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:8c9eea3b-1950-42bc-8c4c-c6884eb88af4</id>
@@ -216,11 +230,11 @@
     <summary>Effective 2026-10-05; Facilities: MARTINEZ FAMILY HOME LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965715-martinez-family-home</summary>
   </entry>
   <entry>
-    <id>urn:uuid:d1135661-679f-4e39-b573-1ec78fb6a121</id>
-    <title>Opco (FL) Palm Valley - 5125 Palm Valley Rd, LLC acquires PONTE VEDRA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d1135661-679f-4e39-b573-1ec78fb6a121"/>
+    <id>urn:uuid:28e5d738-99e4-4fd1-aaaf-4a06ca119f3e</id>
+    <title>SSL CLERMONT, LLC acquires THE ADDISON OF CLERMONT (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28e5d738-99e4-4fd1-aaaf-4a06ca119f3e"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: PONTE VEDRA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968820-opco-fl-palm-valley-5125-palm-valley-rd</summary>
+    <summary>Effective 2026-10-01; Facilities: THE ADDISON OF CLERMONT; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968627-ssl-clermont</summary>
   </entry>
   <entry>
     <id>urn:uuid:d05e6703-bf3b-4bb7-87bf-d2cb4667da3a</id>
@@ -230,18 +244,11 @@
     <summary>Effective 2026-10-01; Facilities: SUNSHINE LOVE ALF II LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967943-sunshine-love-alf-ii</summary>
   </entry>
   <entry>
-    <id>urn:uuid:28e5d738-99e4-4fd1-aaaf-4a06ca119f3e</id>
-    <title>SSL CLERMONT, LLC acquires THE ADDISON OF CLERMONT (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28e5d738-99e4-4fd1-aaaf-4a06ca119f3e"/>
+    <id>urn:uuid:d1135661-679f-4e39-b573-1ec78fb6a121</id>
+    <title>Opco (FL) Palm Valley - 5125 Palm Valley Rd, LLC acquires PONTE VEDRA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d1135661-679f-4e39-b573-1ec78fb6a121"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: THE ADDISON OF CLERMONT; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968627-ssl-clermont</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f</id>
-    <title>Opco (FL) Jacksonville - 5760 Timuquana Rd, LLC acquires ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968535-opco-fl-jacksonville-5760-timuquana-rd</summary>
+    <summary>Effective 2026-10-01; Facilities: PONTE VEDRA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968820-opco-fl-palm-valley-5125-palm-valley-rd</summary>
   </entry>
   <entry>
     <id>urn:uuid:1f117268-af3d-4115-b97d-3eed9fe05885</id>
@@ -249,6 +256,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1f117268-af3d-4115-b97d-3eed9fe05885"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-10-01; Facilities: SAN JOSE GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968993-opco-fl-jacksonville-3760-dupont-ave</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f</id>
+    <title>Opco (FL) Jacksonville - 5760 Timuquana Rd, LLC acquires ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968535-opco-fl-jacksonville-5760-timuquana-rd</summary>
   </entry>
   <entry>
     <id>urn:uuid:fcae0f63-058c-478d-b170-c089210bf7f9</id>
@@ -321,13 +335,6 @@
     <summary>Effective 2026-08-26; Facilities: ALLEGRO HYDE PARK; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967961-cpt-hyde-park-operator</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3d5777ba-706b-4c1d-af55-361450c09540</id>
-    <title>HIGHLAND PLACE TRS LLC acquires HIGHLAND PLACE (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d5777ba-706b-4c1d-af55-361450c09540"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-25; Facilities: HIGHLAND PLACE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964467-highland-place-trs</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:712ad26d-7338-40ef-bd60-e47ad08307c8</id>
     <title>NH ASL DUNEDIN TENANT, LLC acquires THE PRESERVE AT DUNEDIN (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=712ad26d-7338-40ef-bd60-e47ad08307c8"/>
@@ -335,24 +342,17 @@
     <summary>Effective 2026-08-25; Facilities: THE PRESERVE AT DUNEDIN; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968254-nh-asl-dunedin-tenant</summary>
   </entry>
   <entry>
+    <id>urn:uuid:3d5777ba-706b-4c1d-af55-361450c09540</id>
+    <title>HIGHLAND PLACE TRS LLC acquires HIGHLAND PLACE (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d5777ba-706b-4c1d-af55-361450c09540"/>
+    <updated>2026-11-25T16:14:38.972062+00:00</updated>
+    <summary>Effective 2026-08-25; Facilities: HIGHLAND PLACE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964467-highland-place-trs</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:d91a43eb-0765-46ae-9ca0-d9f9fb85e14d</id>
     <title>SUNFLOWER SENIOR LIVING III, INC acquires a facility in FL (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d91a43eb-0765-46ae-9ca0-d9f9fb85e14d"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-08-21; Facilities: SUNFLOWER SENIOR LIVING III, INC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965994-sunflower-senior-living-iii</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:78dfed87-af58-4de3-a10d-2168a848f3a6</id>
-    <title>R1 BB PBC OPCO LLC acquires HARBORCHASE OF BOYNTON BEACH (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=78dfed87-af58-4de3-a10d-2168a848f3a6"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-14; Facilities: HARBORCHASE OF BOYNTON BEACH; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11970257-r1-bb-pbc-opco</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a715c04e-161f-4981-a9b0-d3a51f0591a0</id>
-    <title>NH ASL LAKE MARY TENANT, LLC acquires SONATA LAKE MARY (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a715c04e-161f-4981-a9b0-d3a51f0591a0"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-06; Facilities: SONATA LAKE MARY; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11970161-nh-asl-lake-mary-tenant</summary>
   </entry>
 </feed>
