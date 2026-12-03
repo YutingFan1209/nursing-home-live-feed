@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=WI"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WI.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WI</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:36835d6b-7f8d-4b0b-9c0e-3e17465ae9b6</id>
+    <title>BOREAS CAPITAL, LLC acquires ALPINE CARE HOME HEALTH and 7 more (FL, MI, OH, TX, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36835d6b-7f8d-4b0b-9c0e-3e17465ae9b6"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-25; Facilities: ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-boreas-capital-llc-2026-02-25</summary>
+  </entry>
   <entry>
     <id>urn:uuid:ae3d1480-0edb-4b7b-8539-87508d204e44</id>
     <title>Sale of Compassus Milwaukee Metro · Buyer not disclosed (WI)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a1cfe5c5-1664-4dfb-944d-c5c7318aba08"/>
     <updated>2026-10-27T20:21:35.104298+00:00</updated>
     <summary>Effective 2017-11-08; Facilities: RIB LAKE HEALTH SERVICES; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c8dc0dca-9798-4cd9-92b7-817baae61b59</id>
-    <title>Heritage Health Services — acquisition financing (WI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c8dc0dca-9798-4cd9-92b7-817baae61b59"/>
-    <updated>2026-10-27T20:21:35.047618+00:00</updated>
-    <summary>Effective 2017-09-29; Facilities: Heritage Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
   </entry>
 </feed>

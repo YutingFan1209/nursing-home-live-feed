@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AR"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AR.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AR</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 32 more from BLUE WOLF CAPITAL FUND III L.P. (AR, IL, IN, LA, MI, MO, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-06-26; Facilities: ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-26</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
     <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
@@ -48,18 +62,18 @@
     <summary>Effective 2016-08-01; Facilities: Kindred Hospice I; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041539-2016-08-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:a7ec599b-d4d6-4d7d-832c-e0b172b19893</id>
-    <title>LHC GROUP, INC acquires Summit Hospice Providers (AR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a7ec599b-d4d6-4d7d-832c-e0b172b19893"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-07-01; Facilities: Summit Hospice Providers; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041580-2016-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:841a324c-e227-4945-9b77-676dc27e9b8c</id>
     <title>Sale of Home Health And Hospice Service Of Saline Mem Hosp · Buyer not disclosed (AR)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=841a324c-e227-4945-9b77-676dc27e9b8c"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-07-01; Facilities: Home Health And Hospice Service Of Saline Mem Hosp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041550-2016-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a7ec599b-d4d6-4d7d-832c-e0b172b19893</id>
+    <title>LHC GROUP, INC acquires Summit Hospice Providers (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a7ec599b-d4d6-4d7d-832c-e0b172b19893"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-01; Facilities: Summit Hospice Providers; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-041580-2016-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:53496c0b-d024-434c-8356-588f3cbbf33b</id>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0a013a42-3c8c-4d0e-ab52-7c526ad6cf78"/>
     <updated>2026-10-08T15:02:26.546371+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/07/skilled-nursing-dealbook-four-facilities-get-27m-in-financing-5-facility-portfolio-changes-hands-in-ohio/</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:edf35a7e-3fc8-49ca-8706-82d732ec8167</id>
-    <title>Black Pearl Equities acquires 8 facilities in AR, OK (AR, OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=edf35a7e-3fc8-49ca-8706-82d732ec8167"/>
-    <updated>2026-10-08T14:21:57.720822+00:00</updated>
-    <summary>Effective 2026-08-31; $17.60M; $18.20M financing; Source: Google Alerts (Gmail); Source link: https://www.tipranks.com/news/company-announcements/selectis-health-completes-acquisition-transitions-to-private-ownership#:~:text=Black%20Pearl%20Equities</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0293aecc-7b17-4492-aa11-0ea787d96227</id>
-    <title>NORTH 8TH STREET OPERATING LLC acquires a facility in AR from NASHVILLE NURSING OPCO LLC (AR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0293aecc-7b17-4492-aa11-0ea787d96227"/>
-    <updated>2026-09-22T15:57:26.840323+00:00</updated>
-    <summary>Effective 2025-06-30; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=045342&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-30</summary>
   </entry>
 </feed>

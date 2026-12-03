@@ -4,7 +4,35 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:c1fc41fc-ec22-4264-a3ca-5680734639de</id>
+    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 2 more from FC OF TENNESSEE INC; INTREPID OF SOUTHWEST INDIANA, INC.; INTREPID OF TENNESSEE, INC. (IN, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c1fc41fc-ec22-4264-a3ca-5680734639de"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 32 more from BLUE WOLF CAPITAL FUND III L.P. (AR, IL, IN, LA, MI, MO, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-06-26; Facilities: ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-26</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:840727da-c85d-4a3b-a605-01742d3fd87e</id>
+    <title>Sale of FAVOR HEALTHCARE SERVICES, INC. to an individual owner (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=840727da-c85d-4a3b-a605-01742d3fd87e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-04-18; Facilities: FAVOR HEALTHCARE SERVICES, INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-157667-2026-04-18</summary>
+  </entry>
   <entry>
     <id>urn:uuid:ed76d260-9511-4ddc-a5f2-e4b783f15eb3</id>
     <title>WALDRON REHABILITATION AND HEALTHCARE CENTER — UCC-1 financing (IN)</title>
@@ -125,18 +153,18 @@
     <summary>Effective 2025-05-06; Facilities: PARADIGM HEALTH, PARADIGM HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-cressey-company-fund-vii-lp-2025-05-06</summary>
   </entry>
   <entry>
-    <id>urn:uuid:71a1a5e2-29df-4afe-9311-3a907e541527</id>
-    <title>MSJL, LLC acquires LUMINARY HOSPICE from CARDINAL HOSPICE OF INDIANA LLC (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71a1a5e2-29df-4afe-9311-3a907e541527"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-04-01; Facilities: LUMINARY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-msjl-llc-2025-04-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:75d899e2-0dae-4676-8077-0b23f0ccd704</id>
     <title>Control change at HOSPARUS SOUTHERN INDIANA (EVERENT HEALTH INC) (IN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75d899e2-0dae-4676-8077-0b23f0ccd704"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2025-04-01; Facilities: HOSPARUS SOUTHERN INDIANA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-everent-health-inc-2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:71a1a5e2-29df-4afe-9311-3a907e541527</id>
+    <title>MSJL, LLC acquires LUMINARY HOSPICE from CARDINAL HOSPICE OF INDIANA LLC (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71a1a5e2-29df-4afe-9311-3a907e541527"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-04-01; Facilities: LUMINARY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-msjl-llc-2025-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:e8a5fa3a-00d5-4168-9e17-0637952ea891</id>
@@ -326,33 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4e6ab34-15f9-4647-9e17-478f5f52f25f"/>
     <updated>2026-10-29T14:47:41.826677+00:00</updated>
     <summary>Effective 2026-08-26; Facilities: Landmark-Boulders of Indianapolis, LTD., L.P.; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:00b97a41-c8ef-47b7-9064-da10091ccd6d</id>
-    <title>ARBOR TRACE HEALTH &amp; LIVING COMMUNITY — UCC-1 financing (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=00b97a41-c8ef-47b7-9064-da10091ccd6d"/>
-    <updated>2026-10-29T14:47:40.475565+00:00</updated>
-    <summary>Effective 2026-08-26; Facilities: ARBOR TRACE HEALTH &amp; LIVING COMMUNITY; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:db45d627-613c-4a31-8af7-33d1153bbefd</id>
-    <title>GREENWOOD MEADOWS — UCC-1 financing (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db45d627-613c-4a31-8af7-33d1153bbefd"/>
-    <updated>2026-10-29T14:47:39.364221+00:00</updated>
-    <summary>Effective 2026-08-19; Facilities: GREENWOOD MEADOWS; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7432d6c3-c2da-4a2f-b0b4-566729a5c4e3</id>
-    <title>ALPHA HOME - A WATERS COMMUNITY — UCC-1 financing (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7432d6c3-c2da-4a2f-b0b4-566729a5c4e3"/>
-    <updated>2026-10-29T14:28:17.099951+00:00</updated>
-    <summary>Effective 2026-06-18; Facilities: ALPHA HOME - A WATERS COMMUNITY, WATERS OF CASTLETON SKILLED NURSING FACILITY, THE, WATERS OF CHESTERFIELD SKILLED NURSING FACILITY, WATERS OF COLUMBIA CITY SKILLED NURSING FACILITY, WATERS OF FORT WAYNE SKILLED NURSING FACILITY, THE; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:278cc824-634d-443e-985f-9c09524b9c51</id>
-    <title>EUSON LINDSAY HEALTH HOLDINGS LLC — UCC-1 financing (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=278cc824-634d-443e-985f-9c09524b9c51"/>
-    <updated>2026-10-29T14:28:12.924886+00:00</updated>
-    <summary>Effective 2025-06-16; Facilities: EUSON LINDSAY HEALTH HOLDINGS LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
   </entry>
 </feed>

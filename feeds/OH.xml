@@ -4,7 +4,49 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OH"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:a3cd10f2-bd8c-4fed-b38a-1f98cd0d6298</id>
+    <title>Sale of ASEDARA HEALTHCARE SERVICES, LLC to an individual owner (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a3cd10f2-bd8c-4fed-b38a-1f98cd0d6298"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-07-28; Facilities: ASEDARA HEALTHCARE SERVICES, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-369325-2026-07-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6eb66923-d135-4511-ab80-cecc953c0a01</id>
+    <title>GENERAL ATLANTIC PARTNERS 100, L.P. acquires PEARL'S HOPE and 2 more from INVESTURE EVERGREEN FUND, LP (CO, OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6eb66923-d135-4511-ab80-cecc953c0a01"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-03-31; Facilities: PEARL'S HOPE, PASCO, PEARL'S HOPE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-general-atlantic-partners-100-l-p-2026-03-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:36835d6b-7f8d-4b0b-9c0e-3e17465ae9b6</id>
+    <title>BOREAS CAPITAL, LLC acquires ALPINE CARE HOME HEALTH and 7 more (FL, MI, OH, TX, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36835d6b-7f8d-4b0b-9c0e-3e17465ae9b6"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-25; Facilities: ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-boreas-capital-llc-2026-02-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bfc00d9d-ca38-4f91-9733-5b13bc943d1e</id>
+    <title>PRASAD HOLDING COMPANY acquires WOODLANDS HOME CARE, LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bfc00d9d-ca38-4f91-9733-5b13bc943d1e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: WOODLANDS HOME CARE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-prasad-holding-company-2026-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:44ab0d29-c37e-4570-9fc8-44c4be06c2ce</id>
+    <title>PREMIER HEALTH PARTNERS acquires FIDELITY NURSING SYSTEMS from MEDAMERICA HEALTH SYSTEM, CORP. (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=44ab0d29-c37e-4570-9fc8-44c4be06c2ce"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-30; Facilities: FIDELITY NURSING SYSTEMS; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-premier-health-partners-2025-12-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d904cea9-8a2a-4101-8089-c0b4105ae0b2</id>
+    <title>Sale of ASSESS HOMECARE SOLUTIONS LLC to an individual owner (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d904cea9-8a2a-4101-8089-c0b4105ae0b2"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-10-24; Facilities: ASSESS HOMECARE SOLUTIONS LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-369186-2025-10-24</summary>
+  </entry>
   <entry>
     <id>urn:uuid:ac587f72-7387-49c6-bf46-3c46db76fc44</id>
     <title>HEALTH AT HOME-BHS, LLC acquires Brookdale Hospice Dayton (OH)</title>
@@ -230,6 +272,13 @@
     <summary>Effective 2024-04-11; Facilities: CARELINE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-expect-exceptional-llc-2024-04-11</summary>
   </entry>
   <entry>
+    <id>urn:uuid:6d6a4ce7-4af1-41f6-8c15-23acd170fb75</id>
+    <title>RESIDENTIAL HEALTHCARE GROUP INC acquires RESIDENTIAL HOSPICE OF NW OH from COMFORTBROOK HOSPICE LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6a4ce7-4af1-41f6-8c15-23acd170fb75"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
     <title>EMUNAH HOSPICE LLC acquires a facility in OH from MONTEFIORE HOME (OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55bec4db-469e-4fe9-b97b-01db703e4750"/>
@@ -242,13 +291,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=034fda96-2068-4f5c-9c2e-9d8d8e93b60b"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: HEARTLAND HOSPICE (SYLVANIA); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2025-04-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:6d6a4ce7-4af1-41f6-8c15-23acd170fb75</id>
-    <title>RESIDENTIAL HEALTHCARE GROUP INC acquires RESIDENTIAL HOSPICE OF NW OH from COMFORTBROOK HOSPICE LLC (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6a4ce7-4af1-41f6-8c15-23acd170fb75"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
@@ -312,47 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b72d506-d3a4-42b2-b23a-0394594b699d"/>
     <updated>2026-11-30T17:10:56.338723+00:00</updated>
     <summary>Effective 2026-06-30; $16.90M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
-    <title>Traditions Health sells to The Care Team (IL, IN, OH, VA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94dd7b98-87f7-4d49-b698-428df83e08fa"/>
-    <updated>2026-11-30T16:47:18.009552+00:00</updated>
-    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d5af4a37-8f43-4aef-a89d-81d7d1fd0a4e</id>
-    <title>Heritage Healthcare of Painesville — UCC-1 financing (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d5af4a37-8f43-4aef-a89d-81d7d1fd0a4e"/>
-    <updated>2026-11-24T18:40:07.506928+00:00</updated>
-    <summary>Effective 2026-11-23; Facilities: Heritage Healthcare of Painesville; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7285334</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:2d890737-2e41-42cb-8871-a1f94a24e64d</id>
-    <title>Heritage Healthcare of Euclid — UCC-1 financing (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2d890737-2e41-42cb-8871-a1f94a24e64d"/>
-    <updated>2026-11-24T18:40:03.332485+00:00</updated>
-    <summary>Effective 2026-11-23; Facilities: Heritage Healthcare of Euclid; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7285272</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:fb5294bc-9855-486f-85ed-cac42fe57a0a</id>
-    <title>Sale of a facility in OH to an operator holding a 12% ownership stake (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fb5294bc-9855-486f-85ed-cac42fe57a0a"/>
-    <updated>2026-11-17T15:07:32.515437+00:00</updated>
-    <summary>$2.60M; Source: Google Alerts (Gmail); Source link: https://www.bizjournals.com/dayton/news/2026/10/27/piqua-care-center-lionstone-healthcare-26m-sale.html</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:408d249d-93d6-4ee2-bdad-fcd9d54494b5</id>
-    <title>BEARCAT OPCO HOLDINGS LLC acquires LOVELAND CARE CENTER and 4 more from LOVELAND INVESTMENT GROUP LLC (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=408d249d-93d6-4ee2-bdad-fcd9d54494b5"/>
-    <updated>2026-11-11T13:40:54.866116+00:00</updated>
-    <summary>Effective 2025-06-27; Facilities: LOVELAND CARE CENTER, BROOKWOOD CARE CENTER, Covenant Village Care Center, Arlington Pointe Care Center, ALOIS ALZHEIMER'S CARE CENTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=365427&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=BEARCAT+OPCO+HOLDINGS+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:36d0e7f4-b210-46d8-b53d-e1b8f72137ec</id>
-    <title>JB EAST END INVESTMENTS, LLC acquires The Enclave at Cambridge (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36d0e7f4-b210-46d8-b53d-e1b8f72137ec"/>
-    <updated>2026-11-11T13:40:54.859176+00:00</updated>
-    <summary>Effective 2025-06-15; Facilities: The Enclave at Cambridge; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=366273&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=JB+EAST+END+INVESTMENTS%2C+LLC</summary>
   </entry>
 </feed>

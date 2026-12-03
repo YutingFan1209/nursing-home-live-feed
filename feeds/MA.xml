@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MA</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:9f01da1d-0b76-4f94-8dcb-552f912bdcd7</id>
+    <title>Sale of MERIDIAN NURSES to an individual owner (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9f01da1d-0b76-4f94-8dcb-552f912bdcd7"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: MERIDIAN NURSES; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-227510-2026-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:902cde8f-bd5d-4a92-b1ce-e47ff66c81ca</id>
+    <title>Sale of COMPLETE VNA to an individual owner (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=902cde8f-bd5d-4a92-b1ce-e47ff66c81ca"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: COMPLETE VNA; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-227602-2025-12-31</summary>
+  </entry>
   <entry>
     <id>urn:uuid:5a6ad678-ef8d-4c0e-b8fa-0132c66b3b96</id>
     <title>AccentCare to sell to Care Hospice (MA)</title>
@@ -62,18 +76,18 @@
     <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/02/next-step-properties-placed-in-receivership-icare-tasked-with-interim-operations/</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ac18543a-0ae1-4b11-8336-64214683c87c</id>
-    <title>Sale of 8 facilities in MA (MA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ac18543a-0ae1-4b11-8336-64214683c87c"/>
-    <updated>2026-11-30T17:13:08.028774+00:00</updated>
-    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:bb45f5d5-d97d-4537-9ba0-c530f78c5341</id>
     <title>MONTICELLOAM finances acquisition of a facility in MA (MA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bb45f5d5-d97d-4537-9ba0-c530f78c5341"/>
     <updated>2026-11-30T17:13:08.028774+00:00</updated>
     <summary>$36.50M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ac18543a-0ae1-4b11-8336-64214683c87c</id>
+    <title>Sale of 8 facilities in MA (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ac18543a-0ae1-4b11-8336-64214683c87c"/>
+    <updated>2026-11-30T17:13:08.028774+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
   </entry>
   <entry>
     <id>urn:uuid:453d8307-0e4a-4598-a650-5f7abc7a018d</id>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=565d46a7-3c10-4cdb-a800-37c44e2dbb65"/>
     <updated>2026-11-06T15:49:26.676611+00:00</updated>
     <summary>Effective 2025-08-29; Facilities: Premier Healthcare at Harrington House; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:240bfa69-42be-48ed-bbee-f5cc87aefac0</id>
-    <title>LOWELL SNF OPERATIONS, LLC — UCC-1 financing (MA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=240bfa69-42be-48ed-bbee-f5cc87aefac0"/>
-    <updated>2026-11-06T15:49:26.333102+00:00</updated>
-    <summary>Effective 2026-08-04; Facilities: LOWELL SNF OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:89428792-43bf-4025-967a-b6601fecda8e</id>
-    <title>Royal Middletown Nursing Center — UCC-1 financing (MA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=89428792-43bf-4025-967a-b6601fecda8e"/>
-    <updated>2026-11-06T15:49:26.032189+00:00</updated>
-    <summary>Effective 2026-10-27; Facilities: Royal Middletown Nursing Center; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
   </entry>
 </feed>

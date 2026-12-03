@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MI"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MI.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MI</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 32 more from BLUE WOLF CAPITAL FUND III L.P. (AR, IL, IN, LA, MI, MO, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-06-26; Facilities: ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-26</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:36835d6b-7f8d-4b0b-9c0e-3e17465ae9b6</id>
+    <title>BOREAS CAPITAL, LLC acquires ALPINE CARE HOME HEALTH and 7 more (FL, MI, OH, TX, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36835d6b-7f8d-4b0b-9c0e-3e17465ae9b6"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-25; Facilities: ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-boreas-capital-llc-2026-02-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6056b3f9-1cb5-40cb-9c1a-1347092cf37a</id>
+    <title>Sale of ATTENDANT CARE SERVICES OF MICHIGAN to 3 individual owners (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6056b3f9-1cb5-40cb-9c1a-1347092cf37a"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-11-01; Facilities: ATTENDANT CARE SERVICES OF MICHIGAN; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-237587-2025-11-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:a51a3000-ab77-4a61-8a7a-cf1e65ca8f58</id>
     <title>Sale of Compassus - Upper Peninsula · Buyer not disclosed (MI)</title>
@@ -125,18 +146,18 @@
     <summary>Effective 2023-12-19; Facilities: ODYSSEY HOSPICE CARE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-231709-2023-12-19</summary>
   </entry>
   <entry>
-    <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
-    <title>HOSPICE ACQUISITION COMPANY - OHIO, LLC acquires GRACE HOSPICE and 4 more from US MEDICAL MANAGEMENT LLC (MI, OH, TX, WI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23724b1f-db7c-4ba8-a1ba-0b5ce0266269"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-05-23; Facilities: GRACE HOSPICE, GRACE HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-ohio-llc-2025-05-23</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:3d25a9e7-9d27-415d-91e4-e01d0878edf1</id>
     <title>HOSPICE ACQUISITION COMPANY - MICHIGAN EAST, LLC acquires CROSSBRIDGE HOSPICE from US MEDICAL MANAGEMENT LLC (MI)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d25a9e7-9d27-415d-91e4-e01d0878edf1"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2025-05-23; Facilities: CROSSBRIDGE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-michigan-east-llc-2025-05-23</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
+    <title>HOSPICE ACQUISITION COMPANY - OHIO, LLC acquires GRACE HOSPICE and 4 more from US MEDICAL MANAGEMENT LLC (MI, OH, TX, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23724b1f-db7c-4ba8-a1ba-0b5ce0266269"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-05-23; Facilities: GRACE HOSPICE, GRACE HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE, HARMONYCARES HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospice-acquisition-company-ohio-llc-2025-05-23</summary>
   </entry>
   <entry>
     <id>urn:uuid:905cc82c-fbf5-4b18-afdd-251eeebc01cf</id>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e0db6f2-0235-4eb3-a7fa-317199ad478f"/>
     <updated>2026-09-30T15:29:33.227711+00:00</updated>
     <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehabilitation Of Canton; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7a8909ba-33df-40ec-b68b-225830a6e0e6</id>
-    <title>New lease: Optalis Health And Rehab Of Dearborn Heights (MI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7a8909ba-33df-40ec-b68b-225830a6e0e6"/>
-    <updated>2026-09-30T15:29:33.165140+00:00</updated>
-    <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehab Of Dearborn Heights; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c09bdc63-b250-4095-b832-7bd994f20565</id>
-    <title>New lease: Optalis Health And Rehabilitation Of Grosse (MI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c09bdc63-b250-4095-b832-7bd994f20565"/>
-    <updated>2026-09-30T15:29:33.118964+00:00</updated>
-    <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehabilitation Of Grosse; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:802a85ba-6129-4f4b-9eea-c6272f0f9a7b</id>
-    <title>New lease: Optalis Health And Rehab Of Sterling Heights (MI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=802a85ba-6129-4f4b-9eea-c6272f0f9a7b"/>
-    <updated>2026-09-30T15:29:33.055559+00:00</updated>
-    <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehab Of Sterling Heights; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
   </entry>
 </feed>

@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NC"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:9b2184ea-4e61-421d-ba4c-fd3af6744b86</id>
+    <title>ADORATION HOME HEALTH CARE LLC acquires ADORATION HOME HEALTH from MARTIN TYRRELL WASHINGTON DISTRICT HEALTH DEPARTMENT (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9b2184ea-4e61-421d-ba4c-fd3af6744b86"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ADORATION HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adoration-home-health-care-llc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:0ae6b0ee-9fb1-4152-bac7-4641ab382360</id>
     <title>LHC GROUP, INC acquires Hospice Of Wilson Medical Center (NC)</title>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1a8634e8-0535-460e-a86f-ed174f07f2b4"/>
     <updated>2026-09-22T15:57:26.110319+00:00</updated>
     <summary>Effective 2025-07-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345252&amp;filter%5BEFFECTIVE+DATE%5D=2025-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1cc325f7-8fb9-4c22-94e6-e1f31ea6db95</id>
-    <title>6590 TRYON ROAD OPCO LLC acquires a facility in NC from CARY HEALTHCARE, LLC (NC)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1cc325f7-8fb9-4c22-94e6-e1f31ea6db95"/>
-    <updated>2026-09-22T15:57:26.009749+00:00</updated>
-    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345403&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d28f38d0-9ebc-44af-8d08-a9cc3c71e29c</id>
-    <title>SYLVA OPERATIONS LLC acquires a facility in NC from VERO HEALTH X LLC (NC)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d28f38d0-9ebc-44af-8d08-a9cc3c71e29c"/>
-    <updated>2026-09-22T15:57:25.957069+00:00</updated>
-    <summary>Effective 2024-11-14; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345302&amp;filter%5BEFFECTIVE+DATE%5D=2024-11-14</summary>
   </entry>
 </feed>

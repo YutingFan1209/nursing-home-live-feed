@@ -4,7 +4,42 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:9602ea21-3160-422a-88d4-0581daf92a81</id>
+    <title>ACTS RETIREMENT-LIFE COMMUNITIES INC acquires ACTS HOME HEALTH AGENCY OF PENNSYLVANIA (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9602ea21-3160-422a-88d4-0581daf92a81"/>
+    <updated>2026-12-03T20:59:54.059059+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: ACTS HOME HEALTH AGENCY OF PENNSYLVANIA; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-acts-retirement-life-communities-inc-2025-12-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0c9b2070-4625-461b-a494-53cd0e7607ee</id>
+    <title>NEW ENGLAND INNOVATIVE HEALTH CARE PLLC acquires PATHWAYS HEALTHCARE from ERWINES HOME HEALTH AND HOSPICE, INC (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0c9b2070-4625-461b-a494-53cd0e7607ee"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: PATHWAYS HEALTHCARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-new-england-innovative-health-care-pllc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ca5f7ca9-d7be-45e8-9f36-61cfd7692a89</id>
+    <title>CELTIC HEALTHCARE INC &amp; QUALIFIED SUBSIDIARIES acquires RESIDENTIAL HOME HEALTH OF CARLISLE, LLC (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ca5f7ca9-d7be-45e8-9f36-61cfd7692a89"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-03-06; Facilities: RESIDENTIAL HOME HEALTH OF CARLISLE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-celtic-healthcare-inc-qualified-subsidiaries-2026-03-06</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:39bef13a-64f8-4807-bef6-dcf3a671ab6a</id>
+    <title>GUIDING CARE LLC acquires FULL RANGE HOME HEALTH from FULL RANGE HEALTH SERVICES LLC (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=39bef13a-64f8-4807-bef6-dcf3a671ab6a"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-06; Facilities: FULL RANGE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-guiding-care-llc-2025-12-06</summary>
+  </entry>
   <entry>
     <id>urn:uuid:049228b8-49f2-43d8-aaf8-38b152a40a2d</id>
     <title>Sale of Woodland Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
@@ -132,18 +167,18 @@
     <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
-    <title>Sale of Three Rivers Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dd545c13-a11d-44e1-959f-628ee41d27cc"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Three Rivers Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391670-2018-02-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
     <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
+    <title>Sale of Three Rivers Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dd545c13-a11d-44e1-959f-628ee41d27cc"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Three Rivers Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391670-2018-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
@@ -286,13 +321,6 @@
     <summary>Effective 2026-07-14; $25.30M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
   </entry>
   <entry>
-    <id>urn:uuid:faa79333-b9fd-490e-a6d4-a5b437cec098</id>
-    <title>NEW ENGLAND INNOVATIVE HEALTH CARE PLLC acquires PATHWAYS HEALTHCARE from ERWINES HOME HEALTH AND HOSPICE, INC (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=faa79333-b9fd-490e-a6d4-a5b437cec098"/>
-    <updated>2026-11-24T16:47:40.394363+00:00</updated>
-    <summary>Facilities: PATHWAYS HEALTHCARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-new-england-innovative-health-care-pllc-2026-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:56904d7c-e24f-4b2a-b299-9818e41f0093</id>
     <title>CARING HEART REHABILITATION AND NURSING CENTER — UCC-1 financing (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=56904d7c-e24f-4b2a-b299-9818e41f0093"/>
@@ -326,33 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fda7580e-6ae7-467d-b570-d729d7551894"/>
     <updated>2026-11-12T15:16:22.189617+00:00</updated>
     <summary>Effective 2026-11-09; Facilities: THE PINES AT PHILADELPHIA REHAB AND HEALTHCARE CTR; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8efbfbd2-7e44-446e-bca3-addab3ae2e62</id>
-    <title>CROGHAN PIKE PROPCO LLC — acquisition financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8efbfbd2-7e44-446e-bca3-addab3ae2e62"/>
-    <updated>2026-11-11T15:15:26.834941+00:00</updated>
-    <summary>Effective 2026-11-06; Facilities: CROGHAN PIKE PROPCO LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3dad4d37-d7c6-4f15-bd41-1194bd84610e</id>
-    <title>PARK AVENUE PROPCO LLC — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3dad4d37-d7c6-4f15-bd41-1194bd84610e"/>
-    <updated>2026-11-11T15:15:25.638587+00:00</updated>
-    <summary>Effective 2026-11-06; Facilities: PARK AVENUE PROPCO LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e8b566e2-30ff-4ace-99d0-04f6352f3d6e</id>
-    <title>SABER PA HOLDINGS, LLC acquires SUBURBAN WOODS HEALTH &amp; REHA (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e8b566e2-30ff-4ace-99d0-04f6352f3d6e"/>
-    <updated>2026-11-11T13:40:54.762540+00:00</updated>
-    <summary>Effective 2025-04-01; Facilities: SUBURBAN WOODS HEALTH &amp; REHA; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=395912&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=SABER+PA+HOLDINGS%2C+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b28b086b-7e67-415d-b1cf-3e1a416e9da7</id>
-    <title>EXTON OPERATOR LLC acquires EXTON POST ACUTE (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b28b086b-7e67-415d-b1cf-3e1a416e9da7"/>
-    <updated>2026-11-11T13:40:54.662802+00:00</updated>
-    <summary>Effective 2025-01-01; Facilities: EXTON POST ACUTE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=396144&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=EXTON+OPERATOR+LLC</summary>
   </entry>
 </feed>

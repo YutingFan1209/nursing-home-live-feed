@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:dcc77560-a405-4697-b0da-2969f7f6b911</id>
+    <title>CSC FUND V, LP acquires SUNCREST HOME HEALTH IOWA LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dcc77560-a405-4697-b0da-2969f7f6b911"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-04-27; Facilities: SUNCREST HOME HEALTH IOWA LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
+  </entry>
   <entry>
     <id>urn:uuid:8e7150c3-99c7-4822-87e1-80df5e3ba6cc</id>
     <title>Accura Healthcare of South Des Moines LLC acquires Via of South Des Moines (IA)</title>
@@ -118,18 +125,18 @@
     <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161563-2019-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:f9019433-339a-4324-9264-00661643857a</id>
-    <title>Sale of Everystep · Buyer not disclosed (IA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f9019433-339a-4324-9264-00661643857a"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161500-2019-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:ee4df995-c281-4752-8b68-b545ca38b8b5</id>
     <title>Sale of Everystep · Buyer not disclosed (IA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ee4df995-c281-4752-8b68-b545ca38b8b5"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161574-2019-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f9019433-339a-4324-9264-00661643857a</id>
+    <title>Sale of Everystep · Buyer not disclosed (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f9019433-339a-4324-9264-00661643857a"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161500-2019-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:efa8cbe6-ae77-483e-ad0b-0f51978013f6</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2653466c-d56b-4693-9da1-395291f50270"/>
     <updated>2026-09-22T15:57:24.725401+00:00</updated>
     <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165147&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ab7c8d74-514a-4764-8c6f-2498554cbf1c</id>
-    <title>VALLEY VISTA FOR NURSING AND REHABILITATION LLC acquires a facility in IA from OPCO NEWTON IA LLC (IA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab7c8d74-514a-4764-8c6f-2498554cbf1c"/>
-    <updated>2026-09-22T15:57:24.604644+00:00</updated>
-    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165427&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
   </entry>
 </feed>

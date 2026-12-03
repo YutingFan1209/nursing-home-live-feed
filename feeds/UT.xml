@@ -4,7 +4,35 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=UT"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/UT.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/UT</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ede8c16-ade5-442e-bf60-129f14647b26</id>
+    <title>HOME CARE MANAGEMENT LLC sells HORIZON HOME HEALTH - SALT LAKE to 4 individual owners (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9ede8c16-ade5-442e-bf60-129f14647b26"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-03-01; Facilities: HORIZON HOME HEALTH - SALT LAKE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-467095-2026-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:67abba21-6aaf-4da2-8cb3-a49396f2f1c4</id>
+    <title>KJTM LLC acquires PEAK HOME HEALTH (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=67abba21-6aaf-4da2-8cb3-a49396f2f1c4"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: PEAK HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-kjtm-llc-2026-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:50af3938-2ece-467e-afd9-ff457d72b768</id>
+    <title>ASPEN HEALTHCARE MIDCO HOLDINGS LLC acquires INTEGRICARE OF EASTERN IDAHO and 6 more from LIAHONA INC (CA, ID, TX, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=50af3938-2ece-467e-afd9-ff457d72b768"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-15; Facilities: INTEGRICARE OF EASTERN IDAHO, ASPEN HOME HEALTH, REXBURG HOME HEALTH, UTAH HOME HEALTH AND HOSPICE LLC, UTAH HOME HEALTH - NORTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-aspen-healthcare-midco-holdings-llc-2025-12-15</summary>
+  </entry>
   <entry>
     <id>urn:uuid:8fd1374e-bd2b-46a0-9fbb-d207c798cd89</id>
     <title>Sale of Ability Hospice to 4 individual owners (UT)</title>
@@ -125,11 +153,11 @@
     <summary>Facilities: OVATION HOSPICE NORTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-stellar-hospice-salt-lake-llc-2024-01-05</summary>
   </entry>
   <entry>
-    <id>urn:uuid:03f77cd7-6983-48cf-9d84-e4c3e81c1202</id>
-    <title>RATHBURN HEALTHCARE LLC acquires HOSPICE FOR UTAH from HOSPICE FOR UTAH LLC (UT)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03f77cd7-6983-48cf-9d84-e4c3e81c1202"/>
+    <id>urn:uuid:3c04cc95-35ec-4f63-afc6-bd9077524e07</id>
+    <title>TL HOOPES ENTERPRISES LLC acquires SUMMIT HOSPICE ST GEORGE from SUMMIT ST GEORGE, LLC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3c04cc95-35ec-4f63-afc6-bd9077524e07"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HOSPICE FOR UTAH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-rathburn-healthcare-llc-2023-07-17</summary>
+    <summary>Facilities: SUMMIT HOSPICE ST GEORGE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-tl-hoopes-enterprises-llc-2024-01-05</summary>
   </entry>
   <entry>
     <id>urn:uuid:cad859ea-532f-445a-b78d-2128dd85f2ed</id>
@@ -139,11 +167,11 @@
     <summary>Facilities: REFINED HEALTHCARE SERVICES LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-refined-hospice-llc-2024-04-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3c04cc95-35ec-4f63-afc6-bd9077524e07</id>
-    <title>TL HOOPES ENTERPRISES LLC acquires SUMMIT HOSPICE ST GEORGE from SUMMIT ST GEORGE, LLC (UT)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3c04cc95-35ec-4f63-afc6-bd9077524e07"/>
+    <id>urn:uuid:03f77cd7-6983-48cf-9d84-e4c3e81c1202</id>
+    <title>RATHBURN HEALTHCARE LLC acquires HOSPICE FOR UTAH from HOSPICE FOR UTAH LLC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03f77cd7-6983-48cf-9d84-e4c3e81c1202"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: SUMMIT HOSPICE ST GEORGE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-tl-hoopes-enterprises-llc-2024-01-05</summary>
+    <summary>Facilities: HOSPICE FOR UTAH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-rathburn-healthcare-llc-2023-07-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:0f5b1d66-2f16-409b-8447-f28c7a83d911</id>

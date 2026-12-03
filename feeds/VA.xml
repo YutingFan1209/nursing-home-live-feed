@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=VA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/VA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/VA</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:5c0bb7b9-33b9-43ce-8b74-153059b89b7c</id>
     <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 4 more (IL, NE, OH, TX, VA)</title>
@@ -76,18 +83,18 @@
     <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491621-2016-07-30</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2328277c-7be7-457f-8b26-6add09d8490e</id>
-    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2328277c-7be7-457f-8b26-6add09d8490e"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491610-2016-07-30</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:7da09afb-a781-48ee-8736-34cec15b1d97</id>
     <title>ZOHAR HEALTHCARE LLC acquires Intrepid Usa Hospice Chester (VA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7da09afb-a781-48ee-8736-34cec15b1d97"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice Chester; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491618-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2328277c-7be7-457f-8b26-6add09d8490e</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2328277c-7be7-457f-8b26-6add09d8490e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491610-2016-07-30</summary>
   </entry>
   <entry>
     <id>urn:uuid:f2dd1401-e0a9-435d-8ec7-3dce2119f3d7</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=785fa6d6-714c-4e72-8ea3-4c019031516d"/>
     <updated>2026-09-22T15:57:25.903299+00:00</updated>
     <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495384&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4879db77-3465-46ee-b7c7-ef51c72ca914</id>
-    <title>237 FRANKLIN PIKE ROAD SE OPCO LLC acquires a facility in VA from SKYLINE FACILITY OPERATIONS, LLC (VA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4879db77-3465-46ee-b7c7-ef51c72ca914"/>
-    <updated>2026-09-22T15:57:25.896804+00:00</updated>
-    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495348&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
   </entry>
 </feed>

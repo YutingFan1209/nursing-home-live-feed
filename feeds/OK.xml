@@ -4,7 +4,63 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OK"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:6a1c4a7c-9c22-4926-aa55-7d857fd2c06a</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF IDABEL from HEALTHBACK OF SOUTHERN OKLAHOMA, INC. (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a1c4a7c-9c22-4926-aa55-7d857fd2c06a"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: TRADITIONS HEALTH OF IDABEL; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:22866fc8-2668-48c3-b8ca-47468ea552b8</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF WESTERN OKLAHOMA and 1 more from HEALTHBACK OF NW OKLAHOMA, INC.; HEALTHBACK OF WESTERN OKLAHOMA, INC. (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=22866fc8-2668-48c3-b8ca-47468ea552b8"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: TRADITIONS HEALTH OF WESTERN OKLAHOMA, TRADITIONS HEALTH OF ENID; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0203b652-37e9-4fae-8ca0-f7041bd6a40a</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF PONCA CITY from HEALTHBACK OF CENTRAL OKLAHOMA, INC. (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0203b652-37e9-4fae-8ca0-f7041bd6a40a"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: TRADITIONS HEALTH OF PONCA CITY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 32 more from BLUE WOLF CAPITAL FUND III L.P. (AR, IL, IN, LA, MI, MO, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-06-26; Facilities: ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-26</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a9b55295-9f61-44c4-876f-80d5cf40a46a</id>
+    <title>RCP SUPERIOR AGGREGATOR, LLC acquires COMPASSION HOME CARE INC (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9b55295-9f61-44c4-876f-80d5cf40a46a"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-04-17; Facilities: COMPASSION HOME CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-rcp-superior-aggregator-llc-2026-04-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dfda9738-6efa-4c25-b7d1-d733168c48ba</id>
+    <title>Sale of GRAYSON HOME HEALTH, INC. to 2 individual owners (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dfda9738-6efa-4c25-b7d1-d733168c48ba"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-03-16; Facilities: GRAYSON HOME HEALTH, INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-377729-2026-03-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:18552226-8230-41bf-a09e-a1d0495a083f</id>
+    <title>AT HOME HOLDINGS, INC. acquires TRADITIONS HEALTH and 9 more from TRADITIONS HEALTH, LLC (MO, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=18552226-8230-41bf-a09e-a1d0495a083f"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH, VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-at-home-holdings-inc-2025-12-03</summary>
+  </entry>
   <entry>
     <id>urn:uuid:0c0e1c30-f11d-402a-826b-50c47f19e838</id>
     <title>Sale of Traditions Health Of Elk City · Buyer not disclosed (OK)</title>
@@ -237,18 +293,18 @@
     <summary>Effective 2024-10-23; Facilities: ACCENTRA HOSPICE - NORTHEASTERN; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-choice-health-at-home-holdings-llc-2024-10-23</summary>
   </entry>
   <entry>
-    <id>urn:uuid:81805888-694d-46d6-b0bc-fcfa84a551bc</id>
-    <title>HOSPICE DEVELOPMENT COMPANY 2, LLC acquires HEARTLAND HOSPICE (NEWARK) and 2 more from HEARTLAND HOSPICE SERVICES LLC (DE, OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=81805888-694d-46d6-b0bc-fcfa84a551bc"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (NEWARK), HEARTLAND HOSPICE (SHAWNEE), HEARTLAND HOSPICE (MCALESTER); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-development-company-2-llc-2023-11-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:28880c9f-bc8a-4575-b3e4-b15c5120c922</id>
     <title>CORNERSTONE HEALTHCARE INC acquires GUARDIAN HOSPICE OF OKLAHOMA (OK)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28880c9f-bc8a-4575-b3e4-b15c5120c922"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2023-11-01; Facilities: GUARDIAN HOSPICE OF OKLAHOMA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:81805888-694d-46d6-b0bc-fcfa84a551bc</id>
+    <title>HOSPICE DEVELOPMENT COMPANY 2, LLC acquires HEARTLAND HOSPICE (NEWARK) and 2 more from HEARTLAND HOSPICE SERVICES LLC (DE, OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=81805888-694d-46d6-b0bc-fcfa84a551bc"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (NEWARK), HEARTLAND HOSPICE (SHAWNEE), HEARTLAND HOSPICE (MCALESTER); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-development-company-2-llc-2023-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:63e20497-0ae9-43e5-aa03-698cfdb7e116</id>
@@ -298,61 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4d7691d0-8b38-47f2-8e1f-f2d2d60b3674"/>
     <updated>2026-11-23T15:17:42.819556+00:00</updated>
     <summary>Effective 2026-04-17; Facilities: SANS BOIS HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-sb-hospice-midco-llc-2026-04-17</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c3956b27-ae39-4448-94cd-64424cbe7a58</id>
-    <title>HOSPICESERVE LLC acquires LUMINOS HOSPICE LLC and 1 more from PERA HCA HOLDCO LLC (MO, OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c3956b27-ae39-4448-94cd-64424cbe7a58"/>
-    <updated>2026-11-23T15:17:41.449115+00:00</updated>
-    <summary>Effective 2026-02-27; Facilities: LUMINOS HOSPICE LLC, OKLAHOMA PALLIATIVE &amp; HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-hospiceserve-llc-2026-02-27</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e963684c-b742-4386-ac9d-af96393e6aea</id>
-    <title>SENKO HOLDING II acquires CURA-HPC EDMOND from CURA-HPC, LLC (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e963684c-b742-4386-ac9d-af96393e6aea"/>
-    <updated>2026-11-23T15:17:36.893403+00:00</updated>
-    <summary>Effective 2025-12-10; Facilities: CURA-HPC EDMOND; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-senko-holding-ii-2025-12-10</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0c938541-0c30-4587-b38a-40c1ff8144b2</id>
-    <title>AT HOME HOLDINGS, INC. acquires VITALCARING GROUP and 22 more from TRADITIONS HEALTH, LLC (AL, AZ, CA, LA, MS, NV, OK, OR, TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0c938541-0c30-4587-b38a-40c1ff8144b2"/>
-    <updated>2026-11-23T15:17:36.249926+00:00</updated>
-    <summary>Effective 2025-12-03; Facilities: VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-at-home-holdings-inc-2025-12-03</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:65eba4ba-7cae-419d-9305-8daf41743757</id>
-    <title>GARDEN MANOR REHAB AND NURSING OF MIDWEST CITY LLC acquires EMERALD CARE CENTER TULSA from CHICKIESTRONG TULSA LLC (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=65eba4ba-7cae-419d-9305-8daf41743757"/>
-    <updated>2026-11-11T13:40:54.936565+00:00</updated>
-    <summary>Effective 2025-08-29; Facilities: EMERALD CARE CENTER TULSA; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=375094&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=GARDEN+MANOR+REHAB+AND+NURSING+OF+MIDWEST+CITY+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:219d44dd-59aa-41e7-8556-60605b87e003</id>
-    <title>COLONIAL MANOR OPERATIONS LLC acquires a facility in OK from SKELLY OPERATIONS LLC (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=219d44dd-59aa-41e7-8556-60605b87e003"/>
-    <updated>2026-10-19T21:19:58.320149+00:00</updated>
-    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=375465&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:39b35fac-7db1-41c1-877f-f6c0e6e009df</id>
-    <title>SAGE BRADBURY COMMONS acquires a facility in OK from VIA CHRISTI VILLAGE PONCA CITY, INC. (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=39b35fac-7db1-41c1-877f-f6c0e6e009df"/>
-    <updated>2026-10-19T21:19:57.574747+00:00</updated>
-    <summary>Effective 2025-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=375521&amp;filter%5BEFFECTIVE+DATE%5D=2025-10-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:edf35a7e-3fc8-49ca-8706-82d732ec8167</id>
-    <title>Black Pearl Equities acquires 8 facilities in AR, OK (AR, OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=edf35a7e-3fc8-49ca-8706-82d732ec8167"/>
-    <updated>2026-10-08T14:21:57.720822+00:00</updated>
-    <summary>Effective 2026-08-31; $17.60M; $18.20M financing; Source: Google Alerts (Gmail); Source link: https://www.tipranks.com/news/company-announcements/selectis-health-completes-acquisition-transitions-to-private-ownership#:~:text=Black%20Pearl%20Equities</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:634dd28b-b5bf-4d43-8127-c1b6b7e99c53</id>
-    <title>Sale of Fairfax Behavioral Health and Memory Care Community · Buyer not disclosed (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=634dd28b-b5bf-4d43-8127-c1b6b7e99c53"/>
-    <updated>2026-09-30T14:29:42.633760+00:00</updated>
-    <summary>Effective 2025-11-21; Facilities: Fairfax Behavioral Health and Memory Care Community; Source: Oklahoma OSDH Certificate of Need Notice; Source link: https://oklahoma.gov/content/dam/ok/en/health/health2/aem-documents/protective-health/hrds/health-facility-systems/the-notice/2025/December%20Notice%202025%20LH.pdf#page=1</summary>
   </entry>
 </feed>

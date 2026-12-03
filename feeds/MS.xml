@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MS"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MS.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MS</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:4513cc8f-cab6-462e-b222-dde834411b25</id>
+    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires a facility in MS from MID-DELTA HOME HEALTH OF CHARLESTON, INC. (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4513cc8f-cab6-462e-b222-dde834411b25"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ARDEN HOME HEALTH OF NORTH MISSISSIPPI LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-arden-home-health-and-hospice-llc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
     <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
@@ -25,6 +39,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=df760e1e-1d85-422d-a744-8888baaf53e9"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2024-01-05; Facilities: HOMECARE HOSPICE NORTH LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-newco-hch-central-inc-2024-01-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e6b51039-4e6f-48bb-9d34-05066cb05c66</id>
+    <title>POST ACUTE HOLDINGS LLC acquires NOTRE DAME HOSPICE OF MISSISSIPPI from NOTRE DAME HEALTH SYSTEM (MS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e6b51039-4e6f-48bb-9d34-05066cb05c66"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: NOTRE DAME HOSPICE OF MISSISSIPPI; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-post-acute-holdings-llc-2025-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:514a555a-7da8-4e9f-b2e2-3b6fcd0fe30e</id>

@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NJ"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NJ.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NJ</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:ac583404-c38f-4997-abb8-8323bcf33df0</id>
+    <title>ADORATION HOME HEALTH ACQUISITIONS, LLC acquires PATIENT CARE from PATIENT CARE, INC. (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ac583404-c38f-4997-abb8-8323bcf33df0"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: PATIENT CARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-adoration-home-health-acquisitions-llc-2025-12-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1316098-80dd-45e1-a631-5e4cfc282b5e</id>
+    <title>RES-CARE INC acquires ADORATION HOME HEALTH from LHC GROUP INC (NJ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1316098-80dd-45e1-a631-5e4cfc282b5e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: ADORATION HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-res-care-inc-2025-12-31</summary>
+  </entry>
   <entry>
     <id>urn:uuid:1fcf8b9e-8a0b-4a00-b5fc-644a0b1d1005</id>
     <title>HACKENSACK MERIDIAN HEALTH acquires Hackensack Meridian Health Haven Hospice (NJ)</title>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5337a23f-a3bc-4ed7-a3ad-361fe1cd55b5"/>
     <updated>2026-09-22T15:15:08.834081+00:00</updated>
     <summary>Effective 2026-03-19; Facilities: FAMILY OF CARING AT TEANECK LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:2da7e696-8bcf-40e0-929f-440f194ee847</id>
-    <title>NEW VISTA NURSING &amp; REHABILITATION CTR — UCC-1 financing (NJ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2da7e696-8bcf-40e0-929f-440f194ee847"/>
-    <updated>2026-09-22T15:15:08.465818+00:00</updated>
-    <summary>Effective 2026-03-09; Facilities: NEW VISTA NURSING &amp; REHABILITATION CTR; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:2b16e6f7-1c5b-4533-9331-fcffee84ea5b</id>
-    <title>MOUNTAINSIDE NURSING AND REHAB BHC OPERATIONS LLC — UCC-1 financing (NJ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b16e6f7-1c5b-4533-9331-fcffee84ea5b"/>
-    <updated>2026-09-22T15:15:07.828686+00:00</updated>
-    <summary>Effective 2026-02-20; Facilities: MOUNTAINSIDE NURSING AND REHAB BHC OPERATIONS LLC; Source: State UCC-1 Filings; Source link: https://www.njportal.com/ucc/search/noncertifiedsearch.aspx</summary>
   </entry>
 </feed>

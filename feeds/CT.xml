@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CT"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CT.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CT</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:d88fae78-3079-4c5a-8f99-8bb57edece2e</id>
+    <title>NATIONAL HEALTH INDUSTRIES, INC. acquires ATRINITY HOME HEALTH from ATRINITY HOME HEALTH LLC (CT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d88fae78-3079-4c5a-8f99-8bb57edece2e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ATRINITY HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-national-health-industries-inc-2026-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:357c2767-0f85-474d-a946-e9a7cbe23eb4</id>
     <title>IVY HOLDINGS INC acquires Visiting Nurse &amp; Health Services Of Connecticut (CT)</title>

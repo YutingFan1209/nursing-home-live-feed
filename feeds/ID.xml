@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=ID"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ID.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ID</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:50af3938-2ece-467e-afd9-ff457d72b768</id>
+    <title>ASPEN HEALTHCARE MIDCO HOLDINGS LLC acquires INTEGRICARE OF EASTERN IDAHO and 6 more from LIAHONA INC (CA, ID, TX, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=50af3938-2ece-467e-afd9-ff457d72b768"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-15; Facilities: INTEGRICARE OF EASTERN IDAHO, ASPEN HOME HEALTH, REXBURG HOME HEALTH, UTAH HOME HEALTH AND HOSPICE LLC, UTAH HOME HEALTH - NORTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-aspen-healthcare-midco-holdings-llc-2025-12-15</summary>
+  </entry>
   <entry>
     <id>urn:uuid:f1b75744-9dc8-4ddd-8397-d0cb7c544edc</id>
     <title>ZAMWELL GROUP LLC acquires If Hospice Opco Llc (ID)</title>

@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=RI"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/RI.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/RI</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:b1079095-1fa5-4421-a865-0f48d93425e2</id>
+    <title>ADORATION HOME HEALTH CARE LLC acquires ADORATION HOME HEALTH CARE RHODE ISLAND from CAPITOL HOME CARE NETWORK INC (RI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b1079095-1fa5-4421-a865-0f48d93425e2"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ADORATION HOME HEALTH CARE RHODE ISLAND; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adoration-home-health-care-llc-2026-04-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:ad5c2745-d887-4bcf-bfa0-9fa73b19f8aa</id>
     <title>Sale of Nursing Placement Hospice &amp; Palliative Care, Llc · Buyer not disclosed (RI)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=631c330b-7bd4-496a-ad7f-a94952548d4c"/>
     <updated>2026-09-22T15:57:25.288688+00:00</updated>
     <summary>Effective 2025-05-29; Facilities: Cedar Haven Operations LLC DBA Lake Forest Health; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=415049&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d526cc49-8a7c-4685-a3d5-c25b7e80f2dc</id>
-    <title>ADVINIACARE PAWTUCKET PLEASANT REHAB CENTER LLC acquires Adviniacare Pawtucket Pleasant Rehab Center, LLC from OAK HILL OPERATIONS ASSOCIATES LLC (RI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d526cc49-8a7c-4685-a3d5-c25b7e80f2dc"/>
-    <updated>2026-09-22T15:57:24.660488+00:00</updated>
-    <summary>Effective 2025-02-01; Facilities: Adviniacare Pawtucket Pleasant Rehab Center, LLC; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=415027&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
   </entry>
 </feed>

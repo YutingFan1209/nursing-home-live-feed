@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CO"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CO.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CO</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:6eb66923-d135-4511-ab80-cecc953c0a01</id>
+    <title>GENERAL ATLANTIC PARTNERS 100, L.P. acquires PEARL'S HOPE and 2 more from INVESTURE EVERGREEN FUND, LP (CO, OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6eb66923-d135-4511-ab80-cecc953c0a01"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-03-31; Facilities: PEARL'S HOPE, PASCO, PEARL'S HOPE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-general-atlantic-partners-100-l-p-2026-03-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b6465a0c-6add-4efe-9115-29ac9a28c818</id>
+    <title>Sale of ACARIA INC. to an individual owner (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6465a0c-6add-4efe-9115-29ac9a28c818"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-02; Facilities: ACARIA INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-067450-2026-01-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:95ed578f-66b0-46c0-ab71-e9899875a121</id>
+    <title>INTEGRITY HEALTH acquires INTERMOUNTAIN HEALTH HOMECARE - DENVER from SISTERS OF CHARITY OF LEAVENWORTH HEALTH SYSTEM INC (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=95ed578f-66b0-46c0-ab71-e9899875a121"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: INTERMOUNTAIN HEALTH HOMECARE - DENVER; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-integrity-health-2026-01-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:2f2f0ac9-9c3f-4e19-a74f-4aab3449ef7e</id>
     <title>LHC GROUP, INC acquires At Home Hospice (CO)</title>
@@ -27,18 +48,18 @@
     <summary>Effective 2019-04-08; Facilities: Banner Hospice Of Northern Colorado; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061503-2019-04-08</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e1964e9b-36cd-42b0-8abd-f69360dd6176</id>
-    <title>Sale of Colorado Palliative &amp; Hospice Care, Llc · Buyer not disclosed (CO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e1964e9b-36cd-42b0-8abd-f69360dd6176"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-07-01; Facilities: Colorado Palliative &amp; Hospice Care, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061600-2018-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:4cb1b40e-d5e8-4583-a12c-8c146128f559</id>
     <title>Sale of Colorado Palliative &amp; Hospice Care Of Col Spgs Llc · Buyer not disclosed (CO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4cb1b40e-d5e8-4583-a12c-8c146128f559"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-07-01; Facilities: Colorado Palliative &amp; Hospice Care Of Col Spgs Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061595-2018-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e1964e9b-36cd-42b0-8abd-f69360dd6176</id>
+    <title>Sale of Colorado Palliative &amp; Hospice Care, Llc · Buyer not disclosed (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e1964e9b-36cd-42b0-8abd-f69360dd6176"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-07-01; Facilities: Colorado Palliative &amp; Hospice Care, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-061600-2018-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:0045da90-7075-4ce4-b211-a2cd58dac4a2</id>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6f62ddf8-2edc-438f-8613-16c1f75f434b"/>
     <updated>2026-10-22T16:55:10.055626+00:00</updated>
     <summary>$71.25M financing; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.morningstar.com/news/business-wire/20261022270979/dwight-capital-and-dwight-investment-management-close-607mm-in-seniors-housing-financings-during-q3-2026</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:df35d0a0-7de7-41d2-9e0a-dc90139c6f6b</id>
-    <title>GRANDVIEW HEALTH AND REHAB LLC — UCC-1 financing (CO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=df35d0a0-7de7-41d2-9e0a-dc90139c6f6b"/>
-    <updated>2026-10-21T19:29:58.198408+00:00</updated>
-    <summary>Effective 2026-09-01; Facilities: GRANDVIEW HEALTH AND REHAB LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:00d9094e-fb42-42d4-80ad-c33616b7fab1</id>
-    <title>FRANKLIN PARK HEALTH AND REHAB LLC — UCC-1 financing (CO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=00d9094e-fb42-42d4-80ad-c33616b7fab1"/>
-    <updated>2026-10-21T19:29:57.671100+00:00</updated>
-    <summary>Effective 2026-09-01; Facilities: FRANKLIN PARK HEALTH AND REHAB LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f0874fee-9312-4885-b6ed-3a664865aea7</id>
-    <title>GRANDVIEW ESTATES LLC — UCC-1 financing (CO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0874fee-9312-4885-b6ed-3a664865aea7"/>
-    <updated>2026-10-21T19:29:57.051076+00:00</updated>
-    <summary>Effective 2026-09-01; Facilities: GRANDVIEW ESTATES LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
   </entry>
 </feed>

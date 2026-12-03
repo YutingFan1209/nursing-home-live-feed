@@ -4,7 +4,42 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=LA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:ccc71242-d72d-412f-8a23-937e92465f28</id>
+    <title>BLUEBONNET HEALTHCARE, INC. acquires FAMILY HOME HEALTH AGENCY from REST HAVEN HOME HEALTH, INC. (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ccc71242-d72d-412f-8a23-937e92465f28"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: FAMILY HOME HEALTH AGENCY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a9ae8742-35ee-4ce9-88da-b391d53e859c</id>
+    <title>BLUEBONNET HEALTHCARE, INC. acquires HEALING HANDS HOME HEALTH from HEALING HANDS HOME HEALTH, INC. (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9ae8742-35ee-4ce9-88da-b391d53e859c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: HEALING HANDS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:71721408-c237-4c9b-ae59-6de30f6a9212</id>
+    <title>LAGNIAPPE HOMECARE LLC acquires a facility in LA from NATCHITOCHES HOME HEALTH SERVICES, INC. (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71721408-c237-4c9b-ae59-6de30f6a9212"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: LAGNIAPPE HOMECARE SHREVEPORT BOSSIER LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lagniappe-homecare-llc-2026-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:07b604f4-8274-4545-b250-6800284641d5</id>
+    <title>INTEGRITY HEALTHCARE MANAGEMENT GROUP LLC acquires LIFE SOURCE HOME HEALTH from BATON ROUGE HOME HEALTH SERVICES, INC (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07b604f4-8274-4545-b250-6800284641d5"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: LIFE SOURCE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-integrity-healthcare-management-group-llc-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 32 more from BLUE WOLF CAPITAL FUND III L.P. (AR, IL, IN, LA, MI, MO, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-06-26; Facilities: ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-26</summary>
+  </entry>
   <entry>
     <id>urn:uuid:94efa419-2161-42f9-ba82-6738fac2f667</id>
     <title>RCP SUPERIOR AGGREGATOR, LLC acquires MODERN HOSPICE from AMP ASSOCIATES, LLC (LA)</title>
@@ -146,6 +181,13 @@
     <summary>Effective 2016-05-01; Facilities: Heart Of Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191515-2016-05-01</summary>
   </entry>
   <entry>
+    <id>urn:uuid:5e69494c-6175-4725-86ea-599fe0e33d93</id>
+    <title>Sale of Heart Of Hospice, Llc · Buyer not disclosed (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5e69494c-6175-4725-86ea-599fe0e33d93"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-03-01; Facilities: Heart Of Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191622-2016-03-01</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
     <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
@@ -158,13 +200,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03f84e1f-503f-4c4f-8464-1bed220eeec5"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-03-01; Facilities: Compassus-Ruston; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191593-2016-03-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:5e69494c-6175-4725-86ea-599fe0e33d93</id>
-    <title>Sale of Heart Of Hospice, Llc · Buyer not disclosed (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5e69494c-6175-4725-86ea-599fe0e33d93"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-03-01; Facilities: Heart Of Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191622-2016-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:8e4ed1f9-dd6c-4a18-a0a1-6f5ef1a2d9f7</id>
@@ -251,13 +286,6 @@
     <summary>Effective 2024-10-01; Facilities: TITAN REHABILITATION HOSPITAL OF ROSEPINE; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#owner-titan-rehabilitation-institute-of-america-llc-2024-10-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7148de18-bb3e-4234-915a-a9b673cbf25a</id>
-    <title>POST ACUTE HOLDINGS LLC acquires NOTRE DAME HOSPICE OF GREATER BATON ROUGE from NOTRE DAME HEALTH SYSTEM (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7148de18-bb3e-4234-915a-a9b673cbf25a"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: NOTRE DAME HOSPICE OF GREATER BATON ROUGE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-post-acute-holdings-llc-2024-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:1409668c-f06f-46ba-a667-4de2b9f79881</id>
     <title>HOSPICE HOLDING WEST LLC acquires SOUTHERN GRACE HOSPICE from CANON HOSPICE LLC (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1409668c-f06f-46ba-a667-4de2b9f79881"/>
@@ -326,33 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=88d43a15-d111-4705-8324-5410a5cb4b85"/>
     <updated>2026-11-11T13:40:54.901084+00:00</updated>
     <summary>Effective 2025-07-18; Facilities: Mid City Community Nursing and Rehab; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=195505&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=PCM+HOLDINGS+I%2C+INC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:de58411f-fa58-4135-b5cd-9914e3b63feb</id>
-    <title>PHG - LAFAYETTE LLC acquires LOUISIANA EXTENDED CARE HOSPITAL OF LAFAYETTE (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=de58411f-fa58-4135-b5cd-9914e3b63feb"/>
-    <updated>2026-11-11T13:40:54.601310+00:00</updated>
-    <summary>Effective 2024-11-18; Facilities: LOUISIANA EXTENDED CARE HOSPITAL OF LAFAYETTE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=195639&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=PHG+-+LAFAYETTE+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e4ba4db5-724c-4ad8-a24f-9af95b265ec9</id>
-    <title>LAFOURCHE OPCO, LLC acquires a facility in LA from LAFOURCHE HOME FOR THE AGED &amp; INFIRM, INC. (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4ba4db5-724c-4ad8-a24f-9af95b265ec9"/>
-    <updated>2026-10-19T21:19:57.692597+00:00</updated>
-    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=195449&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:fe24935c-44e7-4dc2-8b47-46ce193b405a</id>
-    <title>AVENTUR, INC. acquires Village Health Care at The Glen from THE GLEN RETIREMENT SYSTEM (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fe24935c-44e7-4dc2-8b47-46ce193b405a"/>
-    <updated>2026-10-12T17:44:07.121436+00:00</updated>
-    <summary>Effective 2026-05-01; Facilities: Village Health Care at The Glen; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=195533&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=AVENTUR%2C+INC.</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8a29d616-491f-497d-b590-73aff5a5f3a8</id>
-    <title>PMG OPCO - MONROE LLC acquires a facility in LA from MONROE CONTINUING CARE CENTER LC (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8a29d616-491f-497d-b590-73aff5a5f3a8"/>
-    <updated>2026-09-22T15:57:27.131909+00:00</updated>
-    <summary>Effective 2025-12-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=195359&amp;filter%5BEFFECTIVE+DATE%5D=2025-12-01</summary>
   </entry>
 </feed>

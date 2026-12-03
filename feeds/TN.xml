@@ -4,7 +4,35 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:3b0ceab3-f4aa-4761-b013-a00f55b98200</id>
+    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 1 more from INTREPID OF EAST TENNESSEE INC.; INTREPID OF SOUTHEAST TEXAS INC (TN, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b0ceab3-f4aa-4761-b013-a00f55b98200"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c1fc41fc-ec22-4264-a3ca-5680734639de</id>
+    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 2 more from FC OF TENNESSEE INC; INTREPID OF SOUTHWEST INDIANA, INC.; INTREPID OF TENNESSEE, INC. (IN, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c1fc41fc-ec22-4264-a3ca-5680734639de"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:499096cf-f966-4e8b-bfff-5c33cfe8533b</id>
+    <title>LHM MAN HHH LLC acquires AHC HOME HEALTH &amp; HOSPICE OF NASHVILLE LLC from NEW AHC HOLDINGS, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=499096cf-f966-4e8b-bfff-5c33cfe8533b"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-07-22; Facilities: AHC HOME HEALTH &amp; HOSPICE OF NASHVILLE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-lhm-man-hhh-llc-2026-07-22</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
     <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
@@ -326,33 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=238c4490-ca02-4527-bd96-ce97a5010fcb"/>
     <updated>2026-10-07T17:53:53.068228+00:00</updated>
     <summary>Effective 2026-10-01; $107.70M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/877860/000087786026000222/ex991-q32026earningsrelease.htm#:~:text=National%20Health%20Investors</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0ce7a85f-ca27-42a3-aa43-53013bc79928</id>
-    <title>Clarion Partners acquires Vitality Living Franklin (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0ce7a85f-ca27-42a3-aa43-53013bc79928"/>
-    <updated>2026-10-07T17:52:49.500603+00:00</updated>
-    <summary>Facilities: Vitality Living Franklin; Source: Google Alerts (Gmail); Source link: https://seniorhousingnews.com/2026/07/16/senior-living-dealbook-brookdale-announces-acquisition-health-wave-partners-acquires-florida-community/#:~:text=Vitality%20Living%20Franklin</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:78f97455-04c3-4072-b936-c9d640387106</id>
-    <title>MEMPHIS 2 OPCO HOLDCO LLC acquires Delta Blues Health &amp; Rehabilitation from ALLENBROOKE NURSING AND REHABILITATION CENTER, LLC (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=78f97455-04c3-4072-b936-c9d640387106"/>
-    <updated>2026-09-30T20:25:07.551297+00:00</updated>
-    <summary>Effective 2025-11-01; Facilities: Delta Blues Health &amp; Rehabilitation; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=445485&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=MEMPHIS+2+OPCO+HOLDCO+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:809874dc-272f-4f07-a34b-deff662db23f</id>
-    <title>ERWIN HEALTHCARE LLC acquires a facility in TN from ERWIN HEALTH CARE ASSOCIATES LTD (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=809874dc-272f-4f07-a34b-deff662db23f"/>
-    <updated>2026-09-22T15:57:27.275705+00:00</updated>
-    <summary>Effective 2025-09-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445291&amp;filter%5BEFFECTIVE+DATE%5D=2025-09-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4cdf9066-10cf-4354-a621-3fbf42eb7f83</id>
-    <title>DAC OF COPPERHILL LLC acquires a facility in TN from OCOEE COPPER BASIN HEALTH AND REHABILITATION CENTER LLC (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4cdf9066-10cf-4354-a621-3fbf42eb7f83"/>
-    <updated>2026-09-22T15:57:26.985708+00:00</updated>
-    <summary>Effective 2025-04-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445310&amp;filter%5BEFFECTIVE+DATE%5D=2025-04-01</summary>
   </entry>
 </feed>

@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=GA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/GA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/GA</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:df8a05fb-ac2d-46a9-b3d1-3cd44432d46c</id>
+    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH from INTREPID OF GEORGIA, INC. (GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=df8a05fb-ac2d-46a9-b3d1-3cd44432d46c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a546d768-d8cd-47b0-a45e-a6866b36be06</id>
+    <title>UNIVERSITY HEALTH SERVICES,INC acquires TRINITY HOME HEALTH and 3 more from EASTERN GEORGIA PARTNERSHIP LLC (GA, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a546d768-d8cd-47b0-a45e-a6866b36be06"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: TRINITY HOME HEALTH, UNIVERSITY HOME HEALTH SERVICES, TRINITY HOME HEALTH OF AIKEN, UNIVERSITY HOME HEALTH SERVICES; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-university-health-services-inc-2025-12-31</summary>
+  </entry>
   <entry>
     <id>urn:uuid:1780172e-89b0-4200-a3b0-f4061449ace6</id>
     <title>PETERSON PARTNERS VII, LP acquires ENNOBLE CARE and 1 more from TRILOGY SEARCH PARTNERS 2, L.P (GA, KS)</title>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ea24c91c-dd24-4628-acbd-303cb72d961b"/>
     <updated>2026-10-21T14:54:23.615121+00:00</updated>
     <summary>Facilities: Benton House of Grayson, Benton House of Woodstock, Benton House of Clermont; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/10/20/senior-living-dealbook-ciel-assumes-management-of-colorado-community-trio-of-communities-sold/#:~:text=Benton%20House%20of%20Grayson</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ea4cce71-4401-418f-9478-99906e554a9b</id>
-    <title>PRUITTHEALTH - LITHONIA LLC acquires a facility in GA from TRADITIONS HEALTH AND REHABILITATION CENTER LLC (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ea4cce71-4401-418f-9478-99906e554a9b"/>
-    <updated>2026-10-19T21:19:58.435743+00:00</updated>
-    <summary>Effective 2025-12-15; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=115473&amp;filter%5BEFFECTIVE+DATE%5D=2025-12-15</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:5d3b74d2-cd80-412c-9eac-19fc520570f4</id>
-    <title>TUCKER PARK CROSSING OF JOURNEY LLC acquires a facility in GA from MEADOWBROOK OPERATOR LLC (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5d3b74d2-cd80-412c-9eac-19fc520570f4"/>
-    <updated>2026-10-19T21:19:58.215003+00:00</updated>
-    <summary>Effective 2026-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=115561&amp;filter%5BEFFECTIVE+DATE%5D=2026-02-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:98161641-0cc4-49b0-b921-c45f14c83edc</id>
-    <title>JONESBORO CENTER FOR NURSING AND HEALING LLC acquires a facility in GA from JONESBORO NURSING AND REHABILITATION CENTER, LLC (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=98161641-0cc4-49b0-b921-c45f14c83edc"/>
-    <updated>2026-10-19T21:19:58.135695+00:00</updated>
-    <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=115545&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
   </entry>
 </feed>

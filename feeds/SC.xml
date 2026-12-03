@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=SC"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/SC.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/SC</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:29a39225-d627-44cc-9538-f02f82ce87db</id>
+    <title>TMS-CJ INTERMEDIATE, LLC acquires TENDRA HOME HEALTH, INC. and 2 more from TMS-CJ HOLDINGS, LLC (FL, SC, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=29a39225-d627-44cc-9538-f02f82ce87db"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-27; Facilities: TENDRA HOME HEALTH, INC., KIDSCARE HOME HEALTH OF SOUTH CAROLINA, LLC, KIDSCARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-tms-cj-intermediate-llc-2026-05-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a546d768-d8cd-47b0-a45e-a6866b36be06</id>
+    <title>UNIVERSITY HEALTH SERVICES,INC acquires TRINITY HOME HEALTH and 3 more from EASTERN GEORGIA PARTNERSHIP LLC (GA, SC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a546d768-d8cd-47b0-a45e-a6866b36be06"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: TRINITY HOME HEALTH, UNIVERSITY HOME HEALTH SERVICES, TRINITY HOME HEALTH OF AIKEN, UNIVERSITY HOME HEALTH SERVICES; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-university-health-services-inc-2025-12-31</summary>
+  </entry>
   <entry>
     <id>urn:uuid:95e8e445-ac0f-4913-a7c2-7a1d39314901</id>
     <title>Sale of Comfort Care Hospice · Buyer not disclosed (SC)</title>

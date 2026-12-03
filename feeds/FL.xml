@@ -4,7 +4,133 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
+    <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:055eee89-a965-4dce-a97a-94c5bd1b6ca6</id>
+    <title>PATIENTS FIRST HOME CARE LLC acquires a facility in FL from COASTAL HOME CARE, INC. (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=055eee89-a965-4dce-a97a-94c5bd1b6ca6"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: PATIENTS FIRST HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-patients-first-home-care-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:00a2c27a-f250-4a06-b779-4108dbc1ea0f</id>
+    <title>KAVANAUGH HOLDINGS, LLC acquires A &amp; Z HEALTH SERVICES, INC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=00a2c27a-f250-4a06-b779-4108dbc1ea0f"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-07-14; Facilities: A &amp; Z HEALTH SERVICES, INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-kavanaugh-holdings-llc-2026-07-14</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8d96e5a4-eb76-4f79-8ec7-1bdcdaf83090</id>
+    <title>BFML PALMS HOME CARE LLC acquires ACCOMPLISHED HOME CARE and 2 more from BUSINESS RESTRUCTURING SOLUTIONS LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8d96e5a4-eb76-4f79-8ec7-1bdcdaf83090"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: ACCOMPLISHED HOME CARE, ACCOMPLISHED HOME CARE, ACCOMPLISHED HOME CARE OF OCALA; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-bfml-palms-home-care-llc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:29a39225-d627-44cc-9538-f02f82ce87db</id>
+    <title>TMS-CJ INTERMEDIATE, LLC acquires TENDRA HOME HEALTH, INC. and 2 more from TMS-CJ HOLDINGS, LLC (FL, SC, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=29a39225-d627-44cc-9538-f02f82ce87db"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-27; Facilities: TENDRA HOME HEALTH, INC., KIDSCARE HOME HEALTH OF SOUTH CAROLINA, LLC, KIDSCARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-tms-cj-intermediate-llc-2026-05-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:61f06fbf-04c7-4123-900d-e80f11e5fe7b</id>
+    <title>A &amp;C HOME CARE LLC acquires J&amp;C SWEET HOME CARE, LLC. (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=61f06fbf-04c7-4123-900d-e80f11e5fe7b"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-06; Facilities: J&amp;C SWEET HOME CARE, LLC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-a-c-home-care-llc-2026-05-06</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:38e7effb-4041-476c-8d56-83f93a4b6d23</id>
+    <title>WAUD CAPITAL PARTNERS FIF IV, L.P. acquires CONCIERGE HOME CARE and 14 more from VILLAGES OWNERS HOLDINGS, INC. (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=38e7effb-4041-476c-8d56-83f93a4b6d23"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-04-24; Facilities: CONCIERGE HOME CARE, CONCIERGE HOME CARE, CONCIERGE HOME CARE, CONCIERGE HOME CARE, CONCIERGE HOME CARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-waud-capital-partners-fif-iv-l-p-2026-04-24</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:202dd5b2-24aa-46b8-88cc-9ea0b548bbc9</id>
+    <title>TCFIII CH INVESTOR LLC acquires CHOICE HEALTH AT HOME and 10 more from THE CHARIS RESCUE FOUNDATION LLC (AZ, FL, WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=202dd5b2-24aa-46b8-88cc-9ea0b548bbc9"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-04-01; Facilities: CHOICE HEALTH AT HOME, CHOICE HEALTH AT HOME, CHOICE HEALTH AT HOME, CHOICE HEALTH AT HOME, CHOICE HEALTH AT HOME; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-tcfiii-ch-investor-llc-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:36835d6b-7f8d-4b0b-9c0e-3e17465ae9b6</id>
+    <title>BOREAS CAPITAL, LLC acquires ALPINE CARE HOME HEALTH and 7 more (FL, MI, OH, TX, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36835d6b-7f8d-4b0b-9c0e-3e17465ae9b6"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-25; Facilities: ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-boreas-capital-llc-2026-02-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:60e0965d-42ff-45ab-84d3-3547daed7c4d</id>
+    <title>BRACERAS FAMILY LIMITED PARTNERSHIP, LLLP acquires HOME HEALTH SERVICES OF SOUTH FLORIDA, INC. and 3 more from B&amp;B HOLDING ENTERPRISES INC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=60e0965d-42ff-45ab-84d3-3547daed7c4d"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-07; Facilities: HOME HEALTH SERVICES OF SOUTH FLORIDA, INC., MED-CARE HOME HEALTH SERVICES, INC., USA HOME HEALTH SERVICES, MED-CARE HOME HEALTH SERVICES, INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-braceras-family-limited-partnership-lllp-2026-02-07</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6165f73c-9b65-4473-a3a6-63938e1480f8</id>
+    <title>EMPOWER HOME HEALTH CARE LLC acquires HEALTHY HOME HEALTHCARE LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6165f73c-9b65-4473-a3a6-63938e1480f8"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-03; Facilities: HEALTHY HOME HEALTHCARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-empower-home-health-care-llc-2026-02-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:85c33527-e501-4e7f-af9e-ff0d50d43a16</id>
+    <title>HAH OF OHIO, LLC acquires DPS HOME HEALTH AGENCY, INC. (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=85c33527-e501-4e7f-af9e-ff0d50d43a16"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: DPS HOME HEALTH AGENCY, INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-hah-of-ohio-llc-2026-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ff6fe277-2769-4902-a387-e4ed414792ec</id>
+    <title>AFC LEGACY HOLDING LLC acquires GRAND OPPORTUNITY HOME HEALTH,INC. (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ff6fe277-2769-4902-a387-e4ed414792ec"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-30; Facilities: GRAND OPPORTUNITY HOME HEALTH,INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-afc-legacy-holding-llc-2026-01-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cea309f6-2bd0-485b-97c8-a85d2f31d4a4</id>
+    <title>CONCIERGE FLORIDA ACQUISITIONS 6 LLC acquires CONCIERGE HOME CARE from COVENANT HOME HEALTH HOLDING, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cea309f6-2bd0-485b-97c8-a85d2f31d4a4"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-12; Facilities: CONCIERGE HOME CARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-concierge-florida-acquisitions-6-llc-2026-01-12</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bf3e8f1c-6687-4dcb-bab4-f961254f7318</id>
+    <title>INFULIFE, LLC acquires N/A (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bf3e8f1c-6687-4dcb-bab4-f961254f7318"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-30; Facilities: N/A; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-infulife-llc-2025-12-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:aab5f64f-1310-40a8-bc81-a1b26474c904</id>
+    <title>FPPS - FLORIDA, LLC acquires HOME CARE NOW (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aab5f64f-1310-40a8-bc81-a1b26474c904"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-19; Facilities: HOME CARE NOW; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-fpps-florida-llc-2025-12-19</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a8877652-4bca-4608-95f7-02a5fadd08a3</id>
+    <title>BEST HOME CARE HOLDING LLC acquires ADVANTAGE CARE SOLUTIONS INC. (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a8877652-4bca-4608-95f7-02a5fadd08a3"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-13; Facilities: ADVANTAGE CARE SOLUTIONS INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-best-home-care-holding-llc-2025-12-13</summary>
+  </entry>
   <entry>
     <id>urn:uuid:8a71c1cd-95cf-4e88-bab1-b9fe7e6b623b</id>
     <title>Possible operator change: 19 FL homes · incoming SS … Community HC companies (FL)</title>
@@ -104,18 +230,18 @@
     <summary>Effective 2025-07-28; Facilities: SHREVEPORT REHABILITATION HOSPITAL, LLC, NOBIS REHABILITATION PARTNERS, LLC, INDIANAPOLIS REHABILITATION HOSPITAL, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-spc-capital-inc-2025-07-28</summary>
   </entry>
   <entry>
-    <id>urn:uuid:77528d8f-38bf-41b5-8dd0-81986362a9f8</id>
-    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (BROWARD) from HCR MANOR CARE SERVICES OF FLORIDA III, LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77528d8f-38bf-41b5-8dd0-81986362a9f8"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HEARTLAND HOSPICE (BROWARD); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:e341241a-214e-4ca3-9da7-7a4475347559</id>
     <title>VITAS HOSPICE SERVICES, LLC acquires ROTO-ROOTER, INC from COVENANT HOSPICE, INC. (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e341241a-214e-4ca3-9da7-7a4475347559"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: ROTO-ROOTER, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vitas-hospice-services-llc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:77528d8f-38bf-41b5-8dd0-81986362a9f8</id>
+    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (BROWARD) from HCR MANOR CARE SERVICES OF FLORIDA III, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77528d8f-38bf-41b5-8dd0-81986362a9f8"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HEARTLAND HOSPICE (BROWARD); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:c5695c9a-6f65-48fc-b5a3-564cb2394972</id>
@@ -228,131 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=202fa45f-b4ae-47c6-94ad-d2d50c2c1ed7"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-10-09; Facilities: TRUSTWELL LIVING AT BRADENTON GARDENS; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11963949-bradenton-opco</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:55ce11ae-e264-429f-a52f-c2ad6f507178</id>
-    <title>MARTINEZ FAMILY HOME LLC acquires a facility in FL (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55ce11ae-e264-429f-a52f-c2ad6f507178"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-05; Facilities: MARTINEZ FAMILY HOME LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965715-martinez-family-home</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1f117268-af3d-4115-b97d-3eed9fe05885</id>
-    <title>Opco (FL) Jacksonville - 3760 Dupont Ave, LLC acquires SAN JOSE GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1f117268-af3d-4115-b97d-3eed9fe05885"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: SAN JOSE GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968993-opco-fl-jacksonville-3760-dupont-ave</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d05e6703-bf3b-4bb7-87bf-d2cb4667da3a</id>
-    <title>Sunshine Love ALF II LLC acquires SUNSHINE LOVE ALF II LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d05e6703-bf3b-4bb7-87bf-d2cb4667da3a"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: SUNSHINE LOVE ALF II LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967943-sunshine-love-alf-ii</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f</id>
-    <title>Opco (FL) Jacksonville - 5760 Timuquana Rd, LLC acquires ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ae1e9e6-83bc-4893-8ee4-8121c3fa0a9f"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: ORTEGA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968535-opco-fl-jacksonville-5760-timuquana-rd</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d1135661-679f-4e39-b573-1ec78fb6a121</id>
-    <title>Opco (FL) Palm Valley - 5125 Palm Valley Rd, LLC acquires PONTE VEDRA GARDENS ALZHEIMER'S SPECIAL CARE CENTER (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d1135661-679f-4e39-b573-1ec78fb6a121"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: PONTE VEDRA GARDENS ALZHEIMER'S SPECIAL CARE CENTER; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968820-opco-fl-palm-valley-5125-palm-valley-rd</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:28e5d738-99e4-4fd1-aaaf-4a06ca119f3e</id>
-    <title>SSL CLERMONT, LLC acquires THE ADDISON OF CLERMONT (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28e5d738-99e4-4fd1-aaaf-4a06ca119f3e"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: THE ADDISON OF CLERMONT; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968627-ssl-clermont</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:fcae0f63-058c-478d-b170-c089210bf7f9</id>
-    <title>JL ASSISTING LIVING LLC acquires a facility in FL (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fcae0f63-058c-478d-b170-c089210bf7f9"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: JL ASSISTING LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968485-jl-assisting-living</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:860031ea-f38c-4696-aeb6-db7e488dcd17</id>
-    <title>BECKY GOLDEN HOME LLC acquires a facility in FL (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=860031ea-f38c-4696-aeb6-db7e488dcd17"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-09-21; Facilities: BECKY GOLDEN HOME LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965261-becky-golden-home</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:92c25be1-86d2-4166-b4e8-e2928372ba89</id>
-    <title>Pine Island Assisted Living LLC acquires PINE ISLAND ASSISTED LIVING LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=92c25be1-86d2-4166-b4e8-e2928372ba89"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-09-13; Facilities: PINE ISLAND ASSISTED LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11910720-pine-island-assisted-living</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f6e31662-ed6e-4740-9a1e-ba99fee16c30</id>
-    <title>Palm Beach Assisted Living LLC acquires PALM BEACH ASSISTED LIVING LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f6e31662-ed6e-4740-9a1e-ba99fee16c30"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-09-13; Facilities: PALM BEACH ASSISTED LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966133-palm-beach-assisted-living</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f4cb2e3b-9f07-487f-9be3-8ea51ccd8a7b</id>
-    <title>TAMARAC ASSISTED LIVING LLC acquires a facility in FL (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f4cb2e3b-9f07-487f-9be3-8ea51ccd8a7b"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-09-13; Facilities: TAMARAC ASSISTED LIVING LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965625-tamarac-assisted-living</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a44fbdbe-4006-4840-9b95-a6947735329f</id>
-    <title>6595 Morikami Park Lessee, LLC acquires THE ARBOR AT DELRAY (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a44fbdbe-4006-4840-9b95-a6947735329f"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-09-05; Facilities: THE ARBOR AT DELRAY; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11970278-6595-morikami-park-lessee</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:34b780d7-63b6-4834-86f8-368c6ee1f0cb</id>
-    <title>Atrium at Liberty Park TRS, LLC acquires ADDINGTON PLACE OF CAPE CORAL (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=34b780d7-63b6-4834-86f8-368c6ee1f0cb"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-09-04; Facilities: ADDINGTON PLACE OF CAPE CORAL; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969621-atrium-at-liberty-park-trs</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:2e40689e-7df5-4059-b5cc-47c229f487c3</id>
-    <title>A Blessed Hand Facility Care LLC acquires A BLESSED HAND FACILITY CARE, LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2e40689e-7df5-4059-b5cc-47c229f487c3"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-09-02; Facilities: A BLESSED HAND FACILITY CARE, LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969341-a-blessed-hand-facility-care</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8b77ed55-beb5-4efd-8fc8-931a9aa60497</id>
-    <title>ARDENT SENIOR LIVING OF NEW PORT RICHEY, LLC acquires THE OAKVIEW (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8b77ed55-beb5-4efd-8fc8-931a9aa60497"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-27; Facilities: THE OAKVIEW; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11932515-ardent-senior-living-of-new-port-richey</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d300feb9-8cf4-47ff-be2a-9448ef8c8446</id>
-    <title>CPT Hyde Park Operator, LLC acquires ALLEGRO HYDE PARK (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d300feb9-8cf4-47ff-be2a-9448ef8c8446"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-26; Facilities: ALLEGRO HYDE PARK; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967961-cpt-hyde-park-operator</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3d5777ba-706b-4c1d-af55-361450c09540</id>
-    <title>HIGHLAND PLACE TRS LLC acquires HIGHLAND PLACE (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d5777ba-706b-4c1d-af55-361450c09540"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-25; Facilities: HIGHLAND PLACE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964467-highland-place-trs</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:712ad26d-7338-40ef-bd60-e47ad08307c8</id>
-    <title>NH ASL DUNEDIN TENANT, LLC acquires THE PRESERVE AT DUNEDIN (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=712ad26d-7338-40ef-bd60-e47ad08307c8"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-08-25; Facilities: THE PRESERVE AT DUNEDIN; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968254-nh-asl-dunedin-tenant</summary>
   </entry>
 </feed>

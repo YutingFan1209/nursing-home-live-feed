@@ -4,7 +4,231 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TX"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:10204d0c-0074-4123-9991-3bf42bdd46ec</id>
+    <title>LHC GROUP INC acquires ELITE HOME HEALTH from HOME HEALTH RESOURCES, INC. (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=10204d0c-0074-4123-9991-3bf42bdd46ec"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ELITE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lhc-group-inc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cd6690bf-037d-48b0-bdb0-3f7bb5e7bee7</id>
+    <title>ECHH WEST, LLC acquires EXCELACARE HOME HEALTH from MOORE COUNTY HOSPITAL DISTRICT (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd6690bf-037d-48b0-bdb0-3f7bb5e7bee7"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: EXCELACARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-echh-west-llc-2026-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4d3f273b-1a81-4600-8140-940a77e1b851</id>
+    <title>HTC HEALTHCARE LLC acquires a facility in TX from TRANS-ATLANTIC HOME HEALTH SERVICES (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4d3f273b-1a81-4600-8140-940a77e1b851"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: HTC HEALTHCARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-htc-healthcare-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3b0ceab3-f4aa-4761-b013-a00f55b98200</id>
+    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 1 more from INTREPID OF EAST TENNESSEE INC.; INTREPID OF SOUTHEAST TEXAS INC (TN, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b0ceab3-f4aa-4761-b013-a00f55b98200"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6a6c37cb-1575-46f3-a954-5854a9f29b65</id>
+    <title>SUNFLOWER HOME CARE LLC acquires a facility in TX from SAFFA HOME CARE INC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a6c37cb-1575-46f3-a954-5854a9f29b65"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: SUNFLOWER HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-sunflower-home-care-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:21e7fb78-5565-4886-9fdc-c6a7c3047cd1</id>
+    <title>TRADITIONAL CARE HOME HEALTH LLC acquires NIGHTINGALE SERVICES from NIGHTINGALE SERVICES, INC. (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=21e7fb78-5565-4886-9fdc-c6a7c3047cd1"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: NIGHTINGALE SERVICES; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditional-care-home-health-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:97d5c27f-b4df-45c0-8aea-eff6b1415826</id>
+    <title>ANGELS HEALING HOME CARE, LLC acquires HEALTHY ME HOME HEALTH LLC from ALL CARE HOME HEALTH LLC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97d5c27f-b4df-45c0-8aea-eff6b1415826"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: HEALTHY ME HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-angels-healing-home-care-llc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ea5f8267-7dc4-453b-bf10-ff552f35cd6f</id>
+    <title>SOUTHWEST POST ACUTE CARE PARTNERSHIP LLC acquires CHRISTUS HOME CARE from JOHNSON &amp; JOHNSON INVESTMENTS, LLC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ea5f8267-7dc4-453b-bf10-ff552f35cd6f"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: CHRISTUS HOME CARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-southwest-post-acute-care-partnership-llc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f234cbfa-2404-4446-bcfd-5023421263df</id>
+    <title>ROTHBAUER HOLDINGS LLC acquires REGENCY HOME HEALTH OF SCHULENBURG from GILLAR HOME HEALTH CARE, LP (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f234cbfa-2404-4446-bcfd-5023421263df"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: REGENCY HOME HEALTH OF SCHULENBURG; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-rothbauer-holdings-llc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ebd95a41-2ebc-4359-a051-1e7deed53f5c</id>
+    <title>Sale of ICON HOME HEALTH to an individual owner (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ebd95a41-2ebc-4359-a051-1e7deed53f5c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-08-19; Facilities: ICON HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-747514-2026-08-19</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d4f6e9d1-8a32-4ad4-9eab-124bd51a770a</id>
+    <title>HOME HEALTH CT HOLDCO, LLC acquires STEPHEN'S HEALTH CARE, INC. (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d4f6e9d1-8a32-4ad4-9eab-124bd51a770a"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-07-08; Facilities: STEPHEN'S HEALTH CARE, INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-home-health-ct-holdco-llc-2026-07-08</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
+    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 32 more from BLUE WOLF CAPITAL FUND III L.P. (AR, IL, IN, LA, MI, MO, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-06-26; Facilities: ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING, ELARA CARING; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-26</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:18482217-ec0a-4c8f-917e-2b5d5b42f64e</id>
+    <title>LHG CHAMBERS ACQUISITION CO acquires CHAMBERS HOME HEALTH and 1 more from CHAMBERS HEALTH (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=18482217-ec0a-4c8f-917e-2b5d5b42f64e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-06-05; Facilities: CHAMBERS HOME HEALTH, CHAMBERS HOME HEALTH AGENCY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-lhg-chambers-acquisition-co-2026-06-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3678efc8-078f-4a7f-9ba5-40cc2b9db63f</id>
+    <title>Sale of PRECIOUS CARE HOME HEALTH INC to an individual owner (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3678efc8-078f-4a7f-9ba5-40cc2b9db63f"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-06-01; Facilities: PRECIOUS CARE HOME HEALTH INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-678032-2026-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:29a39225-d627-44cc-9538-f02f82ce87db</id>
+    <title>TMS-CJ INTERMEDIATE, LLC acquires TENDRA HOME HEALTH, INC. and 2 more from TMS-CJ HOLDINGS, LLC (FL, SC, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=29a39225-d627-44cc-9538-f02f82ce87db"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-27; Facilities: TENDRA HOME HEALTH, INC., KIDSCARE HOME HEALTH OF SOUTH CAROLINA, LLC, KIDSCARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-tms-cj-intermediate-llc-2026-05-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3a2bdfc9-ca2c-432a-91be-a8a40b4a6e25</id>
+    <title>Sale of ORACLE HOME HEALTH INC to 5 individual owners (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3a2bdfc9-ca2c-432a-91be-a8a40b4a6e25"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-04-01; Facilities: ORACLE HOME HEALTH INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-748035-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8cb61a75-971b-4e7e-b562-5db51a209610</id>
+    <title>ECHH CENTRAL, LLC acquires REMARKABLE HOME HEALTH and 2 more from FALCON HEALTHCARE INC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8cb61a75-971b-4e7e-b562-5db51a209610"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-03-01; Facilities: REMARKABLE HOME HEALTH, REMARKABLE HOME HEALTH, REMARKABLE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-echh-central-llc-2026-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:06dfca51-43b6-4bea-9642-53da987a6864</id>
+    <title>Sale of CARECHOICE to an individual owner (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=06dfca51-43b6-4bea-9642-53da987a6864"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-03-01; Facilities: CARECHOICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-747092-2026-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:36835d6b-7f8d-4b0b-9c0e-3e17465ae9b6</id>
+    <title>BOREAS CAPITAL, LLC acquires ALPINE CARE HOME HEALTH and 7 more (FL, MI, OH, TX, WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36835d6b-7f8d-4b0b-9c0e-3e17465ae9b6"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-25; Facilities: ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH, ALPINE CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-boreas-capital-llc-2026-02-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:10ce46c8-6d37-4ee5-b1cd-a29bf992dc4c</id>
+    <title>HHS ACQUIROR LLC acquires ADAPTIVE HOME HEALTH (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=10ce46c8-6d37-4ee5-b1cd-a29bf992dc4c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-13; Facilities: ADAPTIVE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-hhs-acquiror-llc-2026-02-13</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d04a379d-a685-4531-8107-39339e341902</id>
+    <title>TRACY &amp; BECKY RICHARDSON FAMILY LP acquires ABOVE &amp; BEYOND HOME HEALTH AND REHAB (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d04a379d-a685-4531-8107-39339e341902"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-09; Facilities: ABOVE &amp; BEYOND HOME HEALTH AND REHAB; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-tracy-becky-richardson-family-lp-2026-02-09</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c4f4214a-ecaa-4e3e-a002-1cf19821e745</id>
+    <title>Sale of AT HOME QUALITY CARE-HOUSTON to an individual owner (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4f4214a-ecaa-4e3e-a002-1cf19821e745"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-05; Facilities: AT HOME QUALITY CARE-HOUSTON; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-679628-2026-02-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f364a5d1-d9c9-42c2-932b-26df2d0c2088</id>
+    <title>APLE MANAGEMENT INC acquires SERENITY HEALTHCARE SERVICES INC from MYFAMILY HEALTHCARE LLC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f364a5d1-d9c9-42c2-932b-26df2d0c2088"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-12; Facilities: SERENITY HEALTHCARE SERVICES INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-aple-management-inc-2026-01-12</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6c1dfcf3-d0de-4f11-b3d7-34a642d5fd7c</id>
+    <title>Sale of HEALTH MASTERS HOMECARE INC to an individual owner (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6c1dfcf3-d0de-4f11-b3d7-34a642d5fd7c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: HEALTH MASTERS HOMECARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-679041-2026-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ea30314-f2b3-4c9d-a11d-4c3591893a19</id>
+    <title>ECHH NM, LLC acquires EXCELACARE HOME HEALTH and 5 more from FALCON HEALTHCARE INC (NM, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9ea30314-f2b3-4c9d-a11d-4c3591893a19"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-01; Facilities: EXCELACARE HOME HEALTH, EXCELACARE HOME HEALTH, EXCELACARE HOME HEALTH, EXCELACARE HOME HEALTH, MAGNOLIA HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-echh-nm-llc-2026-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8f330ef5-3127-469d-a052-afa052fbae04</id>
+    <title>HOME HEALTHCARE HOLDINGS OF TEXAS, LLC acquires DOCTOR'S CHOICE HOME CARE from NORTEX HHH HOLDCO LLC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8f330ef5-3127-469d-a052-afa052fbae04"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: DOCTOR'S CHOICE HOME CARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-home-healthcare-holdings-of-texas-llc-2025-12-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:50af3938-2ece-467e-afd9-ff457d72b768</id>
+    <title>ASPEN HEALTHCARE MIDCO HOLDINGS LLC acquires INTEGRICARE OF EASTERN IDAHO and 6 more from LIAHONA INC (CA, ID, TX, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=50af3938-2ece-467e-afd9-ff457d72b768"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-15; Facilities: INTEGRICARE OF EASTERN IDAHO, ASPEN HOME HEALTH, REXBURG HOME HEALTH, UTAH HOME HEALTH AND HOSPICE LLC, UTAH HOME HEALTH - NORTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-aspen-healthcare-midco-holdings-llc-2025-12-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b3c9276-2363-4c65-9f88-39b7ee74bdf8</id>
+    <title>Sale of MEDLIFE HOME HEALTH SERVICES INC to an individual owner (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b3c9276-2363-4c65-9f88-39b7ee74bdf8"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-12; Facilities: MEDLIFE HOME HEALTH SERVICES INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-747923-2025-12-12</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:51a39d3c-cf94-4e2e-9c7b-7c2207a17f52</id>
+    <title>BCV 2022 INVESTORS, LP acquires ADAPTIVE HOME HEALTH and 1 more (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=51a39d3c-cf94-4e2e-9c7b-7c2207a17f52"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-11; Facilities: ADAPTIVE HOME HEALTH, ADAPTIVE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-bcv-2022-investors-lp-2025-12-11</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:18552226-8230-41bf-a09e-a1d0495a083f</id>
+    <title>AT HOME HOLDINGS, INC. acquires TRADITIONS HEALTH and 9 more from TRADITIONS HEALTH, LLC (MO, OK, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=18552226-8230-41bf-a09e-a1d0495a083f"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH, VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP, VITALCARING GROUP; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-at-home-holdings-inc-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5e3f8665-679f-42de-8768-9f6ab165c217</id>
+    <title>Sale of ARAV HEALTHCARE to 2 individual owners (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5e3f8665-679f-42de-8768-9f6ab165c217"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-11-12; Facilities: ARAV HEALTHCARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-679616-2025-11-12</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b727dbbe-4fc4-4131-a035-4b4e47d37909</id>
     <title>SENIOR CARE CENTER MANAGEMENT, LLC acquires Pecan Bayou Nursing and Rehabilitation from Winnie Stowell Hospital District (TX)</title>
@@ -111,13 +335,6 @@
     <summary>Effective 2019-11-10; Facilities: Moments Hospice &amp; Palliative Care Inc.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741775-2019-11-10</summary>
   </entry>
   <entry>
-    <id>urn:uuid:115a095e-dac4-4412-9c88-02ef7723d518</id>
-    <title>CARE HOSPICE ACQUISITION, INC. acquires Altus Hospice and 3 more (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=115a095e-dac4-4412-9c88-02ef7723d518"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-10-25; Facilities: Altus Hospice, Altus Hospice, Altus Hospice, Altus Hospice Of Corpus Christi Lp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671562-2019-10-25</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:27c0228f-826e-4831-a71a-abadedb0b639</id>
     <title>CARE INVESTOR HOLDINGS, LLC acquires Altus Hospice and 1 more (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=27c0228f-826e-4831-a71a-abadedb0b639"/>
@@ -125,234 +342,17 @@
     <summary>Effective 2019-10-25; Facilities: Altus Hospice, Altus Hospice Of San Antonio Lp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671714-2019-10-25</summary>
   </entry>
   <entry>
+    <id>urn:uuid:115a095e-dac4-4412-9c88-02ef7723d518</id>
+    <title>CARE HOSPICE ACQUISITION, INC. acquires Altus Hospice and 3 more (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=115a095e-dac4-4412-9c88-02ef7723d518"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-10-25; Facilities: Altus Hospice, Altus Hospice, Altus Hospice, Altus Hospice Of Corpus Christi Lp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671562-2019-10-25</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:a2d3bf43-0885-4776-bc87-c2d2345cd363</id>
     <title>ASSOCIATED CLINICIANS OF EAST TEXAS / COLLOM &amp; CARNEY CLINIC ASSOCIATION / TRIAD PHYSICIAN RESOURCES acquires Prime Care Hospice Llc (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a2d3bf43-0885-4776-bc87-c2d2345cd363"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2019-07-19; Facilities: Prime Care Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741756-2019-07-19</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:2c63ab12-e77a-4c0d-8053-2f689154c1d8</id>
-    <title>THREE OAKS HOSPICE, INC. acquires Total Hospice And Palliative Care (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2c63ab12-e77a-4c0d-8053-2f689154c1d8"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-05-24; Facilities: Total Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671762-2019-05-24</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:79f37381-b03e-4132-837d-b2b7ef16c0b9</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires Resolutions Hospice Austin and 1 more (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=79f37381-b03e-4132-837d-b2b7ef16c0b9"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-05-01; Facilities: Resolutions Hospice Austin, Resolutions Hospice Houston; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671631-2019-05-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:19830353-9663-4e90-b541-1679a7e8e470</id>
-    <title>Sale of Allumine Hospice to 3 individual owners (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=19830353-9663-4e90-b541-1679a7e8e470"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-04-29; Facilities: Allumine Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741660-2019-04-29</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4227aed1-3935-485b-9fb8-c1c1f9aaaf89</id>
-    <title>Sale of True Hearts And Hands Hospice Llc · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4227aed1-3935-485b-9fb8-c1c1f9aaaf89"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-04-12; Facilities: True Hearts And Hands Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741581-2019-04-12</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:15a1888b-eedd-493b-b343-ed1ffdcfa7a3</id>
-    <title>Sale of Amicable Healthcare Hospice Inc · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=15a1888b-eedd-493b-b343-ed1ffdcfa7a3"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-03-28; Facilities: Amicable Healthcare Hospice Inc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741686-2019-03-28</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4feca63b-a295-4153-aa07-3924756108b8</id>
-    <title>Sale of Gentle Partners In Hospice Llc · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4feca63b-a295-4153-aa07-3924756108b8"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-03-18; Facilities: Gentle Partners In Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741675-2019-03-18</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:bca58d28-6025-45d7-8cf4-9960633eb109</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires All County Home Health And Hospice (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bca58d28-6025-45d7-8cf4-9960633eb109"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-03-01; Facilities: All County Home Health And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671756-2019-03-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3a91d482-b509-4f66-88df-ccdc02dad5b0</id>
-    <title>RES-CARE INC acquires Embrace Hospice (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3a91d482-b509-4f66-88df-ccdc02dad5b0"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-12-31; Facilities: Embrace Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741721-2018-12-31</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:5b6fd0af-0232-441b-a74f-8b0de0fbccc7</id>
-    <title>ENHABIT INC acquires Encompass Health Hospice (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5b6fd0af-0232-441b-a74f-8b0de0fbccc7"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-11-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-451566-2018-11-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:30894472-2174-4cc1-9ddc-2bf5461992a5</id>
-    <title>REGENCY OPCO I, LLC acquires Gracia Hospice (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=30894472-2174-4cc1-9ddc-2bf5461992a5"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-10-01; Facilities: Gracia Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671659-2018-10-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:01d49b32-26eb-48bf-9240-97e87a53f958</id>
-    <title>RES-CARE INC acquires Embrace Hospice (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=01d49b32-26eb-48bf-9240-97e87a53f958"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-09-01; Facilities: Embrace Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671676-2018-09-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:06c43721-d8fa-46c3-aa03-78292eb87794</id>
-    <title>ONTEX, INC acquires Elysian Hospice (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=06c43721-d8fa-46c3-aa03-78292eb87794"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-08-01; Facilities: Elysian Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741671-2018-08-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:20fcc9e5-091a-401c-8090-aea586b22d84</id>
-    <title>LOIAL HOLDINGS, LLC acquires Reliant At Home (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=20fcc9e5-091a-401c-8090-aea586b22d84"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-07-01; Facilities: Reliant At Home; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671512-2018-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b1be1c94-a54b-450b-8812-39e27738fbe6</id>
-    <title>TRADITIONS HEALTH, LLC acquires Traditions Hospice (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b1be1c94-a54b-450b-8812-39e27738fbe6"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-06-20; Facilities: Traditions Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-451730-2018-06-20</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:6a860fd3-4336-4c9e-b8e4-ad7ea5d69d69</id>
-    <title>Sale of Ave Maria Hospice to 2 individual owners (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a860fd3-4336-4c9e-b8e4-ad7ea5d69d69"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-06-01; Facilities: Ave Maria Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671595-2018-06-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:5cf48a31-7178-41ea-8cee-db58375a489a</id>
-    <title>Sale of A*Med Community Hospice · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5cf48a31-7178-41ea-8cee-db58375a489a"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-04-17; Facilities: A*Med Community Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-451727-2018-04-17</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d688ebdf-c8b1-451e-936e-349c7fec1029</id>
-    <title>Sale of Hospice Care Team, Inc. · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d688ebdf-c8b1-451e-936e-349c7fec1029"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-03-31; Facilities: Hospice Care Team, Inc.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671656-2018-03-31</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:6556855a-d3d1-4370-8411-d5323b0a4623</id>
-    <title>Sale of Hospice Of San Angelo · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6556855a-d3d1-4370-8411-d5323b0a4623"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-03-01; Facilities: Hospice Of San Angelo; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-451532-2018-03-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c4a84b04-6d41-442b-862c-c9777a84cbb4</id>
-    <title>KSA ENTERPRISES, LLC acquires Precise Personalized Care Hospice Llc (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4a84b04-6d41-442b-862c-c9777a84cbb4"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-12-22; Facilities: Precise Personalized Care Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741679-2017-12-22</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:bcb79f73-cc7c-4f04-a7e6-fc23db93324e</id>
-    <title>GOOD SAMARITAN SOCIETY HCBS LLC / THE EVANGELICAL LUTHERAN GOOD SAMARITAN SOCIETY acquires Heritage Hospice Of Texas and 1 more (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bcb79f73-cc7c-4f04-a7e6-fc23db93324e"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-10-01; Facilities: Heritage Hospice Of Texas, Choice Hospice Of Texas; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671584-2017-10-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c90e0835-86e3-4d78-b96b-8bd2d3f83fde</id>
-    <title>LHC GROUP, INC acquires Christus Hospice And Palliative Care Spohn and 3 more (LA, TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c90e0835-86e3-4d78-b96b-8bd2d3f83fde"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-09-01; Facilities: Christus Hospice And Palliative Care Spohn, Christus Hospice &amp; Palliative Care-Schumpert, Christus Hospice &amp; Palliative Care St Frances Cabr, Christus Hospice &amp; Palliative Care St Patrick; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-451502-2017-09-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:63cb88cd-ad80-4c5c-bbc4-c55d2a29d022</id>
-    <title>GUARDIAN HOME CARE HOLDINGS INC acquires Texas Home Health Hospice (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=63cb88cd-ad80-4c5c-bbc4-c55d2a29d022"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-08-31; Facilities: Texas Home Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741652-2017-08-31</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a401ddc4-a183-408c-b8ef-3573fdf1d7f2</id>
-    <title>Sale of Quality Care Hospice Inc to an individual owner (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a401ddc4-a183-408c-b8ef-3573fdf1d7f2"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-07-15; Facilities: Quality Care Hospice Inc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741519-2017-07-15</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1c8e02f1-af04-402f-a850-b3901b1445e2</id>
-    <title>TRADITIONS HEALTH acquires Traditions Hospice (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1c8e02f1-af04-402f-a850-b3901b1445e2"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-06-12; Facilities: Traditions Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671686-2017-06-12</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:23ebfe5c-48a7-407c-ae88-38ec1d9aa420</id>
-    <title>Sale of Heavenly Hospice · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23ebfe5c-48a7-407c-ae88-38ec1d9aa420"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-06-07; Facilities: Heavenly Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671640-2017-06-07</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1841a931-363a-4b85-8c2d-bc31ad710d3f</id>
-    <title>Sale of Ally Palliative And Hospice Care Inc · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1841a931-363a-4b85-8c2d-bc31ad710d3f"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-06-07; Facilities: Ally Palliative And Hospice Care Inc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741655-2017-06-07</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1d315d57-05ae-4d32-9221-2457d3469889</id>
-    <title>ALOMEGA HOSPICE SERVICES LLC acquires Alomega Hospice Services Llc (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1d315d57-05ae-4d32-9221-2457d3469889"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-05-01; Facilities: Alomega Hospice Services Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671771-2017-05-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:917ed8f0-bc83-4745-8f55-2bf4bfc7413c</id>
-    <title>Sale of Ultimate Plus Hospice Llc · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=917ed8f0-bc83-4745-8f55-2bf4bfc7413c"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-03-31; Facilities: Ultimate Plus Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741614-2017-03-31</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1076d5c9-668c-4d1f-b7f4-b702311bc135</id>
-    <title>ELIZABETH COON-NGUYEN MD PLLC acquires Blue Star Hospice, Inc. (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1076d5c9-668c-4d1f-b7f4-b702311bc135"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-03-16; Facilities: Blue Star Hospice, Inc.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741560-2017-03-16</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:12b68911-d1bf-4ce4-a535-0198664f3baf</id>
-    <title>Sale of American Home Health &amp; Hospice · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=12b68911-d1bf-4ce4-a535-0198664f3baf"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-03-16; Facilities: American Home Health &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-451660-2017-03-16</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4e974352-2e82-4853-9eae-ce8832498ee8</id>
-    <title>TRADITIONS HEALTH, LLC acquires Traditions Hospice (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4e974352-2e82-4853-9eae-ce8832498ee8"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-03-10; Facilities: Traditions Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671689-2017-03-10</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:6ead3f46-9702-4373-9f6f-7f35fddc75cd</id>
-    <title>COMPASSUS OP HOLDINGS I LLC acquires Compassus - San Antonio (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6ead3f46-9702-4373-9f6f-7f35fddc75cd"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-02-01; Facilities: Compassus - San Antonio; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671550-2017-02-01</summary>
   </entry>
 </feed>

@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
     <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1d756a98-cd81-4590-8216-407c5bc171c2"/>
     <updated>2026-09-30T16:06:40.174980+00:00</updated>
     <summary>Effective 2026-06-30; Facilities: Magnolia Ridge Post Acute, Magnolia Ridge; $0.11M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-062%20Complete%206.29.2026.pdf#page=5</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:de9e5304-5f22-4561-ac67-9737349c8c24</id>
-    <title>Cloverdale SNF Property Holdings acquires Cloverdale Rehabilitation and Nursing Center from Scottsboro Nursing Home (AL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=de9e5304-5f22-4561-ac67-9737349c8c24"/>
-    <updated>2026-09-30T16:06:40.131389+00:00</updated>
-    <summary>Effective 2026-07-01; Facilities: Cloverdale Rehabilitation and Nursing Center; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-061%20Cloverdale%20Rehabilitation%20and%20Nursing%20Center%20071-N0003%20-%20CHOW%20App%205.27.2026.pdf#page=1</summary>
   </entry>
 </feed>

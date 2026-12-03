@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NY"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NY.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NY</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
   <entry>
     <id>urn:uuid:6d436bd5-1ca3-4a16-b42f-e4f162d07abf</id>
     <title>Pawling SNF LLC to acquire The Grand Rehabilitation and Nursing at Pawling from The Center for Rehabilitation and Healthcare at Dutchess, LLC (NY)</title>
@@ -48,18 +48,18 @@
     <summary>$84.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/03/skilled-nursing-dealbook-new-york-nursing-home-receives-84m-in-financing/</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e6cdd4d5-364a-4a59-a5e4-7d025e00050c</id>
-    <title>Sale of a facility in NY (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e6cdd4d5-364a-4a59-a5e4-7d025e00050c"/>
-    <updated>2026-11-30T17:15:49.619953+00:00</updated>
-    <summary>$7.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:9c686905-bf56-460c-a558-4f926de3aef9</id>
     <title>200th Seventh SNF Realty acquires Ellicott Center from Waterfront Land Associates (NY)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9c686905-bf56-460c-a558-4f926de3aef9"/>
     <updated>2026-11-30T17:15:49.619953+00:00</updated>
     <summary>Facilities: Ellicott Center; $21.43M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/#:~:text=Ellicott%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e6cdd4d5-364a-4a59-a5e4-7d025e00050c</id>
+    <title>Sale of a facility in NY (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e6cdd4d5-364a-4a59-a5e4-7d025e00050c"/>
+    <updated>2026-11-30T17:15:49.619953+00:00</updated>
+    <summary>$7.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/skilled-nursing-dealbook-5-facility-portfolio-sold-in-oklahoma-deals-also-close-in-new-york-nevada-and-iowa/</summary>
   </entry>
   <entry>
     <id>urn:uuid:03a98d47-a800-4bd9-bdc7-49b9312fbe8f</id>

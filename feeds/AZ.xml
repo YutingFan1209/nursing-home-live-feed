@@ -4,7 +4,35 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AZ"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:0e56da25-26dc-4db5-aa58-8914b120b41d</id>
+    <title>Control change at CREEK VIEW HOME HEALTH LLC (GENESIS MANAGEMENT SERVICES LLC) (AZ, NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0e56da25-26dc-4db5-aa58-8914b120b41d"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-27; Facilities: CREEK VIEW HOME HEALTH LLC, CREEK VIEW HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#control-genesis-management-services-llc-2026-05-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:202dd5b2-24aa-46b8-88cc-9ea0b548bbc9</id>
+    <title>TCFIII CH INVESTOR LLC acquires CHOICE HEALTH AT HOME and 10 more from THE CHARIS RESCUE FOUNDATION LLC (AZ, FL, WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=202dd5b2-24aa-46b8-88cc-9ea0b548bbc9"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-04-01; Facilities: CHOICE HEALTH AT HOME, CHOICE HEALTH AT HOME, CHOICE HEALTH AT HOME, CHOICE HEALTH AT HOME, CHOICE HEALTH AT HOME; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-tcfiii-ch-investor-llc-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5223a7ad-6190-4636-9c2d-4b1a64655060</id>
+    <title>BH AZ HOME HEALTH HOLDING LLC acquires HOME SWEET HOME HEALTH AGENCY (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5223a7ad-6190-4636-9c2d-4b1a64655060"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-01-28; Facilities: HOME SWEET HOME HEALTH AGENCY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-bh-az-home-health-holding-llc-2026-01-28</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b526feb2-5861-4f10-a529-656744fe43ef</id>
     <title>GBHHC HOLDING CORPORATION acquires Traditions Health (AZ)</title>
@@ -76,13 +104,6 @@
     <summary>Effective 2018-02-12; Facilities: Madrona Hospice Az, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031660-2018-02-12</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b4968380-0b22-4c87-bf0d-559e9df90f10</id>
-    <title>Sale of Billet Hospice Inc- Peoria to 2 individual owners (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b4968380-0b22-4c87-bf0d-559e9df90f10"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-01-01; Facilities: Billet Hospice Inc- Peoria; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031634-2018-01-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:1aa01f53-2b93-4625-ba55-d825938b4106</id>
     <title>Sale of Hospice Of Hope, Llc · Buyer not disclosed (AZ)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1aa01f53-2b93-4625-ba55-d825938b4106"/>
@@ -95,6 +116,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=daa40e9c-bce1-416f-8e32-210d666f9274"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-01-01; Facilities: Billet Hospice Inc- Bullhead City; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031650-2018-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b4968380-0b22-4c87-bf0d-559e9df90f10</id>
+    <title>Sale of Billet Hospice Inc- Peoria to 2 individual owners (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b4968380-0b22-4c87-bf0d-559e9df90f10"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-01-01; Facilities: Billet Hospice Inc- Peoria; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031634-2018-01-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:4c8c01ad-7102-40c7-a606-e7f8feb7296b</id>
@@ -326,33 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7538baa-57ff-4887-9fd9-8b61a0ef4c60"/>
     <updated>2026-11-30T18:47:01.864219+00:00</updated>
     <summary>Effective 2023-04-14; Facilities: ASTRA HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-031698-2023-04-14</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f0fb1674-b5fa-49cf-8ac6-2001e686460f</id>
-    <title>BHCM INC acquires BILLET HEALTH from AZ HOSPICE &amp; PALLIATIVE CARE SERVICES INC (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0fb1674-b5fa-49cf-8ac6-2001e686460f"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: BILLET HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-bhcm-inc-2023-07-17</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f4e4cd8f-ec76-49e5-a3bf-653d31cd7f5e</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires ARDENT HOSPICE and 3 more from ARDENT HOSPICE &amp; PALLIATIVE CARE, INC.; QURA HOSPICE INC; VALOR HOSPICECARE LLC (AZ, CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f4e4cd8f-ec76-49e5-a3bf-653d31cd7f5e"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ARDENT HOSPICE, EMBLEM HOSPICE GREEN VALLEY, FIRST CALL HOSPICE SOUTH, VALOR HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-cornerstone-healthcare-inc-2024-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e07ecfab-9668-48cb-97d8-b1b0d42f27a9</id>
-    <title>ADVANCED HOMECARE MANAGEMENT LLC acquires ENHABIT HOSPICE from UNITY HOSPICE (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e07ecfab-9668-48cb-97d8-b1b0d42f27a9"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-advanced-homecare-management-llc-2023-07-17</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:91de58b1-c67f-4fcd-af4b-9288242fcde8</id>
-    <title>AZORNA HEALTHCARE LLC acquires AZORNA HOSPICE AND PALLIATIVE CARE from PCH USA, LLC (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=91de58b1-c67f-4fcd-af4b-9288242fcde8"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: AZORNA HOSPICE AND PALLIATIVE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-azorna-healthcare-llc-2023-07-17</summary>
   </entry>
 </feed>

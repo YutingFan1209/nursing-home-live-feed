@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NV"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NV.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NV</id>
-  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <entry>
+    <id>urn:uuid:0e56da25-26dc-4db5-aa58-8914b120b41d</id>
+    <title>Control change at CREEK VIEW HOME HEALTH LLC (GENESIS MANAGEMENT SERVICES LLC) (AZ, NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0e56da25-26dc-4db5-aa58-8914b120b41d"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-27; Facilities: CREEK VIEW HOME HEALTH LLC, CREEK VIEW HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#control-genesis-management-services-llc-2026-05-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
+    <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0e5d78f-2042-4874-ab22-7a5ed102a557"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b5917543-6fa5-40a3-b179-3f607b6d79fa</id>
+    <title>Sale of ST.AGATHA HOME HEALTH LLC to 2 individual owners (NV)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b5917543-6fa5-40a3-b179-3f607b6d79fa"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2025-12-31; Facilities: ST.AGATHA HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-297271-2025-12-31</summary>
+  </entry>
   <entry>
     <id>urn:uuid:749d46e0-5fc0-45d1-a949-0c6219ef6226</id>
     <title>THE PENNANT GROUP INC acquires Peaceful Heart Hospice and 1 more (CA, NV)</title>
