@@ -1507,7 +1507,7 @@ function Methodology({ chowDate, corrections, onBack }) {
         <li style={li}><strong>Control changes:</strong> control passes without a sale, e.g. a parent organization becoming
           the active parent, or a new manager. No buyer or price is shown.</li>
         <li style={li}><strong>Leases:</strong> operations move to a new operator under a lease.</li>
-        <li style={li}><strong>Refinancings</strong> (hidden unless you tick "Show refinancings"): new loans on a facility
+        <li style={li}><strong>Refinancings</strong> (shown; untick "Show refinancings" to hide them): new loans on a facility
           whose owner hasn't changed.</li>
         <li style={li}><strong>Non-deal liens</strong> (hidden unless you tick "Show non-deal liens"): UCC filings by equipment
           vendors, registered agents and small-business lenders, owners' personal loans, owners' bank loans more than two
@@ -1745,7 +1745,8 @@ function filterDeals(allDeals, { state, dateFrom, dateTo, search, sourceType, cc
     if (tab !== undefined && !inTab(d, tab)) return false;
     // Refinancings and non-deal liens are hidden unless asked for (liens:
     // old personal loans and non-nursing-home businesses, audit 2026-10-21)
-    if (!refi && d.deal_type === "refinancing") return false;
+    // refinancings show unless refi is "0" (person's call 2026-12-03)
+    if (refi === "0" && d.deal_type === "refinancing") return false;
     if (!liens && d.deal_type === "non_deal_lien") return false;
     if (state && !(d.states || []).includes(state)) return false;
     // the date the card shows (Effective, Expected close, Filed, Reported)
@@ -1815,7 +1816,7 @@ function fromLegacyType(f, type) {
   if (!type || f.tab || f.refi || f.liens) return f;
   return { ...f,
     tab: type === "ownership_change" ? "" : "financing",
-    refi: type === "all" || type === "refinancing" ? "1" : "",
+    refi: type === "financing" ? "0" : "",
     liens: type === "all" ? "1" : "" };
 }
 
@@ -1841,7 +1842,7 @@ function viewName(f) {
     f.sourceType && (SOURCE[f.sourceType]?.label || f.sourceType),
     f.care && careLabel(f.care),
     f.tab === "financing" && "Financing",
-    f.refi && "With refinancings",
+    f.refi === "0" && "Without refinancings",
     f.liens && "With non-deal liens",
     f.since && `New since ${f.since.slice(0, 10)}`,
     f.ccnStatus && (f.ccnStatus === "matched" ? "CCN matched" : "No CCN"),
@@ -1865,7 +1866,8 @@ export default function App() {
   const [sourceType, setSourceType] = useState(initial.sourceType);
   const [ccnStatus, setCcnStatus] = useState(initial.ccnStatus);
   const [tab, setTab]             = useState(initial.tab === "financing" ? "financing" : "");
-  const [refi, setRefi]           = useState(initial.refi);
+  // "" shows refinancings (the default), "0" hides them; old links' refi=1 = default
+  const [refi, setRefi]           = useState(initial.refi === "0" ? "0" : "");
   const [liens, setLiens]         = useState(initial.liens);
   const [since, setSince]         = useState(initial.since);
   const [care, setCare]           = useState(careFromUrl(initial.care));
@@ -1998,7 +2000,7 @@ export default function App() {
     const f = fromLegacyType(view.filters, view.filters.dealType);
     setState(f.state || ""); setDateFrom(f.dateFrom || ""); setDateTo(f.dateTo || "");
     setSearch(f.search || ""); setSourceType(f.sourceType || ""); setCcnStatus(f.ccnStatus || "");
-    setTab(f.tab || ""); setRefi(f.refi || ""); setLiens(f.liens || "");
+    setTab(f.tab || ""); setRefi(f.refi === "0" ? "0" : ""); setLiens(f.liens || "");
     setEntity(f.entity || ""); setCare(careFromUrl(f.care)); setSort(f.sort || ""); setOffset(0);
     updateSavedViews(savedViews.map(v => v.name === view.name ? { ...v, lastSeen: new Date().toISOString() } : v));
   }
@@ -2048,10 +2050,10 @@ export default function App() {
   // breakdown was removed 2026-11-25, person's call)
   // every care type, without merged duplicates or non-deal liens; financings
   // include refinancings (person's call 2026-12-03), although the Financing
-  // tab still hides them until "Show refinancings" is ticked
+  // tab shows them too unless "Show refinancings" is unticked
   const stats = useMemo(() => {
     if (!allDeals.length) return null;
-    const shown = filterDeals(allDeals, { care: "", refi: "1" });
+    const shown = filterDeals(allDeals, { care: "" });
     const own = shown.filter(d => inTab(d, "")).length;
     return { total: allDeals.length, own, fin: shown.length - own };
   }, [allDeals]);
@@ -2352,7 +2354,7 @@ export default function App() {
         {tab === "financing" && (
           <div style={{ display: "flex", gap: "0 20px", flexWrap: "wrap", marginBottom: 8 }}>
             <label style={checkLabel}>
-              <input type="checkbox" checked={!!refi} onChange={resetPage(setRefi)} style={checkBox} />
+              <input type="checkbox" checked={refi !== "0"} onChange={(e) => { setRefi(e.target.checked ? "" : "0"); setOffset(0); }} style={checkBox} />
               Show refinancings
             </label>
             <label style={checkLabel}>
