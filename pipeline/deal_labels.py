@@ -280,6 +280,7 @@ PAC_FACILITY_TYPES = ("hospice", "rehab")
 # homes that are assisted living / memory care (hand review 2026-11-12, from
 # the operator's known focus or the article's own details)
 FACILITY_TYPE_OVERRIDES = {
+    "3ad8210a-aa3b-4f28-b78e-2287d31010d1": "assisted_living",  # Fleming Farms (AL SHPDA CO2027-005): SCALF memory care (judge 2026-12-03)
     "9bb3c08f-c189-4ae9-8ec0-c5c0754ac7d2": "skilled_nursing",  # Summit Healthcare REIT 8-K: the person confirmed nursing homes (2026-11-30)
     "0fc4c0a7-73db-4a21-aea7-f07c0fd542c4": "assisted_living",  # Agemark, River's Edge (CA): AL/MC operator
     "6966c1a2-180e-4a0c-9d02-6dcee4aee375": "assisted_living",  # Kaplan, Cottages of Perry Hall (MD): AL/MC
@@ -799,6 +800,10 @@ def after_closing(d: dict) -> str | None:
         return "State licence list shows a new licence"
     if "tn.gov/hfc/" in url and "#chow-" in url:
         return "State commission ratified the change of ownership"
+    # PA DOH's decided list: the new operator's licence was approved
+    # (Huntingdon Park, judge 2026-12-03: 9 such cards had shown "expected")
+    if "#decided-" in url and (d.get("source_title") or "").endswith("(Approved)"):
+        return "State approved the new operator's licence"
     # A state's own list of completed changes of ownership, sent in reply to
     # a records request (scripts/ingest_state_records.py, Iowa 26-5151)
     if "records request" in (d.get("source_name") or "").lower():

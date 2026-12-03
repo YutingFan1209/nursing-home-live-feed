@@ -161,6 +161,10 @@ def main() -> None:
         stats = Counter({"internal merges": internal})
     else:
         articles, rows, stats = replay(a.kind, seen, card_days(conn, a.kind))
+    # same URL twice -> one card; a stored card's URL -> its new providers added to it
+    articles, added = P.extend_stored(conn, articles, store=a.yes)
+    for url, did, ccns in added:
+        print(f"  {'added' if a.yes else 'would add'} {', '.join(ccns)} to stored card {url.split('#')[-1]}")
     fresh = [x for x in articles if x["url"] not in known]
     by_year = Counter((x["acquisition_date"] or str(x["published_at"])[:10])[:4] for x in fresh)
     print(f"\n{len(fresh)} new {a.kind} cards ({len(articles) - len(fresh)} already stored); by year {sorted(by_year.items())}; "

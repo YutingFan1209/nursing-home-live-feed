@@ -1189,6 +1189,83 @@ def _near_card(cards: dict, ccn: str, day: date) -> bool:
     return any(d and abs((d - day).days) <= CHOW_NEAR_DAYS for d in cards.get(ccn, ()))
 
 
+_COUNT_RE = re.compile(r"(became (?:the parent )?owner of |took operational control of )\d+ (.+?)( \([^)]*\))?$")
+
+
+def _retitle(title: str, model: str, n: int, states: list) -> str:
+    """A card title with a new provider count and state list."""
+    one, many = next(k["noun"] for k in KINDS.values() if k["model"] == model)
+    return _COUNT_RE.sub(lambda m: f"{m[1]}{n} {one if n == 1 else many} ({', '.join(states)})", title)
+
+
+def extend_stored(conn, articles: list[dict], store: bool = True) -> tuple[list[dict], list[tuple]]:
+    """Articles sharing a URL become one (CCNs unioned); an article whose URL
+    is already stored adds its new providers to that card instead of being
+    dropped. Two runs can build one sale from different releases (PERA HCA
+    2025-12-31: the card had CO/KS, a later release added MO): the URL
+    matched, the article was skipped, and the MO hospice was marked seen with
+    no card (2026-12-03 check: 30 hospices on 14 cards). A provider already
+    on another card near the same date is left there.
+    -> (articles still to store, [(url, deal id, added ccns)])"""
+    by_url: dict = {}
+    for a in articles:
+        b = by_url.get(a["url"])
+        if not b:
+            by_url[a["url"]] = a
+            continue
+        extra = [c for c in a["ccns"] if c not in b["ccns"]]
+        b["ccns"] = b["ccns"] + extra
+        b["_ccn_names"] = {**a.get("_ccn_names", {}), **b.get("_ccn_names", {})}
+        b["states"] = sorted(set(b.get("states") or []) | set(a.get("states") or []))
+        b["facility_names"] = list(dict.fromkeys((b.get("facility_names") or []) + (a.get("facility_names") or [])))
+        b["facility_count"] = len(b["ccns"])
+        b["title"] = _retitle(b["title"], b["extraction_model"], len(b["ccns"]), b["states"])
+    merged = list(by_url.values())
+    with conn.cursor() as cur:
+        cur.execute("""SELECT a.url, COALESCE(d.merged_into, d.id), a.id FROM articles a JOIN deals d ON d.article_id = a.id
+                       WHERE a.url = ANY(%s)""", ([a["url"] for a in merged],))
+        stored = {u: (did, aid) for u, did, aid in cur.fetchall()}
+    if not stored:
+        return merged, []
+    cards = pac_card_days(conn, tuple({a["extraction_model"] for a in merged}))
+    import psycopg2.extras
+    import main as M   # late: main imports this module
+    added = []
+    for a in merged:
+        if a["url"] not in stored:
+            continue
+        did, aid = stored[a["url"]]
+        with conn.cursor() as cur:
+            cur.execute("SELECT ccn FROM cms_matches WHERE deal_id = %s", (did,))
+            have = {c for (c,) in cur.fetchall()}
+        day = date.fromisoformat(str(a["acquisition_date"] or a["published_at"])[:10])
+        extra = [c for c in a["ccns"] if c not in have and not _near_card(cards, c, day)]
+        if not extra:
+            continue
+        added.append((a["url"], did, extra))
+        if not store:
+            continue
+        rows = M._build_known_ccn_match({**a, "ccns": extra}, conn)
+        with conn.cursor() as cur:
+            psycopg2.extras.execute_values(cur, """
+                INSERT INTO cms_matches (deal_id, ccn, provider_name, owner_name, owner_type, provider_state,
+                                         ownership_start_date, match_score, match_method, matched_on_field) VALUES %s""",
+                [(did, m["ccn"], m["provider_name"], m["owner_name"], m["owner_type"], m["provider_state"],
+                  m["ownership_start_date"], m["match_score"], m["match_method"], m["matched_on_field"]) for m in rows])
+            cur.execute("SELECT DISTINCT ccn, provider_name, provider_state FROM cms_matches WHERE deal_id = %s", (did,))
+            allm = cur.fetchall()
+            states = sorted({s for _, _, s in allm if s})
+            names = list(dict.fromkeys(n for _, n, _ in allm if n))
+            cur.execute("""UPDATE deals SET facility_count = %s, states = %s,
+                           facility_names = (SELECT array_agg(DISTINCT x) FROM unnest(facility_names || %s::text[]) x)
+                           WHERE id = %s""", (len({c for c, _, _ in allm}), states, names, did))
+            cur.execute("SELECT title FROM articles WHERE id = %s", (aid,))
+            (title,) = cur.fetchone()
+            n = len({c for c, _, _ in allm})
+            cur.execute("UPDATE articles SET title = %s WHERE id = %s", (_retitle(title, a["extraction_model"], n, states), aid))
+    return [a for a in merged if a["url"] not in stored], added
+
+
 def ensure_source(conn, kind: str) -> str:
     k = KINDS[kind]
     with conn.cursor() as cur:
@@ -1260,4 +1337,7 @@ def fetch_pac_owner_change_deals(conn, kinds=("hospice", "rehab", "rehab_unit"),
         except Exception as e:
             logger.warning(f"CMS Hospital CHOW (rehab) skipped: {e}")
             health.source_failed("CMS Hospital CHOW (rehab)", e)
+    out, added = extend_stored(conn, out)
+    for url, did, ccns in added:
+        logger.info(f"CMS owner change: {len(ccns)} more provider(s) on stored card {did}: {', '.join(ccns)}")
     return out
