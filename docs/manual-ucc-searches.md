@@ -63,6 +63,10 @@ as automated lender search). Hospital licensees (e.g. Pulaski Memorial
 Hospital for Hickory Creek homes) are dismissed, as on 2026-10-29.
 First run 2026-11-11: 47 lenders, 29 filings since 10/14, 5 already stored,
 1 new nursing home loan (a duplicate of Majestic Care's 9/29 loan, hidden).
+Second run 2026-12-03 (cutoff 10/14, portal current through 11/15): 52 filings, 44
+new; debtors read from `/ucc-browse/details/<filing #>` (Debtor tab), 4 s apart
+because the site refuses after ~30 quick loads. Noble Care's Angola, Waldron and
+Northwest homes (Merchants Bank) were added; hospital-licensee filings were dismissed.
 
 ## Arizona coverage lag (2026-11-11)
 

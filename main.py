@@ -1546,7 +1546,33 @@ def _cms_healthcare_names(conn, state: str = None) -> set[str]:
               AND owner_role NOT LIKE '%%SECURITY INTEREST%%' AND owner_role NOT LIKE '%%MORTGAGE INTEREST%%' 
             UNION SELECT provider_name FROM cms_facilities WHERE %(st)s IS NULL OR provider_state = %(st)s
         """, {"st": state})
-        return {norm_name(r[0]) for r in cur.fetchall() if r[0]}
+        names = {norm_name(r[0]) for r in cur.fetchall() if r[0]}
+    return names | _cms_hospice_names(state)
+
+
+def _cms_hospice_names(state: str = None) -> set[str]:
+    """Hospice legal / d.b.a. names and their company owners from the newest
+    cached CMS hospice files (scraper/pac_owner_changes.py keeps them in
+    data/cms_pac), so UCC searches keep hospice debtors too (2026-12-03)."""
+    import csv, glob
+    from ucc.lender_search import norm_name
+    owners = sorted(glob.glob("data/cms_pac/Hospice_All_Owners_*.csv"))
+    enrolls = sorted(glob.glob("data/cms_pac/Hospice_Enrollments_*.csv"))
+    if not owners or not enrolls:
+        return set()
+    names, eids = set(), set()
+    with open(enrolls[-1], encoding="latin-1", newline="") as f:
+        for r in csv.DictReader(f):
+            if state and r.get("ENROLLMENT STATE") != state:
+                continue
+            eids.add(r["ENROLLMENT ID"])
+            names |= {r.get("ORGANIZATION NAME") or "", r.get("DOING BUSINESS AS NAME") or ""}
+    with open(owners[-1], encoding="latin-1", newline="") as f:
+        for r in csv.DictReader(f):
+            if r["ENROLLMENT ID"] in eids and r.get("TYPE - OWNER") == "O" \
+                    and r.get("FINANCIAL INSTITUTION - OWNER") != "Y":
+                names.add(r.get("ORGANIZATION NAME - OWNER") or "")
+    return {norm_name(n) for n in names if n.strip()}
 
 
 # Ownership/control roles only — excludes weaker-signal roles (ADP of the

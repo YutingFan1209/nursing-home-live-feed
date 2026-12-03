@@ -2414,3 +2414,15 @@ def test_cms_penalties_rows_parse_fines_and_denials():
     rows = _rows(text)
     assert rows == [("015019", "2024-09-01", "Fine", 182968.0, None, None, "2026-11-01"),
                     ("015019", "2024-09-01", "Payment Denial", None, "2024-10-01", 42, "2026-11-01")]
+
+
+def test_ucc_filters_keep_hospices_not_hospitals():
+    # hospice is in scope since 2026-12-03; hospitals and home health stay out
+    from ucc.lender_search import looks_like_nursing_home
+    from pipeline.deal_labels import facility_type, NOT_A_HOME_RE
+    assert looks_like_nursing_home("BRISTOL HOSPICE - GEORGIA LLC", set(), strict=True)
+    assert not looks_like_nursing_home("MERCY HOSPITAL INC", set(), strict=True)
+    assert not looks_like_nursing_home("ABC HOME HEALTH LLC", set(), strict=True)
+    assert not NOT_A_HOME_RE.search("LEGACY HOSPICE LLC")
+    assert facility_type({"source_type": "ucc", "acquiring_entity": "Legacy Hospice LLC"}) == "hospice"
+    assert facility_type({"source_type": "ucc", "acquiring_entity": "Sunrise Nursing LLC"}) == "skilled_nursing"

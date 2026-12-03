@@ -563,7 +563,14 @@ def parent_changes(kind: str, fs: dict, seen: set, today: date | None = None,
             new_names = sorted({_owner(r) for r in c["new"]})
             gone_orgs = sorted({_owner(r) for r in gone if r["TYPE - OWNER"] == "O"})
             gone_people = {_owner(r) for r in gone if r["TYPE - OWNER"] == "I"}
-            if gone_orgs and not gone_people and all(
+            # CMS's private equity flag (from the 2025.04 files on): a flagged
+            # newcomer from a fund family no prior owner belongs to is a buyout,
+            # never a re-layer, however its deal vehicles are named (BCDI LEGACY
+            # INVESTOR under Bain Capital Double Impact, Legacy Hospice 2025-11-10)
+            prior_fams = {_family(_owner(r)) for r in prior}
+            pe = sorted({_owner(r) for r in c["new"] if r.get("PRIVATE EQUITY COMPANY - OWNER") == "Y"
+                         and _family(_owner(r)) not in prior_fams})
+            if gone_orgs and not gone_people and not pe and all(
                     any(_family(g) == _family(n) or _related_names(g, n) for n in new_names) for g in gone_orgs):
                 reshuffles += 1
                 continue  # every departed owner is the same group under a new name (Wellspring TE -> offshore)
@@ -573,7 +580,7 @@ def parent_changes(kind: str, fs: dict, seen: set, today: date | None = None,
             found.append({"ccn": ccn, "start": start, "what": what, "p": c["p"], "new": new_names,
                           "gone_orgs": gone_orgs,
                           "gone_people": len(gone_people),
-                          "direct": direct, "stay": stay, "pick": _pick_parent(new_names)})
+                          "direct": direct, "stay": stay, "pe": pe, "pick": _pick_parent(pe or new_names)})
 
     # one card per deal: providers sharing a new owner (or the same fund
     # family: KINDERHOOK CAPITAL FUND 8 / 8-B) within PARENT_GROUP_DAYS
@@ -599,7 +606,7 @@ def parent_changes(kind: str, fs: dict, seen: set, today: date | None = None,
         # the new parent shares a name with an owner that stayed: the same
         # group re-layered (Encompass Health Owned Hospitals Holdings under
         # Encompass Health Corp, 2026-01-01)
-        g = [f for f in g if not any(_related_names(buyer, o) or fam(buyer) == fam(o) for o in f["stay"])]
+        g = [f for f in g if f["pe"] or not any(_related_names(buyer, o) or fam(buyer) == fam(o) for o in f["stay"])]
         reshuffles += len(picks) - len(g)
         for f in g:
             f["buyer"] = buyer

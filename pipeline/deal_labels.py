@@ -114,11 +114,11 @@ _HOME_BANK_RE = re.compile(
     r"|METROPOLITAN NATIONAL BANK|FORTRESS CREDIT", re.I)
 # Florida's daily file is matched on words like "Nursing" and "Rehab": a
 # filing linked to no home is kept unless it's plainly another business
-# (nursing schools, home care, hospice, pharmacy, sports and physical therapy
+# (nursing schools, home care, pharmacy, sports and physical therapy; hospice is in scope since 2026-12-03
 # clinics: Premier Athletic Rehab Center, 2026-11-02) or another kind of loan
 # (merchant cash advances, copiers, a person as lender)
 NOT_A_HOME_RE = re.compile(
-    r"school|education|home ?care|home health|hospice|pharmacy|nursing services|staffing|spinal|"
+    r"school|education|home ?care|home health|pharmacy|nursing services|staffing|spinal|"
     r"pediatric|mobility|allied health|nursing on demand|\bshop\b|"
     r"athletic|physical therap|physiotherap|sports medicine", re.I)
 # A nursing home deal's companion companies, filed the same day as its
@@ -534,6 +534,11 @@ def facility_type(d: dict) -> str:
         # construction (OK's "Fairfax Behavioral Health and Memory Care" is
         # a nursing facility)
         return "assisted_living"
+    if d.get("source_type") == "ucc" and not any(_is_nursing_home_ccn(c) for c in d.get("ccns") or []) \
+            and _HOSPICE_RE.search(" ".join([d.get("ucc_debtor") or d.get("acquiring_entity") or "",
+                                             *(d.get("facility_names") or [])])):
+        # UCC searches keep hospice debtors since 2026-12-03
+        return "hospice"
     if d.get("source_type") in ("chow", "ucc", "con"):
         return "skilled_nursing"
     if any(_is_nursing_home_ccn(c) for c in d.get("ccns") or []):
