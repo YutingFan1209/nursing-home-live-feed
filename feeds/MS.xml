@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MS"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MS.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MS</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
     <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
@@ -34,18 +34,11 @@
     <summary>Facilities: ARDEN OF NORTH MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-arden-home-health-and-hospice-llc-2025-01-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:e6b51039-4e6f-48bb-9d34-05066cb05c66</id>
-    <title>POST ACUTE HOLDINGS LLC acquires NOTRE DAME HOSPICE OF MISSISSIPPI from NOTRE DAME HEALTH SYSTEM (MS)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e6b51039-4e6f-48bb-9d34-05066cb05c66"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: NOTRE DAME HOSPICE OF MISSISSIPPI; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-post-acute-holdings-llc-2025-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:a70caea3-3799-4ff6-9e40-4cf6f988b53b</id>
-    <title>PCM HOSPICE ENTERPRISES LLC acquires ST JOSEPH HOSPICE OF SOUTHWEST LOUISIANA LLC and 1 more (LA, MS)</title>
+    <title>PCM HOSPICE ENTERPRISES LLC acquires ST. JOSEPH HOSPICE OF ACADIANA, LLC and 3 more (LA, MS)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a70caea3-3799-4ff6-9e40-4cf6f988b53b"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-07-18; Facilities: ST JOSEPH HOSPICE OF SOUTHWEST LOUISIANA LLC, ST JOSEPH HOSPICE OF WEST MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-pcm-hospice-enterprises-llc-2025-07-18</summary>
+    <summary>Effective 2025-07-18; Facilities: ST. JOSEPH HOSPICE OF ACADIANA, LLC, ST JOSEPH HOSPICE OF SOUTHWEST LOUISIANA LLC, ST JOSEPH HOSPICE OF WEST MISSISSIPPI LLC, ST JOSEPH HOSPICE &amp; PALLIATIVE CARE OF MONROE, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-pcm-hospice-enterprises-llc-2025-07-18</summary>
   </entry>
   <entry>
     <id>urn:uuid:c7ec6bb4-2ec4-41fe-b97c-8b90454a4466</id>
@@ -63,10 +56,10 @@
   </entry>
   <entry>
     <id>urn:uuid:47ec3a67-769d-43b8-87c8-bc4b32e3e1c7</id>
-    <title>BRISTOL HOSPICE, L.L.C. acquires BRISTOL HOSPICE - BROOKHAVEN (MS)</title>
+    <title>BRISTOL HOSPICE, L.L.C. acquires BRISTOL HOSPICE - BROOKHAVEN and 1 more (MS)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=47ec3a67-769d-43b8-87c8-bc4b32e3e1c7"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2024-06-20; Facilities: BRISTOL HOSPICE - BROOKHAVEN; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-bristol-hospice-l-l-c-2024-06-20</summary>
+    <summary>Effective 2024-06-20; Facilities: BRISTOL HOSPICE - BROOKHAVEN, BRISTOL HOSPICE - SOUTHAVEN; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-bristol-hospice-l-l-c-2024-06-20</summary>
   </entry>
   <entry>
     <id>urn:uuid:26ecb980-c533-4c81-ac51-d28cef7ae96b</id>
@@ -76,18 +69,11 @@
     <summary>Effective 2024-04-01; Facilities: HOMECARE HOSPICE, LLC, HOMECARE HOSPICE SOUTH, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-legacy-operating-company-llc-2024-04-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:db0d5a7f-3adb-4214-8708-215851d570eb</id>
-    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires ARDEN OF SOUTH MISSISSIPPI LLC (MS)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db0d5a7f-3adb-4214-8708-215851d570eb"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2023-06-01; Facilities: ARDEN OF SOUTH MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-arden-home-health-and-hospice-llc-2023-06-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:1e05e2f5-4de9-4fc8-ad79-75fe7f8dcf4a</id>
-    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires ARDEN OF CENTRAL MISSISSIPPI LLC (MS)</title>
+    <title>ARDEN HOME HEALTH AND HOSPICE LLC acquires ARDEN OF CENTRAL MISSISSIPPI LLC and 1 more (MS)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e05e2f5-4de9-4fc8-ad79-75fe7f8dcf4a"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2023-05-01; Facilities: ARDEN OF CENTRAL MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-arden-home-health-and-hospice-llc-2023-05-01</summary>
+    <summary>Effective 2023-05-01; Facilities: ARDEN OF CENTRAL MISSISSIPPI LLC, ARDEN OF SOUTH MISSISSIPPI LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-arden-home-health-and-hospice-llc-2023-05-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:abf816ef-b58b-4a5c-85de-32a1dbe243ad</id>

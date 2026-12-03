@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
     <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
@@ -88,6 +88,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e81d833-6c08-42b3-9326-85d788a75bf1"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: LINCOLN MEDICAL HOME HEALTH AND HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-the-health-care-authority-of-the-city-of-huntsville-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f6b76e49-e322-4a80-939a-155b8000b3f5</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires ALABAMA HOSPICE CARE OF JASPER and 1 more from ALABAMA HEALTH CARE GROUP LLC (AL, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f6b76e49-e322-4a80-939a-155b8000b3f5"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-10-01; Facilities: ALABAMA HOSPICE CARE OF JASPER, BEACON HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2025-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:abf816ef-b58b-4a5c-85de-32a1dbe243ad</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4cdf9066-10cf-4354-a621-3fbf42eb7f83"/>
     <updated>2026-09-22T15:57:26.985708+00:00</updated>
     <summary>Effective 2025-04-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445310&amp;filter%5BEFFECTIVE+DATE%5D=2025-04-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ab6362a2-f0f1-49bc-8594-51012cf5adee</id>
-    <title>GOODLETTSVILLE SNF HEALTHCARE LLC acquires a facility in TN from VANCO HEALTH CARE AND REHABILITATION LLC (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab6362a2-f0f1-49bc-8594-51012cf5adee"/>
-    <updated>2026-09-22T15:57:26.868604+00:00</updated>
-    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445460&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
   </entry>
 </feed>

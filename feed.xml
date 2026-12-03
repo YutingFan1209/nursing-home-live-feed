@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <entry>
+    <id>urn:uuid:8cd8c8be-f7ad-4425-8367-95fc2b0a1c61</id>
+    <title>ACSK HOSPICE INC acquires ANGELS CARE HOSPICE OF MCCOOK from COMMUNITY HOSPITAL ASSOCIATION (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8cd8c8be-f7ad-4425-8367-95fc2b0a1c61"/>
+    <updated>2026-12-03T18:13:07.606676+00:00</updated>
+    <summary>Facilities: ANGELS CARE HOSPICE OF MCCOOK; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-acsk-hospice-inc-2026-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1780172e-89b0-4200-a3b0-f4061449ace6</id>
+    <title>PETERSON PARTNERS VII, LP acquires ENNOBLE CARE and 1 more from TRILOGY SEARCH PARTNERS 2, L.P (GA, KS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1780172e-89b0-4200-a3b0-f4061449ace6"/>
+    <updated>2026-12-03T18:13:07.606676+00:00</updated>
+    <summary>Effective 2026-01-09; Facilities: ENNOBLE CARE, ENNOBLE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-peterson-partners-vii-lp-2026-01-09</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:94efa419-2161-42f9-ba82-6738fac2f667</id>
+    <title>RCP SUPERIOR AGGREGATOR, LLC acquires MODERN HOSPICE from AMP ASSOCIATES, LLC (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94efa419-2161-42f9-ba82-6738fac2f667"/>
+    <updated>2026-12-03T18:13:07.606676+00:00</updated>
+    <summary>Effective 2024-12-26; Facilities: MODERN HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-rcp-superior-aggregator-llc-2024-12-26</summary>
+  </entry>
   <entry>
     <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
     <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
@@ -20,11 +41,18 @@
     <summary>Effective 2026-10-22; Facilities: WALDRON REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
   </entry>
   <entry>
-    <id>urn:uuid:537d0db6-90df-478b-9eff-1faa95ba5492</id>
+    <id>urn:uuid:4f4e8eba-c464-45cf-95d9-3aa440a43dc7</id>
     <title>LAKELAND REHAB AND HEALTHCARE CENTER — UCC-1 financing (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=537d0db6-90df-478b-9eff-1faa95ba5492"/>
-    <updated>2026-12-03T15:37:05.723960+00:00</updated>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f4e8eba-c464-45cf-95d9-3aa440a43dc7"/>
+    <updated>2026-12-03T15:37:06.728689+00:00</updated>
     <summary>Effective 2026-10-22; Facilities: LAKELAND REHAB AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3ad8210a-aa3b-4f28-b78e-2287d31010d1</id>
+    <title>Welltower OP LLC to acquire Fleming Farms (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3ad8210a-aa3b-4f28-b78e-2287d31010d1"/>
+    <updated>2026-12-03T15:13:01.209471+00:00</updated>
+    <summary>Effective 2026-12-15; Facilities: Fleming Farms; $18.71M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2027/CO2027-005%20Fleming%20Farms%2012.2.2026.pdf#page=1</summary>
   </entry>
   <entry>
     <id>urn:uuid:5a6ad678-ef8d-4c0e-b8fa-0132c66b3b96</id>
@@ -63,21 +91,28 @@
   </entry>
   <entry>
     <id>urn:uuid:049228b8-49f2-43d8-aaf8-38b152a40a2d</id>
-    <title>Pending sale of Woodland Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <title>Sale of Woodland Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=049228b8-49f2-43d8-aaf8-38b152a40a2d"/>
     <updated>2026-12-03T15:12:48.592504+00:00</updated>
     <summary>Effective 2026-12-03; Facilities: Woodland Park Rehabilitation &amp; Healthcare Center LLC, Embassy of Woodland Park; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Woodland-Park-Rehabilitation-Healthcare-Center-LLC</summary>
   </entry>
   <entry>
+    <id>urn:uuid:be3d235c-7441-4bae-8ea1-236feb82e5d5</id>
+    <title>Sale of Huntingdon Park Rehabilitation &amp;  Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=be3d235c-7441-4bae-8ea1-236feb82e5d5"/>
+    <updated>2026-12-03T15:12:48.585780+00:00</updated>
+    <summary>Effective 2026-12-03; Facilities: Huntingdon Park Rehabilitation &amp;  Healthcare Center LLC, Embassy of Huntingdon Park; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Huntingdon-Park-Rehabilitation-Healthcare-Center-LLC</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:0db6eabb-9216-4e07-857e-3df3ea6ba936</id>
-    <title>Pending sale of Hillsdale Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <title>Sale of Hillsdale Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0db6eabb-9216-4e07-857e-3df3ea6ba936"/>
     <updated>2026-12-03T15:12:48.579179+00:00</updated>
     <summary>Effective 2026-12-03; Facilities: Hillsdale Park Rehabilitation &amp; Healthcare Center LLC, Embassy of Hillsdale Park; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Hillsdale-Park-Rehabilitation-Healthcare-Center-LLC</summary>
   </entry>
   <entry>
     <id>urn:uuid:ef3cf9ec-a4fd-4b05-868f-c6c612444266</id>
-    <title>Pending sale of Hearthside Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <title>Sale of Hearthside Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ef3cf9ec-a4fd-4b05-868f-c6c612444266"/>
     <updated>2026-12-03T15:12:48.572676+00:00</updated>
     <summary>Effective 2026-12-03; Facilities: Hearthside Rehabilitation &amp; Healthcare Center LLC, Embassy of Hearthside; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Hearthside-Rehabilitation-Healthcare-Center-LLC</summary>
@@ -319,40 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f1b75744-9dc8-4ddd-8397-d0cb7c544edc"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2022-01-31; Facilities: If Hospice Opco Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-131566-2022-01-31</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:753792d1-867d-44b9-bff1-a50a69f6e81d</id>
-    <title>THREE OAKS HOSPICE, INC. acquires Three Oaks Hospice Pittsburgh (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=753792d1-867d-44b9-bff1-a50a69f6e81d"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-12-20; Facilities: Three Oaks Hospice Pittsburgh; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391641-2021-12-20</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3f3fb8e7-9b79-43b3-ba17-b5f3e49fd68a</id>
-    <title>GBHHC HOLDING CORPORATION acquires Traditions Health Of Harwood Heights (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3f3fb8e7-9b79-43b3-ba17-b5f3e49fd68a"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-12-10; Facilities: Traditions Health Of Harwood Heights; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-141618-2021-12-10</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f9c59444-7a85-454d-838c-0757b8e6d1fb</id>
-    <title>Sale of Catholic Community Hospice · Buyer not disclosed (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f9c59444-7a85-454d-838c-0757b8e6d1fb"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-11-01; Facilities: Catholic Community Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-261644-2021-11-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:6799efd6-6b16-4f2f-9ae9-c2ad11a9e04a</id>
-    <title>ASJ HOSPICE LLC acquires Groves Community Hospice, Llc (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6799efd6-6b16-4f2f-9ae9-c2ad11a9e04a"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-10-19; Facilities: Groves Community Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-261609-2021-10-19</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:cf9557e2-6215-4362-8303-b8cbadb5ad08</id>
-    <title>Sale of Mayo Clinic Health System - Albert Lea · Buyer not disclosed (MN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf9557e2-6215-4362-8303-b8cbadb5ad08"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Albert Lea; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241534-2021-10-04</summary>
   </entry>
 </feed>

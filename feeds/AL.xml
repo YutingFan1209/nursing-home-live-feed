@@ -4,13 +4,20 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:07882549-4701-4239-a821-3f34220aa604</id>
     <title>BAIN CAPITAL DOUBLE IMPACT FUND III, L.P. acquires LEGACY HOSPICE OF THE SOUTH and 11 more from PRAIRIE CAPITAL VI LP (AL, AR, MO, MS, TN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07882549-4701-4239-a821-3f34220aa604"/>
     <updated>2026-12-03T15:42:57.653801+00:00</updated>
     <summary>Effective 2025-11-01; Facilities: LEGACY HOSPICE OF THE SOUTH, LEGACY OPERATING COMPANY, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE, LLC, LEGACY HOSPICE OF NORTH ARKANSAS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-bain-capital-double-impact-fund-iii-l-p-2025-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3ad8210a-aa3b-4f28-b78e-2287d31010d1</id>
+    <title>Welltower OP LLC to acquire Fleming Farms (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3ad8210a-aa3b-4f28-b78e-2287d31010d1"/>
+    <updated>2026-12-03T15:13:01.209471+00:00</updated>
+    <summary>Effective 2026-12-15; Facilities: Fleming Farms; $18.71M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2027/CO2027-005%20Fleming%20Farms%2012.2.2026.pdf#page=1</summary>
   </entry>
   <entry>
     <id>urn:uuid:e465973f-babd-4732-adca-121ed69cc690</id>
@@ -49,17 +56,17 @@
   </entry>
   <entry>
     <id>urn:uuid:f6b76e49-e322-4a80-939a-155b8000b3f5</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires ALABAMA HOSPICE CARE OF JASPER from ALABAMA HEALTH CARE GROUP LLC (AL)</title>
+    <title>CORNERSTONE HEALTHCARE INC acquires ALABAMA HOSPICE CARE OF JASPER and 1 more from ALABAMA HEALTH CARE GROUP LLC (AL, TN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f6b76e49-e322-4a80-939a-155b8000b3f5"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-10-01; Facilities: ALABAMA HOSPICE CARE OF JASPER; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2025-10-01</summary>
+    <summary>Effective 2025-10-01; Facilities: ALABAMA HOSPICE CARE OF JASPER, BEACON HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2025-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:676ffffa-5d85-4f04-9a4b-79dcc0e00895</id>
-    <title>ACG ACQUISITION LLC acquires ACG HOSPICE and 14 more from LEGACY NATIONAL HOSPICE, LLC (AL, GA, LA, NC, OK, SC)</title>
+    <title>ACG ACQUISITION LLC acquires ACG HOSPICE and 4 more from LEGACY NATIONAL HOSPICE, LLC (AL, GA, LA, NC, OK, SC)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=676ffffa-5d85-4f04-9a4b-79dcc0e00895"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-07-25; Facilities: ACG HOSPICE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-07-25</summary>
+    <summary>Effective 2025-07-25; Facilities: ACG HOSPICE, ACG HOSPICE II, GEORGIA HOSPICE CARE, HANDS OF HOPE, HOSPICE OF THE CAROLINA FOOTHILLS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-07-25</summary>
   </entry>
   <entry>
     <id>urn:uuid:98536032-6722-49f6-8b82-8dcd1e37594e</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=de9e5304-5f22-4561-ac67-9737349c8c24"/>
     <updated>2026-09-30T16:06:40.131389+00:00</updated>
     <summary>Effective 2026-07-01; Facilities: Cloverdale Rehabilitation and Nursing Center; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-061%20Cloverdale%20Rehabilitation%20and%20Nursing%20Center%20071-N0003%20-%20CHOW%20App%205.27.2026.pdf#page=1</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c099fad3-55d5-4e9a-b02f-7ec4cc921e3f</id>
-    <title>Redmont Property acquires Arabella Health &amp; Wellness of Birmingham from Arabella Health &amp; Wellness of Bessemer (AL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c099fad3-55d5-4e9a-b02f-7ec4cc921e3f"/>
-    <updated>2026-09-30T16:06:40.037846+00:00</updated>
-    <summary>Effective 2026-03-31; Facilities: Arabella Health &amp; Wellness of Birmingham; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-047%20Complete%203.3.2026.pdf#page=1</summary>
   </entry>
 </feed>

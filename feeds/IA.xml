@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:8e7150c3-99c7-4822-87e1-80df5e3ba6cc</id>
     <title>Accura Healthcare of South Des Moines LLC acquires Via of South Des Moines (IA)</title>
@@ -165,6 +165,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aeb01a40-a2e1-4333-8061-9f03245562dd"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: ABOVE &amp; BEYOND HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-trinity-home-health-services-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b8b3dab-9846-4253-9bee-8242f2b027dd</id>
+    <title>CURO HEALTH SERVICES HOLDINGS, INC acquires HEARTLAND HOSPICE (ALBUQUERQUE) and 21 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (AZ, IA, IN, KS, MD, MO, NC, NE, NM, SC, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b8b3dab-9846-4253-9bee-8242f2b027dd"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (ALBUQUERQUE), HEARTLAND HOSPICE (BALTIMORE), HEARTLAND HOSPICE (BELTSVILLE), HEARTLAND HOSPICE (CHARLESTON), HEARTLAND HOSPICE (DAVENPORT); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-curo-health-services-holdings-inc-2023-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:da1082ae-9dcd-4b52-a950-2d55b4c264f3</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ab7c8d74-514a-4764-8c6f-2498554cbf1c"/>
     <updated>2026-09-22T15:57:24.604644+00:00</updated>
     <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165427&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:58b02d73-e393-4553-bf55-964fdc9a8af9</id>
-    <title>ACCURA HEALTHCARE OF NEW HAMPTON, LLC acquires a facility in IA from NEW HAMPTON CARE CENTER LLC (IA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=58b02d73-e393-4553-bf55-964fdc9a8af9"/>
-    <updated>2026-09-22T15:57:24.591918+00:00</updated>
-    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165302&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
   </entry>
 </feed>

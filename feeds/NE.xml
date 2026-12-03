@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NE"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NE.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NE</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <entry>
+    <id>urn:uuid:8cd8c8be-f7ad-4425-8367-95fc2b0a1c61</id>
+    <title>ACSK HOSPICE INC acquires ANGELS CARE HOSPICE OF MCCOOK from COMMUNITY HOSPITAL ASSOCIATION (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8cd8c8be-f7ad-4425-8367-95fc2b0a1c61"/>
+    <updated>2026-12-03T18:13:07.606676+00:00</updated>
+    <summary>Facilities: ANGELS CARE HOSPICE OF MCCOOK; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-acsk-hospice-inc-2026-10-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:3c64055c-59e6-4b25-bf10-8234cacda446</id>
     <title>AMEDISYS acquires Aseracare Hospice, An Amedisys Company (NE)</title>
@@ -88,6 +95,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=164cbc84-9902-47f9-a610-bedefb8ba952"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2024-10-10; Facilities: HOSPICE OF TABITHA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-eventide-nebraska-senior-living-llc-2024-10-10</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b8b3dab-9846-4253-9bee-8242f2b027dd</id>
+    <title>CURO HEALTH SERVICES HOLDINGS, INC acquires HEARTLAND HOSPICE (ALBUQUERQUE) and 21 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (AZ, IA, IN, KS, MD, MO, NC, NE, NM, SC, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b8b3dab-9846-4253-9bee-8242f2b027dd"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (ALBUQUERQUE), HEARTLAND HOSPICE (BALTIMORE), HEARTLAND HOSPICE (BELTSVILLE), HEARTLAND HOSPICE (CHARLESTON), HEARTLAND HOSPICE (DAVENPORT); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-curo-health-services-holdings-inc-2023-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:484c0149-9bf8-4b4e-8fc8-dadada411822</id>

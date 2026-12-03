@@ -4,24 +4,31 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:049228b8-49f2-43d8-aaf8-38b152a40a2d</id>
-    <title>Pending sale of Woodland Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <title>Sale of Woodland Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=049228b8-49f2-43d8-aaf8-38b152a40a2d"/>
     <updated>2026-12-03T15:12:48.592504+00:00</updated>
     <summary>Effective 2026-12-03; Facilities: Woodland Park Rehabilitation &amp; Healthcare Center LLC, Embassy of Woodland Park; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Woodland-Park-Rehabilitation-Healthcare-Center-LLC</summary>
   </entry>
   <entry>
+    <id>urn:uuid:be3d235c-7441-4bae-8ea1-236feb82e5d5</id>
+    <title>Sale of Huntingdon Park Rehabilitation &amp;  Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=be3d235c-7441-4bae-8ea1-236feb82e5d5"/>
+    <updated>2026-12-03T15:12:48.585780+00:00</updated>
+    <summary>Effective 2026-12-03; Facilities: Huntingdon Park Rehabilitation &amp;  Healthcare Center LLC, Embassy of Huntingdon Park; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Huntingdon-Park-Rehabilitation-Healthcare-Center-LLC</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:0db6eabb-9216-4e07-857e-3df3ea6ba936</id>
-    <title>Pending sale of Hillsdale Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <title>Sale of Hillsdale Park Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0db6eabb-9216-4e07-857e-3df3ea6ba936"/>
     <updated>2026-12-03T15:12:48.579179+00:00</updated>
     <summary>Effective 2026-12-03; Facilities: Hillsdale Park Rehabilitation &amp; Healthcare Center LLC, Embassy of Hillsdale Park; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Hillsdale-Park-Rehabilitation-Healthcare-Center-LLC</summary>
   </entry>
   <entry>
     <id>urn:uuid:ef3cf9ec-a4fd-4b05-868f-c6c612444266</id>
-    <title>Pending sale of Hearthside Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
+    <title>Sale of Hearthside Rehabilitation &amp; Healthcare Center LLC · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ef3cf9ec-a4fd-4b05-868f-c6c612444266"/>
     <updated>2026-12-03T15:12:48.572676+00:00</updated>
     <summary>Effective 2026-12-03; Facilities: Hearthside Rehabilitation &amp; Healthcare Center LLC, Embassy of Hearthside; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-03-2026-Hearthside-Rehabilitation-Healthcare-Center-LLC</summary>
@@ -111,13 +118,6 @@
     <summary>Effective 2018-08-01; Facilities: Susquehanna Home Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391513-2018-08-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c763b438-df7a-45c4-beb1-f1dc94d778f8</id>
-    <title>Sale of Lehigh Valley Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c763b438-df7a-45c4-beb1-f1dc94d778f8"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:302dd4ce-49f4-4533-80e2-8ab887267802</id>
     <title>Sale of Crozer Keystone Hospice · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=302dd4ce-49f4-4533-80e2-8ab887267802"/>
@@ -125,11 +125,11 @@
     <summary>Effective 2018-05-01; Facilities: Crozer Keystone Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391567-2018-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
-    <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
+    <id>urn:uuid:c763b438-df7a-45c4-beb1-f1dc94d778f8</id>
+    <title>Sale of Lehigh Valley Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c763b438-df7a-45c4-beb1-f1dc94d778f8"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
+    <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
@@ -144,6 +144,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
+    <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:12e53137-b7a9-4465-9a0d-6878f395bb48</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b28b086b-7e67-415d-b1cf-3e1a416e9da7"/>
     <updated>2026-11-11T13:40:54.662802+00:00</updated>
     <summary>Effective 2025-01-01; Facilities: EXTON POST ACUTE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=396144&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=EXTON+OPERATOR+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7c4757d1-2ee0-41d6-901e-88caad04dd91</id>
-    <title>ATHENS NURSING AND REHABILITATION CENTER — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7c4757d1-2ee0-41d6-901e-88caad04dd91"/>
-    <updated>2026-11-06T15:16:48.493424+00:00</updated>
-    <summary>Effective 2026-10-30; Facilities: ATHENS NURSING AND REHABILITATION CENTER; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
   </entry>
 </feed>

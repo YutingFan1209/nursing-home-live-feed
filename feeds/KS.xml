@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=KS"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/KS.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/KS</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <entry>
+    <id>urn:uuid:1780172e-89b0-4200-a3b0-f4061449ace6</id>
+    <title>PETERSON PARTNERS VII, LP acquires ENNOBLE CARE and 1 more from TRILOGY SEARCH PARTNERS 2, L.P (GA, KS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1780172e-89b0-4200-a3b0-f4061449ace6"/>
+    <updated>2026-12-03T18:13:07.606676+00:00</updated>
+    <summary>Effective 2026-01-09; Facilities: ENNOBLE CARE, ENNOBLE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-peterson-partners-vii-lp-2026-01-09</summary>
+  </entry>
   <entry>
     <id>urn:uuid:64f7bce3-3475-4255-aa59-64c6a1094d19</id>
     <title>VOP PPR LLC acquires The Piper from FSL KANSAS CITY TENANT, LLC (KS)</title>
@@ -118,18 +125,18 @@
     <summary>Effective 2025-07-01; Facilities: MIDAMERICA REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#owner-continental-medical-systems-llc-2025-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b5a0dcd0-2a45-4fb2-bd04-42f3a92d8dff</id>
-    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH from LUMICARE HOSPICE, LLC (KS)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b5a0dcd0-2a45-4fb2-bd04-42f3a92d8dff"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-traditions-health-llc-2024-01-05</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:b3320857-b749-4285-bd21-2ab03077d675</id>
     <title>INSPIRE HEALTHCARE LLC acquires FAITH HOSPICE from LARKSFIELD PLACE RETIREMENT COMMUNITIES, INC. (KS)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b3320857-b749-4285-bd21-2ab03077d675"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: FAITH HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-inspire-healthcare-llc-2023-10-02</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b5a0dcd0-2a45-4fb2-bd04-42f3a92d8dff</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH from LUMICARE HOSPICE, LLC (KS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b5a0dcd0-2a45-4fb2-bd04-42f3a92d8dff"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-traditions-health-llc-2024-01-05</summary>
   </entry>
   <entry>
     <id>urn:uuid:e6d4b390-3565-4bd7-9a05-46e5a198cb48</id>
@@ -153,11 +160,11 @@
     <summary>Effective 2024-07-01; Facilities: HOSPICE CARE OF VNA, HOSPICE CARE OF VNA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-midland-care-connection-inc-2024-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6524b4be-44e8-40a6-a883-855107397da0</id>
-    <title>PERA HCA HOLDCO LLC acquires KANSAS PALLIATIVE &amp; HOSPICE CARE (KS)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6524b4be-44e8-40a6-a883-855107397da0"/>
+    <id>urn:uuid:2b8b3dab-9846-4253-9bee-8242f2b027dd</id>
+    <title>CURO HEALTH SERVICES HOLDINGS, INC acquires HEARTLAND HOSPICE (ALBUQUERQUE) and 21 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (AZ, IA, IN, KS, MD, MO, NC, NE, NM, SC, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b8b3dab-9846-4253-9bee-8242f2b027dd"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2024-02-16; Facilities: KANSAS PALLIATIVE &amp; HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-pera-hca-holdco-llc-2024-02-16</summary>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (ALBUQUERQUE), HEARTLAND HOSPICE (BALTIMORE), HEARTLAND HOSPICE (BELTSVILLE), HEARTLAND HOSPICE (CHARLESTON), HEARTLAND HOSPICE (DAVENPORT); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-curo-health-services-holdings-inc-2023-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:aca1476a-e96c-4cb8-a7a3-c3c4aa164739</id>
@@ -200,13 +207,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d861efad-b017-40f6-8830-39279cafb1b4"/>
     <updated>2026-11-23T15:17:42.244773+00:00</updated>
     <summary>Effective 2026-03-23; Facilities: ELEVATE HOSPICE, LLC, ELEVATE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-elevate-hospice-holdings-llc-2026-03-23</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:591cb3c8-031a-4444-9666-0cf4de321b03</id>
-    <title>PERA HCA HOLDCO LLC acquires COLORADO PALLIATIVE &amp; HOSPICE CARE OF COLORADO SPRINGS LLC and 2 more from HOSPICE CARE OF AMERICA LLC (CO, KS)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=591cb3c8-031a-4444-9666-0cf4de321b03"/>
-    <updated>2026-11-23T15:17:38.012473+00:00</updated>
-    <summary>Effective 2025-12-31; Facilities: COLORADO PALLIATIVE &amp; HOSPICE CARE OF COLORADO SPRINGS LLC, COLORADO PALLIATIVE &amp; HOSPICE CARE LLC, KANSAS PALLIATIVE &amp; HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-pera-hca-holdco-llc-2025-12-31</summary>
   </entry>
   <entry>
     <id>urn:uuid:a7caee1d-1981-4fda-950e-59d7e00e00a5</id>

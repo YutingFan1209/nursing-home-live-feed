@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=VA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/VA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/VA</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:5c0bb7b9-33b9-43ce-8b74-153059b89b7c</id>
     <title>GBHHC HOLDING CORPORATION acquires Traditions Health and 4 more (IL, NE, OH, TX, VA)</title>
@@ -69,18 +69,18 @@
     <summary>Effective 2017-01-01; Facilities: Wythe Hospice Of Swva; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491521-2017-01-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2328277c-7be7-457f-8b26-6add09d8490e</id>
-    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2328277c-7be7-457f-8b26-6add09d8490e"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491610-2016-07-30</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:25a310b7-f699-499d-897c-66d992d28d4f</id>
     <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25a310b7-f699-499d-897c-66d992d28d4f"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491621-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2328277c-7be7-457f-8b26-6add09d8490e</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2328277c-7be7-457f-8b26-6add09d8490e"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-491610-2016-07-30</summary>
   </entry>
   <entry>
     <id>urn:uuid:7da09afb-a781-48ee-8736-34cec15b1d97</id>
@@ -151,6 +151,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ffc51590-5ecd-48b8-9355-fb5de925a0ac"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2024-01-31; Facilities: ULTRA HEALTH HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-richlands-home-care-inc-2024-01-31</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b8b3dab-9846-4253-9bee-8242f2b027dd</id>
+    <title>CURO HEALTH SERVICES HOLDINGS, INC acquires HEARTLAND HOSPICE (ALBUQUERQUE) and 21 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (AZ, IA, IN, KS, MD, MO, NC, NE, NM, SC, VA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b8b3dab-9846-4253-9bee-8242f2b027dd"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (ALBUQUERQUE), HEARTLAND HOSPICE (BALTIMORE), HEARTLAND HOSPICE (BELTSVILLE), HEARTLAND HOSPICE (CHARLESTON), HEARTLAND HOSPICE (DAVENPORT); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-curo-health-services-holdings-inc-2023-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:da948b5a-6f55-4eff-93d6-4ff2a2a8a1b5</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4879db77-3465-46ee-b7c7-ef51c72ca914"/>
     <updated>2026-09-22T15:57:25.896804+00:00</updated>
     <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495348&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b1ed0627-7510-4a12-8ece-bca50fbf2281</id>
-    <title>4355 PHEASANT RIDGE ROAD OPCO LLC acquires a facility in VA from PHEASANT RIDGE FACILITY OPERATIONS, LLC (VA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b1ed0627-7510-4a12-8ece-bca50fbf2281"/>
-    <updated>2026-09-22T15:57:25.819795+00:00</updated>
-    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=495325&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
   </entry>
 </feed>

@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NV"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NV.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NV</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:749d46e0-5fc0-45d1-a949-0c6219ef6226</id>
     <title>THE PENNANT GROUP INC acquires Peaceful Heart Hospice and 1 more (CA, NV)</title>
@@ -168,10 +168,10 @@
   </entry>
   <entry>
     <id>urn:uuid:66fe08a3-a421-45aa-a9c0-1f1d25e50b58</id>
-    <title>LIFECARE HAVEN HOLDINGS LLC acquires INFINITY HOSPICE CARE and 1 more from NEVADA HOSPICE &amp; PALLIATIVE CARE, INC. (AZ, NV)</title>
+    <title>LIFECARE HAVEN HOLDINGS LLC acquires INFINITY HOSPICE CARE from NEVADA HOSPICE &amp; PALLIATIVE CARE, INC. (AZ, NV)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=66fe08a3-a421-45aa-a9c0-1f1d25e50b58"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-10-28; Facilities: INFINITY HOSPICE CARE, INFINITY HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-lifecare-haven-holdings-llc-2025-10-28</summary>
+    <summary>Effective 2025-10-28; Facilities: INFINITY HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-lifecare-haven-holdings-llc-2025-10-28</summary>
   </entry>
   <entry>
     <id>urn:uuid:d0aa6d43-995f-4075-9404-684bef4e4bca</id>
@@ -221,6 +221,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5ba11d88-fc1b-43fd-abe6-a0cf4b03640d"/>
     <updated>2026-11-23T15:17:41.495330+00:00</updated>
     <summary>Effective 2026-03-06; Facilities: BRISTOL HOSPICE - LAS VEGAS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-bristol-hospice-l-l-c-2026-03-06</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7bcfec56-5d70-4646-8254-3c874e7b11a2</id>
+    <title>ASPEN HEALTHCARE MIDCO HOLDINGS LLC acquires ASPEN HOME HEALTH AND HOSPICE and 4 more from LIAHONA INC (AZ, CA, ID, NV, TX, UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7bcfec56-5d70-4646-8254-3c874e7b11a2"/>
+    <updated>2026-11-23T15:17:37.675563+00:00</updated>
+    <summary>Effective 2025-12-15; Facilities: ASPEN HOME HEALTH AND HOSPICE, ASPEN HOSPICE, ASPEN HOSPICE AND PALLIATIVE CARE, UTAH HOME HEALTH AND HOSPICE LLC, WEST COAST HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-aspen-healthcare-midco-holdings-llc-2025-12-15</summary>
   </entry>
   <entry>
     <id>urn:uuid:0c938541-0c30-4587-b38a-40c1ff8144b2</id>

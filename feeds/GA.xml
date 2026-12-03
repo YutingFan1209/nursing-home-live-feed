@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=GA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/GA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/GA</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
+  <entry>
+    <id>urn:uuid:1780172e-89b0-4200-a3b0-f4061449ace6</id>
+    <title>PETERSON PARTNERS VII, LP acquires ENNOBLE CARE and 1 more from TRILOGY SEARCH PARTNERS 2, L.P (GA, KS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1780172e-89b0-4200-a3b0-f4061449ace6"/>
+    <updated>2026-12-03T18:13:07.606676+00:00</updated>
+    <summary>Effective 2026-01-09; Facilities: ENNOBLE CARE, ENNOBLE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-peterson-partners-vii-lp-2026-01-09</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b4ad4a0a-6290-46eb-9a1c-bbf75cfcc92c</id>
     <title>Sale of Palladium Hospice And Palliative Care · Buyer not disclosed (GA)</title>
@@ -27,18 +34,18 @@
     <summary>Effective 2017-07-01; Facilities: Inspiring Hospice Partners Of Georgia; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-111782-2017-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:41db26db-7022-4d57-9056-e0792c0e5834</id>
-    <title>FC COMPASSUS LLC acquires Compassus - Phoenix and 2 more (AZ, GA, OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=41db26db-7022-4d57-9056-e0792c0e5834"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-01-01; Facilities: Compassus - Phoenix, Compassus Hospice And Palliative Care-Macon, Compassus - Western Ohio; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031555-2017-01-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:76ebde8f-9d4a-45a5-89af-427d100b341c</id>
     <title>COMPASSUS acquires Compassus Hospice And Palliative Care-Atlanta (GA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76ebde8f-9d4a-45a5-89af-427d100b341c"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2017-01-01; Facilities: Compassus Hospice And Palliative Care-Atlanta; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-111639-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:41db26db-7022-4d57-9056-e0792c0e5834</id>
+    <title>FC COMPASSUS LLC acquires Compassus - Phoenix and 2 more (AZ, GA, OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=41db26db-7022-4d57-9056-e0792c0e5834"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Compassus - Phoenix, Compassus Hospice And Palliative Care-Macon, Compassus - Western Ohio; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031555-2017-01-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:fcb7f430-3d79-4b16-b114-373258d4fa3a</id>
@@ -97,18 +104,18 @@
     <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
   </entry>
   <entry>
-    <id>urn:uuid:55323630-7272-41e7-894f-5fd3453b80f6</id>
-    <title>LIFECARE HOME HEALTH PARTNERS LLC acquires TRADITIONS HEALTH and 2 more from TRADITIONS HEALTH, LLC (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55323630-7272-41e7-894f-5fd3453b80f6"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH, TRADITIONS HEALTH, HOMESTEAD HOSPICE OF SOUTH GEORGIA, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lifecare-home-health-partners-llc-2025-12-03</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:ba54b33b-1d17-4c2e-8b84-355bcbfbeb1b</id>
     <title>LIFECARE INTERMEDIATE II LLC acquires TRADITIONS HEALTH from TRADITIONS HEALTH, LLC (GA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ba54b33b-1d17-4c2e-8b84-355bcbfbeb1b"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lifecare-intermediate-ii-llc-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:55323630-7272-41e7-894f-5fd3453b80f6</id>
+    <title>LIFECARE HOME HEALTH PARTNERS LLC acquires TRADITIONS HEALTH and 2 more from TRADITIONS HEALTH, LLC (GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55323630-7272-41e7-894f-5fd3453b80f6"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH, TRADITIONS HEALTH, HOMESTEAD HOSPICE OF SOUTH GEORGIA, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lifecare-home-health-partners-llc-2025-12-03</summary>
   </entry>
   <entry>
     <id>urn:uuid:baa0b92f-abd0-4395-a033-f6ac40491370</id>
@@ -146,18 +153,18 @@
     <summary>Facilities: ARCUTRUS HOSPICE &amp; PALLIATIVE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-ahs-ga-operations-llc-2025-04-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b46b4b8a-16ef-4401-becc-64e9121906ac</id>
-    <title>BLUE SUMMIT HOSPICE AND PALLIATIVE CARE, INC acquires a facility in GA from THE AGING GROUP LLC (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b46b4b8a-16ef-4401-becc-64e9121906ac"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: BLUE SUMMIT HOSPICE AND PALLIATIVE CARE, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-blue-summit-hospice-and-palliative-care-inc-2023-07-17</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:300f39a6-5019-4a04-ae11-36503e4a6332</id>
     <title>PROHEALTH HOME HEALTH &amp; HOSPICE, LLC acquires a facility in GA from ULTRA CARE HOSPICE LLC (GA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=300f39a6-5019-4a04-ae11-36503e4a6332"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: PROHEALTH HOSPICE-GEORGIA LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-prohealth-home-health-hospice-llc-2024-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b46b4b8a-16ef-4401-becc-64e9121906ac</id>
+    <title>BLUE SUMMIT HOSPICE AND PALLIATIVE CARE, INC acquires a facility in GA from THE AGING GROUP LLC (GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b46b4b8a-16ef-4401-becc-64e9121906ac"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: BLUE SUMMIT HOSPICE AND PALLIATIVE CARE, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-blue-summit-hospice-and-palliative-care-inc-2023-07-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:07a879ba-cffa-4812-beaf-bb6e491dfd5a</id>
@@ -175,10 +182,10 @@
   </entry>
   <entry>
     <id>urn:uuid:676ffffa-5d85-4f04-9a4b-79dcc0e00895</id>
-    <title>ACG ACQUISITION LLC acquires ACG HOSPICE and 14 more from LEGACY NATIONAL HOSPICE, LLC (AL, GA, LA, NC, OK, SC)</title>
+    <title>ACG ACQUISITION LLC acquires ACG HOSPICE and 4 more from LEGACY NATIONAL HOSPICE, LLC (AL, GA, LA, NC, OK, SC)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=676ffffa-5d85-4f04-9a4b-79dcc0e00895"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-07-25; Facilities: ACG HOSPICE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-07-25</summary>
+    <summary>Effective 2025-07-25; Facilities: ACG HOSPICE, ACG HOSPICE II, GEORGIA HOSPICE CARE, HANDS OF HOPE, HOSPICE OF THE CAROLINA FOOTHILLS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-07-25</summary>
   </entry>
   <entry>
     <id>urn:uuid:cf3aff3b-e64f-4d64-83b2-6fd46d5dcf0c</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=98161641-0cc4-49b0-b921-c45f14c83edc"/>
     <updated>2026-10-19T21:19:58.135695+00:00</updated>
     <summary>Effective 2025-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=115545&amp;filter%5BEFFECTIVE+DATE%5D=2025-11-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:02d63d3d-d80e-449d-a2c1-7ad646d2120a</id>
-    <title>BLOSSOM HEALTHCARE LLC acquires a facility in GA from MACON OPERATING LLC (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=02d63d3d-d80e-449d-a2c1-7ad646d2120a"/>
-    <updated>2026-10-19T21:19:57.871502+00:00</updated>
-    <summary>Effective 2025-12-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=115636&amp;filter%5BEFFECTIVE+DATE%5D=2025-12-01</summary>
   </entry>
 </feed>

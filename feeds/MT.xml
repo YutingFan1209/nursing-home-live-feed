@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MT"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MT.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MT</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:e4792389-ea59-47d2-96d9-bbe1c224828e</id>
     <title>ENHABIT INC acquires Encompass Health Hospice and 1 more (MT, WY)</title>
@@ -56,10 +56,10 @@
   </entry>
   <entry>
     <id>urn:uuid:23a8e228-e063-49c7-90a5-63fd10c10c0a</id>
-    <title>STILLWATER HOSPICE HOLDINGS LLC acquires STILLWATER HOSPICE and 1 more (MT, SD)</title>
+    <title>STILLWATER HOSPICE HOLDINGS LLC acquires STILLWATER HOSPICE and 2 more (MT, SD, WY)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23a8e228-e063-49c7-90a5-63fd10c10c0a"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2023-12-27; Facilities: STILLWATER HOSPICE, STILLWATER HOSPICE OF SOUTH DAKOTA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-stillwater-hospice-holdings-llc-2023-12-27</summary>
+    <summary>Effective 2023-12-27; Facilities: STILLWATER HOSPICE, STILLWATER HOSPICE OF NORTHERN WYOMING LLC, STILLWATER HOSPICE OF SOUTH DAKOTA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-stillwater-hospice-holdings-llc-2023-12-27</summary>
   </entry>
   <entry>
     <id>urn:uuid:14a54bb5-3c75-4db0-b4ea-2ab8f567bda1</id>

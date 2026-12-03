@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OK"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:0c0e1c30-f11d-402a-826b-50c47f19e838</id>
     <title>Sale of Traditions Health Of Elk City · Buyer not disclosed (OK)</title>
@@ -118,18 +118,18 @@
     <summary>Effective 2016-12-11; Facilities: Faith Hospice Of Sw Oklahoma; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371587-2016-12-11</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3266645b-ac34-4fb9-8af6-6d0b673bc710</id>
-    <title>Sale of Carter Healthcare Hospice Of East Oklahoma, Llc · Buyer not disclosed (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3266645b-ac34-4fb9-8af6-6d0b673bc710"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-11-01; Facilities: Carter Healthcare Hospice Of East Oklahoma, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371616-2016-11-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:a62b2864-6db6-41f8-83cc-32e9c12aa517</id>
     <title>Sale of Carter Healthcare Hospice Of Northeast Oklahoma, L · Buyer not disclosed (OK)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a62b2864-6db6-41f8-83cc-32e9c12aa517"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-11-01; Facilities: Carter Healthcare Hospice Of Northeast Oklahoma, L; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371580-2016-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3266645b-ac34-4fb9-8af6-6d0b673bc710</id>
+    <title>Sale of Carter Healthcare Hospice Of East Oklahoma, Llc · Buyer not disclosed (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3266645b-ac34-4fb9-8af6-6d0b673bc710"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-11-01; Facilities: Carter Healthcare Hospice Of East Oklahoma, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371616-2016-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:09f3f17c-1cf6-4b86-8189-53bd1d46877a</id>
@@ -224,10 +224,10 @@
   </entry>
   <entry>
     <id>urn:uuid:676ffffa-5d85-4f04-9a4b-79dcc0e00895</id>
-    <title>ACG ACQUISITION LLC acquires ACG HOSPICE and 14 more from LEGACY NATIONAL HOSPICE, LLC (AL, GA, LA, NC, OK, SC)</title>
+    <title>ACG ACQUISITION LLC acquires ACG HOSPICE and 4 more from LEGACY NATIONAL HOSPICE, LLC (AL, GA, LA, NC, OK, SC)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=676ffffa-5d85-4f04-9a4b-79dcc0e00895"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-07-25; Facilities: ACG HOSPICE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE, GEORGIA HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-07-25</summary>
+    <summary>Effective 2025-07-25; Facilities: ACG HOSPICE, ACG HOSPICE II, GEORGIA HOSPICE CARE, HANDS OF HOPE, HOSPICE OF THE CAROLINA FOOTHILLS; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-07-25</summary>
   </entry>
   <entry>
     <id>urn:uuid:7975cdfb-2937-4d4a-bb02-5586a87fd514</id>

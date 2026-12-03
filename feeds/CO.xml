@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CO"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CO.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CO</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:2f2f0ac9-9c3f-4e19-a74f-4aab3449ef7e</id>
     <title>LHC GROUP, INC acquires At Home Hospice (CO)</title>
@@ -119,10 +119,10 @@
   </entry>
   <entry>
     <id>urn:uuid:c7c4b032-428e-43ae-9b2b-08b81fe5b737</id>
-    <title>CHI NATIONAL SERVICES LLC acquires HOSPICE MERCY from COMMONSPIRIT HEALTH (CO)</title>
+    <title>CHI NATIONAL SERVICES LLC acquires HOME HOSPICE DENVER and 1 more from COMMONSPIRIT HEALTH (CO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c7c4b032-428e-43ae-9b2b-08b81fe5b737"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-10-01; Facilities: HOSPICE MERCY; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-chi-national-services-llc-2025-10-01</summary>
+    <summary>Effective 2025-10-01; Facilities: HOME HOSPICE DENVER, HOSPICE MERCY; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-chi-national-services-llc-2025-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:818c4292-cb6a-4a85-bacf-06e13b1272fe</id>
@@ -207,13 +207,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=776f3a85-8251-42c1-951b-793a87b342c7"/>
     <updated>2026-11-23T15:17:38.668739+00:00</updated>
     <summary>Effective 2026-01-01; Facilities: ADVENTHEALTH HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-adventist-health-system-sunbelt-healthcare-corporation-2026-01-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:591cb3c8-031a-4444-9666-0cf4de321b03</id>
-    <title>PERA HCA HOLDCO LLC acquires COLORADO PALLIATIVE &amp; HOSPICE CARE OF COLORADO SPRINGS LLC and 2 more from HOSPICE CARE OF AMERICA LLC (CO, KS)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=591cb3c8-031a-4444-9666-0cf4de321b03"/>
-    <updated>2026-11-23T15:17:38.012473+00:00</updated>
-    <summary>Effective 2025-12-31; Facilities: COLORADO PALLIATIVE &amp; HOSPICE CARE OF COLORADO SPRINGS LLC, COLORADO PALLIATIVE &amp; HOSPICE CARE LLC, KANSAS PALLIATIVE &amp; HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-pera-hca-holdco-llc-2025-12-31</summary>
   </entry>
   <entry>
     <id>urn:uuid:9aa159b3-bf7c-4dff-a099-bccc9043ccd2</id>
@@ -354,5 +347,12 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=00d9094e-fb42-42d4-80ad-c33616b7fab1"/>
     <updated>2026-10-21T19:29:57.671100+00:00</updated>
     <summary>Effective 2026-09-01; Facilities: FRANKLIN PARK HEALTH AND REHAB LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f0874fee-9312-4885-b6ed-3a664865aea7</id>
+    <title>GRANDVIEW ESTATES LLC — UCC-1 financing (CO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0874fee-9312-4885-b6ed-3a664865aea7"/>
+    <updated>2026-10-21T19:29:57.051076+00:00</updated>
+    <summary>Effective 2026-09-01; Facilities: GRANDVIEW ESTATES LLC; Source: State UCC-1 Filings; Source link: https://www.coloradosos.gov/ucc/pages/home.xhtml</summary>
   </entry>
 </feed>

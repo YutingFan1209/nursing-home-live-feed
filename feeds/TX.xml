@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TX"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX</id>
-  <updated>2026-12-03T17:39:15.555192+00:00</updated>
+  <updated>2026-12-03T20:14:55.213160+00:00</updated>
   <entry>
     <id>urn:uuid:b727dbbe-4fc4-4131-a035-4b4e47d37909</id>
     <title>SENIOR CARE CENTER MANAGEMENT, LLC acquires Pecan Bayou Nursing and Rehabilitation from Winnie Stowell Hospital District (TX)</title>
@@ -111,18 +111,18 @@
     <summary>Effective 2019-11-10; Facilities: Moments Hospice &amp; Palliative Care Inc.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741775-2019-11-10</summary>
   </entry>
   <entry>
-    <id>urn:uuid:27c0228f-826e-4831-a71a-abadedb0b639</id>
-    <title>CARE INVESTOR HOLDINGS, LLC acquires Altus Hospice and 1 more (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=27c0228f-826e-4831-a71a-abadedb0b639"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-10-25; Facilities: Altus Hospice, Altus Hospice Of San Antonio Lp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671714-2019-10-25</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:115a095e-dac4-4412-9c88-02ef7723d518</id>
     <title>CARE HOSPICE ACQUISITION, INC. acquires Altus Hospice and 3 more (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=115a095e-dac4-4412-9c88-02ef7723d518"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2019-10-25; Facilities: Altus Hospice, Altus Hospice, Altus Hospice, Altus Hospice Of Corpus Christi Lp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671562-2019-10-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:27c0228f-826e-4831-a71a-abadedb0b639</id>
+    <title>CARE INVESTOR HOLDINGS, LLC acquires Altus Hospice and 1 more (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=27c0228f-826e-4831-a71a-abadedb0b639"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-10-25; Facilities: Altus Hospice, Altus Hospice Of San Antonio Lp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671714-2019-10-25</summary>
   </entry>
   <entry>
     <id>urn:uuid:a2d3bf43-0885-4776-bc87-c2d2345cd363</id>
@@ -300,18 +300,18 @@
     <summary>Effective 2017-06-12; Facilities: Traditions Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671686-2017-06-12</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1841a931-363a-4b85-8c2d-bc31ad710d3f</id>
-    <title>Sale of Ally Palliative And Hospice Care Inc · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1841a931-363a-4b85-8c2d-bc31ad710d3f"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-06-07; Facilities: Ally Palliative And Hospice Care Inc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741655-2017-06-07</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:23ebfe5c-48a7-407c-ae88-38ec1d9aa420</id>
     <title>Sale of Heavenly Hospice · Buyer not disclosed (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23ebfe5c-48a7-407c-ae88-38ec1d9aa420"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2017-06-07; Facilities: Heavenly Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671640-2017-06-07</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1841a931-363a-4b85-8c2d-bc31ad710d3f</id>
+    <title>Sale of Ally Palliative And Hospice Care Inc · Buyer not disclosed (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1841a931-363a-4b85-8c2d-bc31ad710d3f"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-06-07; Facilities: Ally Palliative And Hospice Care Inc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741655-2017-06-07</summary>
   </entry>
   <entry>
     <id>urn:uuid:1d315d57-05ae-4d32-9221-2457d3469889</id>
@@ -328,18 +328,18 @@
     <summary>Effective 2017-03-31; Facilities: Ultimate Plus Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741614-2017-03-31</summary>
   </entry>
   <entry>
-    <id>urn:uuid:12b68911-d1bf-4ce4-a535-0198664f3baf</id>
-    <title>Sale of American Home Health &amp; Hospice · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=12b68911-d1bf-4ce4-a535-0198664f3baf"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-03-16; Facilities: American Home Health &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-451660-2017-03-16</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:1076d5c9-668c-4d1f-b7f4-b702311bc135</id>
     <title>ELIZABETH COON-NGUYEN MD PLLC acquires Blue Star Hospice, Inc. (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1076d5c9-668c-4d1f-b7f4-b702311bc135"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2017-03-16; Facilities: Blue Star Hospice, Inc.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741560-2017-03-16</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:12b68911-d1bf-4ce4-a535-0198664f3baf</id>
+    <title>Sale of American Home Health &amp; Hospice · Buyer not disclosed (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=12b68911-d1bf-4ce4-a535-0198664f3baf"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-03-16; Facilities: American Home Health &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-451660-2017-03-16</summary>
   </entry>
   <entry>
     <id>urn:uuid:4e974352-2e82-4853-9eae-ce8832498ee8</id>
