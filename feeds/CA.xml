@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
-  <updated>2026-12-04T15:55:09.806867+00:00</updated>
+  <updated>2026-12-04T16:04:41.948706+00:00</updated>
   <entry>
     <id>urn:uuid:b72b20e7-b1eb-47ed-b0f5-5d4100fd3e84</id>
     <title>Sale of GOLDEN EAGLE HOME HEALTH to an individual owner (CA)</title>
@@ -125,18 +125,18 @@
     <summary>Effective 2026-02-26; Facilities: SANO VITA HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757099-2026-02-26</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7c7c28dc-b7ba-4ce0-bc1b-3457c78176fe</id>
-    <title>Sale of DEDICATED HOME HEALTH CARE INC to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7c7c28dc-b7ba-4ce0-bc1b-3457c78176fe"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-02-17; Facilities: DEDICATED HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757122-2026-02-17</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:2f862d8e-16bf-4168-8fa4-ed2a8256b3b4</id>
     <title>Sale of HEPIUS HOME HEALTH CARE GROUP to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2f862d8e-16bf-4168-8fa4-ed2a8256b3b4"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-02-17; Facilities: HEPIUS HOME HEALTH CARE GROUP; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-753102-2026-02-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7c7c28dc-b7ba-4ce0-bc1b-3457c78176fe</id>
+    <title>Sale of DEDICATED HOME HEALTH CARE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7c7c28dc-b7ba-4ce0-bc1b-3457c78176fe"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-17; Facilities: DEDICATED HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757122-2026-02-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:8c3663b0-46d3-44d3-b459-6976aef47966</id>

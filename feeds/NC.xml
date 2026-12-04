@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NC"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC</id>
-  <updated>2026-12-04T15:55:09.806867+00:00</updated>
+  <updated>2026-12-04T16:04:41.948706+00:00</updated>
+  <entry>
+    <id>urn:uuid:da51234e-dbe0-483d-a28a-7044f59ced9f</id>
+    <title>Control change at Salemtowne (LifeSpire of Virginia) (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=da51234e-dbe0-483d-a28a-7044f59ced9f"/>
+    <updated>2026-12-04T15:03:03.205615+00:00</updated>
+    <summary>Facilities: Salemtowne; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.bizjournals.com/triad/news/2026/12/03/salemtowne-lifespire-affiliation-agreement-wsnc.html</summary>
+  </entry>
   <entry>
     <id>urn:uuid:9b2184ea-4e61-421d-ba4c-fd3af6744b86</id>
     <title>ADORATION HOME HEALTH CARE LLC acquires ADORATION HOME HEALTH from MARTIN TYRRELL WASHINGTON DISTRICT HEALTH DEPARTMENT (NC)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46006941-820a-4441-a63e-34e06e841124"/>
     <updated>2026-09-22T15:57:26.242510+00:00</updated>
     <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345089&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1a8634e8-0535-460e-a86f-ed174f07f2b4</id>
-    <title>WARSAW OPCO LLC acquires a facility in NC from RBM OPCO OF WARSAW LLC (NC)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1a8634e8-0535-460e-a86f-ed174f07f2b4"/>
-    <updated>2026-09-22T15:57:26.110319+00:00</updated>
-    <summary>Effective 2025-07-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345252&amp;filter%5BEFFECTIVE+DATE%5D=2025-07-01</summary>
   </entry>
 </feed>
