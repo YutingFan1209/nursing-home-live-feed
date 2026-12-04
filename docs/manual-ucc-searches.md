@@ -67,6 +67,9 @@ Second run 2026-12-03 (cutoff 10/14, portal current through 11/15): 52 filings, 
 new; debtors read from `/ucc-browse/details/<filing #>` (Debtor tab), 4 s apart
 because the site refuses after ~30 quick loads. Noble Care's Angola, Waldron and
 Northwest homes (Merchants Bank) were added; hospital-licensee filings were dismissed.
+2026-12-04: portal still current through 11/15, so only Omega (whose page never
+loaded on 12-03) was searched: no Omega Healthcare filings in Indiana (only Omega
+Funding Solutions, CA, and Omega Highwall Mining, VA). Next cutoff stays 20261115.
 
 ## Arizona coverage lag (2026-11-11)
 

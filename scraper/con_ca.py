@@ -22,6 +22,8 @@ that fail both are returned as skipped so their PDFs aren't fetched again.
 Since 2026-11-24 hospice and inpatient rehab hospital notices are kept too
 (OHCA's rules list hospices among covered facilities), by the same row/PDF
 test with _PAC_RE. None of the 42 notices skipped before then was one.
+Home health agencies since 2026-12-04 (Tyler: home health with hospice); none
+of the 43 skipped notices was one (a mobile X-ray notice names it 3 times).
 """
 
 import io
@@ -53,8 +55,8 @@ _SNF_RE = re.compile(
     r"|convalescent|rehab(?:ilitation)? (?:&|and )?(?:health ?care )?cent",
     re.I,
 )
-# Hospice / inpatient rehab hospital deals (the site's hospice and rehab types)
-_PAC_RE = re.compile(r"\bhospices?\b|inpatient rehab|rehabilitation hospital|\bIRFs?\b", re.I)
+# Hospice / home health / inpatient rehab hospital deals (the site's PAC types)
+_PAC_RE = re.compile(r"\bhospices?\b|home[- ]health|inpatient rehab|rehabilitation hospital|\bIRFs?\b", re.I)
 
 
 def _get(url: str, timeout: int = 60):
@@ -129,7 +131,7 @@ def fetch_con_ca_notices(is_known) -> tuple[list[dict], list[dict]]:
             content = _get(url, timeout=120).content
             if not row_snf and _pdf_snf_hits(content) < MIN_PDF_SNF_HITS:
                 skipped.append({**base, "raw_text": n["description"],
-                                "skip_reason": "CA OHCA: not a skilled nursing, hospice or rehab hospital transaction"})
+                                "skip_reason": "CA OHCA: not a skilled nursing, hospice, home health or rehab hospital transaction"})
                 continue
             text, _ = pdf_text(content, MAX_PDF_PAGES, n["parties"][:80])
         except Exception as e:
@@ -145,7 +147,7 @@ def fetch_con_ca_notices(is_known) -> tuple[list[dict], list[dict]]:
                 f"transaction notice, submitted {n['submitted'] or 'date not stated'}. OHCA "
                 f"requires these at least 90 days before closing, so this is a pending "
                 f"transaction, i.e. current news. Report it as ONE deal covering every "
-                f"skilled nursing facility, hospice and inpatient rehabilitation hospital "
+                f"skilled nursing facility, hospice, home health agency and inpatient rehabilitation hospital "
                 f"named, with acquisition_date = the expected closing date if stated, else "
                 f"null. Ignore other facilities (acute hospitals, clinics, labs).\n\n"
                 f"Parties: {n['parties']}\nTransaction: {n['description']}\n"
@@ -155,5 +157,5 @@ def fetch_con_ca_notices(is_known) -> tuple[list[dict], list[dict]]:
             ),
         })
 
-    logger.info(f"CA OHCA: {len(notices)} notices listed, {len(articles)} new SNF/hospice/rehab, {len(skipped)} skipped")
+    logger.info(f"CA OHCA: {len(notices)} notices listed, {len(articles)} new SNF/hospice/home health/rehab, {len(skipped)} skipped")
     return articles, skipped
