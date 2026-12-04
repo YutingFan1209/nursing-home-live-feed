@@ -250,7 +250,7 @@ _SENIOR_RE = re.compile(
     r"|\bCCRC\b|continuing care retirement|life plan|retirement communit|\bunits?\b", re.I)
 _HOSPITAL_RE = re.compile(r"\bhospital\b|\bmedical center\b", re.I)
 # Hospice and inpatient rehab hospitals are in scope since 2026-11-23 (first
-# version; outpatient therapy was a question for Tyler)
+# version; outpatient therapy was a question for the reviewer)
 _HOSPICE_RE = re.compile(r"\bhospices?\b", re.I)
 _REHAB_RE = re.compile(r"inpatient rehab|\bIRFs?\b|rehab(ilitation)? hospital", re.I)
 _AL_ONLY_FILING_RE = re.compile(r"assisted living|memory care|\bSCALF\b|\bALF\b|specialty care", re.I)
@@ -271,10 +271,10 @@ _MODEL_FACILITY_TYPE = {"cms_hospice_owner_change": "hospice", "cms_rehab_owner_
                         "con_hospice_licence": "hospice", "con_al_licence": "assisted_living"}
 
 # home_health joins hospice and outpatient_rehab (therapy clinic chains) is its
-# own type, apart from inpatient "rehab" (Tyler, 2026-12-03). outpatient_rehab
+# own type, apart from inpatient "rehab" (reviewer, 2026-12-03). outpatient_rehab
 # has no source yet: the type and filter exist, records come later.
 # LTACHs (long-term acute care hospitals) are intentionally out, no type,
-# pending a decision (Tyler, 2026-12-03).
+# pending a decision (reviewer, 2026-12-03).
 FACILITY_TYPES = ("skilled_nursing", "assisted_living", "hospice", "home_health", "rehab", "outpatient_rehab",
                   "senior_living", "hospital", "non_us", "unknown")
 # What the site shows; the rest is left out of the export

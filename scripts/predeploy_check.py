@@ -18,7 +18,8 @@ import sys
 import urllib.request
 from collections import Counter
 
-sys.path.insert(0, "/Users/kitty/Projects/nursing-home-live-feed")
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline.deal_labels import CONSUMER_LENDER_RE
 from pipeline.ucc_category import is_person
 from scripts.consistency_check import issues, load_exceptions, load_export, unexcused

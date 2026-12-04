@@ -20,7 +20,8 @@ import json
 import sys
 from datetime import date
 
-sys.path.insert(0, "/Users/kitty/Projects/nursing-home-live-feed")
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import psycopg2
 import psycopg2.extras
 
@@ -29,7 +30,7 @@ from config import get_config
 from pipeline.extractor import extract_deals
 from scraper.rss import fetch_article, looks_like_snippet
 
-ROOT = "/Users/kitty/Projects/nursing-home-live-feed/data"
+ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
 _NEWS_ARTICLES = """
     SELECT DISTINCT a.id, a.url, a.title, a.published_at, a.raw_text, a.source_id

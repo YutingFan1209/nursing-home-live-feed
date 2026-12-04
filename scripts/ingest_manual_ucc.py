@@ -22,7 +22,8 @@ import csv
 import sys
 from datetime import datetime
 
-sys.path.insert(0, "/Users/kitty/Projects/nursing-home-live-feed")
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import psycopg2
 import psycopg2.extras
 from config import get_config

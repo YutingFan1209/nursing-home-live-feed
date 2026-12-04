@@ -41,7 +41,7 @@ other way: the exact legal-name rule is now in `matcher/ownership.py` (see "Hold
   matcher couldn't (operator names are often PE personnel, not legal entities);
   date math and grounding stay deterministic.
 - **"I can't tell" is a first-class answer** (`unresolved`): the feed's readers
-  are scholars and senators, so accuracy beats volume (Tyler's call).
+  are scholars and senators, so accuracy beats volume (the reviewer's call).
 - **Read-only DB connection** (`set_session(readonly=True)`); the agent cannot write.
 - **Null timing != refinancing**: CMS owner data lags sales by months, so absence
   of an owner change is not evidence of a refinancing.

@@ -1,7 +1,7 @@
 """
 Acquisition financing vs refinancing for UCC deals, and repeats of one loan.
 
-Tyler's call (2026-10-09, docs/tyler-questions.md): keep refinancing UCC
+The reviewer's call (2026-10-09): keep refinancing UCC
 filings but show them as their own category, and don't show the same loan
 twice. Derived when deals.json is written (scripts/export_deals.py), so
 nothing is stored and the rules can be retuned freely.
@@ -21,7 +21,7 @@ Category of a UCC-1 against a company debtor:
     FL 2025): an incoming operator taking security from the outgoing one,
     a sale signal. Unless CMS already shows the sale (acquisition_financing).
 Filings against a person (NY's individual-owner track, often personal
-loans) stay 'financing' until Tyler decides what they are.
+loans) stay 'financing' until the reviewer decides what they are.
 
 A repeat is the same state + debtor + lender filed again. Only 4% of
 refilings come within 6 months (median gap ~1.6 years, many at the 5-year

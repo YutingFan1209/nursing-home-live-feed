@@ -335,7 +335,7 @@ def run(dry_run=False, max_articles=None, no_alerts=False, skip_ucc=False, gmail
             if merged or to_review:
                 logger.info(f"Same-sale check: {merged} merged, {to_review} pairs need review")
             # A hospice and a home health card of the same sale: two cards,
-            # linked by deal_group_id (Tyler's two-card rule, 2026-12-03)
+            # linked by deal_group_id (the reviewer's two-card rule, 2026-12-03)
             from scraper.pac_owner_changes import link_care_pairs
             linked = link_care_pairs(conn)
             conn.commit()
@@ -1607,7 +1607,7 @@ _CMS_OWNERSHIP_RELEVANT_ROLES = (
 
 def _get_cms_individual_owner_names(conn, state: str) -> list[str]:
     """Pull individual (non-org) CMS owner names for a state, restricted to
-    ownership/control roles — Tyler's methodology: match CMS owner names
+    ownership/control roles — the reviewer's methodology: match CMS owner names
     (including individuals, which CHOW/deals-derived names never capture)
     against the UCC filing index."""
     with conn.cursor() as cur:

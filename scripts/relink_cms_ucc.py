@@ -18,7 +18,8 @@ those states. Run standalone from repo root for a full, all-states pass:
     venv/bin/python3 scripts/relink_cms_ucc.py [STATE1,STATE2,...]
 """
 import sys
-sys.path.insert(0, "/Users/kitty/Projects/nursing-home-live-feed")
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from datetime import datetime
 import psycopg2

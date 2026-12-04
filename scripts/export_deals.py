@@ -52,7 +52,7 @@ from pipeline.deal_groups import group
 from pipeline.ucc_category import is_person
 import scraper.licence_lists as licence_lists
 
-# NY UCC filings against a person name a private individual. Tyler approved
+# NY UCC filings against a person name a private individual. The reviewer approved
 # showing the names (2026-10-12). False drops them from deals.json entirely
 # -- hiding them only in the frontend would still publish them in the JSON.
 SHOW_INDIVIDUAL_NAMES = True
@@ -468,7 +468,7 @@ def _resolved_facilities(deal: dict) -> list[str]:
 
 
 # One sale covering two care types is two cards linked by deal_group_id
-# (Tyler's two-card rule, 2026-12-03); each says what the other one covers
+# (the reviewer's two-card rule, 2026-12-03); each says what the other one covers
 _CARE_NOUN = {"hospice": ("a hospice", "hospices"), "home_health": ("a home health agency", "home health agencies")}
 
 

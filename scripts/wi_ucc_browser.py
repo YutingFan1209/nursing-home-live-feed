@@ -18,7 +18,8 @@ to the person's free DFI account it doesn't (2026-10-27). See ucc/wi.py.
 import json
 import sys
 
-sys.path.insert(0, "/Users/kitty/Projects/nursing-home-live-feed")
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import psycopg2
 
 import main

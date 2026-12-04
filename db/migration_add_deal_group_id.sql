@@ -1,7 +1,7 @@
 -- db/migration_add_deal_group_id.sql
 --
 -- One sale that covers two care types (a hospice and a home health agency)
--- is stored as two deals, one per care type, never merged (Tyler's two-card
+-- is stored as two deals, one per care type, never merged (the reviewer's two-card
 -- rule, 2026-12-03). deal_group_id links them: both rows carry the same id
 -- (the hospice deal's). Set by scraper/pac_owner_changes.link_care_pairs.
 

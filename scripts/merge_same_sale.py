@@ -12,13 +12,14 @@ dropped row is only marked dismissed. Review pairs are never merged here.
 """
 import sys
 
-sys.path.insert(0, "/Users/kitty/Projects/nursing-home-live-feed")
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import psycopg2
 
 from config import get_config
 from pipeline.same_sale import apply_pairs, find_pairs
 
-LOG = "/Users/kitty/Projects/nursing-home-live-feed/data/same_sale_merges.jsonl"
+LOG = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data/same_sale_merges.jsonl")
 
 
 def _line(x, y, reason):

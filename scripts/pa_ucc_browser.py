@@ -30,7 +30,8 @@ filings -> 706 new -> 232 deals.
 import json
 import sys
 
-sys.path.insert(0, "/Users/kitty/Projects/nursing-home-live-feed")
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import psycopg2
 
 import main

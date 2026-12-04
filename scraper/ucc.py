@@ -250,7 +250,7 @@ def fetch_ucc_filings(
     # has the opposite blind spot -- deals discovered after the CHOW CSV
     # snapshot never get searched either (confirmed for KY 2026-09-21,
     # same code path; fixed 2026-09-22).
-    # ny_individual_names (CMS individual owner names, per Tyler's
+    # ny_individual_names (CMS individual owner names, per the reviewer's
     # methodology) run through the portal's separate Individual debtor
     # search — see ucc/ny_playwright.py:_search_one for why these can't
     # share a search mode.

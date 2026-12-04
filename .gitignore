@@ -14,9 +14,8 @@ CLAUDE.md
 # Local copies of exported data for `npm run dev`
 dashboard/frontend/public/deals.json
 dashboard/frontend/public/feed.xml
-# Vite copies public/ into dist/ on build
-dashboard/frontend/dist/deals.json
-dashboard/frontend/dist/feed.xml
+# Vite build output: deployed to gh-pages by hand, never committed on main
+dashboard/frontend/dist/
 
 # Local working files: re-extraction/merge backups, dismissal lists, browser-session results
 data/
@@ -28,7 +27,7 @@ dashboard/frontend/playwright-report/
 dashboard/frontend/storybook-static/
 
 # Internal decision log, kept local
-docs/tyler-questions.md
+docs/*questions*.md
 dashboard/frontend/.vite/
 
 # Agent run traces: real filings, some against private individuals (public repo)

@@ -22,7 +22,7 @@ that fail both are returned as skipped so their PDFs aren't fetched again.
 Since 2026-11-24 hospice and inpatient rehab hospital notices are kept too
 (OHCA's rules list hospices among covered facilities), by the same row/PDF
 test with _PAC_RE. None of the 42 notices skipped before then was one.
-Home health agencies since 2026-12-04 (Tyler: home health with hospice); none
+Home health agencies since 2026-12-04 (reviewer: home health with hospice); none
 of the 43 skipped notices was one (a mobile X-ray notice names it 3 times).
 """
 

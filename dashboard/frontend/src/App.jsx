@@ -143,7 +143,7 @@ const CARE_TYPES = [
   { key: "rehab", label: "Inpatient rehab" },
   { key: "outpatient_rehab", label: "Outpatient rehab" },
 ];
-// home health (with hospice) and outpatient rehab since 2026-12-03 (Tyler);
+// home health (with hospice) and outpatient rehab since 2026-12-03 (reviewer);
 // outpatient rehab has no records yet, so its filter shows the empty state
 const PAC_TYPES = new Set(["hospice", "home_health", "rehab", "outpatient_rehab"]);
 // care: comma-separated chip keys, "" = every care type. Chips toggle and

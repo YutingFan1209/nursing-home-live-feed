@@ -141,7 +141,7 @@ def find_pairs(conn, only_ids=None) -> tuple[list, list]:
         tx, ty = MODEL_FACILITY_TYPE.get(x["extraction_model"]), MODEL_FACILITY_TYPE.get(y["extraction_model"])
         if tx and ty and tx != ty:
             # a hospice card and a home health card of one sale stay two cards,
-            # linked by deal_group_id (Tyler's two-card rule, 2026-12-03)
+            # linked by deal_group_id (the reviewer's two-card rule, 2026-12-03)
             continue
         if reason.startswith("same facility name") and not set(x["states"] or []) & set(y["states"] or []):
             continue

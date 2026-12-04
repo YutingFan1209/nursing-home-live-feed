@@ -12,7 +12,7 @@ Ownership file does (scraper/cms_owner_changes.py):
   - Hospital All Owners (monthly) + Hospital Enrollments, kept to enrollments
     flagged SUBGROUP - REHABILITATION with a rehab hospital CCN (xx3025-3099:
     freestanding rehab hospitals; rehab
-    units inside general hospitals are left out, a question for Tyler)
+    units inside general hospitals are left out, a question for the reviewer)
 
 A new 5%+ company owner (direct or indirect) whose association date is in
 the last RECENCY_DAYS, with no older 5%+ owner still listed on that provider,
@@ -70,7 +70,7 @@ KINDS = {
         "source_url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners",
         "model": "cms_rehab_owner_change", "noun": ("rehab hospital", "rehab hospitals"), "label": "Hospital All Owners file",
     },
-    # general hospitals with an inpatient rehab unit (Tyler Q4, 2026-12-01):
+    # general hospitals with an inpatient rehab unit (reviewer Q4, 2026-12-01):
     # the hospital's sale carries the unit, kept apart from rehab hospitals
     "rehab_unit": {
         "owners": "Hospital All Owners", "enrollments": "Hospital Enrollments",
@@ -80,7 +80,7 @@ KINDS = {
         "noun": ("hospital with a rehab unit", "hospitals with a rehab unit"), "label": "Hospital All Owners file",
         "prefix": "Hospital Rehab Unit",
     },
-    # home health joins hospice "under the same umbrella" (Tyler, 2026-12-03).
+    # home health joins hospice "under the same umbrella" (reviewer, 2026-12-03).
     # Same owner-file format; the enrollment file also lists each branch office
     # under its own CCN, and only main agencies are kept (person's call
     # 2026-12-03): an agency's sale carries its branches
@@ -201,7 +201,7 @@ def is_rehab_hospital_ccn(ccn: str) -> bool:
     """Freestanding inpatient rehab hospitals are numbered xx3025-xx3099.
     CMS's SUBGROUP - REHABILITATION flag also marks general hospitals that
     only have a rehab unit (CCN xxT...) or are listed under their main
-    number (Medical City Decatur 450271): those are left out, Tyler's open
+    number (Medical City Decatur 450271): those are left out, the reviewer's open
     question 4 (2026-11-30 backfill: 6 of 15 flagged hospitals)."""
     tail = (ccn or "").strip()[2:]
     return len(tail) == 4 and tail.isdigit() and 3025 <= int(tail) <= 3099
@@ -1297,7 +1297,7 @@ PAIR_KINDS = ("hospice", "home_health")
 def link_care_pairs(conn) -> int:
     """Link each stored home health card to the hospice card of the same sale
     (same buyer, dates within PAIR_DAYS) by giving both the hospice deal's id
-    as deal_group_id. They stay two cards, one per care type (Tyler's
+    as deal_group_id. They stay two cards, one per care type (the reviewer's
     two-card rule, 2026-12-03). Returns the number of pairs newly linked."""
     from pipeline.dedup import normalize_acquirer
     models = {KINDS[k]["model"]: k for k in PAIR_KINDS}
