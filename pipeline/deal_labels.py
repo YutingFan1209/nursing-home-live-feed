@@ -250,7 +250,7 @@ _SENIOR_RE = re.compile(
     r"|\bCCRC\b|continuing care retirement|life plan|retirement communit|\bunits?\b", re.I)
 _HOSPITAL_RE = re.compile(r"\bhospital\b|\bmedical center\b", re.I)
 # Hospice and inpatient rehab hospitals are in scope since 2026-11-23 (first
-# version; outpatient therapy is a question for Tyler, docs/questions-for-t.md)
+# version; outpatient therapy was a question for Tyler)
 _HOSPICE_RE = re.compile(r"\bhospices?\b", re.I)
 _REHAB_RE = re.compile(r"inpatient rehab|\bIRFs?\b|rehab(ilitation)? hospital", re.I)
 _AL_ONLY_FILING_RE = re.compile(r"assisted living|memory care|\bSCALF\b|\bALF\b|specialty care", re.I)
