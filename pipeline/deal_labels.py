@@ -286,6 +286,7 @@ PAC_FACILITY_TYPES = ("hospice", "home_health", "rehab", "outpatient_rehab")
 # the operator's known focus or the article's own details)
 FACILITY_TYPE_OVERRIDES = {
     "3ad8210a-aa3b-4f28-b78e-2287d31010d1": "assisted_living",  # Fleming Farms (AL SHPDA CO2027-005): SCALF memory care (judge 2026-12-03)
+    "f15adfa8-b7e8-4cb6-8ae0-79a47748f7b6": "home_health",  # Choice Arkansas Home Health (AR UCC, Oxford Finance); paired with its hospice card 6c41fb05 (person 2026-12-04)
     "9bb3c08f-c189-4ae9-8ec0-c5c0754ac7d2": "skilled_nursing",  # Summit Healthcare REIT 8-K: the person confirmed nursing homes (2026-11-30)
     "0fc4c0a7-73db-4a21-aea7-f07c0fd542c4": "assisted_living",  # Agemark, River's Edge (CA): AL/MC operator
     "6966c1a2-180e-4a0c-9d02-6dcee4aee375": "assisted_living",  # Kaplan, Cottages of Perry Hall (MD): AL/MC
