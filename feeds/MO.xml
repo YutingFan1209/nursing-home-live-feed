@@ -4,13 +4,41 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MO"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO</id>
-  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <updated>2026-12-04T15:55:09.806867+00:00</updated>
+  <entry>
+    <id>urn:uuid:a5ea7ad4-b0db-4dd3-94ae-0a8f1cea51c3</id>
+    <title>CEDARHURST OF ST PETERS OPERATOR LLC acquires CEDARHURST OF ST PETERS from HAMPTON MANOR OF ST PETERS LLC (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5ea7ad4-b0db-4dd3-94ae-0a8f1cea51c3"/>
+    <updated>2026-12-04T15:02:31.437558+00:00</updated>
+    <summary>Facilities: CEDARHURST OF ST PETERS; Source: Missouri DHSS Assisted Living / Residential Care Licence List; Source link: https://data.mo.gov/Health/LTC-Directory/fenu-sipv#alf-licensee-33605-cedarhurst-of-st-peters-operator</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:168a14ae-70b7-4663-a4f5-1a7b7da47e88</id>
+    <title>KADE LTC WEST LLC acquires LEGACY ESTATES ALF from JARDEN ENTITIES LLC (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=168a14ae-70b7-4663-a4f5-1a7b7da47e88"/>
+    <updated>2026-12-04T15:02:31.403140+00:00</updated>
+    <summary>Facilities: LEGACY ESTATES ALF; Source: Missouri DHSS Assisted Living / Residential Care Licence List; Source link: https://data.mo.gov/Health/LTC-Directory/fenu-sipv#alf-licensee-14084-kade-ltc-west</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:90eed56c-6618-40e1-85ae-2ff97ed2504e</id>
+    <title>JOY RESIDENTIAL CARE OPCO LLC acquires JOY RESIDENTIAL CARE from K &amp; J CARE ENTERPRISES, INC (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=90eed56c-6618-40e1-85ae-2ff97ed2504e"/>
+    <updated>2026-12-04T15:02:31.358449+00:00</updated>
+    <summary>Facilities: JOY RESIDENTIAL CARE; Source: Missouri DHSS Assisted Living / Residential Care Licence List; Source link: https://data.mo.gov/Health/LTC-Directory/fenu-sipv#alf-licensee-07268-joy-residential-care-opco</summary>
+  </entry>
   <entry>
     <id>urn:uuid:647abad8-3c4e-4244-9961-034b92ec8a2f</id>
     <title>NOVUS LIFECARE HOME HEALTH OF CLINTON LLC acquires NOVUS LIFECARE from GOLDEN VALLEY MEMORIAL HOSPITAL DISTRICT (MO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=647abad8-3c4e-4244-9961-034b92ec8a2f"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: NOVUS LIFECARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-novus-lifecare-home-health-of-clinton-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0f3c756f-7f2b-4345-b43a-022027e0f473</id>
+    <title>NKHC HOME HEALTH HOLDINGS LLC acquires a facility in MO from NORTH KANSAS CITY HOSPITAL (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f3c756f-7f2b-4345-b43a-022027e0f473"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: NORTH KANSAS CITY HOSPITAL HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-nkhc-home-health-holdings-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:6c65e756-345c-4d55-963b-0d3ec28377ec</id>
@@ -25,13 +53,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7264115d-1f80-49d5-84b5-48f278834783"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: ST LOUIS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lutheran-senior-services-2026-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0f3c756f-7f2b-4345-b43a-022027e0f473</id>
-    <title>NKHC HOME HEALTH HOLDINGS LLC acquires a facility in MO from NORTH KANSAS CITY HOSPITAL (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f3c756f-7f2b-4345-b43a-022027e0f473"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: NORTH KANSAS CITY HOSPITAL HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-nkhc-home-health-holdings-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=922245eb-df46-485a-b9ba-08042c50d77a"/>
     <updated>2026-10-27T22:08:54.298667+00:00</updated>
     <summary>Effective 2024-12-13; Facilities: RELIANT CARE GROUP, L.L.C.; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:939680c1-aa6d-4948-b8f4-1a3e82a904b2</id>
-    <title>THE BAPTIST HOME — UCC-1 financing (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=939680c1-aa6d-4948-b8f4-1a3e82a904b2"/>
-    <updated>2026-10-27T22:05:58.888276+00:00</updated>
-    <summary>Effective 2026-08-12; Facilities: THE BAPTIST HOME; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0343016d-6a92-431d-8f6d-d59b538a3f92</id>
-    <title>OREGON CARE CENTER — UCC-1 financing (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0343016d-6a92-431d-8f6d-d59b538a3f92"/>
-    <updated>2026-10-27T22:05:32.085919+00:00</updated>
-    <summary>Effective 2026-06-24; Facilities: OREGON CARE CENTER; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:40073de2-08d2-4a32-bcd0-aa3a34e8fc49</id>
-    <title>TIFFANY HEIGHTS — UCC-1 financing (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=40073de2-08d2-4a32-bcd0-aa3a34e8fc49"/>
-    <updated>2026-10-27T22:05:20.652027+00:00</updated>
-    <summary>Effective 2026-06-24; Facilities: TIFFANY HEIGHTS; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
   </entry>
 </feed>

@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NE"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NE.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NE</id>
-  <updated>2026-12-03T21:04:42.610213+00:00</updated>
+  <updated>2026-12-04T15:55:09.806867+00:00</updated>
+  <entry>
+    <id>urn:uuid:c70cfc5f-ae0c-4d2e-8365-b5f09be48c4c</id>
+    <title>PARTNERS GROUP ACCESS PF 882 LP acquires ST CROIX HOSPICE from TRADITIONS HEALTH, LLC (NE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c70cfc5f-ae0c-4d2e-8365-b5f09be48c4c"/>
+    <updated>2026-12-04T15:02:28.808818+00:00</updated>
+    <summary>Effective 2026-03-16; Facilities: ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2026-03-16</summary>
+  </entry>
   <entry>
     <id>urn:uuid:8cd8c8be-f7ad-4425-8367-95fc2b0a1c61</id>
     <title>ACSK HOSPICE INC acquires ANGELS CARE HOSPICE OF MCCOOK from COMMUNITY HOSPITAL ASSOCIATION (NE)</title>
