@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN</id>
-  <updated>2026-12-07T21:02:39.604403+00:00</updated>
+  <updated>2026-12-07T21:04:12.047045+00:00</updated>
   <entry>
     <id>urn:uuid:c1fc41fc-ec22-4264-a3ca-5680734639de</id>
     <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 2 more from FC OF TENNESSEE INC; INTREPID OF SOUTHWEST INDIANA, INC.; INTREPID OF TENNESSEE, INC. (IN, TN)</title>
@@ -153,18 +153,18 @@
     <summary>Effective 2025-05-06; Facilities: PARADIGM HEALTH, PARADIGM HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-cressey-company-fund-vii-lp-2025-05-06</summary>
   </entry>
   <entry>
-    <id>urn:uuid:75d899e2-0dae-4676-8077-0b23f0ccd704</id>
-    <title>Control change at HOSPARUS SOUTHERN INDIANA (EVERENT HEALTH INC) (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75d899e2-0dae-4676-8077-0b23f0ccd704"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-04-01; Facilities: HOSPARUS SOUTHERN INDIANA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-everent-health-inc-2025-04-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:71a1a5e2-29df-4afe-9311-3a907e541527</id>
     <title>MSJL, LLC acquires LUMINARY HOSPICE from CARDINAL HOSPICE OF INDIANA LLC (IN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71a1a5e2-29df-4afe-9311-3a907e541527"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2025-04-01; Facilities: LUMINARY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-msjl-llc-2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:75d899e2-0dae-4676-8077-0b23f0ccd704</id>
+    <title>Control change at HOSPARUS SOUTHERN INDIANA (EVERENT HEALTH INC) (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75d899e2-0dae-4676-8077-0b23f0ccd704"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-04-01; Facilities: HOSPARUS SOUTHERN INDIANA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-everent-health-inc-2025-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:e8a5fa3a-00d5-4168-9e17-0637952ea891</id>
