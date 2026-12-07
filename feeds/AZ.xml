@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AZ"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ</id>
-  <updated>2026-12-07T19:57:52.210668+00:00</updated>
+  <updated>2026-12-07T21:02:39.604403+00:00</updated>
   <entry>
     <id>urn:uuid:0e56da25-26dc-4db5-aa58-8914b120b41d</id>
     <title>Control change at CREEK VIEW HOME HEALTH LLC (GENESIS MANAGEMENT SERVICES LLC) (AZ, NV)</title>
@@ -76,18 +76,18 @@
     <summary>Effective 2019-12-01; Facilities: Casa De La Paz Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031529-2019-12-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:dadff95b-988b-4671-a4e0-4835a0aca53c</id>
-    <title>TRADITIONS HEALTH, LLC acquires Traditions Health (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dadff95b-988b-4671-a4e0-4835a0aca53c"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-02-28; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031601-2019-02-28</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:845b79e7-0400-42bc-a46b-4bc94cb95a12</id>
     <title>TRADITIONS HEALTH acquires Traditions Health (AZ)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=845b79e7-0400-42bc-a46b-4bc94cb95a12"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2019-02-28; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031644-2019-02-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:dadff95b-988b-4671-a4e0-4835a0aca53c</id>
+    <title>TRADITIONS HEALTH, LLC acquires Traditions Health (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dadff95b-988b-4671-a4e0-4835a0aca53c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-02-28; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031601-2019-02-28</summary>
   </entry>
   <entry>
     <id>urn:uuid:13564918-43d1-4cc7-9cf0-f0fb4cbe23e9</id>
@@ -111,18 +111,18 @@
     <summary>Effective 2018-01-01; Facilities: Billet Hospice Inc- Peoria; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031634-2018-01-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1aa01f53-2b93-4625-ba55-d825938b4106</id>
-    <title>Sale of Hospice Of Hope, Llc · Buyer not disclosed (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1aa01f53-2b93-4625-ba55-d825938b4106"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-01-01; Facilities: Hospice Of Hope, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031655-2018-01-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:daa40e9c-bce1-416f-8e32-210d666f9274</id>
     <title>Sale of Billet Hospice Inc- Bullhead City · Buyer not disclosed (AZ)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=daa40e9c-bce1-416f-8e32-210d666f9274"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-01-01; Facilities: Billet Hospice Inc- Bullhead City; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031650-2018-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1aa01f53-2b93-4625-ba55-d825938b4106</id>
+    <title>Sale of Hospice Of Hope, Llc · Buyer not disclosed (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1aa01f53-2b93-4625-ba55-d825938b4106"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-01-01; Facilities: Hospice Of Hope, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031655-2018-01-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:4c8c01ad-7102-40c7-a606-e7f8feb7296b</id>

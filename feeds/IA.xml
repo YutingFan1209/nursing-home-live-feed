@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA</id>
-  <updated>2026-12-07T19:57:52.210668+00:00</updated>
+  <updated>2026-12-07T21:02:39.604403+00:00</updated>
   <entry>
     <id>urn:uuid:dcc77560-a405-4697-b0da-2969f7f6b911</id>
     <title>CSC FUND V, LP acquires SUNCREST HOME HEALTH IOWA LLC (IA)</title>
@@ -125,18 +125,18 @@
     <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161563-2019-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ee4df995-c281-4752-8b68-b545ca38b8b5</id>
-    <title>Sale of Everystep · Buyer not disclosed (IA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ee4df995-c281-4752-8b68-b545ca38b8b5"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161574-2019-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:f9019433-339a-4324-9264-00661643857a</id>
     <title>Sale of Everystep · Buyer not disclosed (IA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f9019433-339a-4324-9264-00661643857a"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161500-2019-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee4df995-c281-4752-8b68-b545ca38b8b5</id>
+    <title>Sale of Everystep · Buyer not disclosed (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ee4df995-c281-4752-8b68-b545ca38b8b5"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161574-2019-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:efa8cbe6-ae77-483e-ad0b-0f51978013f6</id>

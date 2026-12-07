@@ -4,13 +4,13 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=LA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA</id>
-  <updated>2026-12-07T19:57:52.210668+00:00</updated>
+  <updated>2026-12-07T21:02:39.604403+00:00</updated>
   <entry>
-    <id>urn:uuid:07b604f4-8274-4545-b250-6800284641d5</id>
-    <title>INTEGRITY HEALTHCARE MANAGEMENT GROUP LLC acquires LIFE SOURCE HOME HEALTH from BATON ROUGE HOME HEALTH SERVICES, INC (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07b604f4-8274-4545-b250-6800284641d5"/>
+    <id>urn:uuid:ccc71242-d72d-412f-8a23-937e92465f28</id>
+    <title>BLUEBONNET HEALTHCARE, INC. acquires FAMILY HOME HEALTH AGENCY from REST HAVEN HOME HEALTH, INC. (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ccc71242-d72d-412f-8a23-937e92465f28"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: LIFE SOURCE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-integrity-healthcare-management-group-llc-2026-04-01</summary>
+    <summary>Facilities: FAMILY HOME HEALTH AGENCY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:71721408-c237-4c9b-ae59-6de30f6a9212</id>
@@ -20,18 +20,18 @@
     <summary>Facilities: LAGNIAPPE HOMECARE SHREVEPORT BOSSIER LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lagniappe-homecare-llc-2026-10-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ccc71242-d72d-412f-8a23-937e92465f28</id>
-    <title>BLUEBONNET HEALTHCARE, INC. acquires FAMILY HOME HEALTH AGENCY from REST HAVEN HOME HEALTH, INC. (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ccc71242-d72d-412f-8a23-937e92465f28"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: FAMILY HOME HEALTH AGENCY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-04-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:a9ae8742-35ee-4ce9-88da-b391d53e859c</id>
     <title>BLUEBONNET HEALTHCARE, INC. acquires HEALING HANDS HOME HEALTH from HEALING HANDS HOME HEALTH, INC. (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9ae8742-35ee-4ce9-88da-b391d53e859c"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: HEALING HANDS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:07b604f4-8274-4545-b250-6800284641d5</id>
+    <title>INTEGRITY HEALTHCARE MANAGEMENT GROUP LLC acquires LIFE SOURCE HOME HEALTH from BATON ROUGE HOME HEALTH SERVICES, INC (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07b604f4-8274-4545-b250-6800284641d5"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: LIFE SOURCE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-integrity-healthcare-management-group-llc-2026-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
@@ -181,18 +181,18 @@
     <summary>Effective 2016-05-01; Facilities: Heart Of Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191515-2016-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
-    <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-03-01; Facilities: Compassus-Mangham; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191590-2016-03-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:03f84e1f-503f-4c4f-8464-1bed220eeec5</id>
     <title>Sale of Compassus-Ruston · Buyer not disclosed (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03f84e1f-503f-4c4f-8464-1bed220eeec5"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-03-01; Facilities: Compassus-Ruston; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191593-2016-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
+    <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-03-01; Facilities: Compassus-Mangham; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191590-2016-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:5e69494c-6175-4725-86ea-599fe0e33d93</id>
@@ -209,18 +209,18 @@
     <summary>Effective 2024-01-01; Facilities: OASIS POINT REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-193079-2024-01-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2b6e93f6-bc6e-4bfc-9145-384eaff6b314</id>
-    <title>THIBODAUX REGIONAL HEALTH SYSTEM INC acquires THIBODAUX REGIONAL MEDICAL CENTER from HOSPITAL SERVICE DISTRICT NO. 3 (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b6e93f6-bc6e-4bfc-9145-384eaff6b314"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-10-01; Facilities: THIBODAUX REGIONAL MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-19T004-2019-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:ddf8ce41-ccb6-4314-a867-00e143ae4831</id>
     <title>OCHSNER MORGAN CITY LLC acquires OCHSNER ST MARY from PHC-MORGAN CITY LP (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ddf8ce41-ccb6-4314-a867-00e143ae4831"/>
     <updated>2026-12-01T16:05:35.567555+00:00</updated>
     <summary>Effective 2019-10-01; Facilities: OCHSNER ST MARY; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-19T014-2019-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b6e93f6-bc6e-4bfc-9145-384eaff6b314</id>
+    <title>THIBODAUX REGIONAL HEALTH SYSTEM INC acquires THIBODAUX REGIONAL MEDICAL CENTER from HOSPITAL SERVICE DISTRICT NO. 3 (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b6e93f6-bc6e-4bfc-9145-384eaff6b314"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2019-10-01; Facilities: THIBODAUX REGIONAL MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-19T004-2019-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:6c43f4e6-dc7c-42b1-a1aa-02671300adc3</id>
@@ -286,18 +286,18 @@
     <summary>Effective 2024-10-01; Facilities: TITAN REHABILITATION HOSPITAL OF ROSEPINE; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#owner-titan-rehabilitation-institute-of-america-llc-2024-10-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:a5ad052c-4759-4382-ba40-9f7d09823afe</id>
-    <title>COMMCARE LOUISIANA acquires NOTRE DAME HOSPICE from NOTRE DAME HEALTH SYSTEM (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5ad052c-4759-4382-ba40-9f7d09823afe"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: NOTRE DAME HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-commcare-louisiana-2024-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:1409668c-f06f-46ba-a667-4de2b9f79881</id>
     <title>HOSPICE HOLDING WEST LLC acquires SOUTHERN GRACE HOSPICE from CANON HOSPICE LLC (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1409668c-f06f-46ba-a667-4de2b9f79881"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: SOUTHERN GRACE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-holding-west-llc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a5ad052c-4759-4382-ba40-9f7d09823afe</id>
+    <title>COMMCARE LOUISIANA acquires NOTRE DAME HOSPICE from NOTRE DAME HEALTH SYSTEM (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5ad052c-4759-4382-ba40-9f7d09823afe"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: NOTRE DAME HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-commcare-louisiana-2024-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:afefc4ea-688a-40aa-bbcd-680e4014eb9e</id>
