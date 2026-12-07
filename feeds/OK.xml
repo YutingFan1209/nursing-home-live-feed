@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OK"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK</id>
-  <updated>2026-12-07T19:56:38.852153+00:00</updated>
+  <updated>2026-12-07T19:57:52.210668+00:00</updated>
+  <entry>
+    <id>urn:uuid:0203b652-37e9-4fae-8ca0-f7041bd6a40a</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF PONCA CITY from HEALTHBACK OF CENTRAL OKLAHOMA, INC. (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0203b652-37e9-4fae-8ca0-f7041bd6a40a"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: TRADITIONS HEALTH OF PONCA CITY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-10-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:22866fc8-2668-48c3-b8ca-47468ea552b8</id>
     <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF WESTERN OKLAHOMA and 1 more from HEALTHBACK OF NW OKLAHOMA, INC.; HEALTHBACK OF WESTERN OKLAHOMA, INC. (OK)</title>
@@ -18,13 +25,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a1c4a7c-9c22-4926-aa55-7d857fd2c06a"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: TRADITIONS HEALTH OF IDABEL; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-01-21</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0203b652-37e9-4fae-8ca0-f7041bd6a40a</id>
-    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF PONCA CITY from HEALTHBACK OF CENTRAL OKLAHOMA, INC. (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0203b652-37e9-4fae-8ca0-f7041bd6a40a"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: TRADITIONS HEALTH OF PONCA CITY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
@@ -293,18 +293,18 @@
     <summary>Effective 2024-10-23; Facilities: ACCENTRA HOSPICE - NORTHEASTERN; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-choice-health-at-home-holdings-llc-2024-10-23</summary>
   </entry>
   <entry>
-    <id>urn:uuid:28880c9f-bc8a-4575-b3e4-b15c5120c922</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires GUARDIAN HOSPICE OF OKLAHOMA (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28880c9f-bc8a-4575-b3e4-b15c5120c922"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: GUARDIAN HOSPICE OF OKLAHOMA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2023-11-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:81805888-694d-46d6-b0bc-fcfa84a551bc</id>
     <title>HOSPICE DEVELOPMENT COMPANY 2, LLC acquires HEARTLAND HOSPICE (NEWARK) and 2 more from HEARTLAND HOSPICE SERVICES LLC (DE, OK)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=81805888-694d-46d6-b0bc-fcfa84a551bc"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (NEWARK), HEARTLAND HOSPICE (SHAWNEE), HEARTLAND HOSPICE (MCALESTER); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-hospice-development-company-2-llc-2023-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:28880c9f-bc8a-4575-b3e4-b15c5120c922</id>
+    <title>CORNERSTONE HEALTHCARE INC acquires GUARDIAN HOSPICE OF OKLAHOMA (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28880c9f-bc8a-4575-b3e4-b15c5120c922"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2023-11-01; Facilities: GUARDIAN HOSPICE OF OKLAHOMA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2023-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:63e20497-0ae9-43e5-aa03-698cfdb7e116</id>

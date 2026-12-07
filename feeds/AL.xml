@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL</id>
-  <updated>2026-12-07T19:56:38.852153+00:00</updated>
+  <updated>2026-12-07T19:57:52.210668+00:00</updated>
+  <entry>
+    <id>urn:uuid:c352af6e-9f4a-4988-8c7e-6f29e581a507</id>
+    <title>Bridgewood Gardens ALF Operations to lease Bridgewood Gardens Memory Care (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c352af6e-9f4a-4988-8c7e-6f29e581a507"/>
+    <updated>2026-12-07T16:36:37.517324+00:00</updated>
+    <summary>Effective 2027-02-01; Facilities: Bridgewood Gardens Memory Care; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2027/CO2027-006%20Bridgewood%20Gardens%20Memory%20Care%20095-S4801%20-%20CHOW%20App%2012.1.2026.pdf</summary>
+  </entry>
   <entry>
     <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
     <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8909b619-8f83-4947-af4c-e42779334bb4"/>
     <updated>2026-09-30T16:06:40.232349+00:00</updated>
     <summary>Effective 2026-06-30; Facilities: Cottage Shoals Post Acute, Cottage of the Shoals; $1.05M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-063%20Complete%206.29.2026.pdf#page=5</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1d756a98-cd81-4590-8216-407c5bc171c2</id>
-    <title>420 Dean Lane Opco acquires Magnolia Ridge Post Acute from SunBridge Gardendale Health Care Center (AL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1d756a98-cd81-4590-8216-407c5bc171c2"/>
-    <updated>2026-09-30T16:06:40.174980+00:00</updated>
-    <summary>Effective 2026-06-30; Facilities: Magnolia Ridge Post Acute, Magnolia Ridge; $0.11M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-062%20Complete%206.29.2026.pdf#page=5</summary>
   </entry>
 </feed>

@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA</id>
-  <updated>2026-12-07T19:56:38.852153+00:00</updated>
+  <updated>2026-12-07T19:57:52.210668+00:00</updated>
   <entry>
     <id>urn:uuid:dcc77560-a405-4697-b0da-2969f7f6b911</id>
     <title>CSC FUND V, LP acquires SUNCREST HOME HEALTH IOWA LLC (IA)</title>
@@ -160,18 +160,18 @@
     <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
   </entry>
   <entry>
-    <id>urn:uuid:5b7d2c03-8e37-410f-b642-cc5dfd91cded</id>
-    <title>TRINITY HEALTH CORPORATION acquires MERCYONE HOSPICE from CHI NATIONAL HOME CARE, LLC (IA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5b7d2c03-8e37-410f-b642-cc5dfd91cded"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: MERCYONE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-trinity-health-corporation-2023-07-17</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:aeb01a40-a2e1-4333-8061-9f03245562dd</id>
     <title>TRINITY HOME HEALTH SERVICES acquires ABOVE &amp; BEYOND HOSPICE CARE from ABOVE &amp; BEYOND HOME HEALTH CARE INC (IA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=aeb01a40-a2e1-4333-8061-9f03245562dd"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: ABOVE &amp; BEYOND HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-trinity-home-health-services-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5b7d2c03-8e37-410f-b642-cc5dfd91cded</id>
+    <title>TRINITY HEALTH CORPORATION acquires MERCYONE HOSPICE from CHI NATIONAL HOME CARE, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5b7d2c03-8e37-410f-b642-cc5dfd91cded"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: MERCYONE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-trinity-health-corporation-2023-07-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:2b8b3dab-9846-4253-9bee-8242f2b027dd</id>

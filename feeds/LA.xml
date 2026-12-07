@@ -4,20 +4,13 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=LA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA</id>
-  <updated>2026-12-07T19:56:38.852153+00:00</updated>
+  <updated>2026-12-07T19:57:52.210668+00:00</updated>
   <entry>
     <id>urn:uuid:07b604f4-8274-4545-b250-6800284641d5</id>
     <title>INTEGRITY HEALTHCARE MANAGEMENT GROUP LLC acquires LIFE SOURCE HOME HEALTH from BATON ROUGE HOME HEALTH SERVICES, INC (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07b604f4-8274-4545-b250-6800284641d5"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: LIFE SOURCE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-integrity-healthcare-management-group-llc-2026-04-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a9ae8742-35ee-4ce9-88da-b391d53e859c</id>
-    <title>BLUEBONNET HEALTHCARE, INC. acquires HEALING HANDS HOME HEALTH from HEALING HANDS HOME HEALTH, INC. (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9ae8742-35ee-4ce9-88da-b391d53e859c"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: HEALING HANDS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:71721408-c237-4c9b-ae59-6de30f6a9212</id>
@@ -32,6 +25,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ccc71242-d72d-412f-8a23-937e92465f28"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: FAMILY HOME HEALTH AGENCY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a9ae8742-35ee-4ce9-88da-b391d53e859c</id>
+    <title>BLUEBONNET HEALTHCARE, INC. acquires HEALING HANDS HOME HEALTH from HEALING HANDS HOME HEALTH, INC. (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9ae8742-35ee-4ce9-88da-b391d53e859c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: HEALING HANDS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
@@ -76,13 +76,6 @@
     <summary>Effective 2020-06-16; Facilities: Interim Healthcare Hospice Of East Louisiana; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191681-2020-06-16</summary>
   </entry>
   <entry>
-    <id>urn:uuid:a1dbdce5-cdd2-4685-bed1-3e8392b706ad</id>
-    <title>Sale of Passages Hospice to 3 individual owners (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a1dbdce5-cdd2-4685-bed1-3e8392b706ad"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191535-2020-03-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:987b113e-54c7-4b95-8c04-d826b7e38fb2</id>
     <title>PASSAGES HOSPICE NORTH-NORTHEAST LLC acquires Passages Hospice (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=987b113e-54c7-4b95-8c04-d826b7e38fb2"/>
@@ -95,6 +88,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=193b6ff2-81f7-46c9-bcb7-64ec8cb5ecc0"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191579-2020-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a1dbdce5-cdd2-4685-bed1-3e8392b706ad</id>
+    <title>Sale of Passages Hospice to 3 individual owners (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a1dbdce5-cdd2-4685-bed1-3e8392b706ad"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191535-2020-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:294ede2f-c38a-4754-9ceb-6b05e070ab8e</id>
@@ -181,6 +181,13 @@
     <summary>Effective 2016-05-01; Facilities: Heart Of Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191515-2016-05-01</summary>
   </entry>
   <entry>
+    <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
+    <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-03-01; Facilities: Compassus-Mangham; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191590-2016-03-01</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:03f84e1f-503f-4c4f-8464-1bed220eeec5</id>
     <title>Sale of Compassus-Ruston · Buyer not disclosed (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03f84e1f-503f-4c4f-8464-1bed220eeec5"/>
@@ -195,13 +202,6 @@
     <summary>Effective 2016-03-01; Facilities: Heart Of Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191622-2016-03-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
-    <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-03-01; Facilities: Compassus-Mangham; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191590-2016-03-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:8e4ed1f9-dd6c-4a18-a0a1-6f5ef1a2d9f7</id>
     <title>ROSEMILL LLC acquires OASIS POINT REHABILITATION HOSPITAL from UNITED MEDICAL HEALTHCARE INC (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8e4ed1f9-dd6c-4a18-a0a1-6f5ef1a2d9f7"/>
@@ -209,18 +209,18 @@
     <summary>Effective 2024-01-01; Facilities: OASIS POINT REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-193079-2024-01-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ddf8ce41-ccb6-4314-a867-00e143ae4831</id>
-    <title>OCHSNER MORGAN CITY LLC acquires OCHSNER ST MARY from PHC-MORGAN CITY LP (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ddf8ce41-ccb6-4314-a867-00e143ae4831"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2019-10-01; Facilities: OCHSNER ST MARY; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-19T014-2019-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:2b6e93f6-bc6e-4bfc-9145-384eaff6b314</id>
     <title>THIBODAUX REGIONAL HEALTH SYSTEM INC acquires THIBODAUX REGIONAL MEDICAL CENTER from HOSPITAL SERVICE DISTRICT NO. 3 (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b6e93f6-bc6e-4bfc-9145-384eaff6b314"/>
     <updated>2026-12-01T16:05:35.567555+00:00</updated>
     <summary>Effective 2019-10-01; Facilities: THIBODAUX REGIONAL MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-19T004-2019-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ddf8ce41-ccb6-4314-a867-00e143ae4831</id>
+    <title>OCHSNER MORGAN CITY LLC acquires OCHSNER ST MARY from PHC-MORGAN CITY LP (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ddf8ce41-ccb6-4314-a867-00e143ae4831"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2019-10-01; Facilities: OCHSNER ST MARY; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-19T014-2019-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:6c43f4e6-dc7c-42b1-a1aa-02671300adc3</id>

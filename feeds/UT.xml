@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=UT"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/UT.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/UT</id>
-  <updated>2026-12-07T19:56:38.852153+00:00</updated>
+  <updated>2026-12-07T19:57:52.210668+00:00</updated>
   <entry>
     <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
     <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
@@ -153,13 +153,6 @@
     <summary>Facilities: SUMMIT HOSPICE ST GEORGE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-tl-hoopes-enterprises-llc-2024-01-05</summary>
   </entry>
   <entry>
-    <id>urn:uuid:cad859ea-532f-445a-b78d-2128dd85f2ed</id>
-    <title>REFINED HOSPICE LLC acquires REFINED HEALTHCARE SERVICES LLC from CHARTER HEALTHCARE OF WEST JORDAN, LLC (UT)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cad859ea-532f-445a-b78d-2128dd85f2ed"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: REFINED HEALTHCARE SERVICES LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-refined-hospice-llc-2024-04-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:03f77cd7-6983-48cf-9d84-e4c3e81c1202</id>
     <title>RATHBURN HEALTHCARE LLC acquires HOSPICE FOR UTAH from HOSPICE FOR UTAH LLC (UT)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03f77cd7-6983-48cf-9d84-e4c3e81c1202"/>
@@ -172,6 +165,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6da6bc11-a0a9-446e-bf1c-2788fe88bcdc"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: OVATION HOSPICE NORTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-stellar-hospice-salt-lake-llc-2024-01-05</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cad859ea-532f-445a-b78d-2128dd85f2ed</id>
+    <title>REFINED HOSPICE LLC acquires REFINED HEALTHCARE SERVICES LLC from CHARTER HEALTHCARE OF WEST JORDAN, LLC (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cad859ea-532f-445a-b78d-2128dd85f2ed"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: REFINED HEALTHCARE SERVICES LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-refined-hospice-llc-2024-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:0f5b1d66-2f16-409b-8447-f28c7a83d911</id>
