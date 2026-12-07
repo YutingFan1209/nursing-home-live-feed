@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=WA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WA</id>
-  <updated>2026-12-04T16:04:41.948706+00:00</updated>
+  <updated>2026-12-07T19:56:38.852153+00:00</updated>
   <entry>
     <id>urn:uuid:202dd5b2-24aa-46b8-88cc-9ea0b548bbc9</id>
     <title>TCFIII CH INVESTOR LLC acquires CHOICE HEALTH AT HOME and 10 more from THE CHARIS RESCUE FOUNDATION LLC (AZ, FL, WA)</title>
@@ -41,18 +41,18 @@
     <summary>Effective 2025-05-01; Facilities: PROVIDENCE HOSPICE SPOKANE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-fc-compassus-llc-2025-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:d252f470-dcb6-45e6-bfe0-e3724ad64ece</id>
-    <title>CP SNOHOMISH CO WA HOLDINGS LLC acquires PROVIDENCE AT HOME WITH COMPASSUS, SNOHOMISH COUNTY from PROVIDENCE HEALTH &amp; SERVICES - WASHINGTON (WA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d252f470-dcb6-45e6-bfe0-e3724ad64ece"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-02-27; Facilities: PROVIDENCE AT HOME WITH COMPASSUS, SNOHOMISH COUNTY; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cp-snohomish-co-wa-holdings-llc-2025-02-27</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:1bcb279c-ce5b-44d5-bc50-67aa568dc96f</id>
     <title>CP SOUND WA HOLDINGS LLC acquires PROVIDENCE AT HOME WITH COMPASSUS, PUGET SOUND SOUTH from PROVIDENCE HEALTH &amp; SERVICES - WASHINGTON (WA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1bcb279c-ce5b-44d5-bc50-67aa568dc96f"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2025-02-27; Facilities: PROVIDENCE AT HOME WITH COMPASSUS, PUGET SOUND SOUTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cp-sound-wa-holdings-llc-2025-02-27</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d252f470-dcb6-45e6-bfe0-e3724ad64ece</id>
+    <title>CP SNOHOMISH CO WA HOLDINGS LLC acquires PROVIDENCE AT HOME WITH COMPASSUS, SNOHOMISH COUNTY from PROVIDENCE HEALTH &amp; SERVICES - WASHINGTON (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d252f470-dcb6-45e6-bfe0-e3724ad64ece"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Effective 2025-02-27; Facilities: PROVIDENCE AT HOME WITH COMPASSUS, SNOHOMISH COUNTY; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cp-snohomish-co-wa-holdings-llc-2025-02-27</summary>
   </entry>
   <entry>
     <id>urn:uuid:a009009b-99fb-4de5-bff3-19aa180ffb73</id>

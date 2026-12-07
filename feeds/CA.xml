@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
-  <updated>2026-12-04T16:04:41.948706+00:00</updated>
+  <updated>2026-12-07T19:56:38.852153+00:00</updated>
+  <entry>
+    <id>urn:uuid:f0afb8ec-a943-471b-8023-92d75a70f995</id>
+    <title>MORRO BAY HOLDINGS LLC — UCC-1 financing (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0afb8ec-a943-471b-8023-92d75a70f995"/>
+    <updated>2026-12-07T19:41:39.297581+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: MORRO BAY HOLDINGS LLC; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b72b20e7-b1eb-47ed-b0f5-5d4100fd3e84</id>
     <title>Sale of GOLDEN EAGLE HOME HEALTH to an individual owner (CA)</title>
@@ -146,18 +153,18 @@
     <summary>Effective 2026-02-16; Facilities: GOLDEN DAY HOME HEALTH, INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757181-2026-02-16</summary>
   </entry>
   <entry>
-    <id>urn:uuid:acc72d05-f489-4e17-bc3f-80321823a0da</id>
-    <title>Sale of PARENTS HOME HEALTH CARE INC to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=acc72d05-f489-4e17-bc3f-80321823a0da"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-02-15; Facilities: PARENTS HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757089-2026-02-15</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:053640b9-7bea-46aa-abae-0eeb04854b2e</id>
     <title>Sale of ODYSSEY HOME HEALTH CARE INC to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=053640b9-7bea-46aa-abae-0eeb04854b2e"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-02-15; Facilities: ODYSSEY HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757079-2026-02-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:acc72d05-f489-4e17-bc3f-80321823a0da</id>
+    <title>Sale of PARENTS HOME HEALTH CARE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=acc72d05-f489-4e17-bc3f-80321823a0da"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-15; Facilities: PARENTS HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757089-2026-02-15</summary>
   </entry>
   <entry>
     <id>urn:uuid:d2eb4eb6-dde0-41da-ae79-f6c1ab5cf00b</id>
@@ -167,18 +174,18 @@
     <summary>Effective 2026-02-13; Facilities: INFINITY HEALTHCARE SOLUTIONS INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-053196-2026-02-13</summary>
   </entry>
   <entry>
-    <id>urn:uuid:11f660bd-1920-43b3-928a-d6e6ae2cb6e5</id>
-    <title>DG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016; DH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; JH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; NG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016 sells ALTRUITY HOME HEALTH &amp; HOSPICE, LLC to 2 individual owners (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11f660bd-1920-43b3-928a-d6e6ae2cb6e5"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-02-01; Facilities: ALTRUITY HOME HEALTH &amp; HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559487-2026-02-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:36e86d79-7e92-4f0b-a3eb-c703e4ba4111</id>
     <title>Sale of FIRSTMED HOME HEALTH to 2 individual owners (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36e86d79-7e92-4f0b-a3eb-c703e4ba4111"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-02-01; Facilities: FIRSTMED HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757232-2026-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:11f660bd-1920-43b3-928a-d6e6ae2cb6e5</id>
+    <title>DG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016; DH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; JH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; NG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016 sells ALTRUITY HOME HEALTH &amp; HOSPICE, LLC to 2 individual owners (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11f660bd-1920-43b3-928a-d6e6ae2cb6e5"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: ALTRUITY HOME HEALTH &amp; HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559487-2026-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:b2295678-e635-4cf1-b9de-853d5a77e89a</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a26e2bcd-94f7-4726-a16e-20127992155e"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-07-02; Facilities: Brookdale Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-921750-2018-07-02</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:21482c55-12c1-4de5-bf9e-972e1a2eeca5</id>
-    <title>Sale of St Joseph Health Hospice Services · Buyer not disclosed (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=21482c55-12c1-4de5-bf9e-972e1a2eeca5"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-10-01; Facilities: St Joseph Health Hospice Services; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-051557-2017-10-01</summary>
   </entry>
 </feed>

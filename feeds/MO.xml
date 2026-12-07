@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MO"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO</id>
-  <updated>2026-12-04T16:04:41.948706+00:00</updated>
+  <updated>2026-12-07T19:56:38.852153+00:00</updated>
   <entry>
     <id>urn:uuid:a5ea7ad4-b0db-4dd3-94ae-0a8f1cea51c3</id>
     <title>CEDARHURST OF ST PETERS OPERATOR LLC acquires CEDARHURST OF ST PETERS from HAMPTON MANOR OF ST PETERS LLC (MO)</title>
@@ -27,18 +27,18 @@
     <summary>Facilities: JOY RESIDENTIAL CARE; Source: Missouri DHSS Assisted Living / Residential Care Licence List; Source link: https://data.mo.gov/Health/LTC-Directory/fenu-sipv#alf-licensee-07268-joy-residential-care-opco</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6c65e756-345c-4d55-963b-0d3ec28377ec</id>
-    <title>ACSK HOME CARE, INC. acquires ANGELS CARE HOME HEALTH from NURSES &amp; COMPANY, INC. (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6c65e756-345c-4d55-963b-0d3ec28377ec"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ANGELS CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-acsk-home-care-inc-2026-01-21</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:7264115d-1f80-49d5-84b5-48f278834783</id>
     <title>LUTHERAN SENIOR SERVICES acquires ST LOUIS HOME HEALTH from ST. LOUIS HOME HEALTH LLC (MO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7264115d-1f80-49d5-84b5-48f278834783"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: ST LOUIS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lutheran-senior-services-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6c65e756-345c-4d55-963b-0d3ec28377ec</id>
+    <title>ACSK HOME CARE, INC. acquires ANGELS CARE HOME HEALTH from NURSES &amp; COMPANY, INC. (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6c65e756-345c-4d55-963b-0d3ec28377ec"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ANGELS CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-acsk-home-care-inc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:0f3c756f-7f2b-4345-b43a-022027e0f473</id>
@@ -188,18 +188,18 @@
     <summary>Effective 2025-10-24; Facilities: ST CROIX HOSPICE LOMBARD, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE, ST CROIX HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-partners-group-access-pf-882-lp-2025-10-24</summary>
   </entry>
   <entry>
-    <id>urn:uuid:64e956f7-a798-4e7a-9f1d-47a7e385db7c</id>
-    <title>LINDEN CAPITAL PARTNERS V LP acquires GEORGIA HOSPICE CARE and 4 more from REP AGP HOLDCO, LLC (AL, GA, KS, MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=64e956f7-a798-4e7a-9f1d-47a7e385db7c"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-07-25; Facilities: GEORGIA HOSPICE CARE, ACG HOSPICE, ACG HOSPICE, ACG HOSPICE, ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-linden-capital-partners-v-lp-2025-07-25</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:be153da4-b665-4aa9-81f8-3eafe29a3cb6</id>
     <title>ACG BUYER, INC. acquires AGAPE CARE SOUTH CAROLINA II and 1 more from REP AGP III, L.P. (MO, SC)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=be153da4-b665-4aa9-81f8-3eafe29a3cb6"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2025-07-25; Facilities: AGAPE CARE SOUTH CAROLINA II, ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-acg-buyer-inc-2025-07-25</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:64e956f7-a798-4e7a-9f1d-47a7e385db7c</id>
+    <title>LINDEN CAPITAL PARTNERS V LP acquires GEORGIA HOSPICE CARE and 4 more from REP AGP HOLDCO, LLC (AL, GA, KS, MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=64e956f7-a798-4e7a-9f1d-47a7e385db7c"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-07-25; Facilities: GEORGIA HOSPICE CARE, ACG HOSPICE, ACG HOSPICE, ACG HOSPICE, ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-linden-capital-partners-v-lp-2025-07-25</summary>
   </entry>
   <entry>
     <id>urn:uuid:9ab2f2a0-2639-4c4e-b17e-d78a1e838621</id>
