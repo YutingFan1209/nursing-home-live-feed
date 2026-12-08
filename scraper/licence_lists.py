@@ -106,10 +106,12 @@ run), so a failed run can't lose it. See docs/con-feasibility.md.
 """
 
 import csv
+import json
 import io
 import logging
 import re
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 
 from curl_cffi import requests as cffi_requests
 from rapidfuzz import fuzz
@@ -861,6 +863,49 @@ def to_deal(state: str, row: dict) -> dict:
     }
 
 
+# Florida's export names each home's management company. Saved by owner so
+# the export can add "Managed by X (per Florida AHCA)" to a card whose buyer
+# is that owner: a manager is not shown as the buyer's group (person's
+# choice 2026-12-08; managers aren't owners, 2026-12-02)
+FL_MANAGERS_PATH = Path(__file__).resolve().parent.parent / "data" / "licence" / "fl_managers.json"
+
+
+def fl_managers(text: str) -> dict[str, str]:
+    """owner entity key -> its one management company, from an FL export
+    (owners whose homes name different managers are left out)."""
+    from pipeline.cms_confirm import entity_key
+    seen: dict[str, set] = {}
+    for r in csv.DictReader(io.StringIO(text)):
+        owner, mgr = (r.get("Owner") or "").strip(), (r.get("Management Company") or "").strip()
+        if owner and mgr:
+            seen.setdefault(entity_key(owner), set()).add(mgr)
+    return {k: next(iter(v)) for k, v in seen.items() if len(v) == 1}
+
+
+def save_fl_managers(text: str, kind: str) -> None:
+    try:
+        data = json.loads(FL_MANAGERS_PATH.read_text()) if FL_MANAGERS_PATH.exists() else {}
+        data[kind] = fl_managers(text)
+        FL_MANAGERS_PATH.parent.mkdir(parents=True, exist_ok=True)
+        FL_MANAGERS_PATH.write_text(json.dumps(data, indent=0, sort_keys=True))
+    except Exception as e:  # never fail a list read over this
+        logger.warning(f"FL managers not saved: {e}")
+
+
+def load_fl_managers() -> dict[str, str]:
+    if not FL_MANAGERS_PATH.exists():
+        return {}
+    data = json.loads(FL_MANAGERS_PATH.read_text())
+    out: dict[str, str] = {}
+    for kind in sorted(data):
+        for k, v in data[kind].items():
+            if out.get(k, v) != v:
+                out[k] = None
+            else:
+                out.setdefault(k, v)
+    return {k: v for k, v in out.items() if v}
+
+
 def _fetch_fl_csv(facility_type: str = "Nursing-Home") -> str:
     """The locator's own export: search nursing homes (or "ALF"), then post
     the licence IDs on the results page to the CSV handler, as its button
@@ -988,6 +1033,7 @@ def fetch_licence_list(state: str) -> list[dict] | None:
             return rows
         if state == "FL":
             text = _fetch_fl_csv()
+            save_fl_managers(text, "nursing_home")
         else:
             text = _download_text(cfg["csv_url"])
     except Exception as e:
@@ -1624,6 +1670,8 @@ def al_licence_deals(state: str, conn, is_known, csv_text: str | None = None,
             else:
                 text = csv_text if csv_text is not None else (
                     _fetch_fl_csv("ALF") if state == "FL" else _download_text(LISTS[state]["csv_url"]))
+                if state == "FL":
+                    save_fl_managers(text, "assisted_living")
                 rows = parse_al_rows(state, text)
         except Exception as e:
             logger.error(f"{state} AL licence list fetch failed: {e}")

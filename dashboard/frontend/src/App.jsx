@@ -266,6 +266,7 @@ const CSV_COLUMNS = [
   ["seller_disclosure", d => d.seller_disclosure, "named (the source names the seller); cms (the source doesn't, and CMS's change-of-ownership file names the seller of this facility within 6 months of the deal date); described (unnamed, but the source describes them); undisclosed (the source says the seller wasn't named)."],
   ["current_licensee", d => d.current_licensee, "State filings made before closing that name no seller: the facility's licensee in CMS today. Not necessarily the seller (in a share transfer the licensee stays)."],
   ["seller_description", d => d.seller_description, "How the source describes an unnamed seller, e.g. 'an Indiana-based private owner'."],
+  ["buyer_manager", d => d.buyer_manager, "Florida cards: the management company Florida's facility file (AHCA) names for the buyer's homes. A manager runs the home for its owner; it isn't shown as the buyer's group."],
   ["seller_group", d => d.seller_group, "The group behind the seller, per CMS's chain list (as buyer_group)."],
   ["possible_seller", d => d.possible_seller?.name, "Not in the source: a likely seller we found in another record. Unconfirmed."],
   ["cms_sale_buyer", d => d.cms_sale?.buyer, "Buyer in CMS's change-of-ownership file for the sale this record is about (for UCC acquisition financing: the sale the loan paid for)."],
@@ -660,6 +661,7 @@ const firstPlus = (names) => names.length > 1 ? `${names[0]} +${names.length - 1
 const joinNote = (...parts) => parts.filter(Boolean).join(" · ") || null;
 // The group behind an operator LLC: the chain CMS lists over its homes
 const groupNote = (g, traced) => g ? `Part of ${smartCase(g)} ${traced ? "(traced through the NPI registry)" : "per CMS"}` : null;
+const managerNote = (d) => d.buyer_manager ? `Managed by ${smartCase(d.buyer_manager)} (per Florida AHCA)` : null;
 const bedsNote = (n) => n ? `${Number(n).toLocaleString()} beds` : null;
 
 // The four columns of a collapsed card: who, counterparty, where, when.
@@ -680,9 +682,9 @@ function cardColumns(d, facilities, cmsThrough) {
       : { label: "Lender", value: nj ? "Not returned by NJ's search" : "Not reported", missing: true, note: fmtM(d.financing_amount_m) });
   } else if (d.deal_type === "lease" || d.deal_type === "control_change") {
     const op = d.buyer || (d.deal_type === "control_change" ? d.operator_names?.[0] : null);
-    cols.push(op ? { label: "Operator", value: op, note: op === d.buyer ? groupNote(d.buyer_group, d.groups_traced?.buyer) : null } : { label: "Operator", value: missingBuyer(d), missing: true });
+    cols.push(op ? { label: "Operator", value: op, note: op === d.buyer ? joinNote(groupNote(d.buyer_group, d.groups_traced?.buyer), managerNote(d)) : null } : { label: "Operator", value: missingBuyer(d), missing: true });
   } else if (d.buyer) {
-    cols.push({ label: "Buyer", value: d.buyer, note: joinNote(d.buyer_disclosure === "cms" && "Per CMS, not the source", groupNote(d.buyer_group, d.groups_traced?.buyer)) });
+    cols.push({ label: "Buyer", value: d.buyer, note: joinNote(d.buyer_disclosure === "cms" && "Per CMS, not the source", groupNote(d.buyer_group, d.groups_traced?.buyer), managerNote(d)) });
   } else {
     cols.push({ label: "Buyer", value: missingBuyer(d), missing: true, possible: d.possible_buyer });
   }

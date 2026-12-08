@@ -140,6 +140,19 @@ _BUSINESS_WORD_RE = re.compile(
     r"MANAGEMENT|INVESTORS?|MORTGAGE|COALITION|PLAN)\b", re.I)
 
 
+# Lenders whose liens aren't facility loans, from cards Claude's check held
+# and the person hid (2026-12-07/08): tax-refund (ERC) advances, a law firm
+# or filing service filing "as representative" for an unnamed party, the NY
+# state bond authority, a cash-advance funder, farm and construction
+# equipment credit
+NON_DEAL_LENDER_RE = re.compile(
+    r"INNOVATION REFUNDS|\bREFUNDS?,? (LLC|INC)|LEGAL SERVICES|\bAS REPRESENTATIVE\b|\bPLLC\b|"
+    r"DORMITORY AUTHORITY|STEDDY|CNH INDUSTRIAL|NEW HOLLAND", re.I)
+# Not nursing homes in any state, when linked to no home (Physicians Private
+# Duty Nursing, Prescribed Pediatric Extended Care; 2026-12-07)
+_NOT_A_HOME_ANY_STATE_RE = re.compile(r"private duty|pediatric", re.I)
+
+
 def is_personal_loan(d: dict) -> bool:
     return bool(d.get("individual_filing") and CONSUMER_LENDER_RE.search(d.get("lender") or ""))
 
@@ -155,12 +168,48 @@ def is_not_a_deal(d: dict, today: date = None) -> bool:
         return True
     if not d.get("ccns") and COMPANION_ENTITY_RE.search(d.get("ucc_debtor") or ""):
         return True
+    if NON_DEAL_LENDER_RE.search(d.get("lender") or ""):
+        return True
+    if not d.get("ccns") and _NOT_A_HOME_ANY_STATE_RE.search(d.get("ucc_debtor") or ""):
+        return True
     if d.get("ucc_state") == "FL" and not d.get("ccns"):
         lender = d.get("lender") or ""
         return bool(NOT_A_HOME_RE.search(d.get("ucc_debtor") or "") or SMALL_BUSINESS_LENDER_RE.search(lender)
                     or (lender and not _BUSINESS_WORD_RE.search(lender)))
     # Equipment and vendor liens (welding gear, HVAC) the classifier now knows
     return classify_secured_party(d.get("lender") or "").category == LenderCategory.EQUIPMENT_VENDOR
+
+
+# Rules for UCC cards first seen from this day on (the person's choices
+# 2026-12-08, forward tracking): cards already on the site aren't touched
+FORWARD_RULES_FROM = date(2026, 12, 8)
+STALE_FILING_AGE = timedelta(days=730)
+
+
+def stays_off_site(d: dict) -> str | None:
+    """Why a newly found UCC card stays in the database but off the site,
+    without Claude's check (they were held and hidden every time):
+    - a filing over two years old when found, linked to no home (8 of the
+      21 cards the person hid 2026-12-03..08, none of the 30 released)
+    - a person's filing unless CMS ties the person to a home and the lender
+      lends to nursing homes (6 of 7 new person cards hidden; the 888
+      older person cards stay)"""
+    if d.get("source_type") != "ucc":
+        return None
+    seen = _day(str(d.get("created_at") or "")[:10])
+    if not seen or seen < FORWARD_RULES_FROM:
+        return None
+    filed = _day(d.get("acquisition_date"))
+    if (not d.get("ccns") and filed and seen - filed > STALE_FILING_AGE
+            and d.get("deal_type") not in ("acquisition_financing", "operations_transfer")):
+        return "an old filing linked to no home"
+    if d.get("individual_filing"):
+        lender = d.get("lender") or ""
+        home_lender = (d.get("lender_category") in HOME_LENDERS or _DEAL_LENDER_RE.search(lender)
+                       or _HOME_BANK_RE.search(lender))
+        if not (d.get("ccns") and home_lender):
+            return "a person's filing not tied to a home"
+    return None
 
 
 _UNSTATED_RE = re.compile(r"(does not|doesn't|did not|do not)\b[^.]{0,60}?\b(say|state|specify)|not (stated|disclosed|specified) whether", re.I)
@@ -1129,6 +1178,20 @@ def party_groups(d: dict, cms) -> dict:
     # Which of those came from a hand trace, with its evidence (else per CMS)
     out["groups_traced"] = {k: v for k, v in traced.items() if out.get(f"{k}_group")} or None
     return out
+
+
+def buyer_manager(d: dict, fl_managers: dict) -> str | None:
+    """The management company Florida's facility file names for the homes
+    of this card's buyer (an FL card only). None when it's the buyer itself
+    or the buyer's group already says it."""
+    from pipeline.cms_confirm import entity_key
+    buyer = d.get("buyer")
+    if not buyer or "FL" not in (d.get("states") or []) or is_person(buyer):
+        return None
+    m = fl_managers.get(entity_key(buyer))
+    if not m or same_party(m, buyer) or (d.get("buyer_group") and same_party(m, d["buyer_group"])):
+        return None
+    return m
 
 
 def is_individual_filing(d: dict) -> bool:

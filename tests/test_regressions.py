@@ -2426,3 +2426,124 @@ def test_ucc_filters_keep_hospices_not_hospitals():
     assert not NOT_A_HOME_RE.search("LEGACY HOSPICE LLC")
     assert facility_type({"source_type": "ucc", "acquiring_entity": "Legacy Hospice LLC"}) == "hospice"
     assert facility_type({"source_type": "ucc", "acquiring_entity": "Sunrise Nursing LLC"}) == "skilled_nursing"
+
+
+# ── NY UCC: failed searches retried once (added 2026-12-08) ───
+# 2026-12-07: the CDP Chrome closed at 14:38 and the last 843 of 4,259
+# names failed in under a second each, with no retry: they waited a day.
+
+def test_ny_cdp_batch_retries_failed_searches_once(monkeypatch):
+    import ucc.ny_playwright as ny
+    from ucc.base import UCCFiling
+    from pipeline.run_health import health
+
+    class Fake:
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        @property
+        def chromium(self): return self
+        def connect_over_cdp(self, url): return self
+        def new_context(self): return self
+        def new_page(self): return self
+        def close(self): pass
+
+    calls = {"round": 0}
+    def search_one(page, name, is_individual=False, raise_errors=False):
+        if calls["round"] == 0 and name != "A LLC":
+            raise RuntimeError("Target page, context or browser has been closed")
+        if name == "C LLC":
+            raise RuntimeError("still down")
+        return [UCCFiling(state="NY", debtor_name=name, secured_party_name="", filing_number=name)]
+
+    def workers(work, chunks, label, port=9222):
+        out = []
+        for c in chunks:
+            work(c, out, {})
+        calls["round"] += 1
+        return out
+
+    failures = []
+    monkeypatch.setattr(ny, "sync_playwright", lambda: Fake())
+    monkeypatch.setattr(ny, "page_target_id", lambda c, p: "t")
+    monkeypatch.setattr(ny, "_search_one", search_one)
+    monkeypatch.setattr(ny, "run_tab_workers", workers)
+    monkeypatch.setattr(ny, "_ensure_chrome_cdp", lambda url=None: None)
+    monkeypatch.setattr(health, "failed", lambda kind, detail: failures.append(detail))
+
+    got = ny.search_ny_batch_cdp(org_names=["A LLC", "B LLC", "C LLC"], max_workers=2)
+    assert sorted(f.debtor_name for f in got) == ["A LLC", "B LLC"]
+    assert calls["round"] == 2
+    assert len(failures) == 1 and failures[0].startswith("C LLC")
+
+
+def test_ny_cdp_tab_that_cannot_open_hands_back_all_its_names(monkeypatch):
+    import ucc.ny_playwright as ny
+
+    class Dead:
+        def __enter__(self): raise RuntimeError("browser has been closed")
+        def __exit__(self, *a): return False
+
+    monkeypatch.setattr(ny, "sync_playwright", lambda: Dead())
+    failed, tab = [], {}
+    ny._search_chunk_cdp("http://x:9222", [("A LLC", False), ("SMITH, JO", True)], [], tab, failed)
+    assert [(n, i) for n, i, _ in failed] == [("A LLC", False), ("SMITH, JO", True)]
+    assert tab.get("searched")
+
+
+# ── Held-card filters (person's choices 2026-12-08) ───────────
+# 27 cards held by Claude's check 12-07/08, 23 hidden by hand, mostly for
+# the same few reasons: these rules catch them before the check.
+
+def test_non_deal_lenders_and_out_of_scope_debtors_are_non_deal_liens():
+    from pipeline.deal_labels import is_not_a_deal
+    for lender in ("INNOVATION REFUNDS, LLC", "VERITY LEGAL SERVICES, PLLC, AS REPRESENTATIVE",
+                   "DORMITORY AUTHORITY OF THE STATE OF NEW YORK", "STEDDY FUNDS INC",
+                   "CNH INDUSTRIAL CAPITAL AMERICA LLC"):
+        assert is_not_a_deal({"ucc_state": "PA", "lender": lender, "ucc_debtor": "X NURSING LLC"}), lender
+    assert is_not_a_deal({"ucc_state": "CA", "ucc_debtor": "PHYSICIANS PRIVATE DUTY NURSING LLC", "lender": "GRASSHOPPER BANK, N.A."})
+    # a pediatric name linked to a home stays
+    assert not is_not_a_deal({"ucc_state": "CA", "ucc_debtor": "PEDIATRIC NURSING CENTER LLC", "ccns": ["055001"],
+                              "lender": "CIBC BANK USA"})
+    assert not is_not_a_deal({"ucc_state": "PA", "ucc_debtor": "X NURSING LLC", "lender": "CIBC BANK USA"})
+
+
+def test_non_deal_liens_skip_the_judge():
+    from evals.holds import auto_approved
+    assert auto_approved({"source_type": "ucc", "deal_type": "non_deal_lien"})
+    assert not auto_approved({"source_type": "ucc", "deal_type": "financing"})
+
+
+def test_new_old_unlinked_and_unlinked_person_filings_stay_off_site():
+    from pipeline.deal_labels import stays_off_site
+    base = {"source_type": "ucc", "created_at": "2026-12-08T13:00:00+00:00", "deal_type": "financing", "ccns": []}
+    assert stays_off_site({**base, "acquisition_date": "2019-12-19"})
+    assert not stays_off_site({**base, "acquisition_date": "2026-11-30"})
+    assert not stays_off_site({**base, "acquisition_date": "2019-10-03", "deal_type": "acquisition_financing"})
+    assert not stays_off_site({**base, "acquisition_date": "2019-12-19", "ccns": ["335381"]})
+    # cards already on the site before the rule aren't touched
+    assert not stays_off_site({**base, "created_at": "2026-12-07T13:00:00+00:00", "acquisition_date": "2019-12-19"})
+    person = {**base, "individual_filing": True, "acquisition_date": "2026-12-03"}
+    assert stays_off_site({**person, "lender": "PEAPACK PRIVATE BANK & TRUST", "ccns": ["335139"]})
+    assert stays_off_site({**person, "lender": "MONTICELLOAM FUNDING, LLC", "lender_category": "Healthcare RE / HUD lender"})
+    assert not stays_off_site({**person, "lender": "CIBC BANK USA", "lender_category": "Healthcare RE / HUD lender",
+                               "ccns": ["335100"]})
+    assert not stays_off_site({**person, "lender": "BANK OF AMERICA, AS ADMINISTRATIVE AGENT", "ccns": ["335100"]})
+    assert not stays_off_site({**base, "source_type": "rss", "acquisition_date": "2019-12-19"})
+
+
+# ── Florida management companies (person's choice 2026-12-08) ─
+
+def test_fl_manager_shown_separately_from_group():
+    from scraper.licence_lists import fl_managers
+    from pipeline.deal_labels import buyer_manager
+    text = ("Name,Owner,Management Company\n"
+            "A,TALLAHASSEE OPCO 1 LLC,AMERICAN TRUST SENIOR CARE LLC\n"
+            "B,TWO MGRS LLC,X MANAGEMENT LLC\nC,TWO MGRS LLC,Y MANAGEMENT LLC\n"
+            "D,SELF RUN LLC,SELF RUN LLC\n")
+    m = fl_managers(text)
+    assert "TWOMGRS" not in m and len(m) == 2
+    card = {"buyer": "Tallahassee Opco 1, LLC", "states": ["FL"]}
+    assert buyer_manager(card, m) == "AMERICAN TRUST SENIOR CARE LLC"
+    assert buyer_manager({**card, "states": ["GA"]}, m) is None
+    assert buyer_manager({"buyer": "SELF RUN LLC", "states": ["FL"]}, m) is None
+    assert buyer_manager({**card, "buyer_group": "American Trust Senior Care"}, m) is None

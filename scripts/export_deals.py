@@ -29,6 +29,7 @@ in case the portal's machine key rotates, and if fetching fails the key is
 just omitted and the frontend falls back to the plain portal link.
 """
 import os
+import collections
 import re
 import sys
 import json
@@ -870,6 +871,21 @@ def main():
         before = len(deals)
         deals = [d for d in deals if d["facility_type"] in SITE_FACILITY_TYPES]
         print(f"Left out {before - len(deals)} records that aren't nursing homes or assisted living")
+        from pipeline.deal_labels import stays_off_site
+        off = collections.Counter(r for r in map(stays_off_site, deals) if r)
+        deals = [d for d in deals if not stays_off_site(d)]
+        if off:
+            print("Left out new UCC cards: " + ", ".join(f"{n} {why}" for why, n in off.items()))
+        # Florida's facility file names each home's management company: shown
+        # as "Managed by", never as the buyer's group (person's choice 2026-12-08)
+        from scraper.licence_lists import load_fl_managers
+        from pipeline.deal_labels import buyer_manager
+        fl_managers = load_fl_managers()
+        managed = 0
+        for deal in deals:
+            deal["buyer_manager"] = buyer_manager(deal, fl_managers)
+            managed += bool(deal["buyer_manager"])
+        print(f"Florida management company on {managed} cards")
         # Hospice / rehab CCNs no longer in CMS's current enrollment file:
         # the provider has since left Medicare (CA hospice licence churn)
         from scraper.pac_owner_changes import enrolled_ccns

@@ -70,6 +70,7 @@ Northwest homes (Merchants Bank) were added; hospital-licensee filings were dism
 2026-12-04: portal still current through 11/15, so only Omega (whose page never
 loaded on 12-03) was searched: no Omega Healthcare filings in Indiana (only Omega
 Funding Solutions, CA, and Omega Highwall Mining, VA). Next cutoff stays 20261115.
+2026-12-08: portal still current through 11/15; nothing searched.
 
 ## Arizona coverage lag (2026-11-11)
 

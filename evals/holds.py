@@ -56,8 +56,11 @@ def auto_approved(c: dict) -> bool:
     """CMS records (CHOW file, CMS owner files incl. hospice / rehab) are
     federal records: approved without the judge (person's rule 2026-11-23).
     So are state licence-list cards read straight off the list (person's
-    choice 2026-11-25). Every other source is checked."""
-    return c.get("source_type") == "chow" or bool(_LIST_TITLE_RE.match(c.get("source_title") or ""))
+    choice 2026-11-25). So are non-deal liens, which the site shows only
+    under its liens toggle (person's choice 2026-12-08). Every other source
+    is checked."""
+    return (c.get("source_type") == "chow" or bool(_LIST_TITLE_RE.match(c.get("source_title") or ""))
+            or c.get("deal_type") == "non_deal_lien")
 
 
 COST_PER_CARD = 0.040          # measured: 5 gold runs 11-16/17, $24-30 for 749 cards (Opus 5.5, effort high); upper end, it is a cap

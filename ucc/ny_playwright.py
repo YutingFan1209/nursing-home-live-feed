@@ -112,8 +112,10 @@ def _wait_for_records(page, first: int, timeout_ms: int = 15000) -> None:
         pass
 
 
-def _search_one(page, search_term: str, is_individual: bool = False) -> list[UCCFiling]:
+def _search_one(page, search_term: str, is_individual: bool = False, raise_errors: bool = False) -> list[UCCFiling]:
     """Search for one owner name using an existing page object.
+    raise_errors: let a failed search raise instead of logging it as a run
+    health failure, so the CDP batch can retry it (2026-12-08).
     is_individual routes to the portal's Individual debtor search (separate
     Last/First Name fields) instead of Organization Name — the two modes
     query different indexes on this portal, so using the wrong one for a
@@ -210,6 +212,8 @@ def _search_one(page, search_term: str, is_individual: bool = False) -> list[UCC
             results = [f for f in results if keep_individual_filing(f)]
         time.sleep(0.5)
     except Exception as e:
+        if raise_errors:
+            raise
         logger.error("NY search failed for %r: %s", search_term, e)
         health.failed("UCC NY searches", f"{search_term}: {e}")
     return results
@@ -230,7 +234,7 @@ def search_ny(search_term: str, is_individual: bool = False) -> list[UCCFiling]:
     return results
 
 
-def _search_chunk_cdp(cdp_url: str, terms: list[tuple[str, bool]], out: list, tab: dict) -> None:
+def _search_chunk_cdp(cdp_url: str, terms: list[tuple[str, bool]], out: list, tab: dict, failed: list = None) -> None:
     """Run one worker's share of (name, is_individual) terms serially
     against a single page (tab) it opens once and reuses -- called from a
     run_tab_workers thread. Each thread gets its own
@@ -241,21 +245,38 @@ def _search_chunk_cdp(cdp_url: str, terms: list[tuple[str, bool]], out: list, ta
     session: the portal pages results by the session's last search, so
     tabs sharing one session got each other's page 2 (2026-10-15). A fresh
     context passes Cloudflare Turnstile by itself (tested 2026-10-15).
-    Results go into `out` as they come, so a stuck tab can't lose them."""
-    with sync_playwright() as p:
-        browser = p.chromium.connect_over_cdp(cdp_url)
-        context = browser.new_context()
-        page = context.new_page()
-        tab["id"] = page_target_id(context, page)
-        for name, is_individual in terms:
-            filings = _search_one(page, name, is_individual=is_individual)
-            logger.info("NY UCC %s (%s, cdp) → %d filings", name, "individual" if is_individual else "org", len(filings))
-            out.extend(filings)
+    Results go into `out` as they come, so a stuck tab can't lose them.
+    With `failed`, a search that fails -- or every search left when the tab
+    can't be opened or dies -- is appended there as (name, is_individual,
+    error) for search_ny_batch_cdp to retry, instead of counting as a run
+    health failure (2026-12-07: Chrome closed at 14:38 and 843 names failed)."""
+    done = 0
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.connect_over_cdp(cdp_url)
+            context = browser.new_context()
+            page = context.new_page()
+            tab["id"] = page_target_id(context, page)
+            for name, is_individual in terms:
+                try:
+                    filings = _search_one(page, name, is_individual=is_individual, raise_errors=failed is not None)
+                except Exception as e:
+                    logger.warning("NY UCC %s failed, will retry: %s", name, e)
+                    failed.append((name, is_individual, str(e)))
+                    filings = []
+                done += 1
+                logger.info("NY UCC %s (%s, cdp) → %d filings", name, "individual" if is_individual else "org", len(filings))
+                out.extend(filings)
+            tab["searched"] = time.time()
+            try:
+                context.close()
+            except Exception as e:
+                logger.warning("NY UCC tab didn't close cleanly: %s", e)
+    except Exception as e:
+        if failed is None:
+            raise
+        failed.extend((n, i, str(e)) for n, i in terms[done:])
         tab["searched"] = time.time()
-        try:
-            context.close()
-        except Exception as e:
-            logger.warning("NY UCC tab didn't close cleanly: %s", e)
 
 
 def search_ny_batch_cdp(
@@ -297,7 +318,22 @@ def search_ny_batch_cdp(
     chunks = [c for c in chunks if c]
     logger.info("NY UCC: %d terms split across %d workers", len(terms), len(chunks))
     port = int(cdp_url.rsplit(":", 1)[1])
-    return run_tab_workers(lambda chunk, out, tab: _search_chunk_cdp(cdp_url, chunk, out, tab), chunks, "NY UCC", port=port)
+    failed = []
+    results = run_tab_workers(lambda chunk, out, tab: _search_chunk_cdp(cdp_url, chunk, out, tab, failed), chunks, "NY UCC", port=port)
+    if failed:
+        # One retry round, in a relaunched Chrome if the first one closed;
+        # what fails again is a run health failure as before
+        logger.warning("NY UCC: %d searches failed; retrying them once", len(failed))
+        _ensure_chrome_cdp(cdp_url)
+        retry = [(n, i) for n, i, _ in failed]
+        again = []
+        chunks = [c for c in (retry[i::max_workers] for i in range(max_workers)) if c]
+        results += run_tab_workers(lambda chunk, out, tab: _search_chunk_cdp(cdp_url, chunk, out, tab, again), chunks, "NY UCC retry", port=port)
+        for name, _, err in again:
+            logger.error("NY search failed for %r: %s", name, err)
+            health.failed("UCC NY searches", f"{name}: {err}")
+        logger.info("NY UCC retry: %d of %d recovered", len(failed) - len(again), len(failed))
+    return results
 
 
 def search_ny_batch(
