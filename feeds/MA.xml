@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MA</id>
-  <updated>2026-12-07T21:04:12.047045+00:00</updated>
+  <updated>2026-12-08T22:11:47.798309+00:00</updated>
   <entry>
     <id>urn:uuid:9f01da1d-0b76-4f94-8dcb-552f912bdcd7</id>
     <title>Sale of MERIDIAN NURSES to an individual owner (MA)</title>
@@ -76,18 +76,18 @@
     <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/02/next-step-properties-placed-in-receivership-icare-tasked-with-interim-operations/</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ac18543a-0ae1-4b11-8336-64214683c87c</id>
-    <title>Sale of 8 facilities in MA (MA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ac18543a-0ae1-4b11-8336-64214683c87c"/>
-    <updated>2026-11-30T17:13:08.028774+00:00</updated>
-    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:bb45f5d5-d97d-4537-9ba0-c530f78c5341</id>
     <title>MONTICELLOAM finances acquisition of a facility in MA (MA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bb45f5d5-d97d-4537-9ba0-c530f78c5341"/>
     <updated>2026-11-30T17:13:08.028774+00:00</updated>
     <summary>$36.50M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ac18543a-0ae1-4b11-8336-64214683c87c</id>
+    <title>Sale of 8 facilities in MA (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ac18543a-0ae1-4b11-8336-64214683c87c"/>
+    <updated>2026-11-30T17:13:08.028774+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
   </entry>
   <entry>
     <id>urn:uuid:453d8307-0e4a-4598-a650-5f7abc7a018d</id>

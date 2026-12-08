@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MN</id>
-  <updated>2026-12-07T21:04:12.047045+00:00</updated>
+  <updated>2026-12-08T22:11:47.798309+00:00</updated>
+  <entry>
+    <id>urn:uuid:95276d63-0f81-4667-8180-d3667e3bd34d</id>
+    <title>Sale of Mayo Clinic Health System - Austin · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=95276d63-0f81-4667-8180-d3667e3bd34d"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Austin; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241544-2021-10-04</summary>
+  </entry>
   <entry>
     <id>urn:uuid:a1915f3f-985a-42b4-a7f4-b9b75a2bfef7</id>
     <title>Sale of Mayo Clinic Health System - Red Wing Hospice · Buyer not disclosed (MN)</title>
@@ -18,13 +25,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf9557e2-6215-4362-8303-b8cbadb5ad08"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Albert Lea; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241534-2021-10-04</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:95276d63-0f81-4667-8180-d3667e3bd34d</id>
-    <title>Sale of Mayo Clinic Health System - Austin · Buyer not disclosed (MN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=95276d63-0f81-4667-8180-d3667e3bd34d"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-10-04; Facilities: Mayo Clinic Health System - Austin; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-241544-2021-10-04</summary>
   </entry>
   <entry>
     <id>urn:uuid:1d430210-4a26-4240-85be-99b6696e5c65</id>
