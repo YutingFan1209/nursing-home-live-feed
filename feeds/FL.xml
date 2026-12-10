@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-10T15:19:38.716613+00:00</updated>
+  <updated>2026-12-10T16:58:03.333916+00:00</updated>
   <entry>
     <id>urn:uuid:c0d92b50-6316-4cbb-bee9-2063cc5a9b85</id>
     <title>REGENTS PARK OF JACKSONVILLE — UCC-1 financing (FL)</title>
@@ -265,18 +265,18 @@
     <summary>Facilities: ROTO-ROOTER, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vitas-hospice-services-llc-2025-10-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c5695c9a-6f65-48fc-b5a3-564cb2394972</id>
-    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (JACKSONVILLE) from HCR MANOR CARE SERVICES OF FLORIDA LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5695c9a-6f65-48fc-b5a3-564cb2394972"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HEARTLAND HOSPICE (JACKSONVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:77528d8f-38bf-41b5-8dd0-81986362a9f8</id>
     <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (BROWARD) from HCR MANOR CARE SERVICES OF FLORIDA III, LLC (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77528d8f-38bf-41b5-8dd0-81986362a9f8"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: HEARTLAND HOSPICE (BROWARD); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c5695c9a-6f65-48fc-b5a3-564cb2394972</id>
+    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (JACKSONVILLE) from HCR MANOR CARE SERVICES OF FLORIDA LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5695c9a-6f65-48fc-b5a3-564cb2394972"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HEARTLAND HOSPICE (JACKSONVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:8c9eea3b-1950-42bc-8c4c-c6884eb88af4</id>

@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=LA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA</id>
-  <updated>2026-12-10T15:19:38.716613+00:00</updated>
+  <updated>2026-12-10T16:58:03.333916+00:00</updated>
   <entry>
     <id>urn:uuid:a9ae8742-35ee-4ce9-88da-b391d53e859c</id>
     <title>BLUEBONNET HEALTHCARE, INC. acquires HEALING HANDS HOME HEALTH from HEALING HANDS HOME HEALTH, INC. (LA)</title>
@@ -13,18 +13,18 @@
     <summary>Facilities: HEALING HANDS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:07b604f4-8274-4545-b250-6800284641d5</id>
-    <title>INTEGRITY HEALTHCARE MANAGEMENT GROUP LLC acquires LIFE SOURCE HOME HEALTH from BATON ROUGE HOME HEALTH SERVICES, INC (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07b604f4-8274-4545-b250-6800284641d5"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: LIFE SOURCE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-integrity-healthcare-management-group-llc-2026-04-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:71721408-c237-4c9b-ae59-6de30f6a9212</id>
     <title>LAGNIAPPE HOMECARE LLC acquires a facility in LA from NATCHITOCHES HOME HEALTH SERVICES, INC. (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71721408-c237-4c9b-ae59-6de30f6a9212"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: LAGNIAPPE HOMECARE SHREVEPORT BOSSIER LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lagniappe-homecare-llc-2026-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:07b604f4-8274-4545-b250-6800284641d5</id>
+    <title>INTEGRITY HEALTHCARE MANAGEMENT GROUP LLC acquires LIFE SOURCE HOME HEALTH from BATON ROUGE HOME HEALTH SERVICES, INC (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07b604f4-8274-4545-b250-6800284641d5"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: LIFE SOURCE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-integrity-healthcare-management-group-llc-2026-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:ccc71242-d72d-412f-8a23-937e92465f28</id>
@@ -126,7 +126,7 @@
   </entry>
   <entry>
     <id>urn:uuid:bc69f260-7928-438c-8b7d-4b800ed85feb</id>
-    <title>Sale of Grace Hospice And Palliative Care, Llc · Buyer not disclosed (LA)</title>
+    <title>VitalCaring Group acquires Grace Hospice And Palliative Care, Llc from Traditions Health (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bc69f260-7928-438c-8b7d-4b800ed85feb"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-03-15; Facilities: Grace Hospice And Palliative Care, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191653-2018-03-15</summary>
@@ -188,18 +188,18 @@
     <summary>Effective 2016-03-01; Facilities: Compassus-Ruston; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191593-2016-03-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
-    <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-03-01; Facilities: Compassus-Mangham; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191590-2016-03-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:5e69494c-6175-4725-86ea-599fe0e33d93</id>
     <title>Sale of Heart Of Hospice, Llc · Buyer not disclosed (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5e69494c-6175-4725-86ea-599fe0e33d93"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-03-01; Facilities: Heart Of Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191622-2016-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
+    <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-03-01; Facilities: Compassus-Mangham; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191590-2016-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:8e4ed1f9-dd6c-4a18-a0a1-6f5ef1a2d9f7</id>

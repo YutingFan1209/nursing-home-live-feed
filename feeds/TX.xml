@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TX"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX</id>
-  <updated>2026-12-10T15:19:38.716613+00:00</updated>
+  <updated>2026-12-10T16:58:03.333916+00:00</updated>
   <entry>
     <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
     <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
@@ -20,18 +20,18 @@
     <summary>$1060.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/breaking-ensign-to-acquire-cantexs-38-texas-nursing-facilities-in-1-06-billion-deal/#:~:text=The%20Ensign%20Group</summary>
   </entry>
   <entry>
-    <id>urn:uuid:4d3f273b-1a81-4600-8140-940a77e1b851</id>
-    <title>HTC HEALTHCARE LLC acquires a facility in TX from TRANS-ATLANTIC HOME HEALTH SERVICES (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4d3f273b-1a81-4600-8140-940a77e1b851"/>
+    <id>urn:uuid:10204d0c-0074-4123-9991-3bf42bdd46ec</id>
+    <title>LHC GROUP INC acquires ELITE HOME HEALTH from HOME HEALTH RESOURCES, INC. (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=10204d0c-0074-4123-9991-3bf42bdd46ec"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: HTC HEALTHCARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-htc-healthcare-llc-2026-01-21</summary>
+    <summary>Facilities: ELITE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lhc-group-inc-2026-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3b0ceab3-f4aa-4761-b013-a00f55b98200</id>
-    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 1 more from INTREPID OF EAST TENNESSEE INC.; INTREPID OF SOUTHEAST TEXAS INC (TN, TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b0ceab3-f4aa-4761-b013-a00f55b98200"/>
+    <id>urn:uuid:6a6c37cb-1575-46f3-a954-5854a9f29b65</id>
+    <title>SUNFLOWER HOME CARE LLC acquires a facility in TX from SAFFA HOME CARE INC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a6c37cb-1575-46f3-a954-5854a9f29b65"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-07-01</summary>
+    <summary>Facilities: SUNFLOWER HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-sunflower-home-care-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:97d5c27f-b4df-45c0-8aea-eff6b1415826</id>
@@ -48,11 +48,18 @@
     <summary>Facilities: NIGHTINGALE SERVICES; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditional-care-home-health-llc-2026-01-21</summary>
   </entry>
   <entry>
-    <id>urn:uuid:10204d0c-0074-4123-9991-3bf42bdd46ec</id>
-    <title>LHC GROUP INC acquires ELITE HOME HEALTH from HOME HEALTH RESOURCES, INC. (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=10204d0c-0074-4123-9991-3bf42bdd46ec"/>
+    <id>urn:uuid:3b0ceab3-f4aa-4761-b013-a00f55b98200</id>
+    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 1 more from INTREPID OF EAST TENNESSEE INC.; INTREPID OF SOUTHEAST TEXAS INC (TN, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b0ceab3-f4aa-4761-b013-a00f55b98200"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ELITE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lhc-group-inc-2026-07-01</summary>
+    <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4d3f273b-1a81-4600-8140-940a77e1b851</id>
+    <title>HTC HEALTHCARE LLC acquires a facility in TX from TRANS-ATLANTIC HOME HEALTH SERVICES (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4d3f273b-1a81-4600-8140-940a77e1b851"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: HTC HEALTHCARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-htc-healthcare-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:cd6690bf-037d-48b0-bdb0-3f7bb5e7bee7</id>
@@ -62,11 +69,11 @@
     <summary>Facilities: EXCELACARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-echh-west-llc-2026-10-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6a6c37cb-1575-46f3-a954-5854a9f29b65</id>
-    <title>SUNFLOWER HOME CARE LLC acquires a facility in TX from SAFFA HOME CARE INC (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a6c37cb-1575-46f3-a954-5854a9f29b65"/>
+    <id>urn:uuid:f234cbfa-2404-4446-bcfd-5023421263df</id>
+    <title>ROTHBAUER HOLDINGS LLC acquires REGENCY HOME HEALTH OF SCHULENBURG from GILLAR HOME HEALTH CARE, LP (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f234cbfa-2404-4446-bcfd-5023421263df"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: SUNFLOWER HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-sunflower-home-care-llc-2026-01-21</summary>
+    <summary>Facilities: REGENCY HOME HEALTH OF SCHULENBURG; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-rothbauer-holdings-llc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:ea5f8267-7dc4-453b-bf10-ff552f35cd6f</id>
@@ -74,13 +81,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ea5f8267-7dc4-453b-bf10-ff552f35cd6f"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: CHRISTUS HOME CARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-southwest-post-acute-care-partnership-llc-2026-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f234cbfa-2404-4446-bcfd-5023421263df</id>
-    <title>ROTHBAUER HOLDINGS LLC acquires REGENCY HOME HEALTH OF SCHULENBURG from GILLAR HOME HEALTH CARE, LP (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f234cbfa-2404-4446-bcfd-5023421263df"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: REGENCY HOME HEALTH OF SCHULENBURG; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-rothbauer-holdings-llc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:ebd95a41-2ebc-4359-a051-1e7deed53f5c</id>
@@ -349,10 +349,10 @@
     <summary>Effective 2019-11-10; Facilities: Moments Hospice &amp; Palliative Care Inc.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741775-2019-11-10</summary>
   </entry>
   <entry>
-    <id>urn:uuid:27c0228f-826e-4831-a71a-abadedb0b639</id>
-    <title>CARE INVESTOR HOLDINGS, LLC acquires Altus Hospice and 1 more (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=27c0228f-826e-4831-a71a-abadedb0b639"/>
+    <id>urn:uuid:115a095e-dac4-4412-9c88-02ef7723d518</id>
+    <title>CARE HOSPICE ACQUISITION, INC. acquires Altus Hospice and 3 more (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=115a095e-dac4-4412-9c88-02ef7723d518"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-10-25; Facilities: Altus Hospice, Altus Hospice Of San Antonio Lp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671714-2019-10-25</summary>
+    <summary>Effective 2019-10-25; Facilities: Altus Hospice, Altus Hospice, Altus Hospice, Altus Hospice Of Corpus Christi Lp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671562-2019-10-25</summary>
   </entry>
 </feed>
