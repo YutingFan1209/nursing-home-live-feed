@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NM"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NM.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NM</id>
-  <updated>2026-12-10T14:35:01.278172+00:00</updated>
+  <updated>2026-12-10T14:44:14.591738+00:00</updated>
+  <entry>
+    <id>urn:uuid:c43cad46-f835-4081-a1bb-51e77b9660df</id>
+    <title>PACS Group acquires a facility in NM from Eduro Healthcare (NM)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c43cad46-f835-4081-a1bb-51e77b9660df"/>
+    <updated>2026-12-10T14:38:59.688469+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
+  </entry>
   <entry>
     <id>urn:uuid:630d6fd6-c5ec-44ac-8e13-6e8abec96110</id>
     <title>Murray Drive ALF OpCo LLC — UCC-1 financing (NM)</title>
@@ -340,12 +347,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dd63f91a-d12f-4ae4-940f-15a7b15d3d5f"/>
     <updated>2026-09-22T15:55:49.681338+00:00</updated>
     <summary>Effective 2024-11-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=325061&amp;filter%5BEFFECTIVE+DATE%5D=2024-11-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:bfb0cebd-0bce-49d3-a8ab-021ce92dcf83</id>
-    <title>PACS Group acquires Cooney Healthcare and Rehabilitation from Eduro Healthcare (MT, ND, NM, SD, TX, UT)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bfb0cebd-0bce-49d3-a8ab-021ce92dcf83"/>
-    <updated>2026-06-30T14:27:56.331677+00:00</updated>
-    <summary>Facilities: Cooney Healthcare and Rehabilitation; Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
 </feed>

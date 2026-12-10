@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
-  <updated>2026-12-10T14:35:01.278172+00:00</updated>
+  <updated>2026-12-10T14:44:14.591738+00:00</updated>
   <entry>
     <id>urn:uuid:60923b6c-0787-41f4-a2c9-529267add0a8</id>
     <title>Totally Kids Group acquires Totally Kids Rehabilitation Hospital (D/P SNF) from Mountain View Child Care (CA)</title>
@@ -181,18 +181,18 @@
     <summary>Effective 2026-02-13; Facilities: INFINITY HEALTHCARE SOLUTIONS INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-053196-2026-02-13</summary>
   </entry>
   <entry>
-    <id>urn:uuid:11f660bd-1920-43b3-928a-d6e6ae2cb6e5</id>
-    <title>DG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016; DH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; JH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; NG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016 sells ALTRUITY HOME HEALTH &amp; HOSPICE, LLC to 2 individual owners (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11f660bd-1920-43b3-928a-d6e6ae2cb6e5"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-02-01; Facilities: ALTRUITY HOME HEALTH &amp; HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559487-2026-02-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:36e86d79-7e92-4f0b-a3eb-c703e4ba4111</id>
     <title>Sale of FIRSTMED HOME HEALTH to 2 individual owners (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36e86d79-7e92-4f0b-a3eb-c703e4ba4111"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-02-01; Facilities: FIRSTMED HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757232-2026-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:11f660bd-1920-43b3-928a-d6e6ae2cb6e5</id>
+    <title>DG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016; DH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; JH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; NG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016 sells ALTRUITY HOME HEALTH &amp; HOSPICE, LLC to 2 individual owners (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11f660bd-1920-43b3-928a-d6e6ae2cb6e5"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: ALTRUITY HOME HEALTH &amp; HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559487-2026-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:b2295678-e635-4cf1-b9de-853d5a77e89a</id>
@@ -314,18 +314,18 @@
     <summary>Effective 2020-12-01; Facilities: Glenoaks Hospice Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01750-2020-12-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:686d6eb1-11a4-4300-b847-1c330cfcfeed</id>
-    <title>SCRIPPS HEALTH acquires Seaport Hospice (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=686d6eb1-11a4-4300-b847-1c330cfcfeed"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-10-01; Facilities: Seaport Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551745-2020-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:749d46e0-5fc0-45d1-a949-0c6219ef6226</id>
     <title>THE PENNANT GROUP INC acquires Peaceful Heart Hospice and 1 more (CA, NV)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=749d46e0-5fc0-45d1-a949-0c6219ef6226"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2020-10-01; Facilities: Peaceful Heart Hospice, Spanish Meadows Healthcare Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551620-2020-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:686d6eb1-11a4-4300-b847-1c330cfcfeed</id>
+    <title>SCRIPPS HEALTH acquires Seaport Hospice (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=686d6eb1-11a4-4300-b847-1c330cfcfeed"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-10-01; Facilities: Seaport Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551745-2020-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:d407eb12-7d87-4009-8d44-f80d4c5fb92a</id>

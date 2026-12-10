@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN</id>
-  <updated>2026-12-10T14:35:01.278172+00:00</updated>
+  <updated>2026-12-10T14:44:14.591738+00:00</updated>
   <entry>
     <id>urn:uuid:c1fc41fc-ec22-4264-a3ca-5680734639de</id>
     <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 2 more from FC OF TENNESSEE INC; INTREPID OF SOUTHWEST INDIANA, INC.; INTREPID OF TENNESSEE, INC. (IN, TN)</title>
@@ -83,18 +83,18 @@
     <summary>Effective 2017-09-30; Facilities: Alpha Hospice,  Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151619-2017-09-30</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2bae0bee-87c8-46b8-b53f-298355355d87</id>
-    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2bae0bee-87c8-46b8-b53f-298355355d87"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151613-2016-07-30</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:7b7b3315-c847-4c68-864c-a8a939ce5b58</id>
     <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7b7b3315-c847-4c68-864c-a8a939ce5b58"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151618-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2bae0bee-87c8-46b8-b53f-298355355d87</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2bae0bee-87c8-46b8-b53f-298355355d87"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151613-2016-07-30</summary>
   </entry>
   <entry>
     <id>urn:uuid:2c629dd5-1c92-4450-a66f-adb78a247205</id>
@@ -238,14 +238,14 @@
   </entry>
   <entry>
     <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
-    <title>Traditions Health sells to The Care Team (IL, IN, OH, VA)</title>
+    <title>Traditions Health sells to The Care Team in IL, IN, OH, VA (IL, IN, OH, VA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94dd7b98-87f7-4d49-b698-428df83e08fa"/>
     <updated>2026-11-30T16:47:18.009552+00:00</updated>
     <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
   </entry>
   <entry>
     <id>urn:uuid:fc4e362b-b904-48f3-9706-1a983ad7a64d</id>
-    <title>Good Samaritan Hospital sells to CommonSpirit Health at Home (IN)</title>
+    <title>Good Samaritan Hospital sells to CommonSpirit Health at Home in IN (IN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fc4e362b-b904-48f3-9706-1a983ad7a64d"/>
     <updated>2026-11-30T16:46:44.552614+00:00</updated>
     <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/22/hospice-ma-sees-strongest-quarter-since-2021/#:~:text=CommonSpirit%20Health%20at%20Home</summary>

@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=WY"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WY.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WY</id>
-  <updated>2026-12-10T14:35:01.278172+00:00</updated>
+  <updated>2026-12-10T14:44:14.591738+00:00</updated>
   <entry>
     <id>urn:uuid:d3ca3976-af4b-4004-93a4-1555a5b0cbea</id>
     <title>CORNERSTONE HEALTHCARE INC acquires HEALING HEARTS HOME HEALTH from DAVIS HOME HEALTH LLC (WY)</title>
@@ -20,18 +20,18 @@
     <summary>Effective 2026-05-01; Facilities: ENHABIT HOME HEALTH, ENHABIT HOME HEALTH OF WESTERN OKLAHOMA, ENHABIT HOME HEALTH OF IDAHO, ENHABIT HOME HEALTH, ENHABIT HOME HEALTH AND HOSPICE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7f71b12a-5ac6-4578-894a-478f0ec6c2f4</id>
-    <title>ADVANCED HOMECARE MANAGEMENT LLC acquires Encompass Health Hospice (WY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7f71b12a-5ac6-4578-894a-478f0ec6c2f4"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531508-2021-06-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:3cf2e737-c91a-4562-900c-ba4e9d896a0c</id>
     <title>ENCOMPASS HEALTH acquires Encompass Health Hospice (WY)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3cf2e737-c91a-4562-900c-ba4e9d896a0c"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531507-2021-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7f71b12a-5ac6-4578-894a-478f0ec6c2f4</id>
+    <title>ADVANCED HOMECARE MANAGEMENT LLC acquires Encompass Health Hospice (WY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7f71b12a-5ac6-4578-894a-478f0ec6c2f4"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2021-06-01; Facilities: Encompass Health Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-531508-2021-06-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:e4792389-ea59-47d2-96d9-bbe1c224828e</id>

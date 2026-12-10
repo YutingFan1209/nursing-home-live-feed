@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=ND"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ND.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ND</id>
-  <updated>2026-12-10T14:35:01.278172+00:00</updated>
+  <updated>2026-12-10T14:44:14.591738+00:00</updated>
   <entry>
     <id>urn:uuid:c0262a81-30f8-4386-90ed-762c49b17ccf</id>
     <title>Sale of Chi Health At Home · Buyer not disclosed (ND)</title>
@@ -18,12 +18,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ce2542fb-7186-49e6-954e-556c6928abc6"/>
     <updated>2026-12-01T16:05:35.567555+00:00</updated>
     <summary>Effective 2020-10-01; Facilities: PAM REHABILITATION HOSPITAL OF FARGO; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab-353026-2020-10-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:bfb0cebd-0bce-49d3-a8ab-021ce92dcf83</id>
-    <title>PACS Group acquires Cooney Healthcare and Rehabilitation from Eduro Healthcare (MT, ND, NM, SD, TX, UT)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bfb0cebd-0bce-49d3-a8ab-021ce92dcf83"/>
-    <updated>2026-06-30T14:27:56.331677+00:00</updated>
-    <summary>Facilities: Cooney Healthcare and Rehabilitation; Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
 </feed>

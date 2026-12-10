@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=ME"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ME.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ME</id>
-  <updated>2026-12-10T14:35:01.278172+00:00</updated>
+  <updated>2026-12-10T14:44:14.591738+00:00</updated>
   <entry>
     <id>urn:uuid:c6d0a7ff-58d7-45ab-bddf-be16c0e808d8</id>
     <title>Sale of V N A  Home Health &amp; Hospice · Buyer not disclosed (ME)</title>
@@ -13,11 +13,11 @@
     <summary>Effective 2016-05-01; Facilities: V N A  Home Health &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201502-2016-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b7da77d4-f40f-472b-b529-8725ff554144</id>
-    <title>Sale of Hospice Of Aroostook · Buyer not disclosed (ME)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7da77d4-f40f-472b-b529-8725ff554144"/>
+    <id>urn:uuid:0e711f7b-95a5-49bb-a9d5-8059938bdf72</id>
+    <title>Sale of Hancock County Homecare &amp; Hospice · Buyer not disclosed (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0e711f7b-95a5-49bb-a9d5-8059938bdf72"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-05-01; Facilities: Hospice Of Aroostook; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201503-2016-05-01</summary>
+    <summary>Effective 2016-05-01; Facilities: Hancock County Homecare &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201515-2016-05-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:4f9f11c1-f46f-4a82-9765-1846f7092cba</id>
@@ -27,18 +27,18 @@
     <summary>Effective 2016-05-01; Facilities: Hospice Of Eastern Maine; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201507-2016-05-01</summary>
   </entry>
   <entry>
+    <id>urn:uuid:b7da77d4-f40f-472b-b529-8725ff554144</id>
+    <title>Sale of Hospice Of Aroostook · Buyer not disclosed (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7da77d4-f40f-472b-b529-8725ff554144"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-01; Facilities: Hospice Of Aroostook; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201503-2016-05-01</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:1172a08a-4974-4ad6-a22f-cc90b4fc967f</id>
     <title>MAINEHEALTH CARE AT HOME (HOMEHEALTH VISITING NURSES OF SOUTHERN MAINE) acquires Homehealth Visiting Nurses Of Southern Maine (ME)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1172a08a-4974-4ad6-a22f-cc90b4fc967f"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-05-01; Facilities: Homehealth Visiting Nurses Of Southern Maine; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201508-2016-05-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0e711f7b-95a5-49bb-a9d5-8059938bdf72</id>
-    <title>Sale of Hancock County Homecare &amp; Hospice · Buyer not disclosed (ME)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0e711f7b-95a5-49bb-a9d5-8059938bdf72"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-05-01; Facilities: Hancock County Homecare &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201515-2016-05-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:cd8c7a9a-85d9-41af-bc26-5f405e4cf757</id>
