@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-10T19:06:32.165762+00:00</updated>
+  <updated>2026-12-10T19:08:23.171286+00:00</updated>
+  <entry>
+    <id>urn:uuid:ec2d6ac2-5142-4307-b841-3c06da723329</id>
+    <title>Citrine Investment Group acquires Chandler Hall (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ec2d6ac2-5142-4307-b841-3c06da723329"/>
+    <updated>2026-12-10T17:14:21.162230+00:00</updated>
+    <summary>Facilities: Chandler Hall; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.morningstar.com/news/pr-newswire/20261210fl16523/citrine-investment-group-affiliate-acquires-chandler-hall-senior-living-community-in-newtown-pennsylvania</summary>
+  </entry>
   <entry>
     <id>urn:uuid:75b763cd-117d-4dcd-9636-3a3c7bf9b436</id>
     <title>UnitedHealth Group, Inc acquires Mt. Sinai at Home (NY)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9b2184ea-4e61-421d-ba4c-fd3af6744b86"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: ADORATION HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adoration-home-health-care-llc-2026-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0c9b2070-4625-461b-a494-53cd0e7607ee</id>
-    <title>NEW ENGLAND INNOVATIVE HEALTH CARE PLLC acquires PATHWAYS HEALTHCARE from ERWINES HOME HEALTH AND HOSPICE, INC (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0c9b2070-4625-461b-a494-53cd0e7607ee"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: PATHWAYS HEALTHCARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-new-england-innovative-health-care-pllc-2026-07-01</summary>
   </entry>
 </feed>

@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-10T19:06:32.165762+00:00</updated>
+  <updated>2026-12-10T19:08:23.171286+00:00</updated>
+  <entry>
+    <id>urn:uuid:ec2d6ac2-5142-4307-b841-3c06da723329</id>
+    <title>Citrine Investment Group acquires Chandler Hall (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ec2d6ac2-5142-4307-b841-3c06da723329"/>
+    <updated>2026-12-10T17:14:21.162230+00:00</updated>
+    <summary>Facilities: Chandler Hall; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.morningstar.com/news/pr-newswire/20261210fl16523/citrine-investment-group-affiliate-acquires-chandler-hall-senior-living-community-in-newtown-pennsylvania</summary>
+  </entry>
   <entry>
     <id>urn:uuid:a5c0803f-aa87-404c-925a-47b786603e4a</id>
     <title>Ridley Post Acute LLC to acquire Ridley Post Acute LLC from Aventura at Prospect (PA)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf3aff3b-e64f-4d64-83b2-6fd46d5dcf0c"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE, HEARTLAND HOSPICE (ALLENTOWN), HEARTLAND HOSPICE (ATLANTA), HEARTLAND HOSPICE (AUGUSTA), HEARTLAND HOSPICE (CARTERSVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-southerncare-holdings-inc-2023-11-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:9af5f3b1-7fe6-47a0-b1fb-0f6ffb7c0c04</id>
-    <title>ALLIED HEALTH CARE SERVICES acquires ALLIED SERVICES PHARMACY (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9af5f3b1-7fe6-47a0-b1fb-0f6ffb7c0c04"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2023-07-01; Facilities: ALLIED SERVICES PHARMACY; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-allied-health-care-services-2023-07-01</summary>
   </entry>
 </feed>
