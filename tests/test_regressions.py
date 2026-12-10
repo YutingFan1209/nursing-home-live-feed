@@ -2547,3 +2547,24 @@ def test_fl_manager_shown_separately_from_group():
     assert buyer_manager({**card, "states": ["GA"]}, m) is None
     assert buyer_manager({"buyer": "SELF RUN LLC", "states": ["FL"]}, m) is None
     assert buyer_manager({**card, "buyer_group": "American Trust Senior Care"}, m) is None
+
+
+def test_split_deal_parses_state_parts():
+    # scripts/split_deal.py: "TX=22" -> ("TX", 22), "or" -> ("OR", None); price wording
+    import importlib.util
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location("split_deal", Path(__file__).resolve().parent.parent / "scripts" / "split_deal.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    assert m.parse_part("TX=22") == ("TX", 22)
+    assert m.parse_part("or") == ("OR", None)
+    assert m.money(146) == "$146 million"
+    assert m.money(1060) == "$1.06 billion"
+
+
+def test_headline_names_state_when_no_home_or_count():
+    # a sale split by state with no homes or count must not read the same twice
+    from pipeline.deal_labels import headline
+    d = {"deal_type": "ownership_change", "buyer": "Mission Healthcare", "seller": "Traditions Health",
+         "states": ["OR"], "facility_count": None, "status": "reported", "source_type": "rss"}
+    assert "".join(t for t, _ in headline(d, [])) == "Traditions Health sells to Mission Healthcare in OR"

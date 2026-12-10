@@ -1064,7 +1064,10 @@ def headline(d: dict, facilities: list[str], show_individual_names: bool = True)
             out = [[buyer, ""], [verb, "muted"], [target, ""]]
             return out + ([[" from ", "muted"], [seller, ""]] if seller else [])
         if seller:
-            return [[seller, ""], [" to sell to " if expected else " sells to ", "muted"], [buyer, ""]]
+            # no home or count: name the state, or one sale split by state
+            # reads as the same card twice (Mission / Traditions, CA and OR, 2026-12-10)
+            return ([[seller, ""], [" to sell to " if expected else " sells to ", "muted"], [buyer, ""]]
+                    + ([[_in_states(d), "muted"]] if d.get("states") else []))
         return [[buyer, ""], [f" — new owner{_in_states(d)}", "muted"]]
     if seller:
         out = [[seller, ""], [" to sell " if expected else " sells ", "muted"], [target or "facility", ""]]
