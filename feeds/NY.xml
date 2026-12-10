@@ -4,7 +4,35 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NY"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NY.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NY</id>
-  <updated>2026-12-10T18:07:59.726832+00:00</updated>
+  <updated>2026-12-10T18:13:13.642118+00:00</updated>
+  <entry>
+    <id>urn:uuid:75b763cd-117d-4dcd-9636-3a3c7bf9b436</id>
+    <title>UnitedHealth Group, Inc acquires Mt. Sinai at Home (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75b763cd-117d-4dcd-9636-3a3c7bf9b436"/>
+    <updated>2026-12-10T17:13:35.729911+00:00</updated>
+    <summary>Facilities: Mt. Sinai at Home; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261278</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:45782e31-fabf-4892-b001-c114b109bd40</id>
+    <title>UnitedHealth Group, Inc acquires Tender Loving Care, an Amedisys Company (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=45782e31-fabf-4892-b001-c114b109bd40"/>
+    <updated>2026-12-10T17:13:35.610852+00:00</updated>
+    <summary>Facilities: Tender Loving Care, an Amedisys Company; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261267</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1b693e00-4b31-4381-89f7-f65316333531</id>
+    <title>UnitedHealth Group, Inc acquires Amedisys Home Health Care (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1b693e00-4b31-4381-89f7-f65316333531"/>
+    <updated>2026-12-10T17:13:35.559132+00:00</updated>
+    <summary>Facilities: Amedisys Home Health Care; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261265</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8111d420-b5ca-4742-bf90-a583c698d95a</id>
+    <title>Adoration Home Health Acquisitions, LLC becomes active parent of Willcare (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8111d420-b5ca-4742-bf90-a583c698d95a"/>
+    <updated>2026-12-10T17:13:28.620212+00:00</updated>
+    <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
+  </entry>
   <entry>
     <id>urn:uuid:cc662a67-b9e6-4b76-9165-f0330019dea2</id>
     <title>BETSY ROSS OPERATIONS LLC — UCC-1 financing (NY)</title>
@@ -326,33 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c54175aa-bc75-47bc-a166-3afa88dc7d5b"/>
     <updated>2026-11-09T19:18:14.632331+00:00</updated>
     <summary>Facilities: Elcor Nursing and Rehabilitation Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261272</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:9414eeb5-5743-424a-870d-62c534c8e3f0</id>
-    <title>Chap Home Acquisition I LLC acquires Chapin Home for the Aging from Chapin Home for the Aging (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9414eeb5-5743-424a-870d-62c534c8e3f0"/>
-    <updated>2026-11-09T19:18:14.621384+00:00</updated>
-    <summary>Facilities: Chapin Home for the Aging; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261273</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ed17dd1b-8682-424e-ad37-46e562b47d94</id>
-    <title>Washington Heights Acquisition I LLC acquires Isabella Geriatric Center from Isabella Geriatric Center Inc (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ed17dd1b-8682-424e-ad37-46e562b47d94"/>
-    <updated>2026-11-09T19:18:14.610607+00:00</updated>
-    <summary>Facilities: Isabella Geriatric Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261211</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:65537e60-2790-4903-b89d-ef7d6230f401</id>
-    <title>Control change at Pinnacle Multicare Nursing and Rehabilitation Center (Bay Park Center for Nursing and Rehabilitation, LLC) (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=65537e60-2790-4903-b89d-ef7d6230f401"/>
-    <updated>2026-11-09T19:18:14.605722+00:00</updated>
-    <summary>Facilities: Pinnacle Multicare Nursing and Rehabilitation Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261126</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e318893d-7444-4125-bc73-9ebc019a3718</id>
-    <title>The Fort Nursing and Rehabilitation to acquire Fort Hudson Nursing Center from Fort Hudson Nursing Center (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e318893d-7444-4125-bc73-9ebc019a3718"/>
-    <updated>2026-11-09T19:18:14.594223+00:00</updated>
-    <summary>Effective 2026-12-17; Facilities: Fort Hudson Nursing Center, The Fort Nursing and Rehabilitation; $10.00M; Source: New York PHHPC Nursing Home Establishment Approvals; Source link: https://www.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-11-19/docs/agenda.pdf#page=1</summary>
   </entry>
 </feed>

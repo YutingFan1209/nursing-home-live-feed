@@ -4,7 +4,35 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-10T18:07:59.726832+00:00</updated>
+  <updated>2026-12-10T18:13:13.642118+00:00</updated>
+  <entry>
+    <id>urn:uuid:75b763cd-117d-4dcd-9636-3a3c7bf9b436</id>
+    <title>UnitedHealth Group, Inc acquires Mt. Sinai at Home (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75b763cd-117d-4dcd-9636-3a3c7bf9b436"/>
+    <updated>2026-12-10T17:13:35.729911+00:00</updated>
+    <summary>Facilities: Mt. Sinai at Home; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261278</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:45782e31-fabf-4892-b001-c114b109bd40</id>
+    <title>UnitedHealth Group, Inc acquires Tender Loving Care, an Amedisys Company (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=45782e31-fabf-4892-b001-c114b109bd40"/>
+    <updated>2026-12-10T17:13:35.610852+00:00</updated>
+    <summary>Facilities: Tender Loving Care, an Amedisys Company; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261267</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1b693e00-4b31-4381-89f7-f65316333531</id>
+    <title>UnitedHealth Group, Inc acquires Amedisys Home Health Care (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1b693e00-4b31-4381-89f7-f65316333531"/>
+    <updated>2026-12-10T17:13:35.559132+00:00</updated>
+    <summary>Facilities: Amedisys Home Health Care; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261265</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8111d420-b5ca-4742-bf90-a583c698d95a</id>
+    <title>Adoration Home Health Acquisitions, LLC becomes active parent of Willcare (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8111d420-b5ca-4742-bf90-a583c698d95a"/>
+    <updated>2026-12-10T17:13:28.620212+00:00</updated>
+    <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
+  </entry>
   <entry>
     <id>urn:uuid:465069fa-b3f7-4a2a-b041-dcaa07bdf6f0</id>
     <title>Traditions Health sells to The Care Team in IN (IN)</title>
@@ -326,33 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0c9b2070-4625-461b-a494-53cd0e7607ee"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: PATHWAYS HEALTHCARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-new-england-innovative-health-care-pllc-2026-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a9ae8742-35ee-4ce9-88da-b391d53e859c</id>
-    <title>BLUEBONNET HEALTHCARE, INC. acquires HEALING HANDS HOME HEALTH from HEALING HANDS HOME HEALTH, INC. (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9ae8742-35ee-4ce9-88da-b391d53e859c"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: HEALING HANDS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b1079095-1fa5-4421-a865-0f48d93425e2</id>
-    <title>ADORATION HOME HEALTH CARE LLC acquires ADORATION HOME HEALTH CARE RHODE ISLAND from CAPITOL HOME CARE NETWORK INC (RI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b1079095-1fa5-4421-a865-0f48d93425e2"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ADORATION HOME HEALTH CARE RHODE ISLAND; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adoration-home-health-care-llc-2026-04-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
-    <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:97d5c27f-b4df-45c0-8aea-eff6b1415826</id>
-    <title>ANGELS HEALING HOME CARE, LLC acquires HEALTHY ME HOME HEALTH LLC from ALL CARE HOME HEALTH LLC (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97d5c27f-b4df-45c0-8aea-eff6b1415826"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: HEALTHY ME HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-angels-healing-home-care-llc-2026-07-01</summary>
   </entry>
 </feed>
