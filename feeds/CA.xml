@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
-  <updated>2026-12-10T14:24:49.074546+00:00</updated>
+  <updated>2026-12-10T14:26:07.293011+00:00</updated>
+  <entry>
+    <id>urn:uuid:60923b6c-0787-41f4-a2c9-529267add0a8</id>
+    <title>Totally Kids Group acquires Totally Kids Rehabilitation Hospital (D/P SNF) from Mountain View Child Care (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=60923b6c-0787-41f4-a2c9-529267add0a8"/>
+    <updated>2026-12-10T14:14:15.278754+00:00</updated>
+    <summary>Effective 2026-12-04; Facilities: Totally Kids Rehabilitation Hospital (D/P SNF); Source: California OHCA Material Change Transaction Notices; Source link: https://hcai.ca.gov/document/december-2026-mountain-view-child-care-inc-mvcc/#:~:text=Totally%20Kids%20Rehabilitation%20Hospital%20%28D%2FP%20SNF%29</summary>
+  </entry>
   <entry>
     <id>urn:uuid:f0afb8ec-a943-471b-8023-92d75a70f995</id>
     <title>MORRO BAY HOLDINGS LLC — UCC-1 financing (CA)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b20bb48d-62bb-4f89-83c1-bcb1f17dc331"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2019-07-17; Facilities: Seasons Hospice &amp; Palliative Care Of Ca - Oakland,; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01539-2019-07-17</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a26e2bcd-94f7-4726-a16e-20127992155e</id>
-    <title>Sale of Brookdale Hospice, Llc · Buyer not disclosed (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a26e2bcd-94f7-4726-a16e-20127992155e"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-07-02; Facilities: Brookdale Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-921750-2018-07-02</summary>
   </entry>
 </feed>

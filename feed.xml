@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-10T14:24:49.074546+00:00</updated>
+  <updated>2026-12-10T14:26:07.293011+00:00</updated>
+  <entry>
+    <id>urn:uuid:60923b6c-0787-41f4-a2c9-529267add0a8</id>
+    <title>Totally Kids Group acquires Totally Kids Rehabilitation Hospital (D/P SNF) from Mountain View Child Care (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=60923b6c-0787-41f4-a2c9-529267add0a8"/>
+    <updated>2026-12-10T14:14:15.278754+00:00</updated>
+    <summary>Effective 2026-12-04; Facilities: Totally Kids Rehabilitation Hospital (D/P SNF); Source: California OHCA Material Change Transaction Notices; Source link: https://hcai.ca.gov/document/december-2026-mountain-view-child-care-inc-mvcc/#:~:text=Totally%20Kids%20Rehabilitation%20Hospital%20%28D%2FP%20SNF%29</summary>
+  </entry>
   <entry>
     <id>urn:uuid:22205f60-0c12-4bd8-80ff-7a4bbac738c4</id>
     <title>Maravida Sarasota MGT LLC acquires MARAVIDA SARASOTA MGT LLC from SENIOR LIVING PROPERTIES IV, LLC (FL)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9ae8742-35ee-4ce9-88da-b391d53e859c"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: HEALING HANDS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:6c65e756-345c-4d55-963b-0d3ec28377ec</id>
-    <title>ACSK HOME CARE, INC. acquires ANGELS CARE HOME HEALTH from NURSES &amp; COMPANY, INC. (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6c65e756-345c-4d55-963b-0d3ec28377ec"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ANGELS CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-acsk-home-care-inc-2026-01-21</summary>
   </entry>
 </feed>
