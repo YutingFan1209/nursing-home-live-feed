@@ -79,8 +79,8 @@ homes, same buyer side, closing within a few weeks), or one whose homes include 
 (a portfolio card and a card for part of it). Name that card's id in the note.
 - noise: true, but not a deal the feed covers: an equipment vendor's or landlord's lien shown as a loan, \
 a consumer loan, a merchant cash advance, a non-US business, or a business outside the feed's care \
-types (home health only, outpatient therapy, a general hospital, a physician group). Hospices and \
-inpatient rehabilitation hospitals are in scope.
+types (personal-care-only or non-medical home care, a general hospital, a physician group). Hospices, \
+inpatient rehabilitation hospitals, home health agencies and outpatient therapy clinics are in scope.
 - uncertain: only when the evidence can't tell what kind of deal this is, or whether it happened \
 at all (a nonprofit parent added as an owner, a landlord or REIT as secured party on its tenant's \
 filing, a seller that may be the buyer's own company). Not uncertain: a field the source simply \
