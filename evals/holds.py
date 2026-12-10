@@ -49,7 +49,7 @@ def needs_approval(c: dict) -> bool:
 # State licence-list cards whose buyer is read straight off the list (owner,
 # date, home: the judge would only re-read text we wrote). WA / IA / CT infer
 # the buyer from letters or other records, so they are still checked.
-_LIST_TITLE_RE = re.compile(r"^\[[A-Z]{2}(?: AL| hospice)? licence\] .*: new (?:licensee|owner) ")
+_LIST_TITLE_RE = re.compile(r"^\[[A-Z]{2}(?: AL| hospice| home health| outpatient rehab)? licence\] .*: new (?:licensee|owner) ")
 
 
 def auto_approved(c: dict) -> bool:

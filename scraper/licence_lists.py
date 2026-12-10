@@ -1421,6 +1421,105 @@ def hospice_list_deals(state: str, conn, is_known, text: str | None = None, enro
     return [hospice_to_deal(state, row, hospice_ccn(state, row, enrollments)) for row in changes]
 
 
+
+# ── FL home health and outpatient rehab (2026-12-10) ─────────────────────
+# The same AHCA locator export, for home health agencies (HHA, ~3,000) and
+# outpatient rehab: rehabilitation agencies (outpatient therapy, ~210) and
+# comprehensive outpatient rehabilitation facilities (CORF, ~27). Keyed on
+# the licence number like the hospices; most recent Owner Since dates are
+# new agencies on new licence numbers, so the first read is a baseline and a
+# later read with a different owner on the same number is a card.
+PAC_LISTS = {
+    "FL_HHA": {"fl_type": "HHA", "row_type": "Home Health Agency", "noun": "home health agency",
+               "tag": "home health", "model": "con_home_health_licence",
+               "source_name": "Florida AHCA Home Health Agency List", "min_rows": 2000},
+    "FL_REHAB_AGENCY": {"fl_type": "Rehab-Agency", "row_type": "Rehabilitation Agency",
+                        "noun": "outpatient rehabilitation agency", "tag": "outpatient rehab",
+                        "model": "con_outpatient_licence",
+                        "source_name": "Florida AHCA Rehabilitation Agency List", "min_rows": 150},
+    "FL_CORF": {"fl_type": "CORF", "row_type": "Comprehensive Outpatient Rehabilitation Facility",
+                "noun": "comprehensive outpatient rehabilitation facility", "tag": "outpatient rehab",
+                "model": "con_outpatient_licence",
+                "source_name": "Florida AHCA Comprehensive Outpatient Rehabilitation Facility List", "min_rows": 15},
+}
+for _k, _c in PAC_LISTS.items():
+    _c["page_url"] = LISTS["FL"]["page_url"] + "#" + _k.lower().replace("_", "-")
+
+
+def parse_fl_pac(text: str, row_type: str) -> list[dict]:
+    rows = []
+    for r in csv.DictReader(io.StringIO(text)):
+        if r.get("Facility Type") != row_type or r.get("Closed Date") or not (r.get("Owner") or "").strip():
+            continue
+        rows.append({"key": r["License Number"].strip(), "licensee": r["Owner"].strip(), "facility": r["Name"].strip(),
+                     "city": r["Street City"].strip(), "address": r["Street Address"].strip(),
+                     "since": _date((r.get("Owner Since") or "").split(" ")[0])})
+    return rows
+
+
+def pac_record_url(key: str, row: dict) -> str:
+    owner = re.sub(r"[^a-z0-9]+", "-", row["licensee"].lower()).strip("-")
+    return f"{PAC_LISTS[key]['page_url']}-licensee-{row['key']}-{owner}"
+
+
+def pac_to_deal(key: str, row: dict) -> dict:
+    cfg = PAC_LISTS[key]
+    since = row.get("since")
+    summary = (f"Florida's {cfg['noun']} list (AHCA, FloridaHealthFinder) shows {row['facility']} "
+               f"({row['city'].title()}) licensed to {row['licensee']}" + (f" since {since:%Y-%m-%d}" if since else "")
+               + f"; the previous owner was {row['seller']}. A new owner usually means a sale; the list names the "
+               "operating company, not its parent, and gives no price.")
+    url = pac_record_url(key, row)
+    return {
+        "url": url,
+        "title": f"[FL {cfg['tag']} licence] {row['facility']}: new licensee {row['licensee']}",
+        "published_at": datetime.now(timezone.utc),
+        "raw_text": f"{summary}\n\nSource: {LISTS['FL']['page_url']}",
+        "source_type": "con", "pre_extracted": True, "extraction_model": cfg["model"],
+        "_con_id": url.rsplit("#", 1)[1],
+        "acquiring_entity": row["licensee"], "seller_entity": row["seller"],
+        "operator_names": [row["licensee"]], "facility_names": [row["facility"]],
+        "ccns": [], "states": ["FL"], "facility_count": 1, "deal_value_m": None,
+        "acquisition_date": since.isoformat() if since else None, "financing_amount_m": None, "lender": None,
+        "rationale": summary,
+    }
+
+
+def pac_list_deals(key: str, conn, is_known, text: str | None = None) -> list[dict]:
+    cfg = PAC_LISTS[key]
+    try:
+        if text is None:
+            text = _fetch_fl_csv(cfg["fl_type"])
+    except Exception as e:
+        logger.error(f"{key} list fetch failed: {e}")
+        health.source_failed(f"{cfg['source_name']}", str(e))
+        return []
+    rows = parse_fl_pac(text, cfg["row_type"])
+    if len(rows) < cfg["min_rows"]:
+        health.source_failed(cfg["source_name"], f"only {len(rows)} rows (layout change?)")
+        return []
+    with conn.cursor() as cur:
+        cur.execute("SELECT ccn, licensee FROM licence_list_snapshot WHERE state = %s", (key,))
+        previous = dict(cur.fetchall())
+    changes, snapshot = [], []
+    for row in rows:
+        prev = previous.get(row["key"])
+        if prev is not None and not same_entity(row["licensee"], prev) and not is_known(pac_record_url(key, row)):
+            changes.append({**row, "seller": prev})
+            continue  # snapshot moves on once the record is stored
+        snapshot.append(row)
+    with conn.cursor() as cur:
+        for row in snapshot:
+            cur.execute("""INSERT INTO licence_list_snapshot (state, ccn, licensee, licence_date, seen_at)
+                           VALUES (%s, %s, %s, %s, now())
+                           ON CONFLICT (state, ccn) DO UPDATE
+                           SET licensee = EXCLUDED.licensee, licence_date = EXCLUDED.licence_date, seen_at = now()""",
+                        (key, row["key"], row["licensee"], row.get("since")))
+    conn.commit()
+    logger.info(f"{cfg['source_name']}: {len(rows)} open, "
+                f"{'first run (baseline), ' if not previous else ''}{len(changes)} new owners")
+    return [pac_to_deal(key, row) for row in changes]
+
 # ── Assisted living ──────────────────────────────────────────────────────
 # AL / memory care is in scope since 2026-11-12, all sizes (person's choice
 # 2026-11-25: small 4-6 bed homes too). The same state lists carry it:

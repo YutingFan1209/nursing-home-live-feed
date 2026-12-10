@@ -46,7 +46,8 @@ from scraper.con_ri import fetch_con_ri_deals, CON_RI_SOURCE_NAME, CON_RI_INDEX_
 from scraper.con_mt import fetch_con_mt_deals, CON_MT_SOURCE_NAME, CON_MT_INDEX_URL
 from scraper.licence_lists import (LISTS as LICENCE_LISTS, licence_list_deals, ca_hospice_deals,
                                    CA_HOSPICE_SOURCE_NAME, AL_LISTS, al_licence_deals,
-                                   HOSPICE_LISTS, hospice_list_deals)
+                                   HOSPICE_LISTS, hospice_list_deals,
+                                   PAC_LISTS, pac_list_deals)
 from scraper.con_tn import fetch_con_tn_deals, CON_TN_SOURCE_NAME, CON_TN_INDEX_URL
 TN_EVERY_DAYS = 14
 from scraper.con_mi import fetch_con_mi_deals, CON_MI_SOURCE_NAME, CON_MI_INDEX_URL
@@ -697,6 +698,15 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
                 type("S", (), {"name": cfg["source_name"], "url": cfg["page_url"], "source_type": "con"})(), conn)
             for deal in hospice_list_deals(state, conn, lambda url: _article_exists(url, conn)):
                 deal["source_id"] = hosp_source_id
+                new_articles.append(deal)
+
+        # FL home health agencies and outpatient rehab (rehab agencies, CORFs)
+        # from the same AHCA locator (2026-12-10)
+        for key, cfg in PAC_LISTS.items():
+            pac_source_id = _ensure_source(
+                type("S", (), {"name": cfg["source_name"], "url": cfg["page_url"], "source_type": "con"})(), conn)
+            for deal in pac_list_deals(key, conn, lambda url: _article_exists(url, conn)):
+                deal["source_id"] = pac_source_id
                 new_articles.append(deal)
 
         # FL / MO assisted living from the same state lists (MO's CSV is

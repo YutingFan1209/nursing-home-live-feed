@@ -275,7 +275,8 @@ ACQUISITION_KEYWORDS = [
 # their feeds cover all real estate, so they also need a care word
 BROAD_FEEDS = ("seniorshousingbusiness.com", "rebusinessonline.com")
 CARE_WORDS = re.compile(r"nursing|skilled|\bsnf|assisted living|memory care|post-acute|post acute|"
-                        r"hospice|rehab|care center|long-term care|ccrc|life plan", re.I)
+                        r"hospice|rehab|care center|long-term care|ccrc|life plan|home health|home care|"
+                        r"physical therap|occupational therap|outpatient", re.I)
 
 def _is_acquisition_related(text: str) -> bool:
     """Heuristic filter — only process articles about acquisitions."""

@@ -302,6 +302,14 @@ _HOSPITAL_RE = re.compile(r"\bhospital\b|\bmedical center\b", re.I)
 # version; outpatient therapy was a question for the reviewer)
 _HOSPICE_RE = re.compile(r"\bhospices?\b", re.I)
 _REHAB_RE = re.compile(r"inpatient rehab|\bIRFs?\b|rehab(ilitation)? hospital", re.I)
+# Home health and outpatient therapy clinics are in scope since 2026-12-03
+# (reviewer); news is read for them since 2026-12-10. Only when the text names
+# no nursing home / AL, whose "skilled nursing" words would otherwise win
+_HOME_HEALTH_RE = re.compile(r"home health|home healthcare|home care agenc|\bHHAs?\b|home-based skilled", re.I)
+_OUTPATIENT_RE = re.compile(r"outpatient (rehab|physical|therap|occupational)|physical therapy|occupational therapy"
+                            r"|speech therapy|therapy clinic|\bPT clinics?\b|physical therapist", re.I)
+_FACILITY_WORDS_RE = re.compile(r"nursing (home|facilit)|skilled nursing (facilit|center)|\bSNFs?\b|assisted living"
+                                r"|memory care|\bCCRC\b|senior living", re.I)
 _AL_ONLY_FILING_RE = re.compile(r"assisted living|memory care|\bSCALF\b|\bALF\b|specialty care", re.I)
 # State filing sources that keep AL / memory care beside nursing homes, with
 # the words each state's filings use for it (NC licenses AL as adult care
@@ -317,7 +325,8 @@ _AL_FILING_SOURCES = {
 # (scraper/pac_owner_changes.MODEL_FACILITY_TYPE)
 _MODEL_FACILITY_TYPE = {"cms_hospice_owner_change": "hospice", "cms_rehab_owner_change": "rehab",
                         "cms_rehab_unit_owner_change": "rehab", "cms_home_health_owner_change": "home_health",
-                        "con_hospice_licence": "hospice", "con_al_licence": "assisted_living"}
+                        "con_hospice_licence": "hospice", "con_al_licence": "assisted_living",
+                        "con_home_health_licence": "home_health", "con_outpatient_licence": "outpatient_rehab"}
 
 # home_health joins hospice and outpatient_rehab (therapy clinic chains) is its
 # own type, apart from inpatient "rehab" (reviewer, 2026-12-03). outpatient_rehab
@@ -591,6 +600,9 @@ def facility_type(d: dict) -> str:
             return "hospice"
         if _REHAB_RE.search(_text(d)):
             return "rehab"
+        # NY CON applications keep certified home health agencies (2026-12-10)
+        if re.search(r"home health agenc", _text(d), re.I):
+            return "home_health"
     al_re = next((r for p, r in _AL_FILING_SOURCES.items() if (d.get("source_title") or "").startswith(p)), None)
     own = " ".join([d.get("source_title") or "", *(d.get("facility_names") or [])])
     if d.get("source_type") == "con" and al_re and al_re.search(own) and not _SNF_RE.search(own):
@@ -613,6 +625,11 @@ def facility_type(d: dict) -> str:
     if looks_non_us(d):
         return "non_us"
     text = " ".join([_text(d), *(d.get("facility_names") or [])])
+    if not _FACILITY_WORDS_RE.search(text) and not _HOSPICE_RE.search(text):
+        if _OUTPATIENT_RE.search(text):
+            return "outpatient_rehab"
+        if _HOME_HEALTH_RE.search(text):
+            return "home_health"
     if _SNF_RE.search(text):
         return "skilled_nursing"
     if _AL_RE.search(text):

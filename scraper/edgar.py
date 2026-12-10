@@ -68,6 +68,11 @@ CARE_SEARCHES = [
     ("skilled nursing", '"acquisition" "skilled nursing"'),
     ("hospice", '"acquisition" "hospice"'),
     ("inpatient rehab", '"acquisition" "inpatient rehabilitation"'),
+    # 2026-12-10: home health, assisted living and outpatient rehab (U.S.
+    # Physical Therapy reports its clinic purchases in 8-Ks)
+    ("home health", '"acquisition" "home health"'),
+    ("assisted living", '"acquisition" "assisted living"'),
+    ("outpatient rehab", '"acquisition" "outpatient physical therapy"'),
 ]
 
 # Keywords that indicate acquisition-related 8-K content

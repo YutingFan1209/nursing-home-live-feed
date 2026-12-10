@@ -2568,3 +2568,35 @@ def test_headline_names_state_when_no_home_or_count():
     d = {"deal_type": "ownership_change", "buyer": "Mission Healthcare", "seller": "Traditions Health",
          "states": ["OR"], "facility_count": None, "status": "reported", "source_type": "rss"}
     assert "".join(t for t, _ in headline(d, [])) == "Traditions Health sells to Mission Healthcare in OR"
+
+
+def test_fl_pac_list_reports_owner_change_after_baseline():
+    # Florida home health / outpatient rehab lists (2026-12-10): baseline first, then a new owner on a licence is a card
+    from scraper import licence_lists as L
+    head = "Name,Facility Type,License Number,Closed Date,Street City,Street Address,Owner,Owner Since\n"
+    row = "Sunny HHA,Home Health Agency,299990001,,Tampa,1 Main St,{},6/1/2026 12:00:00 AM\n"
+
+    class Cur:
+        def __init__(s, store): s.store = store
+        def __enter__(s): return s
+        def __exit__(s, *a): pass
+        def execute(s, q, args=None):
+            if q.startswith("SELECT"): s.rows = list(s.store.items())
+            else: s.store[args[1]] = args[2]
+        def fetchall(s): return s.rows
+
+    class Conn:
+        def __init__(s): s.store = {}
+        def cursor(s): return Cur(s.store)
+        def commit(s): pass
+
+    L.PAC_LISTS["FL_HHA"]["min_rows"], keep = 1, L.PAC_LISTS["FL_HHA"]["min_rows"]
+    try:
+        c = Conn()
+        assert L.pac_list_deals("FL_HHA", c, lambda u: False, text=head + row.format("Old Owner LLC")) == []
+        cards = L.pac_list_deals("FL_HHA", c, lambda u: False, text=head + row.format("New Owner Inc"))
+        assert len(cards) == 1 and cards[0]["seller_entity"] == "Old Owner LLC"
+        assert cards[0]["extraction_model"] == "con_home_health_licence"
+        assert cards[0]["title"].startswith("[FL home health licence] ")
+    finally:
+        L.PAC_LISTS["FL_HHA"]["min_rows"] = keep

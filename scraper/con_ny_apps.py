@@ -50,6 +50,13 @@ DROP_STATUSES = {"Withdrawn", "Established in Error", "Project Superceded"}
 DONE_STATUSES = {"Project Complete", "Partial Completion"}
 
 _NEW_OPERATOR_RE = re.compile(r"\bas the (new )?operator\b|\bnew operator\b", re.I)
+# Home health and hospice agencies kept since 2026-12-10 (both in scope);
+# licensed home care services agencies (LHCSAs: mostly aides) are not
+KEPT_TYPES = {"Residential Health Care Facility": "nursing home",
+              "Certified Home Health Agency": "home health agency", "Hospice": "hospice"}
+# An agency changes hands by a new parent above its operator ("Establish
+# Adoration Home Health Acquisitions, LLC as the new active parent of ...")
+_NEW_PARENT_RE = re.compile(r"^Establish (.+?),? as (?:the )?(?:new )?(?:active parent|sole (?:owner|member)|parent)\b", re.I)
 _PCT_RE = re.compile(r"(\d+(?:\.\d+)?)\s*%\s*(?:of the\s+)?(?:ownership|membership|interest|stock|shares)", re.I)
 
 
@@ -71,7 +78,7 @@ def interest_pct(description: str) -> float | None:
 
 def classify(row: dict) -> str | None:
     """'new_operator', 'interest' (>= 50%) or None (not kept)."""
-    if row.get("facility_type") != "Residential Health Care Facility":
+    if row.get("facility_type") not in KEPT_TYPES:
         return None
     kind = row.get("submission_type_s") or ""
     if "Change in Ownership" not in kind and "Transfer of Ownership Interest" not in kind:
@@ -79,6 +86,10 @@ def classify(row: dict) -> str | None:
     if row.get("project_status") in DROP_STATUSES:
         return None
     desc = row.get("project_description") or ""
+    # an agency's new parent first: its operator LLC's name can shift too
+    # ("OGL Holdings, LLC d/b/a Mount Sinai at Home" under UnitedHealth)
+    if row.get("facility_type") != "Residential Health Care Facility" and _NEW_PARENT_RE.search(desc):
+        return "new_parent"
     current, proposed = row.get("current_operator_name") or "", row.get("proposed_operator_name") or ""
     if "Change in Ownership" in kind and (
             _NEW_OPERATOR_RE.search(desc) or (proposed and current and not same_entity(current, proposed))):
@@ -88,7 +99,8 @@ def classify(row: dict) -> str | None:
 
 
 def fetch_rows(since: date) -> list[dict]:
-    where = ("facility_type='Residential Health Care Facility' AND "
+    types = ", ".join(f"'{t}'" for t in KEPT_TYPES)
+    where = (f"facility_type in ({types}) AND "
              "(submission_type_s like '%Change in Ownership%' OR submission_type_s like '%Transfer of Ownership Interest%') "
              f"AND application_received_date >= '{since.isoformat()}T00:00:00'")
     resp = cffi_requests.get(API_URL, params={"$where": where, "$order": "application_received_date", "$limit": 5000},
@@ -108,7 +120,9 @@ def to_deal(row: dict, kind: str) -> dict:
     where = ", ".join(x for x in (row.get("main_site_address_line1"), row.get("main_site_city")) if x)
     if kind == "new_operator":
         title = f"[NY CON] {project}: {proposed or 'new operator'} to take over {facility}"
-        summary = (f"New York DOH Certificate of Need application {project}, received {received:%B %-d, %Y}: "
+        kind_note = ("" if row.get("facility_type") == "Residential Health Care Facility"
+                     else f" ({facility} is a {KEPT_TYPES.get(row.get('facility_type'), 'agency')})")
+        summary = (f"New York DOH Certificate of Need application {project}, received {received:%B %-d, %Y}{kind_note}: "
                    f"{desc}. Current operator: {current or 'not stated'}; proposed operator: "
                    f"{proposed or 'not stated'}. Status: {status}. "
                    + ("DOH marks the project complete, so the new operator has taken over. "
@@ -116,6 +130,16 @@ def to_deal(row: dict, kind: str) -> dict:
                       "A new operator needs PHHPC approval, so this is a pending sale. ")
                    + "The application gives no price.")
         buyer, seller = proposed or None, current or None
+    elif kind == "new_parent":
+        parent = _NEW_PARENT_RE.search(desc).group(1).strip()
+        noun = KEPT_TYPES.get(row.get("facility_type"), "agency")
+        title = f"[NY CON] {project}: {parent} to become parent of {facility} ({noun})"
+        summary = (f"New York DOH Certificate of Need application {project}, received {received:%B %-d, %Y}, "
+                   f"for {facility}, a {row.get('facility_type')}: {desc}. Status: {status}. "
+                   + ("DOH marks the project complete. " if status in DONE_STATUSES else
+                      "It needs state approval, so this is a pending change of control. ")
+                   + "The application gives no price.")
+        buyer, seller = parent, None
     else:
         pct = interest_pct(desc)
         title = f"[NY CON] {project}: {pct:g}% ownership interest moves at {facility}"
@@ -169,9 +193,10 @@ def fetch_con_ny_app_deals(is_known, phhpc_projects: set[str], cms_homes, today:
         row["address"] = row.get("main_site_address_line1") or ""
         row["city"] = row.get("main_site_city") or ""
         kept.append(row)
-    match_ccns(kept, cms_homes)
+    # cms_homes are nursing homes: agencies keep no home link
+    match_ccns([r for r in kept if r.get("facility_type") == "Residential Health Care Facility"], cms_homes)
     deals = [to_deal(row, row["_kind"]) for row in kept]
-    logger.info(f"NY CON applications: {len(rows)} nursing home ownership filings in {RECENCY_DAYS} days, "
+    logger.info(f"NY CON applications: {len(rows)} nursing home / home health / hospice ownership filings in {RECENCY_DAYS} days, "
                 f"{len(deals)} new kept ({sum(1 for r in kept if r['_kind'] == 'new_operator')} new operators)")
     return deals
 

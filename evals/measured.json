@@ -1,9 +1,9 @@
 {
   "extract": {
-    "fingerprint": "fbea7ff9f451a11c",
-    "date": "2026-11-30",
-    "score": "38/64 news cards fully right",
-    "note": "extract_raw_2026-11-30.jsonl"
+    "fingerprint": "98edc10aa50d1b77",
+    "date": "2026-12-10",
+    "score": "43/72 news cards fully right",
+    "note": "extract_raw_2026-12-10.jsonl"
   },
   "judge": {
     "fingerprint": "259eaff0e4559747",
