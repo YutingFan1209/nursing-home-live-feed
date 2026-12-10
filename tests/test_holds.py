@@ -22,3 +22,8 @@ def test_hold_rules(tmp_path, monkeypatch):
     assert holds["nojudge"]["verdict"] == "unchecked"
     H.save(holds)
     assert H.held_ids() == {"wrong1", "dup1", "nojudge"}
+
+
+def test_hidden_or_merged_cards_drop_off_the_hold_list():
+    holds = {"open1": {"verdict": "uncertain"}, "hidden1": {"verdict": "wrong"}, "merged1": {"verdict": "noise"}}
+    assert set(H.drop_settled(holds, {"open1"})) == {"open1"}

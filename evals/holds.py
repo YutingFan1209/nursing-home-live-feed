@@ -80,6 +80,33 @@ def load() -> dict[str, dict]:
         return {}
 
 
+def drop_settled(holds: dict[str, dict], live_ids: set[str]) -> dict[str, dict]:
+    """Holds whose card is still a live record (not hidden, merged or deleted).
+
+    A card hidden after it was held (stage 'dismissed') used to stay on the
+    list, so a later review proposed releasing cards a person had already
+    decided to hide (2026-12-10: seven of 2026-12-07's hides)."""
+    return {i: h for i, h in holds.items() if i in live_ids}
+
+
+def prune() -> dict[str, dict]:
+    """Drop settled holds from holds.json; returns what's left. Needs the DB."""
+    import psycopg2
+    sys.path.insert(0, str(ROOT))
+    from config import get_config
+    holds = load()
+    if not holds:
+        return holds
+    with psycopg2.connect(get_config().database_url) as conn, conn.cursor() as cur:
+        cur.execute("SELECT id::text FROM deals WHERE id::text = ANY(%s) "
+                    "AND stage <> 'dismissed' AND merged_into IS NULL", (list(holds),))
+        open_ids = {r[0] for r in cur.fetchall()}
+    kept = drop_settled(holds, open_ids)
+    if len(kept) != len(holds):
+        save(kept)
+    return kept
+
+
 def held_ids() -> set[str]:
     """Read by the export."""
     return set(load())
@@ -142,7 +169,10 @@ def main() -> None:
     r.add_argument("id")
     r.add_argument("--note", default="")
     a = ap.parse_args()
-    holds = load()
+    before = len(load())
+    holds = prune()
+    if before != len(holds):
+        print(f"Dropped {before - len(holds)} hold(s) whose card was since hidden or merged.")
     if a.cmd == "release":
         cid = _find(a.id, holds)
         with open(RELEASED, "a") as f:

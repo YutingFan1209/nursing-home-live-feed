@@ -115,7 +115,7 @@ def main() -> None:
     export = json.loads(deals.read_text())
     live = json.loads(git("show", "gh-pages:deals.json"))
     live_ids = {d["id"] for d in live["deals"]}
-    prior = H.load()                       # held at an earlier deploy: not in this export
+    prior = H.prune()                      # held at an earlier deploy (and not since hidden): not in this export
     cards = H.new_cards(export, live_ids)
     if not cards:
         print("  No new cards.")
