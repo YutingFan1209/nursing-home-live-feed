@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-10T16:58:03.333916+00:00</updated>
+  <updated>2026-12-10T18:07:59.726832+00:00</updated>
   <entry>
     <id>urn:uuid:c0d92b50-6316-4cbb-bee9-2063cc5a9b85</id>
     <title>REGENTS PARK OF JACKSONVILLE — UCC-1 financing (FL)</title>
@@ -48,18 +48,18 @@
     <summary>Effective 2026-11-25; Facilities: NEW ERA; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966320-new-era-786</summary>
   </entry>
   <entry>
-    <id>urn:uuid:055eee89-a965-4dce-a97a-94c5bd1b6ca6</id>
-    <title>PATIENTS FIRST HOME CARE LLC acquires a facility in FL from COASTAL HOME CARE, INC. (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=055eee89-a965-4dce-a97a-94c5bd1b6ca6"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: PATIENTS FIRST HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-patients-first-home-care-llc-2026-01-21</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
     <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:055eee89-a965-4dce-a97a-94c5bd1b6ca6</id>
+    <title>PATIENTS FIRST HOME CARE LLC acquires a facility in FL from COASTAL HOME CARE, INC. (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=055eee89-a965-4dce-a97a-94c5bd1b6ca6"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: PATIENTS FIRST HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-patients-first-home-care-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:00a2c27a-f250-4a06-b779-4108dbc1ea0f</id>

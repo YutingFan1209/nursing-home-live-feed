@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MO"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO</id>
-  <updated>2026-12-10T16:58:03.333916+00:00</updated>
+  <updated>2026-12-10T18:07:59.726832+00:00</updated>
   <entry>
     <id>urn:uuid:a5ea7ad4-b0db-4dd3-94ae-0a8f1cea51c3</id>
     <title>CEDARHURST OF ST PETERS OPERATOR LLC acquires CEDARHURST OF ST PETERS from HAMPTON MANOR OF ST PETERS LLC (MO)</title>
@@ -41,18 +41,18 @@
     <summary>Facilities: ST LOUIS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lutheran-senior-services-2026-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:0f3c756f-7f2b-4345-b43a-022027e0f473</id>
-    <title>NKHC HOME HEALTH HOLDINGS LLC acquires a facility in MO from NORTH KANSAS CITY HOSPITAL (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f3c756f-7f2b-4345-b43a-022027e0f473"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: NORTH KANSAS CITY HOSPITAL HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-nkhc-home-health-holdings-llc-2026-01-21</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:6c65e756-345c-4d55-963b-0d3ec28377ec</id>
     <title>ACSK HOME CARE, INC. acquires ANGELS CARE HOME HEALTH from NURSES &amp; COMPANY, INC. (MO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6c65e756-345c-4d55-963b-0d3ec28377ec"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: ANGELS CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-acsk-home-care-inc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0f3c756f-7f2b-4345-b43a-022027e0f473</id>
+    <title>NKHC HOME HEALTH HOLDINGS LLC acquires a facility in MO from NORTH KANSAS CITY HOSPITAL (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f3c756f-7f2b-4345-b43a-022027e0f473"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: NORTH KANSAS CITY HOSPITAL HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-nkhc-home-health-holdings-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>

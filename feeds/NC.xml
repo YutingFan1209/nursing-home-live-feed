@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NC"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC</id>
-  <updated>2026-12-10T16:58:03.333916+00:00</updated>
+  <updated>2026-12-10T18:07:59.726832+00:00</updated>
   <entry>
     <id>urn:uuid:da51234e-dbe0-483d-a28a-7044f59ced9f</id>
     <title>Control change at Salemtowne (LifeSpire of Virginia) (NC)</title>
@@ -34,18 +34,18 @@
     <summary>Effective 2017-04-01; Facilities: Hospice Of Wilson Medical Center; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-341532-2017-04-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:07a37905-7949-4211-a26f-c85ff5ab3238</id>
-    <title>IN-HOME HEALTHCARE PARTNERSHIP LLC acquires Haywood Hospice And Palliative Care and 1 more (NC, TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07a37905-7949-4211-a26f-c85ff5ab3238"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-01-01; Facilities: Haywood Hospice And Palliative Care, Highpoint Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-341550-2017-01-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:4a761c5d-d862-4e4c-a5bd-6f91ffff41d9</id>
     <title>Sale of Harris Palliative Care And Hospice · Buyer not disclosed (NC)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4a761c5d-d862-4e4c-a5bd-6f91ffff41d9"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2017-01-01; Facilities: Harris Palliative Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-341549-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:07a37905-7949-4211-a26f-c85ff5ab3238</id>
+    <title>IN-HOME HEALTHCARE PARTNERSHIP LLC acquires Haywood Hospice And Palliative Care and 1 more (NC, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07a37905-7949-4211-a26f-c85ff5ab3238"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Haywood Hospice And Palliative Care, Highpoint Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-341550-2017-01-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:00dabc28-f404-40b9-afba-74cc0ed3bace</id>
