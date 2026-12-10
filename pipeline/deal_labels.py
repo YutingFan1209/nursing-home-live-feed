@@ -1188,6 +1188,9 @@ def label(d: dict, cms, facilities: list[str], today: date | None = None,
     return out
 
 
+PAC_TYPES = {"hospice", "home_health", "rehab", "outpatient_rehab"}
+
+
 def party_groups(d: dict, cms) -> dict:
     """The group behind a bare operator LLC: CMS's chain (affiliated entity)
     for buyer, seller and UCC borrower, when that LLC is a home's licensed
@@ -1203,6 +1206,10 @@ def party_groups(d: dict, cms) -> dict:
         if not g and entity_key(name) in TRACED_GROUPS:
             g = TRACED_GROUPS[entity_key(name)]["group"]
             traced[side] = TRACED_GROUPS[entity_key(name)]["evidence"]
+        if not g and d.get("facility_type") in PAC_TYPES:
+            # hospices, home health, rehab: CMS's owner files, parents a person approved
+            from pipeline.pac_parents import parent_of
+            g = parent_of(name, d.get("provider_ccns") or d.get("ccns") or ())
         return g if g and not same_party(name, g) else None
     out = {"buyer_group": group("buyer", d.get("buyer")), "seller_group": group("seller", d.get("seller")),
            "borrower_group": group("borrower", d.get("ucc_debtor")) if d.get("source_type") == "ucc" else None}

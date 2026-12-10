@@ -2610,3 +2610,22 @@ def test_ny_new_parent_headline_names_parent_not_dba_sentence():
                     "Health Corporation Inc. d/b/a Willcare. Status: Under Review."}
     text = "".join(t for t, _ in headline(d, ["Willcare"]))
     assert text == "Adoration Home Health Acquisitions, LLC becomes active parent of Willcare", text
+
+
+def test_pac_parent_only_shows_when_approved_and_never_maps_a_parent_down(monkeypatch):
+    import pipeline.pac_parents as P
+    from pipeline.deal_labels import party_groups
+    idx = {"by_ccn": {"671592": {"VITASHOSPICESERVICES": "CHEMED CORPORATION"}},
+           "by_name": {"ODYSSEYHEALTHCARE": "HUMANA INC", "CORNERSTONEHEALTHCARE": "SOME FUND LLC"},
+           "reach": {}, "parents_keys": ["THEPENNANTGROUP"]}
+    monkeypatch.setattr(P, "_index", lambda: idx)
+    monkeypatch.setattr(P, "_review", lambda: {"approved": {"CHEMED CORPORATION": "CHEMED (VITAS)", "HUMANA INC": "HUMANA"},
+                                               "rejected": {"SOME FUND LLC": "fund"}})
+    monkeypatch.setattr(P, "_key", lambda n: "".join(ch for ch in n.upper() if ch.isalnum()).removesuffix("LLC").removesuffix("INC"))
+    g = lambda buyer, ccns=(): party_groups({"facility_type": "hospice", "buyer": buyer, "provider_ccns": list(ccns)}, None)["buyer_group"]
+    assert g("VITAS HOSPICE SERVICES, LLC", ["671592"]) == "CHEMED (VITAS)"
+    assert g("ODYSSEY HEALTHCARE INC") == "HUMANA"
+    assert g("CORNERSTONE HEALTHCARE INC") is None          # rejected parent: nothing shown
+    assert g("THE PENNANT GROUP") is None                   # a parent itself: not mapped down
+    assert g("REVELSTOKE CAPITAL PARTNERS FUND II, L.P.") is None   # an investor buyer
+    assert party_groups({"facility_type": "skilled_nursing", "buyer": "ODYSSEY HEALTHCARE INC"}, None)["buyer_group"] is None

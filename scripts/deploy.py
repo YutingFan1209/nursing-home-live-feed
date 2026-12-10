@@ -135,6 +135,9 @@ def main() -> None:
                 sys.exit("\nStopped: predeploy check failed. Nothing was deployed.")
     if prior:
         print(f"  {len(prior)} card(s) still held from earlier deploys: python -m evals.holds")
+    from pipeline.pac_parents import undecided
+    if n := len(undecided(export["deals"])):
+        print(f"  {n} hospice / home health / rehab parent(s) to decide on: python -m pipeline.pac_parents review")
 
     print("\n4/5 Gold-set score...")
     now = summary(score_export(deals))
