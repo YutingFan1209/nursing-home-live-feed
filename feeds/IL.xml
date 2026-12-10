@@ -4,14 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IL</id>
-  <updated>2026-12-08T22:33:49.702390+00:00</updated>
-  <entry>
-    <id>urn:uuid:339c1d7f-7dd8-47b1-8c0b-f64eea4d6e48</id>
-    <title>ADORATION HOME HEALTH CARE LLC acquires ADORATION HOME HEALTH from AMEDISYS ILLINOIS, L.L.C. (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=339c1d7f-7dd8-47b1-8c0b-f64eea4d6e48"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ADORATION HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adoration-home-health-care-llc-2026-10-01</summary>
-  </entry>
+  <updated>2026-12-10T14:24:49.074546+00:00</updated>
   <entry>
     <id>urn:uuid:425db995-f247-4a49-a92c-b8a2ced29d07</id>
     <title>LIVEWELL PARTNERS HOLDINGS INC acquires EMPOWER HOME HEALTH SERVICES from EMPOWER HOME HEALTH SERVICES INC. (IL)</title>
@@ -25,6 +18,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=048e4f2a-a460-46c0-9afe-823608e32701"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: PRIME HEALTHCARE HOME CARE AND HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-prime-healthcare-home-care-holdings-llc-2026-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:339c1d7f-7dd8-47b1-8c0b-f64eea4d6e48</id>
+    <title>ADORATION HOME HEALTH CARE LLC acquires ADORATION HOME HEALTH from AMEDISYS ILLINOIS, L.L.C. (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=339c1d7f-7dd8-47b1-8c0b-f64eea4d6e48"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ADORATION HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adoration-home-health-care-llc-2026-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:ee203aa5-699f-4a04-9644-9fa38a199237</id>
@@ -160,18 +160,18 @@
     <summary>Effective 2026-05-01; Facilities: OLYMPIA FIELDS HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T172-2026-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6</id>
-    <title>RESURRECTION MEDICAL CENTER - CHICAGO LLC acquires RESURRECTION MEDICAL CENTER from PRESENCE CHICAGO HOSPITALS NETWORK (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2025-03-01; Facilities: RESURRECTION MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T117-2025-03-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:bc780b2f-2383-4a87-826d-177a6c72c37b</id>
     <title>SAINT JOSEPH MEDICAL CENTER - JOLIET LLC acquires SAINT JOSEPH MEDICAL CENTER from PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK (IL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bc780b2f-2383-4a87-826d-177a6c72c37b"/>
     <updated>2026-12-01T16:05:35.567555+00:00</updated>
     <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T007-2025-03-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6</id>
+    <title>RESURRECTION MEDICAL CENTER - CHICAGO LLC acquires RESURRECTION MEDICAL CENTER from PRESENCE CHICAGO HOSPITALS NETWORK (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2025-03-01; Facilities: RESURRECTION MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T117-2025-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:4eecabbf-189a-45c3-876f-9b7ce3377023</id>

@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-08T22:33:49.702390+00:00</updated>
+  <updated>2026-12-10T14:24:49.074546+00:00</updated>
+  <entry>
+    <id>urn:uuid:a5c0803f-aa87-404c-925a-47b786603e4a</id>
+    <title>Ridley Post Acute LLC to acquire Ridley Post Acute LLC from Aventura at Prospect (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5c0803f-aa87-404c-925a-47b786603e4a"/>
+    <updated>2026-12-10T14:11:14.359071+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: Ridley Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6841656&amp;IPA_PUBLIC=y#:~:text=Ridley%20Post%20Acute%20LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:77afd752-4953-4ba7-aa34-195298d3c9e2</id>
+    <title>Milestone Post Acute LLC to acquire Milestone Post Acute LLC from Aventura at Pembrooke (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77afd752-4953-4ba7-aa34-195298d3c9e2"/>
+    <updated>2026-12-10T14:11:14.330523+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: Milestone Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6841655&amp;IPA_PUBLIC=y#:~:text=Milestone%20Post%20Acute%20LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:11a7ca80-5259-4e3a-8d33-ebe704e8fc4d</id>
+    <title>Fern Hill Post Acute LLC to acquire Fern Hill Post Acute LLC from Aventura at Creekside (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11a7ca80-5259-4e3a-8d33-ebe704e8fc4d"/>
+    <updated>2026-12-10T14:11:05.726506+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: Fern Hill Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6838791&amp;IPA_PUBLIC=y#:~:text=Fern%20Hill%20Post%20Acute%20LLC</summary>
+  </entry>
   <entry>
     <id>urn:uuid:df1813ce-3251-4bd7-8cf7-0e6f98f56abc</id>
     <title>NORTHAMPTON POST ACUTE — UCC-1 financing (PA)</title>
@@ -202,11 +223,11 @@
     <summary>Effective 2018-05-01; Facilities: Crozer Keystone Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391567-2018-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
-    <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
+    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
+    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
+    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
@@ -216,11 +237,11 @@
     <summary>Effective 2018-02-01; Facilities: Three Rivers Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391670-2018-02-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
-    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
+    <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
+    <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
+    <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:12e53137-b7a9-4465-9a0d-6878f395bb48</id>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9af5f3b1-7fe6-47a0-b1fb-0f6ffb7c0c04"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2023-07-01; Facilities: ALLIED SERVICES PHARMACY; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-allied-health-care-services-2023-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ef930bf1-2c84-4d40-b3e1-87947235712d</id>
-    <title>CONCORDIA CARE NETWORK acquires CONCORDIA HOSPICE OF BETHLEN (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ef930bf1-2c84-4d40-b3e1-87947235712d"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2023-04-03; Facilities: CONCORDIA HOSPICE OF BETHLEN; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-concordia-care-network-2023-04-03</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c24c4a78-0520-4697-b114-f79f6a24c93d</id>
-    <title>Saber Healthcare Group acquires Bristol Health and Rehab Center and 3 more (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c24c4a78-0520-4697-b114-f79f6a24c93d"/>
-    <updated>2026-11-30T17:21:32.588809+00:00</updated>
-    <summary>Effective 2025-12-01; Facilities: Bristol Health and Rehab Center, Rose Meadows Health and Rehab Center, Terrace Health and Rehab Center, Perry Health and Rehab Center; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2025/12/skilled-nursing-dealbook-saber-expands-pennsylvania-footprint-vegas-facility-sells-for-52m/#:~:text=Bristol%20Health%20and%20Rehab%20Center</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ef807af0-7d9e-444d-9ff0-06d1845a76ed</id>
-    <title>CFG Bank finances a facility in PA (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ef807af0-7d9e-444d-9ff0-06d1845a76ed"/>
-    <updated>2026-11-30T17:10:56.338723+00:00</updated>
-    <summary>Effective 2026-07-14; $25.30M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
   </entry>
 </feed>

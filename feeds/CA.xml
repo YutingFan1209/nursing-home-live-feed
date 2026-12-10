@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
-  <updated>2026-12-08T22:33:49.702390+00:00</updated>
+  <updated>2026-12-10T14:24:49.074546+00:00</updated>
   <entry>
     <id>urn:uuid:f0afb8ec-a943-471b-8023-92d75a70f995</id>
     <title>MORRO BAY HOLDINGS LLC — UCC-1 financing (CA)</title>
@@ -27,13 +27,6 @@
     <summary>Effective 2026-06-03; Facilities: D&amp;A HOME HEALTH SERVICES; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559688-2026-06-03</summary>
   </entry>
   <entry>
-    <id>urn:uuid:a3ecff75-785e-4782-835d-5fca2f3d8226</id>
-    <title>Sale of SEVENTH OCEAN HOME HEALTH, INC to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a3ecff75-785e-4782-835d-5fca2f3d8226"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-06-01; Facilities: SEVENTH OCEAN HOME HEALTH, INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757034-2026-06-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:cd0facbf-f25b-47a6-90bf-3b6528983084</id>
     <title>Sale of AME HOME HEALTH CARE INC to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd0facbf-f25b-47a6-90bf-3b6528983084"/>
@@ -41,11 +34,11 @@
     <summary>Effective 2026-06-01; Facilities: AME HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757370-2026-06-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3fcaf75b-5dd1-49cf-b5e0-ea2da7b02d76</id>
-    <title>AJ INITIATIVE LLC acquires COMMUNITY HOME HEALTH INC (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3fcaf75b-5dd1-49cf-b5e0-ea2da7b02d76"/>
+    <id>urn:uuid:a3ecff75-785e-4782-835d-5fca2f3d8226</id>
+    <title>Sale of SEVENTH OCEAN HOME HEALTH, INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a3ecff75-785e-4782-835d-5fca2f3d8226"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-05-15; Facilities: COMMUNITY HOME HEALTH INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-aj-initiative-llc-2026-05-15</summary>
+    <summary>Effective 2026-06-01; Facilities: SEVENTH OCEAN HOME HEALTH, INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757034-2026-06-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:7ffdea52-6182-4398-a522-5a1a429d7766</id>
@@ -53,6 +46,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ffdea52-6182-4398-a522-5a1a429d7766"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-05-15; Facilities: CRISTAL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757152-2026-05-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3fcaf75b-5dd1-49cf-b5e0-ea2da7b02d76</id>
+    <title>AJ INITIATIVE LLC acquires COMMUNITY HOME HEALTH INC (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3fcaf75b-5dd1-49cf-b5e0-ea2da7b02d76"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: COMMUNITY HOME HEALTH INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-aj-initiative-llc-2026-05-15</summary>
   </entry>
   <entry>
     <id>urn:uuid:1618a365-0fc7-4e31-b62c-060e9c772a86</id>

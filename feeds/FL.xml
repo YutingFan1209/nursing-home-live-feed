@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-08T22:33:49.702390+00:00</updated>
+  <updated>2026-12-10T14:24:49.074546+00:00</updated>
+  <entry>
+    <id>urn:uuid:22205f60-0c12-4bd8-80ff-7a4bbac738c4</id>
+    <title>Maravida Sarasota MGT LLC acquires MARAVIDA SARASOTA MGT LLC from SENIOR LIVING PROPERTIES IV, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=22205f60-0c12-4bd8-80ff-7a4bbac738c4"/>
+    <updated>2026-12-10T14:11:14.410254+00:00</updated>
+    <summary>Effective 2025-12-12; Facilities: MARAVIDA SARASOTA MGT LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11953679-maravida-sarasota-mgt</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c46bc0c2-f936-4ac5-8d09-902a80d01021</id>
+    <title>AWARD CARE AT BIG BEND LLC acquires AVIATA AT BIG BEND from MARSHALL DRIVE OPCO LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c46bc0c2-f936-4ac5-8d09-902a80d01021"/>
+    <updated>2026-12-10T14:11:14.384701+00:00</updated>
+    <summary>Effective 2026-04-16; Facilities: AVIATA AT BIG BEND; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28496</summary>
+  </entry>
   <entry>
     <id>urn:uuid:f5da1c6c-555f-4e43-b39a-f4bcc7aaea66</id>
     <title>AWARD CARE AT HARTS HARBOR LLC acquires AWARD CARE AT HARTS HARBOR from 11565 HARTS ROAD OPCO LLC (FL)</title>
@@ -202,20 +216,6 @@
     <summary>Effective 2026-11-10; Facilities: CARLISLE NAPLES; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964914-naples-opco-1</summary>
   </entry>
   <entry>
-    <id>urn:uuid:4a4d85c1-ca3e-4d85-a0db-2079cf48b1fb</id>
-    <title>SIESTA SPRING HEALTHCARE, INC. acquires DAVENPORT POST-ACUTE AND REHABILITATION from DAVENPORT OPCO LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4a4d85c1-ca3e-4d85-a0db-2079cf48b1fb"/>
-    <updated>2026-12-01T17:37:11.045456+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: DAVENPORT POST-ACUTE AND REHABILITATION; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28863</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:deb25006-849b-4d81-ac49-701c472e85ac</id>
-    <title>Caroline Creek Healthcare, Inc. acquires CEDAR HILL POST-ACUTE AND REHABILITATION from JACKSONVILLE OPCO LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=deb25006-849b-4d81-ac49-701c472e85ac"/>
-    <updated>2026-12-01T17:37:03.810840+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: CEDAR HILL POST-ACUTE AND REHABILITATION; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28628</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:4c2ffdc0-5732-48df-877b-bf02d657ac25</id>
     <title>ODYSSEY HEALTHCARE INC. acquires Kindred Hospice (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4c2ffdc0-5732-48df-877b-bf02d657ac25"/>
@@ -258,18 +258,18 @@
     <summary>Facilities: ROTO-ROOTER, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vitas-hospice-services-llc-2025-10-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c5695c9a-6f65-48fc-b5a3-564cb2394972</id>
-    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (JACKSONVILLE) from HCR MANOR CARE SERVICES OF FLORIDA LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5695c9a-6f65-48fc-b5a3-564cb2394972"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HEARTLAND HOSPICE (JACKSONVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:77528d8f-38bf-41b5-8dd0-81986362a9f8</id>
     <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (BROWARD) from HCR MANOR CARE SERVICES OF FLORIDA III, LLC (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77528d8f-38bf-41b5-8dd0-81986362a9f8"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: HEARTLAND HOSPICE (BROWARD); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c5695c9a-6f65-48fc-b5a3-564cb2394972</id>
+    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (JACKSONVILLE) from HCR MANOR CARE SERVICES OF FLORIDA LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5695c9a-6f65-48fc-b5a3-564cb2394972"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HEARTLAND HOSPICE (JACKSONVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:8c9eea3b-1950-42bc-8c4c-c6884eb88af4</id>
