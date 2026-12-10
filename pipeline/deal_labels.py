@@ -409,6 +409,7 @@ DEAL_TYPE_OVERRIDES = {
     "488a329e-5bbc-4931-90dc-5fce4703dfa1": "ownership_change",       # Hidden Springs VA sold to Logos/Viva
     "c992ac25-b446-4dd6-984b-2f25c5b6fd71": "ownership_change",       # San Antonio AL/MC sold to a local owner-operator
     "f2ae1b2c-5b15-417d-afe9-00b206aaa00a": "non_deal_lien",          # NY: Woodycrest Propco (the home's landlord) lien on its operator
+    "21bd77f9-ae69-42ae-b88c-f01edc7d363e": "non_deal_lien",          # NY: Martine Center, secured party 12 Tibbits SNF Realty is the landlord (judge, person 2026-12-10)
     # AL SHPDA notices re-read 2026-11-25, checker's verdicts confirmed by hand
     "df5ed740-3e0e-40d9-b906-d8056d5f0381": "operations_transfer",    # Autumn Cove MC: new operator, $0, owner keeps the property
     "f611d281-d348-42a7-b0f3-ec86c324cf60": "control_change",         # Legacy Hospice of the East: merger at the indirect parent
