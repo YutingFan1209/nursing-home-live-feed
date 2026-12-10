@@ -375,6 +375,8 @@ FACILITY_TYPE_OVERRIDES = {
 # Audit sample of 2026-11-17, verdicts confirmed by hand review: what the
 # source supports where the text rules read it wrongly
 DEAL_TYPE_OVERRIDES = {
+    "04d3a448-7bc1-4a1e-bff2-e5b153e1fcec": "ownership_change",       # MI LOI West Bloomfield: a change of owner, not a lease (audit 2026-12-08, person agreed 12-10)
+    "3f90e5d9-3e16-48cc-8218-486045cc02c9": "refinancing",            # PA UCC Statesman / CIBC 2022: no sale near the filing (audit 2026-12-08, person agreed 12-10)
     "c352af6e-9f4a-4988-8c7e-6f29e581a507": "lease",                  # AL SHPDA Bridgewood Gardens: new operating lease replacing Welltower Pegasus, no assets bought (person 2026-12-07)
     "cc662a67-b9e6-4b76-9165-f0330019dea2": "financing",              # Betsy Ross Operations NY UCC: purpose not stated, no recent CMS change (person 2026-12-07)
     "93c0f41a-86eb-40ea-bd31-e461dccb324c": "ownership_change",       # WA CN: LLC membership interest sold to Heart to Heart Hospice (2026-11-30)
@@ -546,6 +548,11 @@ TRACED_GROUPS = {
 }
 
 STATUS_OVERRIDES = {
+    "d58350ca-0884-477b-babc-d15e3721110c": ("expected", "Expected: the Oklahoma notice lists the change of ownership as postponed"),  # audit 2026-12-08, person agreed 12-10
+    "ad6f05e0-fa25-43b9-8669-8be403a1ccf5": ("reported", "Reported: New York DOH lists the application as Project Complete; "
+                                             "not yet confirmed by CMS"),  # audit 2026-12-08, person agreed 12-10
+    "7427c216-a972-4eef-af35-e6590ed13e36": ("expected", "Expected: the article covers the announced take-private, "
+                                             "not its closing"),  # audit 2026-12-08, person agreed 12-10
     "26f92fe3-de4a-4df0-896f-185b952bf11b": ("expected", "Expected: a 2012 court ruling cleared the purchase; "
                                              "the article doesn't report it closing"),
     "c66e69f7-4351-45b2-ae62-fb4febacc742": ("expected", "Expected: Oregon approved the proposed joint venture; "
