@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-10T14:26:07.293011+00:00</updated>
+  <updated>2026-12-10T14:35:01.278172+00:00</updated>
   <entry>
     <id>urn:uuid:a5c0803f-aa87-404c-925a-47b786603e4a</id>
     <title>Ridley Post Acute LLC to acquire Ridley Post Acute LLC from Aventura at Prospect (PA)</title>
@@ -209,13 +209,6 @@
     <summary>Effective 2018-08-01; Facilities: Susquehanna Home Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391513-2018-08-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c763b438-df7a-45c4-beb1-f1dc94d778f8</id>
-    <title>Sale of Lehigh Valley Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c763b438-df7a-45c4-beb1-f1dc94d778f8"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:302dd4ce-49f4-4533-80e2-8ab887267802</id>
     <title>Sale of Crozer Keystone Hospice · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=302dd4ce-49f4-4533-80e2-8ab887267802"/>
@@ -223,11 +216,18 @@
     <summary>Effective 2018-05-01; Facilities: Crozer Keystone Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391567-2018-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
-    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
+    <id>urn:uuid:c763b438-df7a-45c4-beb1-f1dc94d778f8</id>
+    <title>Sale of Lehigh Valley Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c763b438-df7a-45c4-beb1-f1dc94d778f8"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
+    <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
+    <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
@@ -237,11 +237,11 @@
     <summary>Effective 2018-02-01; Facilities: Three Rivers Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391670-2018-02-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
-    <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
+    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
+    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
+    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:12e53137-b7a9-4465-9a0d-6878f395bb48</id>

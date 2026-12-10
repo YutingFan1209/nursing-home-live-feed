@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OK"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK</id>
-  <updated>2026-12-10T14:26:07.293011+00:00</updated>
+  <updated>2026-12-10T14:35:01.278172+00:00</updated>
+  <entry>
+    <id>urn:uuid:22866fc8-2668-48c3-b8ca-47468ea552b8</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF WESTERN OKLAHOMA and 1 more from HEALTHBACK OF NW OKLAHOMA, INC.; HEALTHBACK OF WESTERN OKLAHOMA, INC. (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=22866fc8-2668-48c3-b8ca-47468ea552b8"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: TRADITIONS HEALTH OF WESTERN OKLAHOMA, TRADITIONS HEALTH OF ENID; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-04-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:6a1c4a7c-9c22-4926-aa55-7d857fd2c06a</id>
     <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF IDABEL from HEALTHBACK OF SOUTHERN OKLAHOMA, INC. (OK)</title>
@@ -18,13 +25,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0203b652-37e9-4fae-8ca0-f7041bd6a40a"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: TRADITIONS HEALTH OF PONCA CITY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-10-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:22866fc8-2668-48c3-b8ca-47468ea552b8</id>
-    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF WESTERN OKLAHOMA and 1 more from HEALTHBACK OF NW OKLAHOMA, INC.; HEALTHBACK OF WESTERN OKLAHOMA, INC. (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=22866fc8-2668-48c3-b8ca-47468ea552b8"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: TRADITIONS HEALTH OF WESTERN OKLAHOMA, TRADITIONS HEALTH OF ENID; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
@@ -174,18 +174,18 @@
     <summary>Effective 2016-12-11; Facilities: Faith Hospice Of Sw Oklahoma; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371587-2016-12-11</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3266645b-ac34-4fb9-8af6-6d0b673bc710</id>
-    <title>Sale of Carter Healthcare Hospice Of East Oklahoma, Llc · Buyer not disclosed (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3266645b-ac34-4fb9-8af6-6d0b673bc710"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-11-01; Facilities: Carter Healthcare Hospice Of East Oklahoma, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371616-2016-11-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:a62b2864-6db6-41f8-83cc-32e9c12aa517</id>
     <title>Sale of Carter Healthcare Hospice Of Northeast Oklahoma, L · Buyer not disclosed (OK)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a62b2864-6db6-41f8-83cc-32e9c12aa517"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-11-01; Facilities: Carter Healthcare Hospice Of Northeast Oklahoma, L; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371580-2016-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3266645b-ac34-4fb9-8af6-6d0b673bc710</id>
+    <title>Sale of Carter Healthcare Hospice Of East Oklahoma, Llc · Buyer not disclosed (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3266645b-ac34-4fb9-8af6-6d0b673bc710"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-11-01; Facilities: Carter Healthcare Hospice Of East Oklahoma, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-371616-2016-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:09f3f17c-1cf6-4b86-8189-53bd1d46877a</id>

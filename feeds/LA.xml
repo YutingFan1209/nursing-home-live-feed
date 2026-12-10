@@ -4,13 +4,20 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=LA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/LA</id>
-  <updated>2026-12-10T14:26:07.293011+00:00</updated>
+  <updated>2026-12-10T14:35:01.278172+00:00</updated>
   <entry>
     <id>urn:uuid:ccc71242-d72d-412f-8a23-937e92465f28</id>
     <title>BLUEBONNET HEALTHCARE, INC. acquires FAMILY HOME HEALTH AGENCY from REST HAVEN HOME HEALTH, INC. (LA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ccc71242-d72d-412f-8a23-937e92465f28"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: FAMILY HOME HEALTH AGENCY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a9ae8742-35ee-4ce9-88da-b391d53e859c</id>
+    <title>BLUEBONNET HEALTHCARE, INC. acquires HEALING HANDS HOME HEALTH from HEALING HANDS HOME HEALTH, INC. (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9ae8742-35ee-4ce9-88da-b391d53e859c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: HEALING HANDS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:71721408-c237-4c9b-ae59-6de30f6a9212</id>
@@ -25,13 +32,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=07b604f4-8274-4545-b250-6800284641d5"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: LIFE SOURCE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-integrity-healthcare-management-group-llc-2026-04-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a9ae8742-35ee-4ce9-88da-b391d53e859c</id>
-    <title>BLUEBONNET HEALTHCARE, INC. acquires HEALING HANDS HOME HEALTH from HEALING HANDS HOME HEALTH, INC. (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9ae8742-35ee-4ce9-88da-b391d53e859c"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: HEALING HANDS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
@@ -76,11 +76,11 @@
     <summary>Effective 2020-06-16; Facilities: Interim Healthcare Hospice Of East Louisiana; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191681-2020-06-16</summary>
   </entry>
   <entry>
-    <id>urn:uuid:193b6ff2-81f7-46c9-bcb7-64ec8cb5ecc0</id>
-    <title>Sale of Passages Hospice to 3 individual owners (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=193b6ff2-81f7-46c9-bcb7-64ec8cb5ecc0"/>
+    <id>urn:uuid:987b113e-54c7-4b95-8c04-d826b7e38fb2</id>
+    <title>PASSAGES HOSPICE NORTH-NORTHEAST LLC acquires Passages Hospice (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=987b113e-54c7-4b95-8c04-d826b7e38fb2"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191579-2020-03-01</summary>
+    <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191541-2020-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:a1dbdce5-cdd2-4685-bed1-3e8392b706ad</id>
@@ -90,11 +90,11 @@
     <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191535-2020-03-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:987b113e-54c7-4b95-8c04-d826b7e38fb2</id>
-    <title>PASSAGES HOSPICE NORTH-NORTHEAST LLC acquires Passages Hospice (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=987b113e-54c7-4b95-8c04-d826b7e38fb2"/>
+    <id>urn:uuid:193b6ff2-81f7-46c9-bcb7-64ec8cb5ecc0</id>
+    <title>Sale of Passages Hospice to 3 individual owners (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=193b6ff2-81f7-46c9-bcb7-64ec8cb5ecc0"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191541-2020-03-01</summary>
+    <summary>Effective 2020-03-01; Facilities: Passages Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191579-2020-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:294ede2f-c38a-4754-9ceb-6b05e070ab8e</id>
@@ -181,11 +181,11 @@
     <summary>Effective 2016-05-01; Facilities: Heart Of Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191515-2016-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
-    <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
+    <id>urn:uuid:5e69494c-6175-4725-86ea-599fe0e33d93</id>
+    <title>Sale of Heart Of Hospice, Llc · Buyer not disclosed (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5e69494c-6175-4725-86ea-599fe0e33d93"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-03-01; Facilities: Compassus-Mangham; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191590-2016-03-01</summary>
+    <summary>Effective 2016-03-01; Facilities: Heart Of Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191622-2016-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:03f84e1f-503f-4c4f-8464-1bed220eeec5</id>
@@ -195,11 +195,11 @@
     <summary>Effective 2016-03-01; Facilities: Compassus-Ruston; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191593-2016-03-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:5e69494c-6175-4725-86ea-599fe0e33d93</id>
-    <title>Sale of Heart Of Hospice, Llc · Buyer not disclosed (LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5e69494c-6175-4725-86ea-599fe0e33d93"/>
+    <id>urn:uuid:db07d081-bcc5-4091-b1a2-f9f420dfbdaa</id>
+    <title>Sale of Compassus-Mangham · Buyer not disclosed (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=db07d081-bcc5-4091-b1a2-f9f420dfbdaa"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-03-01; Facilities: Heart Of Hospice, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191622-2016-03-01</summary>
+    <summary>Effective 2016-03-01; Facilities: Compassus-Mangham; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-191590-2016-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:8e4ed1f9-dd6c-4a18-a0a1-6f5ef1a2d9f7</id>

@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-10T14:26:07.293011+00:00</updated>
+  <updated>2026-12-10T14:35:01.278172+00:00</updated>
+  <entry>
+    <id>urn:uuid:c0d92b50-6316-4cbb-bee9-2063cc5a9b85</id>
+    <title>REGENTS PARK OF JACKSONVILLE — UCC-1 financing (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c0d92b50-6316-4cbb-bee9-2063cc5a9b85"/>
+    <updated>2026-12-10T14:27:59.636000+00:00</updated>
+    <summary>Effective 2026-12-07; Facilities: REGENTS PARK OF JACKSONVILLE; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=202603795110&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=202603795110</summary>
+  </entry>
   <entry>
     <id>urn:uuid:22205f60-0c12-4bd8-80ff-7a4bbac738c4</id>
     <title>Maravida Sarasota MGT LLC acquires MARAVIDA SARASOTA MGT LLC from SENIOR LIVING PROPERTIES IV, LLC (FL)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=52192e8d-2125-4dc5-9b6b-d0f8510ddeaa"/>
     <updated>2026-11-25T16:14:38.972062+00:00</updated>
     <summary>Effective 2026-10-16; Facilities: CHARTER SENIOR LIVING AT TERRA BELLA; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969410-land-olakes-2200</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:36c15e0b-ad7b-43f1-a6d4-12cdb9ab0730</id>
-    <title>SAVIMAR SOLUTIONS INC acquires SAVIMAR SOLUTIONS (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36c15e0b-ad7b-43f1-a6d4-12cdb9ab0730"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-15; Facilities: SAVIMAR SOLUTIONS; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969884-savimar-solutions</summary>
   </entry>
 </feed>
