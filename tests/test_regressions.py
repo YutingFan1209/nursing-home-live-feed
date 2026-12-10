@@ -2600,3 +2600,13 @@ def test_fl_pac_list_reports_owner_change_after_baseline():
         assert cards[0]["title"].startswith("[FL home health licence] ")
     finally:
         L.PAC_LISTS["FL_HHA"]["min_rows"] = keep
+
+
+def test_ny_new_parent_headline_names_parent_not_dba_sentence():
+    from pipeline.deal_labels import headline
+    d = {"id": "x", "deal_type": "control_change", "source_type": "con", "buyer": "Adoration Home Health Acquisitions, LLC",
+         "facility_names": ["Willcare"], "states": ["NY"],
+         "summary": "Establish Adoration Home Health Acquisitions, LLC as the new active parent of Western Regional "
+                    "Health Corporation Inc. d/b/a Willcare. Status: Under Review."}
+    text = "".join(t for t, _ in headline(d, ["Willcare"]))
+    assert text == "Adoration Home Health Acquisitions, LLC becomes active parent of Willcare", text

@@ -1011,9 +1011,10 @@ def _in_states(d):
     return f" in {', '.join(d['states'])}" if d.get("states") else ""
 
 
-_ROLE_RE = re.compile(r"\bto (active parent|sole member|active member|sole parent|co-operator|operator|parent)\b"
+_ROLE_RE = re.compile(r"\b(?:to|as the(?: new)?) (active parent|sole member|active member|sole parent|co-operator|operator|parent)\b"
                       r"|\b(?:assumed|assumes|took over|takes over) (management)\b", re.I)
-_DBA_RE = re.compile(r"\bd/b/a ([A-Z][\w&'.-]*(?: [A-Z][\w&'.-]*)*)")
+# stops at the next sentence: "d/b/a Willcare. Status: Under Review" (NY CON apps, 2026-12-10)
+_DBA_RE = re.compile(r"\bd/b/a ([A-Z][\w&'.-]*(?: (?!Status\b|It\b|The\b|This\b)[A-Z][\w&'.-]*)*)")
 
 
 def headline(d: dict, facilities: list[str], show_individual_names: bool = True) -> list[list[str]]:
@@ -1036,7 +1037,9 @@ def headline(d: dict, facilities: list[str], show_individual_names: bool = True)
     if dt == "control_change":
         entity = b.get("buyer") or (d.get("operator_names") or [None])[0]
         dba = _DBA_RE.search(d.get("summary") or "")
-        entity = dba.group(1) if dba else entity
+        dba_name = dba.group(1).rstrip(".") if dba else None
+        # the d/b/a is the home's own name when the filing names its owner company
+        entity = dba_name if dba_name and dba_name not in facilities else entity
         role = _ROLE_RE.search(d.get("summary") or "")
         facility = facilities[0] if facilities else target or "facility"
         if entity and role:
