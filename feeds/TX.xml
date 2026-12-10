@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TX"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX</id>
-  <updated>2026-12-10T14:44:14.591738+00:00</updated>
+  <updated>2026-12-10T15:19:38.716613+00:00</updated>
   <entry>
     <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
     <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
@@ -27,18 +27,18 @@
     <summary>Facilities: HTC HEALTHCARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-htc-healthcare-llc-2026-01-21</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6a6c37cb-1575-46f3-a954-5854a9f29b65</id>
-    <title>SUNFLOWER HOME CARE LLC acquires a facility in TX from SAFFA HOME CARE INC (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a6c37cb-1575-46f3-a954-5854a9f29b65"/>
+    <id>urn:uuid:3b0ceab3-f4aa-4761-b013-a00f55b98200</id>
+    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 1 more from INTREPID OF EAST TENNESSEE INC.; INTREPID OF SOUTHEAST TEXAS INC (TN, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b0ceab3-f4aa-4761-b013-a00f55b98200"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: SUNFLOWER HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-sunflower-home-care-llc-2026-01-21</summary>
+    <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:cd6690bf-037d-48b0-bdb0-3f7bb5e7bee7</id>
-    <title>ECHH WEST, LLC acquires EXCELACARE HOME HEALTH from MOORE COUNTY HOSPITAL DISTRICT (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd6690bf-037d-48b0-bdb0-3f7bb5e7bee7"/>
+    <id>urn:uuid:97d5c27f-b4df-45c0-8aea-eff6b1415826</id>
+    <title>ANGELS HEALING HOME CARE, LLC acquires HEALTHY ME HOME HEALTH LLC from ALL CARE HOME HEALTH LLC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97d5c27f-b4df-45c0-8aea-eff6b1415826"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: EXCELACARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-echh-west-llc-2026-10-01</summary>
+    <summary>Facilities: HEALTHY ME HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-angels-healing-home-care-llc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:21e7fb78-5565-4886-9fdc-c6a7c3047cd1</id>
@@ -55,18 +55,18 @@
     <summary>Facilities: ELITE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lhc-group-inc-2026-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:97d5c27f-b4df-45c0-8aea-eff6b1415826</id>
-    <title>ANGELS HEALING HOME CARE, LLC acquires HEALTHY ME HOME HEALTH LLC from ALL CARE HOME HEALTH LLC (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97d5c27f-b4df-45c0-8aea-eff6b1415826"/>
+    <id>urn:uuid:cd6690bf-037d-48b0-bdb0-3f7bb5e7bee7</id>
+    <title>ECHH WEST, LLC acquires EXCELACARE HOME HEALTH from MOORE COUNTY HOSPITAL DISTRICT (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd6690bf-037d-48b0-bdb0-3f7bb5e7bee7"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: HEALTHY ME HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-angels-healing-home-care-llc-2026-07-01</summary>
+    <summary>Facilities: EXCELACARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-echh-west-llc-2026-10-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:3b0ceab3-f4aa-4761-b013-a00f55b98200</id>
-    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 1 more from INTREPID OF EAST TENNESSEE INC.; INTREPID OF SOUTHEAST TEXAS INC (TN, TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b0ceab3-f4aa-4761-b013-a00f55b98200"/>
+    <id>urn:uuid:6a6c37cb-1575-46f3-a954-5854a9f29b65</id>
+    <title>SUNFLOWER HOME CARE LLC acquires a facility in TX from SAFFA HOME CARE INC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a6c37cb-1575-46f3-a954-5854a9f29b65"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-07-01</summary>
+    <summary>Facilities: SUNFLOWER HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-sunflower-home-care-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:ea5f8267-7dc4-453b-bf10-ff552f35cd6f</id>
@@ -349,10 +349,10 @@
     <summary>Effective 2019-11-10; Facilities: Moments Hospice &amp; Palliative Care Inc.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-741775-2019-11-10</summary>
   </entry>
   <entry>
-    <id>urn:uuid:115a095e-dac4-4412-9c88-02ef7723d518</id>
-    <title>CARE HOSPICE ACQUISITION, INC. acquires Altus Hospice and 3 more (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=115a095e-dac4-4412-9c88-02ef7723d518"/>
+    <id>urn:uuid:27c0228f-826e-4831-a71a-abadedb0b639</id>
+    <title>CARE INVESTOR HOLDINGS, LLC acquires Altus Hospice and 1 more (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=27c0228f-826e-4831-a71a-abadedb0b639"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-10-25; Facilities: Altus Hospice, Altus Hospice, Altus Hospice, Altus Hospice Of Corpus Christi Lp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671562-2019-10-25</summary>
+    <summary>Effective 2019-10-25; Facilities: Altus Hospice, Altus Hospice Of San Antonio Lp; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-671714-2019-10-25</summary>
   </entry>
 </feed>

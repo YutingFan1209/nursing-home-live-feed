@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN</id>
-  <updated>2026-12-10T14:44:14.591738+00:00</updated>
+  <updated>2026-12-10T15:19:38.716613+00:00</updated>
+  <entry>
+    <id>urn:uuid:465069fa-b3f7-4a2a-b041-dcaa07bdf6f0</id>
+    <title>Traditions Health sells to The Care Team in IN (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=465069fa-b3f7-4a2a-b041-dcaa07bdf6f0"/>
+    <updated>2026-12-10T15:17:07.512551+00:00</updated>
+    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
+  </entry>
   <entry>
     <id>urn:uuid:c1fc41fc-ec22-4264-a3ca-5680734639de</id>
     <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 2 more from FC OF TENNESSEE INC; INTREPID OF SOUTHWEST INDIANA, INC.; INTREPID OF TENNESSEE, INC. (IN, TN)</title>
@@ -235,13 +242,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7fbc64b1-bb03-406f-93e5-aea0255cecef"/>
     <updated>2026-11-30T17:15:01.000458+00:00</updated>
     <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/04/omegas-gourmand-sees-nursing-home-sector-investments-as-long-term-secular-plays-amid-communicare-divestments/#:~:text=Omega%20Healthcare%20Investors</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
-    <title>Traditions Health sells to The Care Team in IL, IN, OH, VA (IL, IN, OH, VA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94dd7b98-87f7-4d49-b698-428df83e08fa"/>
-    <updated>2026-11-30T16:47:18.009552+00:00</updated>
-    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
   </entry>
   <entry>
     <id>urn:uuid:fc4e362b-b904-48f3-9706-1a983ad7a64d</id>

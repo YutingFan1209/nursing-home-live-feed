@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IL</id>
-  <updated>2026-12-10T14:44:14.591738+00:00</updated>
+  <updated>2026-12-10T15:19:38.716613+00:00</updated>
+  <entry>
+    <id>urn:uuid:048e4f2a-a460-46c0-9afe-823608e32701</id>
+    <title>PRIME HEALTHCARE HOME CARE HOLDINGS LLC acquires a facility in IL from PRESENCE HOME CARE (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=048e4f2a-a460-46c0-9afe-823608e32701"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: PRIME HEALTHCARE HOME CARE AND HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-prime-healthcare-home-care-holdings-llc-2026-10-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:339c1d7f-7dd8-47b1-8c0b-f64eea4d6e48</id>
     <title>ADORATION HOME HEALTH CARE LLC acquires ADORATION HOME HEALTH from AMEDISYS ILLINOIS, L.L.C. (IL)</title>
@@ -18,13 +25,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=425db995-f247-4a49-a92c-b8a2ced29d07"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: EMPOWER HOME HEALTH SERVICES; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-livewell-partners-holdings-inc-2026-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:048e4f2a-a460-46c0-9afe-823608e32701</id>
-    <title>PRIME HEALTHCARE HOME CARE HOLDINGS LLC acquires a facility in IL from PRESENCE HOME CARE (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=048e4f2a-a460-46c0-9afe-823608e32701"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: PRIME HEALTHCARE HOME CARE AND HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-prime-healthcare-home-care-holdings-llc-2026-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:ee203aa5-699f-4a04-9644-9fa38a199237</id>
@@ -160,6 +160,13 @@
     <summary>Effective 2026-05-01; Facilities: OLYMPIA FIELDS HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T172-2026-05-01</summary>
   </entry>
   <entry>
+    <id>urn:uuid:4eecabbf-189a-45c3-876f-9b7ce3377023</id>
+    <title>SAINT JOSEPH HOSPITAL - ELGIN LLC acquires SAINT JOSEPH HOSPITAL from PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4eecabbf-189a-45c3-876f-9b7ce3377023"/>
+    <updated>2026-12-01T16:05:35.567555+00:00</updated>
+    <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T217-2025-03-01</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6</id>
     <title>RESURRECTION MEDICAL CENTER - CHICAGO LLC acquires RESURRECTION MEDICAL CENTER from PRESENCE CHICAGO HOSPITALS NETWORK (IL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6e9e2b1d-ba2c-4742-b1cc-6a614b6240b6"/>
@@ -172,13 +179,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bc780b2f-2383-4a87-826d-177a6c72c37b"/>
     <updated>2026-12-01T16:05:35.567555+00:00</updated>
     <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH MEDICAL CENTER; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T007-2025-03-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4eecabbf-189a-45c3-876f-9b7ce3377023</id>
-    <title>SAINT JOSEPH HOSPITAL - ELGIN LLC acquires SAINT JOSEPH HOSPITAL from PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4eecabbf-189a-45c3-876f-9b7ce3377023"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2025-03-01; Facilities: SAINT JOSEPH HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-14T217-2025-03-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:d26d704c-be94-4738-bd83-91f4798a6ce7</id>
@@ -314,13 +314,6 @@
     <summary>Facilities: Community Care Center, The Terrace; $20.90M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/#:~:text=Community%20Care%20Center</summary>
   </entry>
   <entry>
-    <id>urn:uuid:94dd7b98-87f7-4d49-b698-428df83e08fa</id>
-    <title>Traditions Health sells to The Care Team in IL, IN, OH, VA (IL, IN, OH, VA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94dd7b98-87f7-4d49-b698-428df83e08fa"/>
-    <updated>2026-11-30T16:47:18.009552+00:00</updated>
-    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:0f8dd991-fc42-4a99-ad2e-eb8e28ee3dd4</id>
     <title>SEVEN SPECIES LLC acquires BREEZE HOSPICE from BREEZE HOSPICE LLC (IL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f8dd991-fc42-4a99-ad2e-eb8e28ee3dd4"/>
@@ -354,5 +347,12 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b46ce6fb-e663-4efd-81e3-3aa69fdb75b7"/>
     <updated>2026-11-11T13:40:54.727837+00:00</updated>
     <summary>Effective 2025-03-14; Facilities: JACKSONVILLE SKLD NUR &amp; REHAB, CEDAR RIDGE HEALTH &amp; REHAB CTR; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=145273&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=CREST+CRJS+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3059955b-7e1a-47b0-981a-0ca641a9f273</id>
+    <title>APERION CARE EXEC HOLDINGS LLC acquires ELEVATE CARE ABINGTON (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3059955b-7e1a-47b0-981a-0ca641a9f273"/>
+    <updated>2026-11-11T13:40:54.648125+00:00</updated>
+    <summary>Effective 2025-01-01; Facilities: ELEVATE CARE ABINGTON; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=145683&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=APERION+CARE+EXEC+HOLDINGS+LLC</summary>
   </entry>
 </feed>
