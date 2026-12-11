@@ -31,7 +31,11 @@ EXCLUDED_DOMAINS = {
     "homehealthcarenews.com",   # home health, not skilled nursing
     "multibagg.ai",             # Indian market-news aggregator, not US SNF
     "hklaw.com",                # law firm deal-announcement press releases
-    "seniorshousingbusiness.com",  # assisted living / senior housing trade pub, not SNF
+    # The three below carry in-scope news since assisted living, hospice and home health
+    # joined (2026-11/12), but answer scripts with 403 and robots.txt Disallow: / (checked
+    # 2026-12-10), so their pages can't be read. seniorshousingbusiness.com was here too
+    # until 2026-12-11: it is an RSS source since 11-25 (robots allows all), and the block
+    # had kept it from ever storing an article.
     "mcknightsseniorliving.com",   # AL/IL-focused sister pub of mcknights.com (LTC feed stays active)
     "mcknightshomecare.com",       # home care vertical, not skilled nursing
 }

@@ -58,16 +58,23 @@ def fetch_alert_articles(days_back: int = 5) -> list[dict]:
     cutoff = datetime.now(timezone.utc) - timedelta(days=days_back)
     query = f"from:{ALERT_SENDER} after:{cutoff.strftime('%Y/%m/%d')}"
 
+    # Paged: 9 alerts send ~9 emails a day, so a lookback of a week or more
+    # passes one page of 50 (only the first page was read until 2026-12-11).
+    messages, page_token = [], None
     try:
-        results = service.users().messages().list(
-            userId='me', q=query, maxResults=50
-        ).execute()
+        while True:
+            results = service.users().messages().list(
+                userId='me', q=query, maxResults=100, pageToken=page_token
+            ).execute()
+            messages += results.get('messages', [])
+            page_token = results.get('nextPageToken')
+            if not page_token or len(messages) >= 1000:
+                break
     except Exception as e:
         logger.error(f"Failed to fetch Gmail messages: {e}")
         health.source_failed("Gmail alerts", f"message list failed: {e}")
-        return []
-
-    messages = results.get('messages', [])
+        if not messages:
+            return []
     logger.info(f"Found {len(messages)} Google Alert emails")
 
     articles = []

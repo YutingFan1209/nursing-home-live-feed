@@ -2727,3 +2727,31 @@ def test_ca_ny_wi_pac_lists_parse_and_report_changes():
     assert len(cards) == 1 and cards[0]["acquiring_entity"] is None and cards[0]["seller_entity"] is None
     assert cards[0]["ccns"] == ["527225"] and "licence 990" in cards[0]["title"]
     assert run("WI_HHA", wi(251), wi(251)) == []
+
+
+def test_gmail_alerts_read_every_page_and_shb_not_excluded():
+    # 2026-12-11: only the first 50 alert emails were read; seniorshousingbusiness.com
+    # (an RSS source since 11-25) was still domain-blocked, so it never stored an article
+    from scraper import gmail_alerts as G
+    from pipeline.excluded_urls import EXCLUDED_DOMAINS
+    assert "seniorshousingbusiness.com" not in EXCLUDED_DOMAINS
+
+    class Svc:
+        def __init__(s): s.calls = []
+        def users(s): return s
+        def messages(s): return s
+        def list(s, **kw):
+            s.calls.append(kw.get("pageToken"))
+            page = {None: ({"messages": [{"id": "a"}], "nextPageToken": "p2"}),
+                    "p2": {"messages": [{"id": "b"}]}}[kw.get("pageToken")]
+            return type("R", (), {"execute": lambda _s: page})()
+
+    svc = Svc()
+    keep = G._get_gmail_service, G._extract_articles_from_email
+    G._get_gmail_service = lambda: svc
+    G._extract_articles_from_email = lambda _svc, mid: [{"url": f"https://x/{mid}"}]
+    try:
+        assert [a["url"] for a in G.fetch_alert_articles(days_back=30)] == ["https://x/a", "https://x/b"]
+        assert svc.calls == [None, "p2"]
+    finally:
+        G._get_gmail_service, G._extract_articles_from_email = keep
