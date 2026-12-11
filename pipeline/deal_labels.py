@@ -953,6 +953,13 @@ def status(d: dict, event: dict | None, today: date | None = None) -> dict:
         tail = ("assisted living isn't in CMS's records" if facility_type(d) == "assisted_living"
                 else "not yet confirmed by CMS")
         return {"status": "reported", "status_detail": f"Reported: {shown}; {tail}"}
+    closed_later = [s for s in d.get("later_sources") or () if _DONE_RE.search(s.get("summary") or "")
+                    and not _PENDING_RE.search(s.get("summary") or "")]
+    if closed_later and src != "con":
+        # a later article on the same deal says it closed (merged sources)
+        on = max((_day(s.get("acquisition_date")) for s in closed_later if s.get("acquisition_date")), default=None)
+        return {"status": "reported", "status_detail": "Reported: a later article says the deal closed"
+                + (f" ({on.isoformat()})" if on else "") + "; not yet confirmed by CMS"}
     future = when and when > today
     pending_words = _PENDING_RE.search(d.get("summary") or "") and not _DONE_RE.search(d.get("summary") or "")
     if src == "con" or future or pending_words:

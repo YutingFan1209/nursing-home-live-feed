@@ -864,8 +864,20 @@ def main():
             if (deal["source_type"] == "con" and deal.get("acquisition_date")
                     and str(deal.get("published_at") or "")[:10] == str(deal["acquisition_date"])[:10]):
                 deal["date_basis"] = "filed"
+        # A later article that merged into a card and says the deal closed
+        # ends "pending" (Strawberry Fields, Angola IN: the Q3 report said
+        # pending, the 2026-12-11 release said closed; the card kept "to acquire")
+        cur.execute("""
+            SELECT d.merged_into::text, d.summary, d.acquisition_date
+            FROM deals d JOIN articles a ON a.id = d.article_id
+            WHERE d.merged_into IS NOT NULL AND a.url NOT LIKE 'ucc://%%'""")
+        later = collections.defaultdict(list)
+        for target, summary, acq in cur.fetchall():
+            later[target].append({"summary": summary, "acquisition_date": acq})
         for deal in deals:
+            deal["later_sources"] = later.get(deal["id"], [])
             _add_labels(deal, cms, homes)
+            deal.pop("later_sources", None)
         # Nursing homes and assisted living / memory care only: independent
         # living, hospitals, unstated facilities stay in the database
         before = len(deals)

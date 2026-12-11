@@ -85,7 +85,11 @@ def _page_links(page_url: str) -> list[tuple[str, str]]:
     """(label, absolute url) for every link in the page's content. The site
     is an Inertia app: the content is JSON in the root div's data-page
     attribute, not HTML links."""
-    m = re.search(r'data-page="([^"]+)"', _get(page_url).text)
+    text = _get(page_url).text
+    # Inertia v2 (seen 2026-12-11) puts it in <script data-page="app"
+    # type="application/json">; older pages used a data-page="{...}" attribute
+    m = (re.search(r'<script data-page="[^"]*" type="application/json">(.*?)</script>', text, re.S)
+         or re.search(r'data-page="(\{[^"]+)"', text))
     if not m:
         return []
     links = []

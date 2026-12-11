@@ -2629,3 +2629,34 @@ def test_pac_parent_only_shows_when_approved_and_never_maps_a_parent_down(monkey
     assert g("THE PENNANT GROUP") is None                   # a parent itself: not mapped down
     assert g("REVELSTOKE CAPITAL PARTNERS FUND II, L.P.") is None   # an investor buyer
     assert party_groups({"facility_type": "skilled_nursing", "buyer": "ODYSSEY HEALTHCARE INC"}, None)["buyer_group"] is None
+
+
+def test_later_article_saying_closed_ends_pending():
+    """Strawberry Fields, Angola IN (2026-12-11): the Q3 report said pending,
+    a later release merged into the card said closed; the card kept 'to acquire'."""
+    from datetime import date
+    from pipeline.deal_labels import status
+    d = {"id": "x", "source_type": "rss", "summary": "Strawberry Fields REIT signed a purchase agreement; the deal is pending.",
+         "acquisition_date": None, "created_at": "2026-11-06"}
+    assert status(d, None, date(2026, 12, 11))["status"] == "expected"
+    d["later_sources"] = [{"summary": "Strawberry Fields REIT completed the purchase, a closed sale.",
+                           "acquisition_date": date(2026, 12, 11)}]
+    s = status(d, None, date(2026, 12, 11))
+    assert s["status"] == "reported" and "later article says the deal closed (2026-12-11)" in s["status_detail"]
+    d["later_sources"] = [{"summary": "The deal is expected to close next month.", "acquisition_date": None}]
+    assert status(d, None, date(2026, 12, 11))["status"] == "expected"
+
+
+def test_ms_con_reads_page_data_in_old_and_new_inertia_layouts(monkeypatch):
+    """MSDH moved its page JSON from a data-page attribute into a
+    <script data-page="app" type="application/json"> tag (2026-12-11)."""
+    import html, json
+    import scraper.con_ms as M
+    page = {"props": {"page": {"blocks": [{"label": "2026", "url": "/archive/con-weekly-reports-2026"}]}}}
+    layouts = [
+        f'<div id="app" data-page="{html.escape(json.dumps(page))}"></div>',
+        f'<div data-page="app"></div><script data-page="app" type="application/json">{json.dumps(page)}</script>',
+    ]
+    for text in layouts:
+        monkeypatch.setattr(M, "_get", lambda url, timeout=60, t=text: type("R", (), {"text": t})())
+        assert M._page_links("https://msdh.ms.gov/x") == [("2026", "https://msdh.ms.gov/archive/con-weekly-reports-2026")]
