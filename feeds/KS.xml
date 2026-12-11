@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=KS"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/KS.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/KS</id>
-  <updated>2026-12-11T15:14:44.433148+00:00</updated>
+  <updated>2026-12-11T16:49:13.557686+00:00</updated>
   <entry>
     <id>urn:uuid:3bb08d3d-b9be-4374-aa79-d000aaf44fc7</id>
     <title>NAUTIC PARTNERS IX, LP acquires VITALCARING GROUP from TRADITIONS HEALTH, LLC (KS)</title>
@@ -319,12 +319,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7fa5fa8c-010d-449c-82db-4a3f39ecdff3"/>
     <updated>2026-09-22T15:57:24.348422+00:00</updated>
     <summary>Effective 2025-01-25; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=175435&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-25</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b0bf54ff-ebd6-4370-a681-375c7d4febbb</id>
-    <title>NHC/Op, L.P acquires 35 facilities in AL, FL, KS, KY, MO, OH, SC, TN, VA from National Health Investors (AL, FL, KS, KY, MO, OH, SC, TN, VA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b0bf54ff-ebd6-4370-a681-375c7d4febbb"/>
-    <updated>2026-08-11T02:27:47.938764+00:00</updated>
-    <summary>Effective 2026-07-01; $560.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/877860/000087786026000200/ex991-q22026earningsrelease.htm#:~:text=NHC%2FOp%2C%20L.P</summary>
   </entry>
 </feed>
