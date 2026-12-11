@@ -2666,3 +2666,64 @@ def test_judge_sees_provider_ccns_as_the_cards_ccns():
     """Hospice cards keep their CCNs in provider_ccns; the judge called them missing (2026-12-11)."""
     from evals.judge import prompt
     assert 'ccns: ["381560", "381576"]' in prompt({"id": "x", "ccns": None, "provider_ccns": ["381560", "381576"]}, "")
+
+
+def test_ca_ny_wi_pac_lists_parse_and_report_changes():
+    # CA / NY / WI home health and hospice lists (2026-12-11): baseline first, later a new licensee is a card
+    import io as _io
+    from openpyxl import Workbook
+    from scraper import licence_lists as L
+
+    class Cur:
+        def __init__(s, store): s.store = store
+        def __enter__(s): return s
+        def __exit__(s, *a): pass
+        def execute(s, q, args=None):
+            if q.startswith("SELECT"): s.rows = list(s.store.items())
+            else: s.store[args[1]] = args[2]
+        def fetchall(s): return s.rows
+
+    class Conn:
+        def __init__(s): s.store = {}
+        def cursor(s): return Cur(s.store)
+        def commit(s): pass
+
+    def run(key, first, second):
+        keep, L.PAC_LISTS[key]["min_rows"] = L.PAC_LISTS[key]["min_rows"], 1
+        try:
+            c = Conn()
+            assert L.pac_list_deals(key, c, lambda u: False, text=first) == []
+            return L.pac_list_deals(key, c, lambda u: False, text=second)
+        finally:
+            L.PAC_LISTS[key]["min_rows"] = keep
+
+    # CA: keyed on FACID; branch rows and other facility types skipped; CCN carried
+    head = "FACID,FACNAME,FAC_FDR,LICENSE_STATUS_DESCRIPTION,ISFACMAIN,BUSINESS_NAME,CITY,ADDRESS,CCN\n"
+    ca = ("1,Napa HH,HOME HEALTH AGENCY,ACTIVE,Y,{},NAPA,1 Main St,57123\n"
+          "2,Napa HH Branch,HOME HEALTH AGENCY,ACTIVE,N,Other Co,NAPA,2 Main St,\n"
+          "3,Napa Hospice,HOSPICE,ACTIVE,Y,Other Co,NAPA,3 Main St,551234\n")
+    assert [r["key"] for r in L.parse_ca_pac(head + ca.format("Old Co"), "HOME HEALTH AGENCY")] == ["1"]
+    cards = run("CA_HHA", head + ca.format("Old Co"), head + ca.format("\"CP Napa Valley HH, LLC\""))
+    assert len(cards) == 1 and cards[0]["seller_entity"] == "Old Co" and cards[0]["ccns"] == ["057123"]
+    assert cards[0]["acquiring_entity"] == "CP Napa Valley HH, LLC" and cards[0]["states"] == ["CA"]
+
+    # NY: LHCSAs kept apart from CHHAs; an operator flip between two listed operators isn't a sale
+    head = "fac_id,fac_desc_short,facility_name,operator_name,city,address1\n"
+    ny = "77,LHCSA,Angels Care,{},Rochester,1 Main St\n77,LHCSA,Angels Care,Beta Care Inc,Rochester,1 Main St\n5,CHHA,X,Y Inc,Albany,2 St\n"
+    assert [r["key"] for r in L.parse_ny_pac(head + ny.format("Alpha Care Inc"), "LHCSA")] == ["77"]
+    only_beta = head + "77,LHCSA,Angels Care,Beta Care Inc,Rochester,1 Main St\n"
+    assert run("NY_LHCSA", only_beta, head + ny.format("Alpha Care Inc")) == []  # Beta still listed
+    cards = run("NY_LHCSA", head + ny.format("Alpha Care Inc"), head + ny.format("Aardvark Care Inc").replace("Beta", "Omega"))
+    assert len(cards) == 1 and cards[0]["title"].startswith("[NY home care licence] ")
+
+    # WI: no owner column; a new state licence number on the same Medicare number, no buyer named
+    def wi(lic):
+        wb = Workbook(); ws = wb.active
+        ws.append(["Wisconsin home health directory"])
+        ws.append(["Facility", "Address", "Lic #", "Provider #", "Fac #"])
+        ws.append(["AVANTI HOME CARE", "1601 BEASER AVE ASHLAND, WI 54806", lic, "527225", "9"])
+        buf = _io.BytesIO(); wb.save(buf); return buf.getvalue()
+    cards = run("WI_HHA", wi(251), wi(990))
+    assert len(cards) == 1 and cards[0]["acquiring_entity"] is None and cards[0]["seller_entity"] is None
+    assert cards[0]["ccns"] == ["527225"] and "licence 990" in cards[0]["title"]
+    assert run("WI_HHA", wi(251), wi(251)) == []

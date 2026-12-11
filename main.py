@@ -700,8 +700,8 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
                 deal["source_id"] = hosp_source_id
                 new_articles.append(deal)
 
-        # FL home health agencies and outpatient rehab (rehab agencies, CORFs)
-        # from the same AHCA locator (2026-12-10)
+        # Home health, hospice and outpatient rehab licence lists: FL (AHCA
+        # locator, 2026-12-10), CA / NY / WI (2026-12-11)
         for key, cfg in PAC_LISTS.items():
             pac_source_id = _ensure_source(
                 type("S", (), {"name": cfg["source_name"], "url": cfg["page_url"], "source_type": "con"})(), conn)

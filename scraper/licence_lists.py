@@ -1422,13 +1422,28 @@ def hospice_list_deals(state: str, conn, is_known, text: str | None = None, enro
 
 
 
-# ── FL home health and outpatient rehab (2026-12-10) ─────────────────────
-# The same AHCA locator export, for home health agencies (HHA, ~3,000) and
-# outpatient rehab: rehabilitation agencies (outpatient therapy, ~210) and
-# comprehensive outpatient rehabilitation facilities (CORF, ~27). Keyed on
-# the licence number like the hospices; most recent Owner Since dates are
-# new agencies on new licence numbers, so the first read is a baseline and a
-# later read with a different owner on the same number is a card.
+# ── Home health, hospice and outpatient rehab licence lists ─────────────
+# FL (2026-12-10): the AHCA locator export, for home health agencies (HHA,
+# ~3,000) and outpatient rehab: rehabilitation agencies (outpatient therapy,
+# ~210) and comprehensive outpatient rehabilitation facilities (CORF, ~27).
+# Keyed on the licence number; Owner + Owner Since.
+# CA, KY, NY, WI (2026-12-11), from the lists already read for nursing homes:
+#   CA  CDPH's facility list: home health agencies (~4,000) and rehabilitation
+#       clinics, keyed on FACID (a sale keeps it: Compassus's Napa Valley
+#       agency, licensed since 1984, now to CP NAPA VALLEY N-CA HH, LLC);
+#       BUSINESS_NAME is the licensee. Branch rows (ISFACMAIN N) left out.
+#   KY  not tracked: OIG's Miscellaneous Directory leaves OWNER blank for every
+#       Medicare-certified type (home health 90, hospice 27, outpatient
+#       therapy 98, CORF 5 on 2026-12-11), like its AL directory.
+#   NY  HFIS: certified home health agencies (CHHA) and licensed home care
+#       services agencies (LHCSA; many give personal care only, kept at the
+#       person's choice 2026-12-11 and tagged so they can be filtered),
+#       keyed on fac_id, Operator Name.
+#   WI  DHS's home health and hospice directories: no owner column, but each
+#       row has the state licence number and the Medicare number; a new
+#       licence number on the same Medicare number is a new licensee (like
+#       WA / CT nursing homes). The card names no buyer.
+# Every first read is a baseline: only later changes become cards.
 PAC_LISTS = {
     "FL_HHA": {"fl_type": "HHA", "row_type": "Home Health Agency", "noun": "home health agency",
                "tag": "home health", "model": "con_home_health_licence",
@@ -1443,7 +1458,42 @@ PAC_LISTS = {
                 "source_name": "Florida AHCA Comprehensive Outpatient Rehabilitation Facility List", "min_rows": 15},
 }
 for _k, _c in PAC_LISTS.items():
-    _c["page_url"] = LISTS["FL"]["page_url"] + "#" + _k.lower().replace("_", "-")
+    _c.update(state="FL", label="Florida's {noun} list (AHCA, FloridaHealthFinder)",
+              page_url=LISTS["FL"]["page_url"] + "#" + _k.lower().replace("_", "-"))
+
+WI_DIR_URL = "https://www.dhs.wisconsin.gov/guide/{}.xlsx"
+_HHA = dict(noun="home health agency", tag="home health", model="con_home_health_licence")
+_HOSPICE = dict(noun="hospice", tag="hospice", model="con_hospice_licence")
+_OPT = dict(noun="rehabilitation clinic", tag="outpatient rehab", model="con_outpatient_licence")
+PAC_LISTS.update({
+    "CA_HHA": {**_HHA, "state": "CA", "fac_fdr": "HOME HEALTH AGENCY", "min_rows": 2500,
+               "source_name": "California CDPH Home Health Agency List"},
+    "CA_REHAB_CLINIC": {**_OPT, "state": "CA", "fac_fdr": "REHABILITATION CLINIC", "min_rows": 5,
+                        "source_name": "California CDPH Rehabilitation Clinic List"},
+    "NY_CHHA": {**_HHA, "state": "NY", "ny_code": "CHHA", "min_rows": 60,
+                "source_name": "New York DOH Certified Home Health Agency List (HFIS)"},
+    "NY_LHCSA": {**_HHA, "noun": "licensed home care services agency", "tag": "home care", "state": "NY",
+                 "ny_code": "LHCSA", "min_rows": 800,
+                 "source_name": "New York DOH Licensed Home Care Services Agency List (HFIS)"},
+    "WI_HHA": {**_HHA, "state": "WI", "wi_file": "hhadirexcel", "min_rows": 80,
+               "source_name": "Wisconsin DHS Home Health Agency Directory"},
+    "WI_HOSPICE": {**_HOSPICE, "state": "WI", "wi_file": "hospicedirexcel", "min_rows": 60,
+                   "source_name": "Wisconsin DHS Hospice Directory"},
+})
+_PAC_LABELS = {"CA": "California's licence list (CDPH, data.chhs.ca.gov)",
+               "NY": "New York's facility list (DOH HFIS, health.data.ny.gov)",
+               "WI": "Wisconsin's {noun} directory (DHS)"}
+_PAC_PAGES = {"CA": LISTS["CA"]["page_url"], "NY": LISTS["NY"]["page_url"],
+              "WI": "https://www.dhs.wisconsin.gov/guide/{}.htm"}
+for _k, _c in PAC_LISTS.items():
+    if _c["state"] != "FL":
+        _c["label"] = _PAC_LABELS[_c["state"]]
+        page = _PAC_PAGES[_c["state"]]
+        if _c["state"] == "WI":
+            page = page.format("home-health" if _k == "WI_HHA" else "hospice")
+        _c["page_url"] = page + "#" + _k.lower().replace("_", "-")
+        _c["data_url"] = (WI_DIR_URL.format(_c["wi_file"]) if _c["state"] == "WI"
+                          else LISTS[_c["state"]]["csv_url"])
 
 
 def parse_fl_pac(text: str, row_type: str) -> list[dict]:
@@ -1457,6 +1507,77 @@ def parse_fl_pac(text: str, row_type: str) -> list[dict]:
     return rows
 
 
+def parse_ca_pac(text: str, fac_fdr: str) -> list[dict]:
+    rows = []
+    for r in csv.DictReader(io.StringIO(text)):
+        if (r.get("FAC_FDR") != fac_fdr or (r.get("LICENSE_STATUS_DESCRIPTION") or "").upper() != "ACTIVE"
+                or (r.get("ISFACMAIN") or "").upper() == "N" or not (r.get("BUSINESS_NAME") or "").strip()):
+            continue
+        ccn = (r.get("CCN") or "").strip()
+        rows.append({"key": r["FACID"].strip(), "licensee": r["BUSINESS_NAME"].strip(), "facility": r["FACNAME"].strip(),
+                     "city": r["CITY"].strip(), "address": r["ADDRESS"].strip(), "since": None,
+                     "ccn": ccn.zfill(6) if ccn else None})
+    return rows
+
+
+def parse_ny_pac(text: str, code: str) -> list[dict]:
+    rows = []
+    for r in csv.DictReader(io.StringIO(text)):
+        if r.get("fac_desc_short") != code or not (r.get("operator_name") or "").strip():
+            continue
+        rows.append({"key": r["fac_id"].strip(), "licensee": r["operator_name"].strip(),
+                     "facility": r["facility_name"].strip(), "city": r["city"].strip(),
+                     "address": r["address1"].strip(), "since": None})
+    return _one_row_per_key(rows)
+
+
+def parse_wi_pac(content: bytes) -> list[dict]:
+    """Keyed on the Medicare number; "licensee" holds the state licence number."""
+    from openpyxl import load_workbook
+    ws = load_workbook(io.BytesIO(content), read_only=True).worksheets[0]
+    it = ws.iter_rows(values_only=True)
+    col = None
+    for r in it:
+        if r and "Lic #" in [str(c or "").strip() for c in r]:
+            col = {str(c or "").strip(): i for i, c in enumerate(r)}
+            break
+    rows = []
+    for r in it if col else ():
+        get = lambda h: str(r[col[h]] or "").strip() if h in col and col[h] < len(r) else ""
+        if not get("Provider #") or not get("Lic #") or not get("Facility"):
+            continue
+        # the address runs street and city together ("1601 BEASER AVE ASHLAND, WI 54806")
+        rows.append({"key": get("Provider #"), "licensee": f"licence {get('Lic #')}", "facility": get("Facility"),
+                     "city": "", "address": get("Address"), "since": None,
+                     "ccn": get("Provider #").zfill(6)})
+    return rows
+
+
+_BYTES_CACHE: dict[str, bytes] = {}
+
+
+def _pac_rows(key: str, text) -> list[dict]:
+    """The list's rows; text (str or bytes) is the downloaded file, fetched when None."""
+    cfg = PAC_LISTS[key]
+    st = cfg["state"]
+    if st == "FL":
+        return parse_fl_pac(text if text is not None else _fetch_fl_csv(cfg["fl_type"]), cfg["row_type"])
+    if text is None:
+        if st == "WI":
+            if cfg["data_url"] not in _BYTES_CACHE:   # binary xlsx
+                resp = cffi_requests.get(cfg["data_url"], impersonate="chrome", timeout=180)
+                resp.raise_for_status()
+                _BYTES_CACHE[cfg["data_url"]] = resp.content
+            text = _BYTES_CACHE[cfg["data_url"]]
+        else:
+            text = _download_text(cfg["data_url"])
+    if st == "CA":
+        return parse_ca_pac(text, cfg["fac_fdr"])
+    if st == "NY":
+        return parse_ny_pac(text, cfg["ny_code"])
+    return parse_wi_pac(text)
+
+
 def pac_record_url(key: str, row: dict) -> str:
     owner = re.sub(r"[^a-z0-9]+", "-", row["licensee"].lower()).strip("-")
     return f"{PAC_LISTS[key]['page_url']}-licensee-{row['key']}-{owner}"
@@ -1464,37 +1585,48 @@ def pac_record_url(key: str, row: dict) -> str:
 
 def pac_to_deal(key: str, row: dict) -> dict:
     cfg = PAC_LISTS[key]
-    since = row.get("since")
-    summary = (f"Florida's {cfg['noun']} list (AHCA, FloridaHealthFinder) shows {row['facility']} "
-               f"({row['city'].title()}) licensed to {row['licensee']}" + (f" since {since:%Y-%m-%d}" if since else "")
-               + f"; the previous owner was {row['seller']}. A new owner usually means a sale; the list names the "
-               "operating company, not its parent, and gives no price.")
+    st, since = cfg["state"], row.get("since")
+    label = cfg["label"].format(noun=cfg["noun"])
+    where = (f"{row['facility']} ({row['city'].title()})" if row.get("city")
+             else f"{row['facility']} ({row['address']})" if row.get("address") else row["facility"])
+    if st == "WI":
+        # no owner on the list: a new state licence number on the same Medicare number
+        summary = (f"{label} shows {where}, Medicare number {row['key']}, under a new state {row['licensee']} "
+                   f"(previously {row['seller']}). A new licence number usually means a new licensee, a sale "
+                   "or a new operator; the directory names no owner and gives no price or date.")
+        buyer, seller, title = None, None, f"[WI {cfg['tag']} licence] {row['facility']}: new {row['licensee']}"
+    else:
+        summary = (f"{label} shows {where} licensed to {row['licensee']}"
+                   + (f" since {since:%Y-%m-%d}" if since else "")
+                   + f"; the previous {'owner' if st == 'FL' else 'licensee'} was {row['seller']}. "
+                   "A new owner usually means a sale or a new operator; the list names the operating company, "
+                   "not its parent, and gives no price" + ("." if since else " or date."))
+        buyer, seller = row["licensee"], row["seller"]
+        title = f"[{st} {cfg['tag']} licence] {row['facility']}: new licensee {row['licensee']}"
     url = pac_record_url(key, row)
     return {
-        "url": url,
-        "title": f"[FL {cfg['tag']} licence] {row['facility']}: new licensee {row['licensee']}",
+        "url": url, "title": title,
         "published_at": datetime.now(timezone.utc),
-        "raw_text": f"{summary}\n\nSource: {LISTS['FL']['page_url']}",
+        "raw_text": f"{summary}\n\nSource: {cfg['page_url'].split('#')[0]}",
         "source_type": "con", "pre_extracted": True, "extraction_model": cfg["model"],
         "_con_id": url.rsplit("#", 1)[1],
-        "acquiring_entity": row["licensee"], "seller_entity": row["seller"],
-        "operator_names": [row["licensee"]], "facility_names": [row["facility"]],
-        "ccns": [], "states": ["FL"], "facility_count": 1, "deal_value_m": None,
+        "acquiring_entity": buyer, "seller_entity": seller,
+        "operator_names": [buyer] if buyer else [], "facility_names": [row["facility"]],
+        "ccns": [row["ccn"]] if row.get("ccn") else [],  # export_deals moves them to provider_ccns
+        "states": [st], "facility_count": 1, "deal_value_m": None,
         "acquisition_date": since.isoformat() if since else None, "financing_amount_m": None, "lender": None,
         "rationale": summary,
     }
 
 
-def pac_list_deals(key: str, conn, is_known, text: str | None = None) -> list[dict]:
+def pac_list_deals(key: str, conn, is_known, text=None) -> list[dict]:
     cfg = PAC_LISTS[key]
     try:
-        if text is None:
-            text = _fetch_fl_csv(cfg["fl_type"])
+        rows = _pac_rows(key, text)
     except Exception as e:
         logger.error(f"{key} list fetch failed: {e}")
         health.source_failed(f"{cfg['source_name']}", str(e))
         return []
-    rows = parse_fl_pac(text, cfg["row_type"])
     if len(rows) < cfg["min_rows"]:
         health.source_failed(cfg["source_name"], f"only {len(rows)} rows (layout change?)")
         return []
@@ -1504,7 +1636,8 @@ def pac_list_deals(key: str, conn, is_known, text: str | None = None) -> list[di
     changes, snapshot = [], []
     for row in rows:
         prev = previous.get(row["key"])
-        if prev is not None and not same_entity(row["licensee"], prev) and not is_known(pac_record_url(key, row)):
+        if (prev is not None and not any(same_entity(n, prev) for n in [row["licensee"], *row.get("also", [])])
+                and not is_known(pac_record_url(key, row))):
             changes.append({**row, "seller": prev})
             continue  # snapshot moves on once the record is stored
         snapshot.append(row)
