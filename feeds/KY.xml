@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=KY"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/KY.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/KY</id>
-  <updated>2026-12-10T19:08:23.171286+00:00</updated>
+  <updated>2026-12-11T15:14:44.433148+00:00</updated>
   <entry>
     <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
     <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
@@ -272,18 +272,18 @@
     <summary>Effective 2024-08-05; Facilities: Vanceburg Hills; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1556381</summary>
   </entry>
   <entry>
-    <id>urn:uuid:bee0795e-57a0-4703-9968-edc9fc82ebf6</id>
-    <title>Clifton Heights — acquisition financing (KY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bee0795e-57a0-4703-9968-edc9fc82ebf6"/>
-    <updated>2026-07-06T16:54:28.731232+00:00</updated>
-    <summary>Effective 2024-08-05; Facilities: Clifton Heights; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1556375</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:bd77be26-16e9-477b-a1d3-5765743265ac</id>
     <title>Stanford Crossing — acquisition financing (KY)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bd77be26-16e9-477b-a1d3-5765743265ac"/>
     <updated>2026-07-06T16:54:28.731232+00:00</updated>
     <summary>Effective 2024-08-05; Facilities: Stanford Crossing; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1556379</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bee0795e-57a0-4703-9968-edc9fc82ebf6</id>
+    <title>Clifton Heights — acquisition financing (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bee0795e-57a0-4703-9968-edc9fc82ebf6"/>
+    <updated>2026-07-06T16:54:28.731232+00:00</updated>
+    <summary>Effective 2024-08-05; Facilities: Clifton Heights; Source: State UCC-1 Filings; Source link: https://web.sos.ky.gov/ftucc/search.aspx?filing=1556375</summary>
   </entry>
   <entry>
     <id>urn:uuid:43d0ad51-04bc-4dcd-bb83-3db8b0c592e5</id>

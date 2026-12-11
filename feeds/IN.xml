@@ -4,14 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN</id>
-  <updated>2026-12-10T19:08:23.171286+00:00</updated>
-  <entry>
-    <id>urn:uuid:465069fa-b3f7-4a2a-b041-dcaa07bdf6f0</id>
-    <title>Traditions Health sells to The Care Team in IN (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=465069fa-b3f7-4a2a-b041-dcaa07bdf6f0"/>
-    <updated>2026-12-10T15:17:07.512551+00:00</updated>
-    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
-  </entry>
+  <updated>2026-12-11T15:14:44.433148+00:00</updated>
   <entry>
     <id>urn:uuid:c1fc41fc-ec22-4264-a3ca-5680734639de</id>
     <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 2 more from FC OF TENNESSEE INC; INTREPID OF SOUTHWEST INDIANA, INC.; INTREPID OF TENNESSEE, INC. (IN, TN)</title>
@@ -90,18 +83,18 @@
     <summary>Effective 2017-09-30; Facilities: Alpha Hospice,  Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151619-2017-09-30</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7b7b3315-c847-4c68-864c-a8a939ce5b58</id>
-    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7b7b3315-c847-4c68-864c-a8a939ce5b58"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151618-2016-07-30</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:2bae0bee-87c8-46b8-b53f-298355355d87</id>
     <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2bae0bee-87c8-46b8-b53f-298355355d87"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151613-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7b7b3315-c847-4c68-864c-a8a939ce5b58</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7b7b3315-c847-4c68-864c-a8a939ce5b58"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151618-2016-07-30</summary>
   </entry>
   <entry>
     <id>urn:uuid:2c629dd5-1c92-4450-a66f-adb78a247205</id>
@@ -160,18 +153,18 @@
     <summary>Effective 2025-05-06; Facilities: PARADIGM HEALTH, PARADIGM HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-cressey-company-fund-vii-lp-2025-05-06</summary>
   </entry>
   <entry>
-    <id>urn:uuid:71a1a5e2-29df-4afe-9311-3a907e541527</id>
-    <title>MSJL, LLC acquires LUMINARY HOSPICE from CARDINAL HOSPICE OF INDIANA LLC (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71a1a5e2-29df-4afe-9311-3a907e541527"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-04-01; Facilities: LUMINARY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-msjl-llc-2025-04-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:75d899e2-0dae-4676-8077-0b23f0ccd704</id>
     <title>Control change at HOSPARUS SOUTHERN INDIANA (EVERENT HEALTH INC) (IN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75d899e2-0dae-4676-8077-0b23f0ccd704"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2025-04-01; Facilities: HOSPARUS SOUTHERN INDIANA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-everent-health-inc-2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:71a1a5e2-29df-4afe-9311-3a907e541527</id>
+    <title>MSJL, LLC acquires LUMINARY HOSPICE from CARDINAL HOSPICE OF INDIANA LLC (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71a1a5e2-29df-4afe-9311-3a907e541527"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-04-01; Facilities: LUMINARY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-msjl-llc-2025-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:e8a5fa3a-00d5-4168-9e17-0637952ea891</id>
@@ -259,10 +252,10 @@
   </entry>
   <entry>
     <id>urn:uuid:0b638bfd-a558-40f9-a498-e7063dcc062c</id>
-    <title>Strawberry Fields REIT to acquire a facility in IN (IN)</title>
+    <title>Strawberry Fields REIT acquires a facility in IN (IN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0b638bfd-a558-40f9-a498-e7063dcc062c"/>
     <updated>2026-11-06T00:00:00+00:00</updated>
-    <summary>$15.00M; Source: Google Alerts (Gmail); Source link: https://easternherald.com/press-release/strawberry-fields-reit-announces-third-quarter-2026-operating-results/</summary>
+    <summary>Effective 2026-12-11; $15.00M; Source: Google Alerts (Gmail); Source link: https://easternherald.com/press-release/strawberry-fields-reit-announces-third-quarter-2026-operating-results/</summary>
   </entry>
   <entry>
     <id>urn:uuid:10e4b70b-1323-4c5b-9c1d-9963940211f2</id>
@@ -354,5 +347,12 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4e6ab34-15f9-4647-9e17-478f5f52f25f"/>
     <updated>2026-10-29T14:47:41.826677+00:00</updated>
     <summary>Effective 2026-08-26; Facilities: Landmark-Boulders of Indianapolis, LTD., L.P.; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:00b97a41-c8ef-47b7-9064-da10091ccd6d</id>
+    <title>ARBOR TRACE HEALTH &amp; LIVING COMMUNITY — UCC-1 financing (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=00b97a41-c8ef-47b7-9064-da10091ccd6d"/>
+    <updated>2026-10-29T14:47:40.475565+00:00</updated>
+    <summary>Effective 2026-08-26; Facilities: ARBOR TRACE HEALTH &amp; LIVING COMMUNITY; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
   </entry>
 </feed>

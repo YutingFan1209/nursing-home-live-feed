@@ -4,7 +4,56 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-10T19:08:23.171286+00:00</updated>
+  <updated>2026-12-11T15:14:44.433148+00:00</updated>
+  <entry>
+    <id>urn:uuid:b16b5fe9-8ce9-46a5-8425-0463218529fd</id>
+    <title>CLJ CARE LLC to acquire PCAH DEERFIELD AND POMPANO from LJLC CARE LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b16b5fe9-8ce9-46a5-8425-0463218529fd"/>
+    <updated>2026-12-11T14:50:32.117418+00:00</updated>
+    <summary>Effective 2026-11-09; Facilities: PCAH DEERFIELD AND POMPANO; Source: Florida AHCA Home Health Agency List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#fl-hha-licensee-299994989-clj-care-llc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5684f7da-4055-40b7-b1bd-139f674c815a</id>
+    <title>BETTER CHOICE HOME HEALTH LLC to acquire ALWAYS THERE HOME HEALTH CARE INC. from ALWAYS THERE HOME HEALTH CARE INC. (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5684f7da-4055-40b7-b1bd-139f674c815a"/>
+    <updated>2026-12-11T14:50:32.092727+00:00</updated>
+    <summary>Effective 2026-11-10; Facilities: ALWAYS THERE HOME HEALTH CARE INC.; Source: Florida AHCA Home Health Agency List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#fl-hha-licensee-21305096-better-choice-home-health-llc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1a21c161-d8db-4602-947a-e329c8f322e1</id>
+    <title>SS LEE II COMMUNITY HC, LLC acquires WINKLER COURT from FI-WINKLER COURT, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1a21c161-d8db-4602-947a-e329c8f322e1"/>
+    <updated>2026-12-11T14:50:32.072588+00:00</updated>
+    <summary>Effective 2026-12-10; Facilities: WINKLER COURT; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28960</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:5664607b-c915-4d11-94ac-c0050172e8d9</id>
+    <title>SS SARASOTA COMMUNITY HC, LLC acquires SARASOTA HEALTH AND REHABILITATION CENTER from FI-WALDEMERE, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5664607b-c915-4d11-94ac-c0050172e8d9"/>
+    <updated>2026-12-11T14:50:32.052674+00:00</updated>
+    <summary>Effective 2026-12-10; Facilities: SARASOTA HEALTH AND REHABILITATION CENTER; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28965</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:149a8559-7fac-4d5f-a78c-9b546b153064</id>
+    <title>SS PINELLAS VII COMMUNITY HC, LLC acquires HIGHLAND PINES REHABILITATION CENTER from FI-HIGHLAND PINES, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=149a8559-7fac-4d5f-a78c-9b546b153064"/>
+    <updated>2026-12-11T14:50:32.032243+00:00</updated>
+    <summary>Effective 2026-12-10; Facilities: HIGHLAND PINES REHABILITATION CENTER; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28738</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:76473193-8693-48b5-abaa-7cfcbff80c0b</id>
+    <title>SS OKALOOSA COMMUNITY HC, LLC acquires EMERALD COAST CENTER from EMERALD COAST REHABILITATION CENTER, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76473193-8693-48b5-abaa-7cfcbff80c0b"/>
+    <updated>2026-12-11T14:50:32.010847+00:00</updated>
+    <summary>Effective 2026-12-10; Facilities: EMERALD COAST CENTER; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28455</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:728b2233-19e1-40e3-8d56-4a0f7d354124</id>
+    <title>SS PINELLAS II COMMUNITY HC, LLC acquires ALPINE HEALTH AND REHABILITATION CENTER from SENIOR HEALTH - ALPINE, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=728b2233-19e1-40e3-8d56-4a0f7d354124"/>
+    <updated>2026-12-11T14:50:31.986068+00:00</updated>
+    <summary>Effective 2026-12-10; Facilities: ALPINE HEALTH AND REHABILITATION CENTER; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28714</summary>
+  </entry>
   <entry>
     <id>urn:uuid:c0d92b50-6316-4cbb-bee9-2063cc5a9b85</id>
     <title>REGENTS PARK OF JACKSONVILLE — UCC-1 financing (FL)</title>
@@ -48,18 +97,18 @@
     <summary>Effective 2026-11-25; Facilities: NEW ERA; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966320-new-era-786</summary>
   </entry>
   <entry>
-    <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
-    <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:055eee89-a965-4dce-a97a-94c5bd1b6ca6</id>
     <title>PATIENTS FIRST HOME CARE LLC acquires a facility in FL from COASTAL HOME CARE, INC. (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=055eee89-a965-4dce-a97a-94c5bd1b6ca6"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: PATIENTS FIRST HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-patients-first-home-care-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
+    <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:00a2c27a-f250-4a06-b779-4108dbc1ea0f</id>
@@ -175,10 +224,31 @@
   </entry>
   <entry>
     <id>urn:uuid:8a71c1cd-95cf-4e88-bab1-b9fe7e6b623b</id>
-    <title>Possible operator change: 19 FL homes · incoming SS … Community HC companies (FL)</title>
+    <title>Possible operator change: 16 FL homes · incoming SS … Community HC companies (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8a71c1cd-95cf-4e88-bab1-b9fe7e6b623b"/>
     <updated>2026-12-03T15:12:52.682861+00:00</updated>
     <summary>Effective 2026-11-30; Facilities: ABBEY REHABILITATION AND NURSING CENTER, BARTOW CENTER, BOCA CIEGA CENTER, BOCA RATON REHABILITATION CENTER, CARROLLWOOD CARE CENTER; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=202603730906&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=202603730906</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:90cd2a24-e55f-4cbd-861e-71bafe1f0423</id>
+    <title>Highland Pines Rehabilitation Center — acquisition financing (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=90cd2a24-e55f-4cbd-861e-71bafe1f0423"/>
+    <updated>2026-12-03T15:12:52.670716+00:00</updated>
+    <summary>Effective 2026-11-30; Facilities: Highland Pines Rehabilitation Center; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=202603730892&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=202603730892</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9f28efb1-b0aa-4aba-ac5b-6d194c77686e</id>
+    <title>SARASOTA HEALTH AND REHABILITATION CENTER — acquisition financing (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9f28efb1-b0aa-4aba-ac5b-6d194c77686e"/>
+    <updated>2026-12-03T15:12:52.658852+00:00</updated>
+    <summary>Effective 2026-11-30; Facilities: SARASOTA HEALTH AND REHABILITATION CENTER; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=202603730876&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=202603730876</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3b84d065-c71e-4710-998e-0c50da62fe5a</id>
+    <title>EMERALD COAST REHABILITATION CENTER, LLC — acquisition financing (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b84d065-c71e-4710-998e-0c50da62fe5a"/>
+    <updated>2026-12-03T15:12:52.573699+00:00</updated>
+    <summary>Effective 2026-11-30; Facilities: EMERALD COAST REHABILITATION CENTER, LLC; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=202603730779&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=202603730779</summary>
   </entry>
   <entry>
     <id>urn:uuid:37f62700-18db-4d72-99d7-e9b53ee37785</id>
@@ -284,75 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8c9eea3b-1950-42bc-8c4c-c6884eb88af4"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2025-01-01; Facilities: ADVENTHEALTH HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-adventist-health-system-sunbelt-healthcare-corporation-2025-01-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:672d602a-142e-49ad-885e-2d1086366134</id>
-    <title>LTC Properties sells 2 facilities in FL · Buyer not disclosed (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=672d602a-142e-49ad-885e-2d1086366134"/>
-    <updated>2026-11-30T17:17:51.470806+00:00</updated>
-    <summary>$42.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/02/ltc-execs-cite-private-capital-stroke-of-the-pen-risk-as-drag-on-nursing-home-investment/#:~:text=LTC%20Properties</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a98785d0-669b-4b6c-a655-950ac1d53c4b</id>
-    <title>CFG Bank finances acquisition of a facility in FL (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a98785d0-669b-4b6c-a655-950ac1d53c4b"/>
-    <updated>2026-11-30T17:10:56.338723+00:00</updated>
-    <summary>Effective 2026-07-31; $16.60M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:6005a06c-a74c-4d7a-9224-31d023096d32</id>
-    <title>Control change at Empath Trustbridge Hospice (Empath Health) (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6005a06c-a74c-4d7a-9224-31d023096d32"/>
-    <updated>2026-11-30T16:44:17.494343+00:00</updated>
-    <summary>Facilities: Empath Trustbridge Hospice; Source: Hospice News; Source link: https://hospicenews.com/2026/04/07/empath-health-trustbridge-solidify-affiliation/#:~:text=Empath%20Trustbridge%20Hospice</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1a45e7e7-7b21-402c-bd08-0108bcd3202d</id>
-    <title>TARPON SPRINGS OPCO, LLC acquires TRUSTWELL LIVING AT TARPON SPRINGS from ARC TARPON SPRINGS, INC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1a45e7e7-7b21-402c-bd08-0108bcd3202d"/>
-    <updated>2026-11-30T15:35:57.731127+00:00</updated>
-    <summary>Effective 2026-11-06; Facilities: TRUSTWELL LIVING AT TARPON SPRINGS; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964456-tarpon-springs-opco</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:afb6bbce-ca53-4537-b853-9246ffabb304</id>
-    <title>RIVERTOWN SENIOR CARE, LLC acquires RIVERTOWN SENIOR CARE from SARAH A ROPER (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=afb6bbce-ca53-4537-b853-9246ffabb304"/>
-    <updated>2026-11-30T15:35:57.699801+00:00</updated>
-    <summary>Effective 2014-05-05; Facilities: RIVERTOWN SENIOR CARE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11968643-rivertown-senior-care</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ed5f6a4c-bf88-4888-b053-acf2bede41b8</id>
-    <title>A LOVELY FAMILY HOME INC. acquires a facility in FL (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ed5f6a4c-bf88-4888-b053-acf2bede41b8"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-11-16; Facilities: A LOVELY FAMILY HOME INC.; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966863-a-lovely-family-home</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:52915903-1460-41d5-96c2-c27b08ddc7e1</id>
-    <title>DELLA SENIOR CARE LLC acquires SOMERBY DR. PHILLIPS (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=52915903-1460-41d5-96c2-c27b08ddc7e1"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-11-10; Facilities: SOMERBY DR. PHILLIPS; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969452-della-senior-care</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3839663e-8fd6-463e-9d00-37f4ba7354ef</id>
-    <title>WEST MELBOURNE I AL OPCO, LLC acquires TRUSTWELL LIVING AT WEST MELBOURNE (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3839663e-8fd6-463e-9d00-37f4ba7354ef"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-11-06; Facilities: TRUSTWELL LIVING AT WEST MELBOURNE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964760-west-melbourne-i-al-opco</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4b9d478f-d43d-415c-825f-91247e6215d9</id>
-    <title>CREF4 DELRAY OWNER LLC acquires THE ASTOR AT DELRAY BEACH (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4b9d478f-d43d-415c-825f-91247e6215d9"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-30; Facilities: THE ASTOR AT DELRAY BEACH; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969397-cref4-delray-owner</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:52192e8d-2125-4dc5-9b6b-d0f8510ddeaa</id>
-    <title>LAND O'LAKES 2200, LLC acquires CHARTER SENIOR LIVING AT TERRA BELLA (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=52192e8d-2125-4dc5-9b6b-d0f8510ddeaa"/>
-    <updated>2026-11-25T16:14:38.972062+00:00</updated>
-    <summary>Effective 2026-10-16; Facilities: CHARTER SENIOR LIVING AT TERRA BELLA; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969410-land-olakes-2200</summary>
   </entry>
 </feed>

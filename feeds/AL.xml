@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL</id>
-  <updated>2026-12-10T19:08:23.171286+00:00</updated>
+  <updated>2026-12-11T15:14:44.433148+00:00</updated>
+  <entry>
+    <id>urn:uuid:3b7ba875-5963-4f79-adc6-e4a0fdc921d3</id>
+    <title>Brandon Jackson 2026 Trust – GST Exempt and the Blake Jackson 2026 Trust – GST Exempt to acquire Heritage Health Care Center, Inc. from Benjamin Edward Jackson (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b7ba875-5963-4f79-adc6-e4a0fdc921d3"/>
+    <updated>2026-12-11T15:12:54.601488+00:00</updated>
+    <summary>Effective 2027-01-01; Facilities: Heritage Health Care Center, Inc.; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2027/CO2027-007%20Complete%2012.10.2026.pdf#page=1</summary>
+  </entry>
   <entry>
     <id>urn:uuid:c352af6e-9f4a-4988-8c7e-6f29e581a507</id>
     <title>Bridgewood Gardens ALF Operations to lease Bridgewood Gardens Memory Care (AL)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1d83b6a4-82fb-4b95-bae0-53b6e44dd1f9"/>
     <updated>2026-09-30T16:06:40.288556+00:00</updated>
     <summary>Effective 2026-06-30; Facilities: Merry Wood Lodge, Merry Wood Post Acute; $1.12M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-064%20Complete%206.29.2026.pdf#page=1</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8909b619-8f83-4947-af4c-e42779334bb4</id>
-    <title>500 John Aldridge Drive Opco acquires Cottage Shoals Post Acute from SunBridge Healthcare (AL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8909b619-8f83-4947-af4c-e42779334bb4"/>
-    <updated>2026-09-30T16:06:40.232349+00:00</updated>
-    <summary>Effective 2026-06-30; Facilities: Cottage Shoals Post Acute, Cottage of the Shoals; $1.05M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-063%20Complete%206.29.2026.pdf#page=5</summary>
   </entry>
 </feed>
