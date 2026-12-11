@@ -384,6 +384,7 @@ FACILITY_TYPE_OVERRIDES = {
 # Audit sample of 2026-11-17, verdicts confirmed by hand review: what the
 # source supports where the text rules read it wrongly
 DEAL_TYPE_OVERRIDES = {
+    "5c7e056e-b3b1-4476-9e56-afc5131c5502": "lease",                  # MI LOI Commons Farmington Hills: "[29-YR LEASE]" (judge 2026-12-10, person asked 12-11)
     "04d3a448-7bc1-4a1e-bff2-e5b153e1fcec": "ownership_change",       # MI LOI West Bloomfield: a change of owner, not a lease (audit 2026-12-08, person agreed 12-10)
     "3f90e5d9-3e16-48cc-8218-486045cc02c9": "refinancing",            # PA UCC Statesman / CIBC 2022: no sale near the filing (audit 2026-12-08, person agreed 12-10)
     "c352af6e-9f4a-4988-8c7e-6f29e581a507": "lease",                  # AL SHPDA Bridgewood Gardens: new operating lease replacing Welltower Pegasus, no assets bought (person 2026-12-07)
@@ -431,6 +432,7 @@ DEAL_TYPE_OVERRIDES = {
 }
 # CCNs the exact-name match got wrong: same name, different home
 WRONG_CCNS = {
+    "57b4ab04-0e16-41ff-a293-dcf314830ebe": {"055353", "055459"},  # Covenant's Shoreline (Oxnard) and Buena Vista (Santa Barbara), not Long Beach / Anaheim
     "d5a7a72b-2b2f-4ae8-b715-55e46067b871": {"495213"},  # Bayside in Virginia Beach VA; the article's is in OH
     "24798d77-9292-4998-8f94-c0b62d50537a": {"225489", "225558"},  # Globe: Vantage's 9 MA homes unnamed; owner-name match only
 }

@@ -97,7 +97,12 @@ real-estate company, or a company in the CMS OWNER rows): a card showing one as 
 - Check ccns against the CMS FACILITY rows given: a CCN for a home the source doesn't name is wrong \
 (a skilled nursing CCN on an independent or assisted living community), and so is a card naming more \
 homes than its ccns cover when the source names them. A UCC card's ccns need the debtor to be that \
-home's operator or owner in the CMS rows; when nothing given links the debtor to the home, uncertain.
+home's operator or owner in the CMS rows, or to carry the home's own name (its CMS facility name: \
+"Vista Ridge Care and Rehabilitation LLC" for VISTA RIDGE CARE AND REHABILITATION) or its street address \
+("600 W Cheltenham Opco LLC" for a home at 600 W Cheltenham Avenue); when nothing given links the debtor \
+to the home, uncertain.
+- A licence-list card (a new licensee or licence number on a state list) is not uncertain just because \
+the list can't tell a sale from a new operator or licensee: judge the fields it shows.
 - Check facility_type against the source: a community it calls independent living, assisted living, \
 memory care or behavioral health shown as skilled_nursing is wrong.
 - Party fields follow the field rules above for every deal type: a tenant or incoming operator that \
@@ -263,7 +268,7 @@ def evidence(card: dict, deals: list[dict], cur) -> str:
     parts += [f"ALSO MERGED INTO THIS CARD: {u}\n{(t or '(no stored text)')[:SOURCE_CHARS // 3]}"
               for u, t in cur.fetchall()]
     for ccn in (card.get("ccns") or [])[:6]:
-        cur.execute("""select provider_name, provider_city, provider_state, legal_business_name
+        cur.execute("""select provider_name, provider_address, provider_city, provider_state, legal_business_name
                        from cms_facilities where ccn = %s""", (ccn,))
         f = cur.fetchone()
         parts.append(f"CMS FACILITY {ccn}: " + (" | ".join(str(x) for x in f) if f else "not in CMS file"))

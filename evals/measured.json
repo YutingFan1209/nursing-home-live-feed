@@ -6,9 +6,9 @@
     "note": "extract_raw_2026-12-10.jsonl"
   },
   "judge": {
-    "fingerprint": "8ef2457596549e93",
-    "date": "2026-12-10",
-    "score": "caught 11/14, false alarms 53/150",
-    "note": "judge_gold_2026-12-10_8ef24575.jsonl"
+    "fingerprint": "ca91d874afbe79c0",
+    "date": "2026-12-11",
+    "score": "caught 12/14, false alarms 45/150",
+    "note": "judge_gold_2026-12-11_ca91d874.jsonl"
   }
 }
