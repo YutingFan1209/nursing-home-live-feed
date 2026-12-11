@@ -2660,3 +2660,9 @@ def test_ms_con_reads_page_data_in_old_and_new_inertia_layouts(monkeypatch):
     for text in layouts:
         monkeypatch.setattr(M, "_get", lambda url, timeout=60, t=text: type("R", (), {"text": t})())
         assert M._page_links("https://msdh.ms.gov/x") == [("2026", "https://msdh.ms.gov/archive/con-weekly-reports-2026")]
+
+
+def test_judge_sees_provider_ccns_as_the_cards_ccns():
+    """Hospice cards keep their CCNs in provider_ccns; the judge called them missing (2026-12-11)."""
+    from evals.judge import prompt
+    assert 'ccns: ["381560", "381576"]' in prompt({"id": "x", "ccns": None, "provider_ccns": ["381560", "381576"]}, "")

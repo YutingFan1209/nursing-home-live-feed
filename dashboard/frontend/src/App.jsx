@@ -1799,7 +1799,7 @@ function readLastVisit() {
 // Filters live in the URL (shareable/bookmarkable) and can be saved as
 // named views in this browser, each remembering when it was last opened so
 // it can show how many deals are new since then.
-const FILTER_PARAMS = { state: "state", dateFrom: "from", dateTo: "to", search: "q", sourceType: "source", ccnStatus: "ccn",
+const FILTER_PARAMS = { state: "state", dateFrom: "from", dateTo: "to", search: "q", sourceType: "source", ccnStatus: "match",
   tab: "tab", refi: "refi", liens: "liens", entity: "entity", since: "since", care: "care", sort: "sort" };
 
 // Feed order. Default: pending deals whose date is ahead first, then the
@@ -1822,9 +1822,14 @@ function fromLegacyType(f, type) {
     liens: type === "all" ? "1" : "" };
 }
 
+const CCN_FILTER_VALUES = new Set(["matched", "unmatched"]);
+
 function filtersFromUrl() {
   const params = new URLSearchParams(window.location.search);
   const f = Object.fromEntries(Object.entries(FILTER_PARAMS).map(([k, p]) => [k, params.get(p) || ""]));
+  // Before 2026-12-11 this filter was saved as ?ccn=, which is also a home's
+  // page (?ccn=395305): a shared "CCN matched" link opened a home called "matched"
+  if (!f.ccnStatus && CCN_FILTER_VALUES.has(params.get("ccn"))) f.ccnStatus = params.get("ccn");
   return fromLegacyType(f, params.get("type"));
 }
 
@@ -1879,7 +1884,10 @@ export default function App() {
   // ?id=<record> opens one record (a permalink); ?view=methodology the methodology page
   const [focusId, setFocusId]     = useState(() => new URLSearchParams(window.location.search).get("id") || "");
   const [view, setView]           = useState(() => new URLSearchParams(window.location.search).get("view") || "");
-  const [facilityCcn, setFacilityCcn] = useState(() => new URLSearchParams(window.location.search).get("ccn") || "");
+  const [facilityCcn, setFacilityCcn] = useState(() => {
+    const ccn = new URLSearchParams(window.location.search).get("ccn") || "";
+    return CCN_FILTER_VALUES.has(ccn) ? "" : ccn;   // an old filter link, not a home
+  });
   const [facilities, setFacilities] = useState({});
   const [chains, setChains] = useState({});
   const [facilitiesLoaded, setFacilitiesLoaded] = useState(false);
@@ -1961,7 +1969,7 @@ export default function App() {
   useEffect(() => {
     const onPop = () => {
       const p = new URLSearchParams(window.location.search);
-      setFocusId(p.get("id") || ""); setView(p.get("view") || ""); setFacilityCcn(p.get("ccn") || "");
+      setFocusId(p.get("id") || ""); setView(p.get("view") || ""); setFacilityCcn(CCN_FILTER_VALUES.has(p.get("ccn")) ? "" : p.get("ccn") || "");
     };
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);

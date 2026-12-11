@@ -280,3 +280,12 @@ test("(m) UCC card logic: names, why-now lines, duplicates, batches", () => {
   // the status note never claims the filing is still active
   expect(statusMeaning({ source_type: "ucc" })).toBe("Recorded with the state; we have not checked whether it has since lapsed or been terminated.");
 });
+
+test("(z) the CCN-matched filter is not read as a home page, old ?ccn=matched links included", async ({ page }) => {
+  for (const q of ["match=matched", "ccn=matched"]) {
+    await open(page, `scope=1&${q}`);
+    const cards = page.locator('article[id^="record-"]');
+    expect(await cards.count(), q).toBeGreaterThan(0);
+    await expect(page.getByRole("combobox", { name: "CCN status" }), q).toHaveValue("matched");
+  }
+});

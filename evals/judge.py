@@ -291,6 +291,9 @@ def evidence(card: dict, deals: list[dict], cur) -> str:
 
 
 def prompt(card: dict, ev: str) -> str:
+    # hospice / home health / rehab cards carry their CCNs in provider_ccns
+    # (the site shows them); the judge read a blank ccns as missing (2026-12-11)
+    card = {**card, "ccns": card.get("ccns") or card.get("provider_ccns")}
     shown = "".join(f"{k}: {json.dumps(card.get(k), default=str)}\n" for k in SHOWN)
     return f"CARD {card['id']}\n{shown}\nEVIDENCE\n{ev}"
 
