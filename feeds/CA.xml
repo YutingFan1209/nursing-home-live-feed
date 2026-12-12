@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
-  <updated>2026-12-11T16:49:13.557686+00:00</updated>
+  <updated>2026-12-12T15:14:57.068817+00:00</updated>
   <entry>
     <id>urn:uuid:60923b6c-0787-41f4-a2c9-529267add0a8</id>
     <title>Totally Kids Group acquires Totally Kids Rehabilitation Hospital (D/P SNF) from Mountain View Child Care (CA)</title>
@@ -34,13 +34,6 @@
     <summary>Effective 2026-06-03; Facilities: D&amp;A HOME HEALTH SERVICES; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559688-2026-06-03</summary>
   </entry>
   <entry>
-    <id>urn:uuid:cd0facbf-f25b-47a6-90bf-3b6528983084</id>
-    <title>Sale of AME HOME HEALTH CARE INC to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd0facbf-f25b-47a6-90bf-3b6528983084"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-06-01; Facilities: AME HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757370-2026-06-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:a3ecff75-785e-4782-835d-5fca2f3d8226</id>
     <title>Sale of SEVENTH OCEAN HOME HEALTH, INC to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a3ecff75-785e-4782-835d-5fca2f3d8226"/>
@@ -48,11 +41,11 @@
     <summary>Effective 2026-06-01; Facilities: SEVENTH OCEAN HOME HEALTH, INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757034-2026-06-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7ffdea52-6182-4398-a522-5a1a429d7766</id>
-    <title>Sale of CRISTAL HOME HEALTH to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ffdea52-6182-4398-a522-5a1a429d7766"/>
+    <id>urn:uuid:cd0facbf-f25b-47a6-90bf-3b6528983084</id>
+    <title>Sale of AME HOME HEALTH CARE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd0facbf-f25b-47a6-90bf-3b6528983084"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-05-15; Facilities: CRISTAL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757152-2026-05-15</summary>
+    <summary>Effective 2026-06-01; Facilities: AME HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757370-2026-06-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:3fcaf75b-5dd1-49cf-b5e0-ea2da7b02d76</id>
@@ -62,6 +55,13 @@
     <summary>Effective 2026-05-15; Facilities: COMMUNITY HOME HEALTH INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-aj-initiative-llc-2026-05-15</summary>
   </entry>
   <entry>
+    <id>urn:uuid:7ffdea52-6182-4398-a522-5a1a429d7766</id>
+    <title>Sale of CRISTAL HOME HEALTH to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ffdea52-6182-4398-a522-5a1a429d7766"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-15; Facilities: CRISTAL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757152-2026-05-15</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:1618a365-0fc7-4e31-b62c-060e9c772a86</id>
     <title>Sale of ASAP HOME HEALTH CARE INC to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1618a365-0fc7-4e31-b62c-060e9c772a86"/>
@@ -69,18 +69,18 @@
     <summary>Effective 2026-05-06; Facilities: ASAP HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559299-2026-05-06</summary>
   </entry>
   <entry>
-    <id>urn:uuid:057c8424-b6a6-424f-874d-1c7ce73ed786</id>
-    <title>Control change at a facility in CA (ETHOS HOME HEALTH CARE) (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=057c8424-b6a6-424f-874d-1c7ce73ed786"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-05-01; Facilities: ETHOS HOME HEALTH CARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#control-ethos-home-health-care-2026-05-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:a8f5b7ea-7ada-4bcd-ba66-da419760a883</id>
     <title>Sale of EGEIA HOME HEALTH, INC. to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a8f5b7ea-7ada-4bcd-ba66-da419760a883"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-05-01; Facilities: EGEIA HOME HEALTH, INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-059445-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:057c8424-b6a6-424f-874d-1c7ce73ed786</id>
+    <title>Control change at a facility in CA (ETHOS HOME HEALTH CARE) (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=057c8424-b6a6-424f-874d-1c7ce73ed786"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: ETHOS HOME HEALTH CARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#control-ethos-home-health-care-2026-05-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:324739e8-0383-4bc5-92d2-0c1c42d3a210</id>
@@ -139,18 +139,18 @@
     <summary>Effective 2026-02-26; Facilities: SANO VITA HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757099-2026-02-26</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2f862d8e-16bf-4168-8fa4-ed2a8256b3b4</id>
-    <title>Sale of HEPIUS HOME HEALTH CARE GROUP to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2f862d8e-16bf-4168-8fa4-ed2a8256b3b4"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-02-17; Facilities: HEPIUS HOME HEALTH CARE GROUP; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-753102-2026-02-17</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:7c7c28dc-b7ba-4ce0-bc1b-3457c78176fe</id>
     <title>Sale of DEDICATED HOME HEALTH CARE INC to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7c7c28dc-b7ba-4ce0-bc1b-3457c78176fe"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-02-17; Facilities: DEDICATED HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757122-2026-02-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2f862d8e-16bf-4168-8fa4-ed2a8256b3b4</id>
+    <title>Sale of HEPIUS HOME HEALTH CARE GROUP to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2f862d8e-16bf-4168-8fa4-ed2a8256b3b4"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-17; Facilities: HEPIUS HOME HEALTH CARE GROUP; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-753102-2026-02-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:8c3663b0-46d3-44d3-b459-6976aef47966</id>

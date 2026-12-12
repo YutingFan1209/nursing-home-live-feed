@@ -4,14 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OH"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH</id>
-  <updated>2026-12-11T16:49:13.557686+00:00</updated>
-  <entry>
-    <id>urn:uuid:6600895c-4984-4e2c-8d63-179836d4169d</id>
-    <title>Traditions Health sells to The Care Team in OH (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6600895c-4984-4e2c-8d63-179836d4169d"/>
-    <updated>2026-12-10T15:17:07.512551+00:00</updated>
-    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
-  </entry>
+  <updated>2026-12-12T15:14:57.068817+00:00</updated>
   <entry>
     <id>urn:uuid:a3cd10f2-bd8c-4fed-b38a-1f98cd0d6298</id>
     <title>Sale of ASEDARA HEALTHCARE SERVICES, LLC to an individual owner (OH)</title>
@@ -279,6 +272,13 @@
     <summary>Effective 2024-04-11; Facilities: CARELINE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-expect-exceptional-llc-2024-04-11</summary>
   </entry>
   <entry>
+    <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
+    <title>EMUNAH HOSPICE LLC acquires a facility in OH from MONTEFIORE HOME (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55bec4db-469e-4fe9-b97b-01db703e4750"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: EMUNAH HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-emunah-hospice-llc-2025-04-01</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:034fda96-2068-4f5c-9c2e-9d8d8e93b60b</id>
     <title>ODYSSEY HEALTHCARE LP, LLC acquires HEARTLAND HOSPICE (SYLVANIA) from VISITING NURSE HOSPICE AND HEALTH CARE (OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=034fda96-2068-4f5c-9c2e-9d8d8e93b60b"/>
@@ -291,13 +291,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6a4ce7-4af1-41f6-8c15-23acd170fb75"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
-    <title>EMUNAH HOSPICE LLC acquires a facility in OH from MONTEFIORE HOME (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55bec4db-469e-4fe9-b97b-01db703e4750"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: EMUNAH HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-emunah-hospice-llc-2025-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
@@ -354,5 +347,12 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f58e1e4a-aa77-46d4-948a-b20b4b84c6be"/>
     <updated>2026-11-30T17:18:56.874927+00:00</updated>
     <summary>Facilities: Kensington Place, Lutheran Village of Ashland, The Good Shepherd Health and Rehabilitation Center; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/02/skilled-nursing-dealbook-arizona-nonprofit-sells-for-30m-plus-viventium-acquires-apploi/#:~:text=Kensington%20Place</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3b72d506-d3a4-42b2-b23a-0394594b699d</id>
+    <title>CFG Bank finances acquisition of 17 facilities in OH (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b72d506-d3a4-42b2-b23a-0394594b699d"/>
+    <updated>2026-11-30T17:10:56.338723+00:00</updated>
+    <summary>Effective 2026-06-30; $16.90M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
   </entry>
 </feed>

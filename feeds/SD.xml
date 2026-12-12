@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=SD"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/SD.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/SD</id>
-  <updated>2026-12-11T16:49:13.557686+00:00</updated>
+  <updated>2026-12-12T15:14:57.068817+00:00</updated>
   <entry>
     <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
     <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
@@ -13,18 +13,18 @@
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
   <entry>
-    <id>urn:uuid:495b2940-426f-4089-8535-966890ee0e52</id>
-    <title>Sale of Regional Health Home Plus Hospice · Buyer not disclosed (SD)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=495b2940-426f-4089-8535-966890ee0e52"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-11-01; Facilities: Regional Health Home Plus Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-431501-2016-11-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:75f24b8e-7f03-4750-ad03-0d0244ba6221</id>
     <title>Sale of Regional Health Home Plus Hospice · Buyer not disclosed (SD)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75f24b8e-7f03-4750-ad03-0d0244ba6221"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-11-01; Facilities: Regional Health Home Plus Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-431513-2016-11-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:495b2940-426f-4089-8535-966890ee0e52</id>
+    <title>Sale of Regional Health Home Plus Hospice · Buyer not disclosed (SD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=495b2940-426f-4089-8535-966890ee0e52"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-11-01; Facilities: Regional Health Home Plus Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-431501-2016-11-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:4f1edcb1-aa87-435c-8078-5e144a25a9ed</id>

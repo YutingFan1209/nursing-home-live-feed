@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-11T16:49:13.557686+00:00</updated>
+  <updated>2026-12-12T15:14:57.068817+00:00</updated>
   <entry>
     <id>urn:uuid:3b7ba875-5963-4f79-adc6-e4a0fdc921d3</id>
     <title>Brandon Jackson 2026 Trust – GST Exempt and the Blake Jackson 2026 Trust – GST Exempt to acquire Heritage Health Care Center, Inc. from Benjamin Edward Jackson (AL)</title>
@@ -104,16 +104,23 @@
     <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6600895c-4984-4e2c-8d63-179836d4169d</id>
-    <title>Traditions Health sells to The Care Team in OH (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6600895c-4984-4e2c-8d63-179836d4169d"/>
+    <id>urn:uuid:465069fa-b3f7-4a2a-b041-dcaa07bdf6f0</id>
+    <title>Traditions Health sells to The Care Team in IN (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=465069fa-b3f7-4a2a-b041-dcaa07bdf6f0"/>
     <updated>2026-12-10T15:17:07.512551+00:00</updated>
     <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c43cad46-f835-4081-a1bb-51e77b9660df</id>
-    <title>PACS Group acquires a facility in NM from Eduro Healthcare (NM)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c43cad46-f835-4081-a1bb-51e77b9660df"/>
+    <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
+    <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dfe42b-68c5-4a9a-93d3-81879428d768"/>
+    <updated>2026-12-10T14:38:59.688469+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:67071e5d-9128-4e55-bb23-6c8dc5859660</id>
+    <title>PACS Group acquires a facility in ND from Eduro Healthcare (ND)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=67071e5d-9128-4e55-bb23-6c8dc5859660"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
@@ -121,13 +128,6 @@
     <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
     <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
-    <updated>2026-12-10T14:38:59.688469+00:00</updated>
-    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
-    <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dfe42b-68c5-4a9a-93d3-81879428d768"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
@@ -328,31 +328,31 @@
     <summary>Effective 2025-12-31; Facilities: ACTS HOME HEALTH AGENCY OF PENNSYLVANIA; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#owner-acts-retirement-life-communities-inc-2025-12-31</summary>
   </entry>
   <entry>
-    <id>urn:uuid:9b2184ea-4e61-421d-ba4c-fd3af6744b86</id>
-    <title>ADORATION HOME HEALTH CARE LLC acquires ADORATION HOME HEALTH from MARTIN TYRRELL WASHINGTON DISTRICT HEALTH DEPARTMENT (NC)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9b2184ea-4e61-421d-ba4c-fd3af6744b86"/>
+    <id>urn:uuid:a9ae8742-35ee-4ce9-88da-b391d53e859c</id>
+    <title>BLUEBONNET HEALTHCARE, INC. acquires HEALING HANDS HOME HEALTH from HEALING HANDS HOME HEALTH, INC. (LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a9ae8742-35ee-4ce9-88da-b391d53e859c"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ADORATION HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adoration-home-health-care-llc-2026-07-01</summary>
+    <summary>Facilities: HEALING HANDS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-bluebonnet-healthcare-inc-2026-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:339c1d7f-7dd8-47b1-8c0b-f64eea4d6e48</id>
-    <title>ADORATION HOME HEALTH CARE LLC acquires ADORATION HOME HEALTH from AMEDISYS ILLINOIS, L.L.C. (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=339c1d7f-7dd8-47b1-8c0b-f64eea4d6e48"/>
+    <id>urn:uuid:6a1c4a7c-9c22-4926-aa55-7d857fd2c06a</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF IDABEL from HEALTHBACK OF SOUTHERN OKLAHOMA, INC. (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a1c4a7c-9c22-4926-aa55-7d857fd2c06a"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ADORATION HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adoration-home-health-care-llc-2026-10-01</summary>
+    <summary>Facilities: TRADITIONS HEALTH OF IDABEL; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-01-21</summary>
   </entry>
   <entry>
-    <id>urn:uuid:055eee89-a965-4dce-a97a-94c5bd1b6ca6</id>
-    <title>PATIENTS FIRST HOME CARE LLC acquires a facility in FL from COASTAL HOME CARE, INC. (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=055eee89-a965-4dce-a97a-94c5bd1b6ca6"/>
+    <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
+    <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: PATIENTS FIRST HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-patients-first-home-care-llc-2026-01-21</summary>
+    <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:048e4f2a-a460-46c0-9afe-823608e32701</id>
-    <title>PRIME HEALTHCARE HOME CARE HOLDINGS LLC acquires a facility in IL from PRESENCE HOME CARE (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=048e4f2a-a460-46c0-9afe-823608e32701"/>
+    <id>urn:uuid:97d5c27f-b4df-45c0-8aea-eff6b1415826</id>
+    <title>ANGELS HEALING HOME CARE, LLC acquires HEALTHY ME HOME HEALTH LLC from ALL CARE HOME HEALTH LLC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97d5c27f-b4df-45c0-8aea-eff6b1415826"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: PRIME HEALTHCARE HOME CARE AND HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-prime-healthcare-home-care-holdings-llc-2026-10-01</summary>
+    <summary>Facilities: HEALTHY ME HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-angels-healing-home-care-llc-2026-07-01</summary>
   </entry>
 </feed>
