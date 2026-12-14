@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-14T17:37:17.766362+00:00</updated>
+  <updated>2026-12-14T17:49:06.293559+00:00</updated>
   <entry>
     <id>urn:uuid:28b84f44-2375-4a2d-9ae7-e6d1d8267208</id>
     <title>LAKEVIEW HOSPICE CARE, INC. — UCC-1 financing (CA)</title>
@@ -230,18 +230,11 @@
     <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
   </entry>
   <entry>
-    <id>urn:uuid:465069fa-b3f7-4a2a-b041-dcaa07bdf6f0</id>
-    <title>Traditions Health sells to The Care Team in IN (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=465069fa-b3f7-4a2a-b041-dcaa07bdf6f0"/>
+    <id>urn:uuid:6600895c-4984-4e2c-8d63-179836d4169d</id>
+    <title>Traditions Health sells to The Care Team in OH (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6600895c-4984-4e2c-8d63-179836d4169d"/>
     <updated>2026-12-10T15:17:07.512551+00:00</updated>
     <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:84694018-c5a2-4a1c-862c-a36c8982ca6b</id>
-    <title>PACS Group acquires a facility in UT from Eduro Healthcare (UT)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84694018-c5a2-4a1c-862c-a36c8982ca6b"/>
-    <updated>2026-12-10T14:38:59.688469+00:00</updated>
-    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
   <entry>
     <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
@@ -254,6 +247,13 @@
     <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
     <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dfe42b-68c5-4a9a-93d3-81879428d768"/>
+    <updated>2026-12-10T14:38:59.688469+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:67071e5d-9128-4e55-bb23-6c8dc5859660</id>
+    <title>PACS Group acquires a facility in ND from Eduro Healthcare (ND)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=67071e5d-9128-4e55-bb23-6c8dc5859660"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>

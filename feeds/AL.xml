@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AL</id>
-  <updated>2026-12-14T17:37:17.766362+00:00</updated>
+  <updated>2026-12-14T17:49:06.293559+00:00</updated>
   <entry>
     <id>urn:uuid:3b7ba875-5963-4f79-adc6-e4a0fdc921d3</id>
     <title>Brandon Jackson 2026 Trust – GST Exempt and the Blake Jackson 2026 Trust – GST Exempt to acquire Heritage Health Care Center, Inc. from Benjamin Edward Jackson (AL)</title>
@@ -74,13 +74,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e9e6ca5f-2c7c-4980-82be-03166e343da9"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2025-11-18; Facilities: ACG HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-acg-acquisition-llc-2025-11-18</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f6b76e49-e322-4a80-939a-155b8000b3f5</id>
-    <title>CORNERSTONE HEALTHCARE INC acquires ALABAMA HOSPICE CARE OF JASPER and 1 more from ALABAMA HEALTH CARE GROUP LLC (AL, TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f6b76e49-e322-4a80-939a-155b8000b3f5"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-10-01; Facilities: ALABAMA HOSPICE CARE OF JASPER, BEACON HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-cornerstone-healthcare-inc-2025-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:676ffffa-5d85-4f04-9a4b-79dcc0e00895</id>
@@ -354,5 +347,12 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1d83b6a4-82fb-4b95-bae0-53b6e44dd1f9"/>
     <updated>2026-09-30T16:06:40.288556+00:00</updated>
     <summary>Effective 2026-06-30; Facilities: Merry Wood Lodge, Merry Wood Post Acute; $1.12M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-064%20Complete%206.29.2026.pdf#page=1</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8909b619-8f83-4947-af4c-e42779334bb4</id>
+    <title>500 John Aldridge Drive Opco acquires Cottage Shoals Post Acute from SunBridge Healthcare (AL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8909b619-8f83-4947-af4c-e42779334bb4"/>
+    <updated>2026-09-30T16:06:40.232349+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: Cottage Shoals Post Acute, Cottage of the Shoals; $1.05M; Source: Alabama SHPDA Change of Ownership Notices; Source link: http://shpda.alabama.gov/Announcements/certificateofneed/chow/FY2026/CO2026-063%20Complete%206.29.2026.pdf#page=5</summary>
   </entry>
 </feed>
