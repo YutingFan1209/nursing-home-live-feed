@@ -36,7 +36,8 @@ import json
 from urllib.parse import urlparse
 from urllib.parse import quote
 from xml.sax.saxutils import escape
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import psycopg2
@@ -185,6 +186,16 @@ CON_SCHEDULE = {
     "Hawaii": ("Posted as filed", 30),
 }
 
+
+
+def _site_notes(weeks: int = 12) -> list[dict]:
+    """Plain-language notes on what changed in the tracker (docs/site_notes.json),
+    the last few weeks only, for the site's "This week" page."""
+    path = Path(__file__).resolve().parent.parent / "docs" / "site_notes.json"
+    if not path.exists():
+        return []
+    cutoff = (datetime.now(timezone.utc) - timedelta(weeks=weeks)).date().isoformat()
+    return [n for n in json.loads(path.read_text()) if n.get("date", "") >= cutoff]
 
 def _source_freshness(cur, chow_file_date: str | None) -> dict:
     """Last check of every active source, when the next is due, and for
@@ -1044,7 +1055,8 @@ def main():
     # feed shows (site: facilities.json, corrections.json next to deals.json)
     out_dir = os.path.dirname(os.path.abspath(out_path))
     with open(out_path, "w") as f:
-        json.dump({"deals": deals, "total": len(deals), "ucc_search_forms": ucc_search_forms, "freshness": freshness},
+        json.dump({"deals": deals, "total": len(deals), "ucc_search_forms": ucc_search_forms, "freshness": freshness,
+                   "site_notes": _site_notes()},
                   f, default=str)
     with open(os.path.join(out_dir, "facilities.json"), "w") as f:
         json.dump({"facilities": facilities, "chains": chains}, f, default=str)

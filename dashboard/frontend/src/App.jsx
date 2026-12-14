@@ -1485,6 +1485,101 @@ function FeedbackSection() {
   );
 }
 
+// "This week": what the tracker found Monday–Sunday, for the team and for
+// readers the link is shared with (person's call 2026-12-14: one version,
+// a page on the site; biggest deals, counts, early signals, tracker changes)
+const isoDay = (dt) => dt.toISOString().slice(0, 10);
+function weekStart(day) {
+  const dt = new Date(`${day}T12:00:00Z`);
+  dt.setUTCDate(dt.getUTCDate() - ((dt.getUTCDay() + 6) % 7));
+  return isoDay(dt);
+}
+const addDays = (day, n) => { const dt = new Date(`${day}T12:00:00Z`); dt.setUTCDate(dt.getUTCDate() + n); return isoDay(dt); };
+const fmtDay = (day) => new Date(`${day}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+const EARLY_SOURCES = new Set(["ucc", "con"]);
+const weekSize = (d) => (d.facility_count || 1) * 1000 + (d.deal_value_m || 0);
+// One line per buyer group: a portfolio filed home by home reads as one deal
+function byBuyerGroup(deals) {
+  const groups = new Map();
+  for (const d of deals) {
+    const k = (d.buyer_group || d.buyer || d.id).toUpperCase();
+    (groups.get(k) || groups.set(k, []).get(k)).push(d);
+  }
+  return [...groups.values()].map(g => ({ deals: g, size: g.reduce((n, d) => n + weekSize(d), 0) }))
+    .sort((a, b) => b.size - a.size);
+}
+
+function WeekPage({ allDeals, notes, week, onWeek, onOpen, onBack }) {
+  const today = isoDay(new Date());
+  const start = weekStart(week || today);
+  const end = addDays(start, 6);
+  const found = allDeals.filter(d => !d.grouped_into && d.deal_type !== "non_deal_lien"
+    && (d.created_at || "").slice(0, 10) >= start && (d.created_at || "").slice(0, 10) <= end);
+  const owner = found.filter(d => inTab(d, ""));
+  const money = found.filter(d => !inTab(d, ""));
+  const byCare = CARE_TYPES.map(c => [c.label, owner.filter(d => careKey(d) === c.key).length]).filter(([, n]) => n);
+  const states = {};
+  for (const d of owner) for (const s of d.states || []) states[s] = (states[s] || 0) + 1;
+  const topStates = Object.entries(states).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  const biggest = byBuyerGroup(owner).slice(0, 8);
+  const shown = new Set(biggest.flatMap(g => g.deals.map(d => d.id)));
+  const earlyAll = found.filter(d => EARLY_SOURCES.has(d.source_type) && d.status !== "confirmed"
+    && (inTab(d, "") || d.deal_type === "acquisition_financing"));
+  const early = byBuyerGroup(earlyAll.filter(d => !shown.has(d.id)));
+  const weekNotes = (notes || []).filter(n => n.date >= start && n.date <= end);
+  const h = { fontSize: 17, fontWeight: 600, margin: "24px 0 8px" };
+  const p = { fontSize: 15, lineHeight: 1.6, color: "#3F4248", margin: "0 0 8px", maxWidth: 700 };
+  const link = (d, text) => <a href={`?id=${d.id}`} onClick={e => { e.preventDefault(); onOpen(d.id); }} style={{ color: "#23406F" }}>{text}</a>;
+  const item = ({ deals: g }) => {
+    const d = g[0];
+    const meta = <span style={{ color: "#5F636A" }}> · {[...new Set(g.flatMap(x => x.states || []))].join(", ") || "US"} · {STATUS_LABEL[displayStatus(d)] || d.status} · {sourceLabel(d)}</span>;
+    if (g.length === 1) return <li key={d.id} style={{ margin: "0 0 6px" }}>{link(d, headlineText(d))}{meta}</li>;
+    return (
+      <li key={d.id} style={{ margin: "0 0 6px" }}>
+        {smartCase(d.buyer_group || d.buyer)}: {g.length} {careKey(d) === "nh" ? "homes" : "providers"} ({g.map((x, i) => <span key={x.id}>{i ? ", " : ""}{link(x, x.facility_names?.[0] || (x.states || []).join("/") || `#${i + 1}`)}</span>)}){meta}
+      </li>
+    );
+  };
+  const navBtn = { ...linkBtn, color: "#23406F", fontSize: 14 };
+  return (
+    <article style={{ background: "#fff", border: "1px solid #E3E0D8", borderRadius: 10, padding: "20px 20px 28px" }}>
+      <button type="button" onClick={onBack} style={navBtn}>← Back to the feed</button>
+      <h2 style={{ fontSize: 22, fontWeight: 700, margin: "8px 0 4px" }}>This week: {fmtDay(start)} – {fmtDay(end)}</h2>
+      <div style={{ display: "flex", gap: 16, margin: "0 0 12px" }}>
+        <button type="button" onClick={() => onWeek(addDays(start, -7))} style={navBtn}>← Previous week</button>
+        {end < today && <button type="button" onClick={() => onWeek(addDays(start, 7))} style={navBtn}>Next week →</button>}
+      </div>
+      <p style={p}>Records this tracker found during the week, whatever date the deal itself carries. A record found
+        this week can describe a sale that closed months ago: CMS records arrive late.</p>
+
+      <h3 style={h}>In numbers</h3>
+      {found.length === 0 ? <p style={p}>Nothing new was found this week.</p> : (<>
+        <p style={p}><strong>{owner.length}</strong> ownership change{owner.length === 1 ? "" : "s"} and <strong>{money.length}</strong> financing record{money.length === 1 ? "" : "s"}.</p>
+        {byCare.length > 0 && <p style={p}>By care type: {byCare.map(([l, n]) => `${l} ${n}`).join(" · ")}</p>}
+        {topStates.length > 0 && <p style={p}>Most active states: {topStates.map(([s, n]) => `${s} ${n}`).join(" · ")}</p>}
+      </>)}
+
+      {biggest.length > 0 && (<>
+        <h3 style={h}>Biggest ownership changes</h3>
+        <p style={p}>Ranked by number of homes or agencies, then price.</p>
+        <ul style={{ ...p, paddingLeft: 18 }}>{biggest.map(item)}</ul>
+      </>)}
+
+      {early.length > 0 && (<>
+        <h3 style={h}>More early signals ({earlyAll.length} in all)</h3>
+        <p style={p}>State filings and UCC-1 loan records that point to a sale CMS hasn't recorded yet, beyond those above.</p>
+        <ul style={{ ...p, paddingLeft: 18 }}>{early.slice(0, 8).map(item)}</ul>
+        {early.length > 8 && <p style={p}>and {early.length - 8} more in the feed.</p>}
+      </>)}
+
+      <h3 style={h}>What changed in the tracker</h3>
+      {weekNotes.length
+        ? <ul style={{ ...p, paddingLeft: 18 }}>{weekNotes.map((n, i) => <li key={i} style={{ margin: "0 0 6px" }}>{n.text}</li>)}</ul>
+        : <p style={p}>No changes to sources or methods this week.</p>}
+    </article>
+  );
+}
+
 function Methodology({ chowDate, corrections, onBack }) {
   const h = { fontSize: 18, fontWeight: 600, margin: "28px 0 8px" };
   const p = { fontSize: 15, lineHeight: 1.65, color: "#3F4248", marginBottom: 10, maxWidth: 680 };
@@ -1864,6 +1959,7 @@ export default function App() {
   const [expanded, setExpanded]   = useState(() => new Set([new URLSearchParams(window.location.search).get("id")].filter(Boolean)));
   const [searchForms, setSearchForms] = useState({});
   const [freshness, setFreshness] = useState({});
+  const [siteNotes, setSiteNotes] = useState([]);
   const [corrections, setCorrections] = useState([]);
   const initial = useMemo(filtersFromUrl, []);
   const [state, setState]         = useState(initial.state);
@@ -1884,6 +1980,7 @@ export default function App() {
   // ?id=<record> opens one record (a permalink); ?view=methodology the methodology page
   const [focusId, setFocusId]     = useState(() => new URLSearchParams(window.location.search).get("id") || "");
   const [view, setView]           = useState(() => new URLSearchParams(window.location.search).get("view") || "");
+  const [weekParam, setWeekParam] = useState(() => new URLSearchParams(window.location.search).get("w") || "");
   const [facilityCcn, setFacilityCcn] = useState(() => {
     const ccn = new URLSearchParams(window.location.search).get("ccn") || "";
     return CCN_FILTER_VALUES.has(ccn) ? "" : ccn;   // an old filter link, not a home
@@ -1926,6 +2023,7 @@ export default function App() {
         setAllDeals(deals);
         setSearchForms(data.ucc_search_forms || {});
         setFreshness(data.freshness || {});
+        setSiteNotes(data.site_notes || []);
         const stamp = "?t=" + Date.now();
         const side = (embedded, url) => embedded ? Promise.resolve(embedded)
           : fetch(url + stamp).then(r => (r.ok ? r.json() : null)).catch(() => null);
@@ -1969,7 +2067,7 @@ export default function App() {
   useEffect(() => {
     const onPop = () => {
       const p = new URLSearchParams(window.location.search);
-      setFocusId(p.get("id") || ""); setView(p.get("view") || ""); setFacilityCcn(CCN_FILTER_VALUES.has(p.get("ccn")) ? "" : p.get("ccn") || "");
+      setFocusId(p.get("id") || ""); setView(p.get("view") || ""); setWeekParam(p.get("w") || ""); setFacilityCcn(CCN_FILTER_VALUES.has(p.get("ccn")) ? "" : p.get("ccn") || "");
     };
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
@@ -1992,7 +2090,7 @@ export default function App() {
   function go(params) {
     const qs = new URLSearchParams(params).toString();
     window.history.pushState(null, "", window.location.pathname + (qs ? `?${qs}` : ""));
-    setFocusId(params.id || ""); setView(params.view || ""); setFacilityCcn(params.ccn || "");
+    setFocusId(params.id || ""); setView(params.view || ""); setWeekParam(params.w || ""); setFacilityCcn(params.ccn || "");
     if (params.id) setExpanded(prev => new Set([...prev, params.id]));
     window.scrollTo({ top: 0 });
   }
@@ -2085,6 +2183,7 @@ export default function App() {
   useEffect(() => {
     const base = "Nursing Home Ownership Changes";
     document.title = view === "methodology" ? `Methodology — ${base}`
+      : view === "week" ? `This week — ${base}`
       : facilityCcn ? `${smartCase(facilities[facilityCcn]?.name || `CCN ${facilityCcn}`)} — ${base}`
       : focused ? `${headlineText(focused)} — ${base}` : base;
   }, [view, focused, facilityCcn, facilities]);
@@ -2193,6 +2292,8 @@ export default function App() {
               <div style={{ display: "flex", gap: "0 16px", flexWrap: "wrap" }}>
                 <a href="?view=methodology" onClick={e => { e.preventDefault(); go({ view: "methodology" }); }}
                   style={{ ...lnkBlock, fontSize: 13 }}>How this works</a>
+                <a href="?view=week" onClick={e => { e.preventDefault(); go({ view: "week" }); }}
+                  style={{ ...lnkBlock, fontSize: 13 }}>This week</a>
                 {stats && !view && !focusId && !facilityCcn && [["map", "Map by state"], ["years", "Counts by year"], ["schedule", "Source refresh schedule"]].map(([k, label]) => (
                   <button key={k} type="button" aria-expanded={panel === k} aria-controls={`nh-panel-${k}`}
                     onClick={() => setPanel(p => p === k ? "" : k)}
@@ -2216,7 +2317,11 @@ export default function App() {
 
         <main>
 
-        {view === "methodology" ? (
+        {view === "week" ? (
+          loading ? <div style={{ height: 104 }} />
+            : <WeekPage allDeals={allDeals} notes={siteNotes} week={weekParam}
+                onWeek={(w) => go({ view: "week", w })} onOpen={(id) => go({ id })} onBack={() => go({})} />
+        ) : view === "methodology" ? (
           <Methodology chowDate={chowFreshness && freshness.chow_file_date} corrections={corrections} onBack={() => go({})} />
         ) : facilityCcn ? (
           loading || !facilitiesLoaded ? <div style={{ height: 104 }} />

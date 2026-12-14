@@ -289,3 +289,15 @@ test("(z) the CCN-matched filter is not read as a home page, old ?ccn=matched li
     await expect(page.getByRole("combobox", { name: "CCN status" }), q).toHaveValue("matched");
   }
 });
+
+test("(week) This week lists the records found Monday-Sunday, with counts and the biggest deals linked", async ({ page }) => {
+  // fixture records found Oct 8 2026 (a Thursday) fall in the week of Oct 5
+  await page.route(/deals\.json/, route => route.fulfill({ json: fixture }));
+  await page.goto("./?view=week&w=2026-10-05");
+  await expect(page.getByRole("heading", { name: /This week: Oct 5 – Oct 11/ })).toBeVisible();
+  await expect(page.getByText(/ownership changes? and \d+ financing record/)).toBeVisible();
+  const links = page.locator("article a[href^='?id=']");
+  expect(await links.count()).toBeGreaterThan(0);
+  await page.getByRole("button", { name: "← Previous week" }).click();
+  await expect(page.getByRole("heading", { name: /This week: Sep 28 – Oct 4/ })).toBeVisible();
+});

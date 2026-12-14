@@ -572,11 +572,15 @@ TRACED_GROUPS = {
 }
 
 STATUS_OVERRIDES = {
+    "e458d5f1-8d19-42b5-acdb-18891311daa5": ("confirmed", "Confirmed: CMS's hospice owner records show Mission Healthcare Services "
+                                             "as owner of Mission Hospice Services of Bakersfield from 2025-12-03"),  # 2026-12-14: CMS lumps Vistria's buyers under At Home Holdings
+    "ebe1f325-fa5d-409a-8c10-f79a5ac7024c": ("confirmed", "Confirmed: CMS's hospice owner records show Mission Healthcare Services "
+                                             "as owner of Mission Hospice of Portland from 2025-12-03"),  # 2026-12-14
     "d58350ca-0884-477b-babc-d15e3721110c": ("expected", "Expected: the Oklahoma notice lists the change of ownership as postponed"),  # audit 2026-12-08, person agreed 12-10
     "ad6f05e0-fa25-43b9-8669-8be403a1ccf5": ("reported", "Reported: New York DOH lists the application as Project Complete; "
                                              "not yet confirmed by CMS"),  # audit 2026-12-08, person agreed 12-10
-    "7427c216-a972-4eef-af35-e6590ed13e36": ("expected", "Expected: the article covers the announced take-private, "
-                                             "not its closing"),  # audit 2026-12-08, person agreed 12-10
+    "7427c216-a972-4eef-af35-e6590ed13e36": ("confirmed", "Confirmed: CMS's hospice owner records show Kinderhook Capital "
+                                             "Fund 8 as owner of 41 Enhabit hospices from 2026-05-15"),  # was expected (audit 12-08); CMS closing found 2026-12-14
     "26f92fe3-de4a-4df0-896f-185b952bf11b": ("expected", "Expected: a 2012 court ruling cleared the purchase; "
                                              "the article doesn't report it closing"),
     "c66e69f7-4351-45b2-ae62-fb4febacc742": ("expected", "Expected: Oregon approved the proposed joint venture; "
