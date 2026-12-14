@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NY"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NY.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NY</id>
-  <updated>2026-12-12T15:14:57.068817+00:00</updated>
+  <updated>2026-12-14T17:11:29.731361+00:00</updated>
+  <entry>
+    <id>urn:uuid:6727ef72-0a1b-4ff0-ac53-f6ef2f2803e3</id>
+    <title>JAG Operating LLC acquires FoltsBrook Center for Nursing and Rehabilitation from FoltsCare LLC (NY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6727ef72-0a1b-4ff0-ac53-f6ef2f2803e3"/>
+    <updated>2026-12-14T14:19:50.634191+00:00</updated>
+    <summary>Facilities: FoltsBrook Center for Nursing and Rehabilitation; Source: New York DOH Health Facility List (HFIS); Source link: https://health.data.ny.gov/Health/Health-Facility-General-Information/vn5v-hh5r#licensee-335510-jag-operating</summary>
+  </entry>
   <entry>
     <id>urn:uuid:75b763cd-117d-4dcd-9636-3a3c7bf9b436</id>
     <title>UnitedHealth Group, Inc acquires Mt. Sinai at Home (NY)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=51154dcb-0995-4478-a768-255d1ceff2cf"/>
     <updated>2026-11-09T19:18:14.637532+00:00</updated>
     <summary>Effective 2026-06-30; Facilities: St Catherine of Siena Nursing and Rehabilitation Care Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261291</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c54175aa-bc75-47bc-a166-3afa88dc7d5b</id>
-    <title>Control change at Elcor Nursing and Rehabilitation Center (Elcor Operating Company, LLC) (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c54175aa-bc75-47bc-a166-3afa88dc7d5b"/>
-    <updated>2026-11-09T19:18:14.632331+00:00</updated>
-    <summary>Facilities: Elcor Nursing and Rehabilitation Center; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261272</summary>
   </entry>
 </feed>

@@ -4,7 +4,49 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-12T15:14:57.068817+00:00</updated>
+  <updated>2026-12-14T17:11:29.731361+00:00</updated>
+  <entry>
+    <id>urn:uuid:61d9d06e-c595-4175-bfd3-83fe9d7abfb9</id>
+    <title>Luzerne Post Acute LLC to acquire Luzerne Post Acute LLC from Edenbrook on Second Ave (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=61d9d06e-c595-4175-bfd3-83fe9d7abfb9"/>
+    <updated>2026-12-14T14:19:50.612365+00:00</updated>
+    <summary>Effective 2026-12-31; Facilities: Luzerne Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983714&amp;IPA_PUBLIC=y#:~:text=Luzerne%20Post%20Acute%20LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:295d1fab-61a2-4653-85bc-ac5b3ebd3d79</id>
+    <title>Lincoln Post Acute LLC to acquire Lincoln Post Acute LLC from Edenbrook of Yeadon (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=295d1fab-61a2-4653-85bc-ac5b3ebd3d79"/>
+    <updated>2026-12-14T14:19:50.590308+00:00</updated>
+    <summary>Effective 2026-12-31; Facilities: Lincoln Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983623&amp;IPA_PUBLIC=y#:~:text=Lincoln%20Post%20Acute%20LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3394829e-d311-448d-b444-b55b62a54b3a</id>
+    <title>Hillside South Post Acute LLC to acquire Hillside South Post Acute LLC from Edenbrook South (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3394829e-d311-448d-b444-b55b62a54b3a"/>
+    <updated>2026-12-14T14:19:50.567682+00:00</updated>
+    <summary>Effective 2026-12-31; Facilities: Hillside South Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983620&amp;IPA_PUBLIC=y#:~:text=Hillside%20South%20Post%20Acute%20LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:646f65d2-b35d-413a-9597-c2fcc8e77c70</id>
+    <title>Hillside North Post Acute LLC to acquire Hillside North Post Acute LLC from Edenbrook North (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=646f65d2-b35d-413a-9597-c2fcc8e77c70"/>
+    <updated>2026-12-14T14:19:50.544724+00:00</updated>
+    <summary>Effective 2026-12-31; Facilities: Hillside North Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983617&amp;IPA_PUBLIC=y#:~:text=Hillside%20North%20Post%20Acute%20LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:06c15822-d0c4-485b-9f23-a46695370537</id>
+    <title>Hanover Post Acute LLC to acquire Hanover Post Acute LLC from Edenbrook at Hampton (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=06c15822-d0c4-485b-9f23-a46695370537"/>
+    <updated>2026-12-14T14:19:50.518697+00:00</updated>
+    <summary>Effective 2026-12-31; Facilities: Hanover Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983611&amp;IPA_PUBLIC=y#:~:text=Hanover%20Post%20Acute%20LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:33ecbe8f-005a-4ccf-8c38-6e69a2978327</id>
+    <title>Cottage Hill Post Acute LLC to acquire Cottage Hill Post Acute LLC from Edenbrook of Greenwood Hill (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=33ecbe8f-005a-4ccf-8c38-6e69a2978327"/>
+    <updated>2026-12-14T14:19:43.688107+00:00</updated>
+    <summary>Effective 2026-12-31; Facilities: Cottage Hill Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983614&amp;IPA_PUBLIC=y#:~:text=Cottage%20Hill%20Post%20Acute%20LLC</summary>
+  </entry>
   <entry>
     <id>urn:uuid:ec2d6ac2-5142-4307-b841-3c06da723329</id>
     <title>Citrine Investment Group acquires Chandler Hall (PA)</title>
@@ -230,18 +272,18 @@
     <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
-    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
     <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
+    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
@@ -312,47 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=351cadbb-b9d6-4477-98bd-43b3698c1728"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2025-01-17; Facilities: CAPSTONE HOLDINGS, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-capstone-holdings-llc-2025-01-17</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:9ab2f2a0-2639-4c4e-b17e-d78a1e838621</id>
-    <title>MARTIS PARTNERS IV, LP acquires THREE OAKS HOSPICE and 14 more from PETRA GROWTH FUND IV, L.P. (IL, KS, MI, MO, PA, SC, TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9ab2f2a0-2639-4c4e-b17e-d78a1e838621"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2024-10-22; Facilities: THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE, THREE OAKS HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-martis-partners-iv-lp-2024-10-22</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:fd4f5264-adc5-4879-998e-1104cf627a78</id>
-    <title>Control change at HOSPICE OF CENTRAL PENNSYLVANIA (CHOICES HEALTHCARE) (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fd4f5264-adc5-4879-998e-1104cf627a78"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2024-01-01; Facilities: HOSPICE OF CENTRAL PENNSYLVANIA; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#control-choices-healthcare-2024-01-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:48ec4072-9818-4b48-9a7b-b2b2dc7c127c</id>
-    <title>ADDUS HEALTHCARE INC acquires HELPING HANDS HEALTH NETWORK (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=48ec4072-9818-4b48-9a7b-b2b2dc7c127c"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-08-01; Facilities: HELPING HANDS HEALTH NETWORK; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-addus-healthcare-inc-2025-08-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d719b970-65a1-4f4c-81dd-5c43e81103bd</id>
-    <title>JEFFERSON HEALTH CORPORATION acquires LEHIGH VALLEY HOSPICE (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d719b970-65a1-4f4c-81dd-5c43e81103bd"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-07-01; Facilities: LEHIGH VALLEY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-jefferson-health-corporation-2025-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c0a09d32-1845-49eb-8d44-923cf3f13f41</id>
-    <title>GILCHRIST HOSPICE CARE INC acquires GILCHRIST ELDER MEDICAL CARE and 1 more (MD, PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c0a09d32-1845-49eb-8d44-923cf3f13f41"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2024-09-01; Facilities: GILCHRIST ELDER MEDICAL CARE, GILCHRIST ELDER MEDICAL CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-gilchrist-hospice-care-inc-2024-09-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:cf3aff3b-e64f-4d64-83b2-6fd46d5dcf0c</id>
-    <title>SOUTHERNCARE HOLDINGS, INC. acquires HEARTLAND HOSPICE and 14 more from HEARTLAND HOSPICE SERVICES LLC; IN HOME HEALTH LLC (GA, IL, PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cf3aff3b-e64f-4d64-83b2-6fd46d5dcf0c"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE, HEARTLAND HOSPICE (ALLENTOWN), HEARTLAND HOSPICE (ATLANTA), HEARTLAND HOSPICE (AUGUSTA), HEARTLAND HOSPICE (CARTERSVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-southerncare-holdings-inc-2023-11-01</summary>
   </entry>
 </feed>

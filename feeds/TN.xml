@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN</id>
-  <updated>2026-12-12T15:14:57.068817+00:00</updated>
+  <updated>2026-12-14T17:11:29.731361+00:00</updated>
+  <entry>
+    <id>urn:uuid:96f2ec5e-edb2-40eb-8681-e2fcad2b00d7</id>
+    <title>215 Richardson Way Opco, LLC acquires Willow Ridge Center from SunBridge Regency-Tennessee, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=96f2ec5e-edb2-40eb-8681-e2fcad2b00d7"/>
+    <updated>2026-12-14T14:19:50.731572+00:00</updated>
+    <summary>Effective 2026-12-09; Facilities: Willow Ridge Center; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a67a93a7-3899-4cc6-822c-4072fbda7121</id>
+    <title>136 Davis Lane Opco, LLC acquires Cumberland Village Care from SunBridge Regency-Tennessee, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a67a93a7-3899-4cc6-822c-4072fbda7121"/>
+    <updated>2026-12-14T14:19:50.726528+00:00</updated>
+    <summary>Effective 2026-12-09; Facilities: Cumberland Village Care; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8c2a609b-3bb0-46db-ab18-293243e7824b</id>
+    <title>NHI OpCo Clarksville TN, LLC acquires Spring Arbor of Clarksville from Arcadia of Clarksville, LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8c2a609b-3bb0-46db-ab18-293243e7824b"/>
+    <updated>2026-12-14T14:19:50.699223+00:00</updated>
+    <summary>Effective 2026-12-09; Facilities: Spring Arbor of Clarksville; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
+  </entry>
   <entry>
     <id>urn:uuid:c1fc41fc-ec22-4264-a3ca-5680734639de</id>
     <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 2 more from FC OF TENNESSEE INC; INTREPID OF SOUTHWEST INDIANA, INC.; INTREPID OF TENNESSEE, INC. (IN, TN)</title>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=805a306a-89fe-485d-b180-8e15fc96907e"/>
     <updated>2026-10-12T17:44:07.103339+00:00</updated>
     <summary>Effective 2026-02-01; Facilities: DICKSON HEALTH AND REHAB; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=445477&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=DICKSON+SNF+HOLDCO+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:da9d523a-0434-4a7d-87c2-478ad92e36da</id>
-    <title>GALLAWAY SNF HOLDCO LLC acquires GALLAWAY HEALTH AND REHAB from GALLAWAY OPERATOR LLC (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=da9d523a-0434-4a7d-87c2-478ad92e36da"/>
-    <updated>2026-10-12T17:44:07.094271+00:00</updated>
-    <summary>Effective 2026-02-01; Facilities: GALLAWAY HEALTH AND REHAB; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=445440&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=GALLAWAY+SNF+HOLDCO+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c832712a-1a03-4719-a762-80f552015fb1</id>
-    <title>National HealthCare acquires 5 facilities in TN, SC from National Health (TN, SC)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c832712a-1a03-4719-a762-80f552015fb1"/>
-    <updated>2026-10-08T14:21:50.325113+00:00</updated>
-    <summary>Effective 2026-06-01; $50.50M; Source: Google Alerts (Gmail); Source link: https://www.stocktitan.net/sec-filings/NHC/8-k.html</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:238c4490-ca02-4527-bd96-ce97a5010fcb</id>
-    <title>National Health Investors acquires 6 facilities in KY, MI, TN (KY, MI, TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=238c4490-ca02-4527-bd96-ce97a5010fcb"/>
-    <updated>2026-10-07T17:53:53.068228+00:00</updated>
-    <summary>Effective 2026-10-01; $107.70M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/877860/000087786026000222/ex991-q32026earningsrelease.htm#:~:text=National%20Health%20Investors</summary>
   </entry>
 </feed>

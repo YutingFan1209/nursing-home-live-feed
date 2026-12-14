@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-12T15:14:57.068817+00:00</updated>
+  <updated>2026-12-14T17:11:29.731361+00:00</updated>
+  <entry>
+    <id>urn:uuid:dfde73ed-590c-441b-8691-ae0d93e39281</id>
+    <title>REGENTS PARK OF WINTER PARK — UCC-1 financing (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dfde73ed-590c-441b-8691-ae0d93e39281"/>
+    <updated>2026-12-14T14:12:17.755751+00:00</updated>
+    <summary>Effective 2026-12-08; Facilities: REGENTS PARK OF WINTER PARK; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=20260380506X&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=20260380506X</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:14b09a2f-a256-42a1-b612-fd2cc6f00560</id>
+    <title>REGENTS PARK OF SUNRISE — UCC-1 financing (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=14b09a2f-a256-42a1-b612-fd2cc6f00560"/>
+    <updated>2026-12-14T14:12:17.736865+00:00</updated>
+    <summary>Effective 2026-12-08; Facilities: REGENTS PARK OF SUNRISE; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=202603802680&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=202603802680</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b16b5fe9-8ce9-46a5-8425-0463218529fd</id>
     <title>CLJ CARE LLC to acquire PCAH DEERFIELD AND POMPANO from LJLC CARE LLC (FL)</title>
@@ -97,18 +111,18 @@
     <summary>Effective 2026-11-25; Facilities: NEW ERA; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966320-new-era-786</summary>
   </entry>
   <entry>
-    <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
-    <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:055eee89-a965-4dce-a97a-94c5bd1b6ca6</id>
     <title>PATIENTS FIRST HOME CARE LLC acquires a facility in FL from COASTAL HOME CARE, INC. (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=055eee89-a965-4dce-a97a-94c5bd1b6ca6"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: PATIENTS FIRST HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-patients-first-home-care-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
+    <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:00a2c27a-f250-4a06-b779-4108dbc1ea0f</id>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77528d8f-38bf-41b5-8dd0-81986362a9f8"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: HEARTLAND HOSPICE (BROWARD); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-10-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c5695c9a-6f65-48fc-b5a3-564cb2394972</id>
-    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (JACKSONVILLE) from HCR MANOR CARE SERVICES OF FLORIDA LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5695c9a-6f65-48fc-b5a3-564cb2394972"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HEARTLAND HOSPICE (JACKSONVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8c9eea3b-1950-42bc-8c4c-c6884eb88af4</id>
-    <title>ADVENTIST HEALTH SYSTEM SUNBELT HEALTHCARE CORPORATION acquires ADVENTHEALTH HOSPICE from HOSPICE OF THE COMFORTER INC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8c9eea3b-1950-42bc-8c4c-c6884eb88af4"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Effective 2025-01-01; Facilities: ADVENTHEALTH HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#owner-adventist-health-system-sunbelt-healthcare-corporation-2025-01-01</summary>
   </entry>
 </feed>
