@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-14T17:14:49.014148+00:00</updated>
+  <updated>2026-12-14T17:26:12.992595+00:00</updated>
   <entry>
     <id>urn:uuid:96f2ec5e-edb2-40eb-8681-e2fcad2b00d7</id>
     <title>215 Richardson Way Opco, LLC acquires Willow Ridge Center from SunBridge Regency-Tennessee, LLC (TN)</title>
@@ -202,13 +202,6 @@
     <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
   </entry>
   <entry>
-    <id>urn:uuid:84694018-c5a2-4a1c-862c-a36c8982ca6b</id>
-    <title>PACS Group acquires a facility in UT from Eduro Healthcare (UT)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84694018-c5a2-4a1c-862c-a36c8982ca6b"/>
-    <updated>2026-12-10T14:38:59.688469+00:00</updated>
-    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
     <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
@@ -219,6 +212,13 @@
     <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
     <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dfe42b-68c5-4a9a-93d3-81879428d768"/>
+    <updated>2026-12-10T14:38:59.688469+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:67071e5d-9128-4e55-bb23-6c8dc5859660</id>
+    <title>PACS Group acquires a facility in ND from Eduro Healthcare (ND)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=67071e5d-9128-4e55-bb23-6c8dc5859660"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
