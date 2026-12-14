@@ -285,7 +285,7 @@ const CSV_COLUMNS = [
   ["facility_count", d => d.facility_count, "Number of facilities, as reported."],
   ["facilities", d => (d.facility_names || []).join("; "), "Facility names. For individual filings these are possible homes, not confirmed links."],
   ["match_type", d => d.match_type, "Individual filings: single_home, multi_home or unmatched. Others: ccn_matched or no_ccn."],
-  ["ccns", d => (d.ccns || []).filter(Boolean).join(" "), "CMS Certification Numbers of matched facilities."],
+  ["ccns", d => [...(d.ccns || []), ...(d.provider_ccns || [])].filter(Boolean).join(" "), "CMS Certification Numbers of matched facilities (nursing homes, hospices, home health agencies, rehab hospitals)."],
   ["ccn_match", d => d.ccn_match, "How the CCNs were found: cms_matcher (the pipeline's CMS matching) exact_facility_name (a facility name identical to exactly one CMS facility in the state), or, for state notices, notice_address / notice_legal_name / notice_name (the home's street address, its CMS legal business name, or a CMS name sharing two or more distinctive words, each pointing to exactly one home)."],
   ["beds", d => d.beds, "CMS certified beds across the record's facilities; blank unless every facility is matched."],
   ["cms_confirmed_on", d => d.cms_confirmed_on, "Date CMS shows a new owner at a matched facility, if within 6 months of this record."],
@@ -1758,7 +1758,7 @@ function filterDeals(allDeals, { state, dateFrom, dateTo, search, sourceType, cc
     if (sourceType && d.source_type !== sourceType) return false;
     if (care !== undefined && !inCare(d, care)) return false;
     if (entity && dealRoles(d, entity).length === 0) return false;
-    const hasCcn = (d.ccns || []).filter(Boolean).length > 0;
+    const hasCcn = [...(d.ccns || []), ...(d.provider_ccns || [])].filter(Boolean).length > 0;
     if (ccnStatus === "matched" && !hasCcn) return false;
     if (ccnStatus === "unmatched" && hasCcn) return false;
     if (search) {
@@ -2070,13 +2070,13 @@ export default function App() {
 
   const byCcn = useMemo(() => {
     const m = new Map();
-    for (const d of allDeals) for (const c of (d.ccns || [])) if (c) (m.get(c) || m.set(c, []).get(c)).push(d);
+    for (const d of allDeals) for (const c of [...(d.ccns || []), ...(d.provider_ccns || [])]) if (c) (m.get(c) || m.set(c, []).get(c)).push(d);
     return m;
   }, [allDeals]);
 
   const historyFor = (deal) => {
     const seen = new Map();
-    for (const c of (deal.ccns || [])) for (const d of (byCcn.get(c) || [])) if (d.id !== deal.id) seen.set(d.id, d);
+    for (const c of [...(deal.ccns || []), ...(deal.provider_ccns || [])]) for (const d of (byCcn.get(c) || [])) if (d.id !== deal.id) seen.set(d.id, d);
     return [...seen.values()].sort((a, b) =>
       (b.acquisition_date || b.created_at || "").localeCompare(a.acquisition_date || a.created_at || ""));
   };
