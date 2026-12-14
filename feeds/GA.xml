@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=GA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/GA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/GA</id>
-  <updated>2026-12-14T17:26:12.992595+00:00</updated>
+  <updated>2026-12-14T17:37:17.766362+00:00</updated>
+  <entry>
+    <id>urn:uuid:4efb924c-cf07-45d6-a449-674866b49e70</id>
+    <title>Senior Living Transformation Company and Sabal Investment Holdings acquires Orchard at Brookhaven and 1 more from Inspired Healthcare Capital (GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4efb924c-cf07-45d6-a449-674866b49e70"/>
+    <updated>2026-12-12T15:12:35.648793+00:00</updated>
+    <summary>Facilities: Orchard at Brookhaven, Orchard at Athens; $60.20M; Source: Google Alerts (Gmail); Source link: https://metroatlantaceo.com/news/2026/12/senior-living-transformation-company-and-sabal-investment-holdings-acquire-two-orchard-communities-georgia-602m/#:~:text=Orchard%20at%20Brookhaven</summary>
+  </entry>
   <entry>
     <id>urn:uuid:df8a05fb-ac2d-46a9-b3d1-3cd44432d46c</id>
     <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH from INTREPID OF GEORGIA, INC. (GA)</title>
@@ -125,18 +132,18 @@
     <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ba54b33b-1d17-4c2e-8b84-355bcbfbeb1b</id>
-    <title>LIFECARE INTERMEDIATE II LLC acquires TRADITIONS HEALTH from TRADITIONS HEALTH, LLC (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ba54b33b-1d17-4c2e-8b84-355bcbfbeb1b"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lifecare-intermediate-ii-llc-2025-12-03</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:55323630-7272-41e7-894f-5fd3453b80f6</id>
     <title>LIFECARE HOME HEALTH PARTNERS LLC acquires TRADITIONS HEALTH and 2 more from TRADITIONS HEALTH, LLC (GA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55323630-7272-41e7-894f-5fd3453b80f6"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH, TRADITIONS HEALTH, HOMESTEAD HOSPICE OF SOUTH GEORGIA, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lifecare-home-health-partners-llc-2025-12-03</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ba54b33b-1d17-4c2e-8b84-355bcbfbeb1b</id>
+    <title>LIFECARE INTERMEDIATE II LLC acquires TRADITIONS HEALTH from TRADITIONS HEALTH, LLC (GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ba54b33b-1d17-4c2e-8b84-355bcbfbeb1b"/>
+    <updated>2026-12-01T15:03:38.497104+00:00</updated>
+    <summary>Effective 2025-12-03; Facilities: TRADITIONS HEALTH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-lifecare-intermediate-ii-llc-2025-12-03</summary>
   </entry>
   <entry>
     <id>urn:uuid:baa0b92f-abd0-4395-a033-f6ac40491370</id>
@@ -174,18 +181,18 @@
     <summary>Facilities: ARCUTRUS HOSPICE &amp; PALLIATIVE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-ahs-ga-operations-llc-2025-04-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:300f39a6-5019-4a04-ae11-36503e4a6332</id>
-    <title>PROHEALTH HOME HEALTH &amp; HOSPICE, LLC acquires a facility in GA from ULTRA CARE HOSPICE LLC (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=300f39a6-5019-4a04-ae11-36503e4a6332"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: PROHEALTH HOSPICE-GEORGIA LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-prohealth-home-health-hospice-llc-2024-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:b46b4b8a-16ef-4401-becc-64e9121906ac</id>
     <title>BLUE SUMMIT HOSPICE AND PALLIATIVE CARE, INC acquires a facility in GA from THE AGING GROUP LLC (GA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b46b4b8a-16ef-4401-becc-64e9121906ac"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: BLUE SUMMIT HOSPICE AND PALLIATIVE CARE, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-blue-summit-hospice-and-palliative-care-inc-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:300f39a6-5019-4a04-ae11-36503e4a6332</id>
+    <title>PROHEALTH HOME HEALTH &amp; HOSPICE, LLC acquires a facility in GA from ULTRA CARE HOSPICE LLC (GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=300f39a6-5019-4a04-ae11-36503e4a6332"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: PROHEALTH HOSPICE-GEORGIA LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-prohealth-home-health-hospice-llc-2024-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:07a879ba-cffa-4812-beaf-bb6e491dfd5a</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b318f2c4-2cec-4e83-88d1-c16a5b2eb1d9"/>
     <updated>2026-11-04T14:59:18.060466+00:00</updated>
     <summary>$108.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ea24c91c-dd24-4628-acbd-303cb72d961b</id>
-    <title>Sale of Benton House of Grayson and 1 more (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ea24c91c-dd24-4628-acbd-303cb72d961b"/>
-    <updated>2026-10-21T14:54:23.615121+00:00</updated>
-    <summary>Facilities: Benton House of Grayson, Benton House of Woodstock; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/10/20/senior-living-dealbook-ciel-assumes-management-of-colorado-community-trio-of-communities-sold/#:~:text=Benton%20House%20of%20Grayson</summary>
   </entry>
 </feed>

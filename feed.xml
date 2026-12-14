@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-14T17:26:12.992595+00:00</updated>
+  <updated>2026-12-14T17:37:17.766362+00:00</updated>
+  <entry>
+    <id>urn:uuid:28b84f44-2375-4a2d-9ae7-e6d1d8267208</id>
+    <title>LAKEVIEW HOSPICE CARE, INC. — UCC-1 financing (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28b84f44-2375-4a2d-9ae7-e6d1d8267208"/>
+    <updated>2026-12-14T17:23:58.141655+00:00</updated>
+    <summary>Effective 2026-12-07; Facilities: LAKEVIEW HOSPICE CARE, INC.; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
+  </entry>
   <entry>
     <id>urn:uuid:96f2ec5e-edb2-40eb-8681-e2fcad2b00d7</id>
     <title>215 Richardson Way Opco, LLC acquires Willow Ridge Center from SunBridge Regency-Tennessee, LLC (TN)</title>
@@ -95,6 +102,34 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=14b09a2f-a256-42a1-b612-fd2cc6f00560"/>
     <updated>2026-12-14T14:12:17.736865+00:00</updated>
     <summary>Effective 2026-12-08; Facilities: REGENTS PARK OF SUNRISE; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=202603802680&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=202603802680</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4efb924c-cf07-45d6-a449-674866b49e70</id>
+    <title>Senior Living Transformation Company and Sabal Investment Holdings acquires Orchard at Brookhaven and 1 more from Inspired Healthcare Capital (GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4efb924c-cf07-45d6-a449-674866b49e70"/>
+    <updated>2026-12-12T15:12:35.648793+00:00</updated>
+    <summary>Facilities: Orchard at Brookhaven, Orchard at Athens; $60.20M; Source: Google Alerts (Gmail); Source link: https://metroatlantaceo.com/news/2026/12/senior-living-transformation-company-and-sabal-investment-holdings-acquire-two-orchard-communities-georgia-602m/#:~:text=Orchard%20at%20Brookhaven</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b7f2f26c-8d41-44e2-9a89-b8119895bc21</id>
+    <title>North Shore Health — new owner in WI (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7f2f26c-8d41-44e2-9a89-b8119895bc21"/>
+    <updated>2026-12-12T15:12:35.524109+00:00</updated>
+    <summary>Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.bizjournals.com/milwaukee/news/2026/12/10/north-shore-health-nursing-home-real-estate-deals.html</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:81cc9e38-60f2-4815-8d31-fbb0558555da</id>
+    <title>CIBC Bank finances acquisition of a facility in MO (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=81cc9e38-60f2-4815-8d31-fbb0558555da"/>
+    <updated>2026-12-12T15:12:35.496357+00:00</updated>
+    <summary>$18.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-cascadia-doubles-footprint-to-111-facilities-cibc-provides-123m-in-financing-for-25-facility-portfolio/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:36a4cb20-7509-4e65-98d6-3ffc8c90381d</id>
+    <title>CIBC Bank finances acquisition of 25 facilities in WI (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36a4cb20-7509-4e65-98d6-3ffc8c90381d"/>
+    <updated>2026-12-12T15:11:56.361734+00:00</updated>
+    <summary>$123.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-cascadia-doubles-footprint-to-111-facilities-cibc-provides-123m-in-financing-for-25-facility-portfolio/</summary>
   </entry>
   <entry>
     <id>urn:uuid:3b7ba875-5963-4f79-adc6-e4a0fdc921d3</id>
@@ -195,11 +230,18 @@
     <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6600895c-4984-4e2c-8d63-179836d4169d</id>
-    <title>Traditions Health sells to The Care Team in OH (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6600895c-4984-4e2c-8d63-179836d4169d"/>
+    <id>urn:uuid:465069fa-b3f7-4a2a-b041-dcaa07bdf6f0</id>
+    <title>Traditions Health sells to The Care Team in IN (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=465069fa-b3f7-4a2a-b041-dcaa07bdf6f0"/>
     <updated>2026-12-10T15:17:07.512551+00:00</updated>
     <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:84694018-c5a2-4a1c-862c-a36c8982ca6b</id>
+    <title>PACS Group acquires a facility in UT from Eduro Healthcare (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84694018-c5a2-4a1c-862c-a36c8982ca6b"/>
+    <updated>2026-12-10T14:38:59.688469+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
   <entry>
     <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
@@ -212,13 +254,6 @@
     <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
     <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dfe42b-68c5-4a9a-93d3-81879428d768"/>
-    <updated>2026-12-10T14:38:59.688469+00:00</updated>
-    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:67071e5d-9128-4e55-bb23-6c8dc5859660</id>
-    <title>PACS Group acquires a facility in ND from Eduro Healthcare (ND)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=67071e5d-9128-4e55-bb23-6c8dc5859660"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
@@ -319,40 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=69802d27-10ff-4f2f-8d7b-584f31230e18"/>
     <updated>2026-12-07T21:00:17.608309+00:00</updated>
     <summary>Effective 2019-10-03; Facilities: ALLIED HEALTH CARE SERVICES; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ee208e2c-40b1-4cef-ab8e-cd5ab42e6a35</id>
-    <title>COMMONWEALTH HOSPICE LLC — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ee208e2c-40b1-4cef-ab8e-cd5ab42e6a35"/>
-    <updated>2026-12-07T20:18:26.696346+00:00</updated>
-    <summary>Effective 2025-04-01; Facilities: COMMONWEALTH HOSPICE LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d35692a5-ce41-4029-a7d5-88151dcd969d</id>
-    <title>COUNTRYSIDE CONVALESCENT HOME LIMITED PARTNERSHIP — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d35692a5-ce41-4029-a7d5-88151dcd969d"/>
-    <updated>2026-12-07T20:18:24.102797+00:00</updated>
-    <summary>Effective 2026-11-24; Facilities: COUNTRYSIDE CONVALESCENT HOME LIMITED PARTNERSHIP; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b343c8fb-1362-47f5-865e-b68a4a58040e</id>
-    <title>QUALITY LIFE SERVICES - HENRY CLAY — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b343c8fb-1362-47f5-865e-b68a4a58040e"/>
-    <updated>2026-12-07T20:18:22.384910+00:00</updated>
-    <summary>Effective 2026-11-24; Facilities: QUALITY LIFE SERVICES - HENRY CLAY; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f0afb8ec-a943-471b-8023-92d75a70f995</id>
-    <title>MORRO BAY HOLDINGS LLC — UCC-1 financing (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f0afb8ec-a943-471b-8023-92d75a70f995"/>
-    <updated>2026-12-07T19:41:39.297581+00:00</updated>
-    <summary>Effective 2026-12-01; Facilities: MORRO BAY HOLDINGS LLC; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:cc662a67-b9e6-4b76-9165-f0330019dea2</id>
-    <title>BETSY ROSS OPERATIONS LLC — UCC-1 financing (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cc662a67-b9e6-4b76-9165-f0330019dea2"/>
-    <updated>2026-12-07T19:38:38.408298+00:00</updated>
-    <summary>Effective 2026-06-16; Facilities: BETSY ROSS OPERATIONS LLC; Source: State UCC-1 Filings; Source link: https://ucc-efiling.dos.ny.gov/OnlineUCCSearch/OnlineLienInformation?lienId=4171583</summary>
   </entry>
 </feed>
