@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN</id>
-  <updated>2026-12-14T17:11:29.731361+00:00</updated>
+  <updated>2026-12-14T17:14:49.014148+00:00</updated>
   <entry>
     <id>urn:uuid:96f2ec5e-edb2-40eb-8681-e2fcad2b00d7</id>
     <title>215 Richardson Way Opco, LLC acquires Willow Ridge Center from SunBridge Regency-Tennessee, LLC (TN)</title>
@@ -18,6 +18,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a67a93a7-3899-4cc6-822c-4072fbda7121"/>
     <updated>2026-12-14T14:19:50.726528+00:00</updated>
     <summary>Effective 2026-12-09; Facilities: Cumberland Village Care; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8ec52a07-6cf6-4bfa-a8b4-a9768a86d84b</id>
+    <title>Grace Gardens Living, LLC acquires Grace Gardens Living from Oasis Solutions LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8ec52a07-6cf6-4bfa-a8b4-a9768a86d84b"/>
+    <updated>2026-12-14T14:19:50.721004+00:00</updated>
+    <summary>Effective 2026-12-09; Facilities: Grace Gardens Living; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
   </entry>
   <entry>
     <id>urn:uuid:8c2a609b-3bb0-46db-ab18-293243e7824b</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0285c9f8-4efa-45dc-b6f9-bd51a3d23056"/>
     <updated>2026-10-19T21:19:56.833692+00:00</updated>
     <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=445105&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:805a306a-89fe-485d-b180-8e15fc96907e</id>
-    <title>DICKSON SNF HOLDCO LLC acquires DICKSON HEALTH AND REHAB from GBD LLC (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=805a306a-89fe-485d-b180-8e15fc96907e"/>
-    <updated>2026-10-12T17:44:07.103339+00:00</updated>
-    <summary>Effective 2026-02-01; Facilities: DICKSON HEALTH AND REHAB; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=445477&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=DICKSON+SNF+HOLDCO+LLC</summary>
   </entry>
 </feed>

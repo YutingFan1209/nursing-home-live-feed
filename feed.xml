@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-14T17:11:29.731361+00:00</updated>
+  <updated>2026-12-14T17:14:49.014148+00:00</updated>
   <entry>
     <id>urn:uuid:96f2ec5e-edb2-40eb-8681-e2fcad2b00d7</id>
     <title>215 Richardson Way Opco, LLC acquires Willow Ridge Center from SunBridge Regency-Tennessee, LLC (TN)</title>
@@ -18,6 +18,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a67a93a7-3899-4cc6-822c-4072fbda7121"/>
     <updated>2026-12-14T14:19:50.726528+00:00</updated>
     <summary>Effective 2026-12-09; Facilities: Cumberland Village Care; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8ec52a07-6cf6-4bfa-a8b4-a9768a86d84b</id>
+    <title>Grace Gardens Living, LLC acquires Grace Gardens Living from Oasis Solutions LLC (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8ec52a07-6cf6-4bfa-a8b4-a9768a86d84b"/>
+    <updated>2026-12-14T14:19:50.721004+00:00</updated>
+    <summary>Effective 2026-12-09; Facilities: Grace Gardens Living; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
   </entry>
   <entry>
     <id>urn:uuid:8c2a609b-3bb0-46db-ab18-293243e7824b</id>
@@ -35,45 +42,45 @@
   </entry>
   <entry>
     <id>urn:uuid:61d9d06e-c595-4175-bfd3-83fe9d7abfb9</id>
-    <title>Luzerne Post Acute LLC to acquire Luzerne Post Acute LLC from Edenbrook on Second Ave (PA)</title>
+    <title>Luzerne Post Acute LLC to acquire Edenbrook on Second Ave (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=61d9d06e-c595-4175-bfd3-83fe9d7abfb9"/>
     <updated>2026-12-14T14:19:50.612365+00:00</updated>
-    <summary>Effective 2026-12-31; Facilities: Luzerne Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983714&amp;IPA_PUBLIC=y#:~:text=Luzerne%20Post%20Acute%20LLC</summary>
+    <summary>Effective 2026-12-31; Facilities: Edenbrook on Second Ave, Luzerne Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983714&amp;IPA_PUBLIC=y#:~:text=Edenbrook%20on%20Second%20Ave</summary>
   </entry>
   <entry>
     <id>urn:uuid:295d1fab-61a2-4653-85bc-ac5b3ebd3d79</id>
-    <title>Lincoln Post Acute LLC to acquire Lincoln Post Acute LLC from Edenbrook of Yeadon (PA)</title>
+    <title>Lincoln Post Acute LLC to acquire Edenbrook of Yeadon (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=295d1fab-61a2-4653-85bc-ac5b3ebd3d79"/>
     <updated>2026-12-14T14:19:50.590308+00:00</updated>
-    <summary>Effective 2026-12-31; Facilities: Lincoln Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983623&amp;IPA_PUBLIC=y#:~:text=Lincoln%20Post%20Acute%20LLC</summary>
+    <summary>Effective 2026-12-31; Facilities: Edenbrook of Yeadon, Lincoln Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983623&amp;IPA_PUBLIC=y#:~:text=Edenbrook%20of%20Yeadon</summary>
   </entry>
   <entry>
     <id>urn:uuid:3394829e-d311-448d-b444-b55b62a54b3a</id>
-    <title>Hillside South Post Acute LLC to acquire Hillside South Post Acute LLC from Edenbrook South (PA)</title>
+    <title>Hillside South Post Acute LLC to acquire Edenbrook South (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3394829e-d311-448d-b444-b55b62a54b3a"/>
     <updated>2026-12-14T14:19:50.567682+00:00</updated>
-    <summary>Effective 2026-12-31; Facilities: Hillside South Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983620&amp;IPA_PUBLIC=y#:~:text=Hillside%20South%20Post%20Acute%20LLC</summary>
+    <summary>Effective 2026-12-31; Facilities: Edenbrook South, Hillside South Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983620&amp;IPA_PUBLIC=y#:~:text=Edenbrook%20South</summary>
   </entry>
   <entry>
     <id>urn:uuid:646f65d2-b35d-413a-9597-c2fcc8e77c70</id>
-    <title>Hillside North Post Acute LLC to acquire Hillside North Post Acute LLC from Edenbrook North (PA)</title>
+    <title>Hillside North Post Acute LLC to acquire Edenbrook North (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=646f65d2-b35d-413a-9597-c2fcc8e77c70"/>
     <updated>2026-12-14T14:19:50.544724+00:00</updated>
-    <summary>Effective 2026-12-31; Facilities: Hillside North Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983617&amp;IPA_PUBLIC=y#:~:text=Hillside%20North%20Post%20Acute%20LLC</summary>
+    <summary>Effective 2026-12-31; Facilities: Edenbrook North, Hillside North Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983617&amp;IPA_PUBLIC=y#:~:text=Edenbrook%20North</summary>
   </entry>
   <entry>
     <id>urn:uuid:06c15822-d0c4-485b-9f23-a46695370537</id>
-    <title>Hanover Post Acute LLC to acquire Hanover Post Acute LLC from Edenbrook at Hampton (PA)</title>
+    <title>Hanover Post Acute LLC to acquire Edenbrook at Hampton (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=06c15822-d0c4-485b-9f23-a46695370537"/>
     <updated>2026-12-14T14:19:50.518697+00:00</updated>
-    <summary>Effective 2026-12-31; Facilities: Hanover Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983611&amp;IPA_PUBLIC=y#:~:text=Hanover%20Post%20Acute%20LLC</summary>
+    <summary>Effective 2026-12-31; Facilities: Edenbrook at Hampton, Hanover Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983611&amp;IPA_PUBLIC=y#:~:text=Edenbrook%20at%20Hampton</summary>
   </entry>
   <entry>
     <id>urn:uuid:33ecbe8f-005a-4ccf-8c38-6e69a2978327</id>
-    <title>Cottage Hill Post Acute LLC to acquire Cottage Hill Post Acute LLC from Edenbrook of Greenwood Hill (PA)</title>
+    <title>Cottage Hill Post Acute LLC to acquire Edenbrook of Greenwood Hill (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=33ecbe8f-005a-4ccf-8c38-6e69a2978327"/>
     <updated>2026-12-14T14:19:43.688107+00:00</updated>
-    <summary>Effective 2026-12-31; Facilities: Cottage Hill Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983614&amp;IPA_PUBLIC=y#:~:text=Cottage%20Hill%20Post%20Acute%20LLC</summary>
+    <summary>Effective 2026-12-31; Facilities: Edenbrook of Greenwood Hill, Cottage Hill Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6983614&amp;IPA_PUBLIC=y#:~:text=Edenbrook%20of%20Greenwood%20Hill</summary>
   </entry>
   <entry>
     <id>urn:uuid:dfde73ed-590c-441b-8691-ae0d93e39281</id>
@@ -266,24 +273,24 @@
   </entry>
   <entry>
     <id>urn:uuid:a5c0803f-aa87-404c-925a-47b786603e4a</id>
-    <title>Ridley Post Acute LLC to acquire Ridley Post Acute LLC from Aventura at Prospect (PA)</title>
+    <title>Ridley Post Acute LLC to acquire Aventura at Prospect (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5c0803f-aa87-404c-925a-47b786603e4a"/>
     <updated>2026-12-10T14:11:14.359071+00:00</updated>
-    <summary>Effective 2026-12-01; Facilities: Ridley Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6841656&amp;IPA_PUBLIC=y#:~:text=Ridley%20Post%20Acute%20LLC</summary>
+    <summary>Effective 2026-12-01; Facilities: Aventura at Prospect, Ridley Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6841656&amp;IPA_PUBLIC=y#:~:text=Aventura%20at%20Prospect</summary>
   </entry>
   <entry>
     <id>urn:uuid:77afd752-4953-4ba7-aa34-195298d3c9e2</id>
-    <title>Milestone Post Acute LLC to acquire Milestone Post Acute LLC from Aventura at Pembrooke (PA)</title>
+    <title>Milestone Post Acute LLC to acquire Aventura at Pembrooke (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77afd752-4953-4ba7-aa34-195298d3c9e2"/>
     <updated>2026-12-10T14:11:14.330523+00:00</updated>
-    <summary>Effective 2026-12-01; Facilities: Milestone Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6841655&amp;IPA_PUBLIC=y#:~:text=Milestone%20Post%20Acute%20LLC</summary>
+    <summary>Effective 2026-12-01; Facilities: Aventura at Pembrooke, Milestone Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6841655&amp;IPA_PUBLIC=y#:~:text=Aventura%20at%20Pembrooke</summary>
   </entry>
   <entry>
     <id>urn:uuid:11a7ca80-5259-4e3a-8d33-ebe704e8fc4d</id>
-    <title>Fern Hill Post Acute LLC to acquire Fern Hill Post Acute LLC from Aventura at Creekside (PA)</title>
+    <title>Fern Hill Post Acute LLC to acquire Aventura at Creekside (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11a7ca80-5259-4e3a-8d33-ebe704e8fc4d"/>
     <updated>2026-12-10T14:11:05.726506+00:00</updated>
-    <summary>Effective 2026-12-01; Facilities: Fern Hill Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6838791&amp;IPA_PUBLIC=y#:~:text=Fern%20Hill%20Post%20Acute%20LLC</summary>
+    <summary>Effective 2026-12-01; Facilities: Aventura at Creekside, Fern Hill Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6838791&amp;IPA_PUBLIC=y#:~:text=Aventura%20at%20Creekside</summary>
   </entry>
   <entry>
     <id>urn:uuid:f5da1c6c-555f-4e43-b39a-f4bcc7aaea66</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cc662a67-b9e6-4b76-9165-f0330019dea2"/>
     <updated>2026-12-07T19:38:38.408298+00:00</updated>
     <summary>Effective 2026-06-16; Facilities: BETSY ROSS OPERATIONS LLC; Source: State UCC-1 Filings; Source link: https://ucc-efiling.dos.ny.gov/OnlineUCCSearch/OnlineLienInformation?lienId=4171583</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:630d6fd6-c5ec-44ac-8e13-6e8abec96110</id>
-    <title>Murray Drive ALF OpCo LLC — UCC-1 financing (NM)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=630d6fd6-c5ec-44ac-8e13-6e8abec96110"/>
-    <updated>2026-12-07T17:28:24.665251+00:00</updated>
-    <summary>Effective 2026-12-03; Facilities: Murray Drive ALF OpCo LLC; Source: State UCC-1 Filings; Source link: https://enterprise.sos.nm.gov/search/ucc</summary>
   </entry>
 </feed>
