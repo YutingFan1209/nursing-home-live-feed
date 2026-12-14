@@ -2755,3 +2755,18 @@ def test_gmail_alerts_read_every_page_and_shb_not_excluded():
         assert svc.calls == [None, "p2"]
     finally:
         G._get_gmail_service, G._extract_articles_from_email = keep
+
+
+def test_tn_application_memo_names_buyer_and_seller():
+    """2026-12-14: the 12/09/2026 agenda's linked PDFs were approval letters
+    plus internal memos, not the form, so all 4 TN CHOW cards said the buyer
+    wasn't named. The memo line names both sides."""
+    from scraper.con_tn import parse_application
+    memo = ("MEMORANDUM ... (License 19). This facility is currently owned by SunBridge Regency-Tennessee, LLC "
+            "d/b/a Cumberland Village Care. The change of ownership applicant is 136 Davis Lane Opco, LLC\n"
+            "d/b/a Cumberland Village Post Acute. Please review your files")
+    p = parse_application(memo)
+    assert (p["memo_licensee"], p["memo_seller"]) == ("136 Davis Lane Opco, LLC", "SunBridge Regency-Tennessee, LLC")
+    p = parse_application("This facility is currently owned by Oasis Solutions LLC. The change of ownership "
+                          "applicant is Grace Gardens Living, LLC doing business as Grace Gardens Living. Please")
+    assert (p["memo_licensee"], p["memo_seller"]) == ("Grace Gardens Living, LLC", "Oasis Solutions LLC")

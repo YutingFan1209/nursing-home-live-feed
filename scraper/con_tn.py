@@ -145,7 +145,24 @@ def parse_application(text: str) -> dict:
         "licensee": _field(text, r"Legal Entity checked in 1\.?\s*a"),
         "holding": _field(text, r"list the name, address, and phone number of the holding company"),
         "building_owner": _field(text, r"Ownership of Building"),
+        **_memo_parties(text),
     }
+
+
+# Since late 2026 the linked PDF is the initial-approval letter plus the
+# Commission's internal memos, not the form: "This facility is currently
+# owned by <seller> d/b/a <home>. The change of ownership applicant is <buyer>
+# d/b/a <new name>." (Cumberland Village Care, 12/09/2026 agenda)
+_MEMO_RE = re.compile(r"currently\s+owned\s+by\s+(?P<seller>.+?)\.\s+The\s+change\s+of\s+ownership\s+"
+                      r"applicant\s+is\s+(?P<buyer>.+?)\.(?:\s|$)", re.I | re.S)
+
+
+def _memo_parties(text: str) -> dict:
+    m = _MEMO_RE.search(re.sub(r"\s+", " ", text or ""))
+    if not m:
+        return {}
+    cut = lambda n: re.split(r"\s+(?:d/?b/?a|doing business as)\s+", n.strip(" ,"), flags=re.I)[0].strip(" ,")
+    return {"memo_licensee": cut(m["buyer"]), "memo_seller": cut(m["seller"])}
 
 
 _NAME_SUBS = [(r"&", " AND "), (r"\bREHAB\b", "REHABILITATION"), (r"\bCTR\b", "CENTER"),
@@ -184,8 +201,8 @@ def to_deal(row: dict, meeting: datetime | None, agenda_url: str, key: str, ccn:
             parties: dict | None, letter_url: str | None) -> dict:
     parties = parties or {}
     own = agenda_parties(row["facility"])
-    buyer = parties.get("licensee") or own["licensee"]
-    seller = own["seller"] if buyer else None
+    buyer = parties.get("licensee") or parties.get("memo_licensee") or own["licensee"]
+    seller = (own["seller"] or parties.get("memo_seller")) if buyer else None
     held = parties.get("holding")
     summary = (
         f"Tennessee Health Facilities Commission agenda"
@@ -301,7 +318,7 @@ def fetch_con_tn_deals(is_known, cms_homes: list[tuple[str, str, str]], today: d
                             try:
                                 app = _fetch_bytes(page, letter_url)
                                 if app:
-                                    app_text, _ = pdf_text(app, max_pages=3, label=f"TN CHOW {name}")
+                                    app_text, _ = pdf_text(app, max_pages=5, label=f"TN CHOW {name}")
                                     parties = parse_application(app_text)
                             except Exception as e:
                                 logger.warning(f"TN CHOW application {letter_url}: {e}")
