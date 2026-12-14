@@ -4,14 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OR"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OR.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OR</id>
-  <updated>2026-12-14T17:49:06.293559+00:00</updated>
-  <entry>
-    <id>urn:uuid:ebe1f325-fa5d-409a-8c10-f79a5ac7024c</id>
-    <title>Traditions Health sells to Mission Healthcare in OR (OR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ebe1f325-fa5d-409a-8c10-f79a5ac7024c"/>
-    <updated>2026-12-10T14:38:50.696204+00:00</updated>
-    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/#:~:text=Mission%20Healthcare</summary>
-  </entry>
+  <updated>2026-12-14T18:31:15.111640+00:00</updated>
   <entry>
     <id>urn:uuid:f0e5d78f-2042-4874-ab22-7a5ed102a557</id>
     <title>KINDERHOOK CAPITAL FUND 8, L.P. acquires ENHABIT HOME HEALTH and 78 more from DEERFIELD MANAGEMENT COMPANY LP (AL, AR, AZ, CT, FL, GA, ID, IL, IN, KY, MS, MT, NC, NM, NV, OK, OR, PA, TN, TX, UT, VA, WY)</title>
@@ -354,5 +347,12 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=da03970f-9f19-4014-8899-6279938cfe5f"/>
     <updated>2026-09-22T15:57:25.457558+00:00</updated>
     <summary>Effective 2025-08-04; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385141&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-04</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0d8245d1-072b-48b7-8be5-4b22c725d8a9</id>
+    <title>LAURELHURST SNF OPERATIONS LLC acquires a facility in OR from LAURELHURST OPERATIONS LLC (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0d8245d1-072b-48b7-8be5-4b22c725d8a9"/>
+    <updated>2026-09-22T15:57:25.353137+00:00</updated>
+    <summary>Effective 2025-08-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385010&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-01</summary>
   </entry>
 </feed>

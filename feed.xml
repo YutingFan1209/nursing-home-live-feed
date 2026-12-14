@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-14T17:49:06.293559+00:00</updated>
+  <updated>2026-12-14T18:31:15.111640+00:00</updated>
   <entry>
     <id>urn:uuid:28b84f44-2375-4a2d-9ae7-e6d1d8267208</id>
     <title>LAKEVIEW HOSPICE CARE, INC. — UCC-1 financing (CA)</title>
@@ -230,20 +230,6 @@
     <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6600895c-4984-4e2c-8d63-179836d4169d</id>
-    <title>Traditions Health sells to The Care Team in OH (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6600895c-4984-4e2c-8d63-179836d4169d"/>
-    <updated>2026-12-10T15:17:07.512551+00:00</updated>
-    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
-    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
-    <updated>2026-12-10T14:38:59.688469+00:00</updated>
-    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
     <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dfe42b-68c5-4a9a-93d3-81879428d768"/>
@@ -258,11 +244,11 @@
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
   <entry>
-    <id>urn:uuid:ebe1f325-fa5d-409a-8c10-f79a5ac7024c</id>
-    <title>Traditions Health sells to Mission Healthcare in OR (OR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ebe1f325-fa5d-409a-8c10-f79a5ac7024c"/>
-    <updated>2026-12-10T14:38:50.696204+00:00</updated>
-    <summary>Source: Hospice News; Source link: https://hospicenews.com/2025/12/03/four-hospice-buyers-acquire-traditions-health/#:~:text=Mission%20Healthcare</summary>
+    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
+    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
+    <updated>2026-12-10T14:38:59.688469+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
   <entry>
     <id>urn:uuid:c0d92b50-6316-4cbb-bee9-2063cc5a9b85</id>
@@ -354,5 +340,19 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=69802d27-10ff-4f2f-8d7b-584f31230e18"/>
     <updated>2026-12-07T21:00:17.608309+00:00</updated>
     <summary>Effective 2019-10-03; Facilities: ALLIED HEALTH CARE SERVICES; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee208e2c-40b1-4cef-ab8e-cd5ab42e6a35</id>
+    <title>COMMONWEALTH HOSPICE LLC — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ee208e2c-40b1-4cef-ab8e-cd5ab42e6a35"/>
+    <updated>2026-12-07T20:18:26.696346+00:00</updated>
+    <summary>Effective 2025-04-01; Facilities: COMMONWEALTH HOSPICE LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d35692a5-ce41-4029-a7d5-88151dcd969d</id>
+    <title>COUNTRYSIDE CONVALESCENT HOME LIMITED PARTNERSHIP — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d35692a5-ce41-4029-a7d5-88151dcd969d"/>
+    <updated>2026-12-07T20:18:24.102797+00:00</updated>
+    <summary>Effective 2026-11-24; Facilities: COUNTRYSIDE CONVALESCENT HOME LIMITED PARTNERSHIP; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
   </entry>
 </feed>
