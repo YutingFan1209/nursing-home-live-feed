@@ -207,6 +207,13 @@ def _application_deal(app_id: int, posted: str, app: dict) -> dict:
     url = app_record_url(app_id)
     posted_d = _date(posted)
     seller = app["previous_name"] if _norm(app["previous_name"]) != _norm(app["applicant"]) else None
+    home = [app["facility"]]
+    # DOH often lists the home under the new licensee's own name ("Luzerne Post
+    # Acute LLC"); the previous licence's name is then the home's old name
+    # ("Edenbrook on Second Ave"), not a seller. Headlines read "X to acquire
+    # X from <home>" until 2026-12-14.
+    if seller and _norm(app["facility"]) == _norm(app["applicant"]):
+        home, seller = [seller, app["facility"]], None
     when = app["start_date"] or posted_d or date.today()
     summary = (
         f"Pennsylvania DOH change-of-ownership licence application {app_id} for {app['facility']}"
@@ -234,7 +241,7 @@ def _application_deal(app_id: int, posted: str, app: dict) -> dict:
         "operator_names": list(dict.fromkeys(
             [n for n in (app["applicant"], app["landlord"], app["manager"]) if n]
             + [o["name"] for o in app["owners"] if o["kind"] == "organization"])),
-        "facility_names": [app["facility"]],
+        "facility_names": home,
         "states": ["PA"],
         "facility_count": 1,
         "deal_value_m": None,

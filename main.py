@@ -19,7 +19,8 @@ import sys
 import psycopg2
 import psycopg2.errors
 import psycopg2.extras
-from datetime import datetime, timezone, timedelta
+from datetime import date, datetime, timezone, timedelta
+from pathlib import Path
 from urllib.parse import urlparse
 
 from config import get_config
@@ -920,6 +921,22 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
     return _discover_ucc(conn, new_articles, ucc_states)
 
 
+UCC_RUNS_FILE = Path(__file__).resolve().parent / "data" / "ucc_runs.json"
+
+
+def _record_ucc_run(states: set[str] | None) -> None:
+    """Last day each state's UCC search ran (scripts/whats_next.py reads it;
+    the shared "State UCC-1 Filings" source row can't say which state ran).
+    A run without --ucc-states is recorded as "ALL"."""
+    try:
+        runs = json.loads(UCC_RUNS_FILE.read_text()) if UCC_RUNS_FILE.exists() else {}
+        for st in sorted(states) if states else ["ALL"]:
+            runs[st] = date.today().isoformat()
+        UCC_RUNS_FILE.write_text(json.dumps(runs, indent=1, sort_keys=True) + "\n")
+    except Exception as e:
+        logger.warning(f"Couldn't record the UCC run dates: {e}")
+
+
 def _discover_ucc(conn, new_articles: list[dict], ucc_states: list[str] = None, ucc_only: bool = False) -> list[dict]:
     try:
         ucc_source_id = ensure_ucc_source(conn)
@@ -1002,6 +1019,7 @@ def _discover_ucc(conn, new_articles: list[dict], ucc_states: list[str] = None, 
             id_healthcare_names=id_hc_names,
             states=ucc_states,
         )
+        _record_ucc_run(wanted)
         if ca_names:
             _save_ca_offset(conn, ca_offset, len(ca_names))
         from ucc import lien_portal, ri, id as id_ucc

@@ -2770,3 +2770,32 @@ def test_tn_application_memo_names_buyer_and_seller():
     p = parse_application("This facility is currently owned by Oasis Solutions LLC. The change of ownership "
                           "applicant is Grace Gardens Living, LLC doing business as Grace Gardens Living. Please")
     assert (p["memo_licensee"], p["memo_seller"]) == ("Grace Gardens Living, LLC", "Oasis Solutions LLC")
+
+
+def test_pa_con_home_listed_under_buyer_name_uses_previous_name_as_home():
+    """2026-12-14: DOH listed the home under the new licensee's name, so the
+    previous licence's name (the home's old name) became the seller and the
+    headline read "X to acquire X from <home>" (11 cards since 12-03)."""
+    import scraper.con_pa as con_pa
+    base = {"city": "Kingston", "county": "Luzerne", "start_date": None, "previous_license": "1",
+            "beds": "", "landlord": "", "landlord_state": "", "manager": "", "owners": []}
+    deal = con_pa._application_deal(1, "12/01/2026", {**base, "facility": "Riverside Post Acute LLC",
+                                                     "applicant": "Riverside Post Acute LLC", "previous_name": "Oakview Manor"})
+    assert deal["facility_names"] == ["Oakview Manor", "Riverside Post Acute LLC"] and deal["seller_entity"] is None
+    deal = con_pa._application_deal(1, "12/01/2026", {**base, "facility": "Oakview Manor",
+                                                     "applicant": "Riverside Opco LLC", "previous_name": "Oakview Manor Inc"})
+    assert deal["facility_names"] == ["Oakview Manor"] and deal["seller_entity"] == "Oakview Manor Inc"
+
+
+def test_whats_next_reads_ucc_run_dates_and_sorts_due_first():
+    """2026-12-14: scripts/whats_next.py. A state's last UCC run is the later
+    of its own date and an all-states run; a never-recorded routine sorts first."""
+    import importlib.util
+    from datetime import date
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location("whats_next", Path(__file__).resolve().parent.parent / "scripts" / "whats_next.py")
+    wn = importlib.util.module_from_spec(spec); spec.loader.exec_module(wn)
+    runs = {"KY": "2026-12-01", "ALL": "2026-12-05"}
+    assert wn.last_run(("ucc", "KY"), None, runs) == date(2026, 12, 5)
+    assert wn.last_run(("ucc", "NM"), None, runs) == date(2026, 12, 5)
+    assert wn.last_run(("ucc", "NM"), None, {}) is None
