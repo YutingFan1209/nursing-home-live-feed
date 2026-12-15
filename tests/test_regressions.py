@@ -2906,3 +2906,31 @@ def test_pac_parent_subsidiary_needs_its_own_approval(monkeypatch):
     assert pp.parent_of("LHC GROUP, INC") is None                        # pair not approved yet
     review["subsidiaries"] = {"approved": {pp._key("LHC GROUP INC"): "UNITEDHEALTH GROUP INCORPORATED"}}
     assert pp.parent_of("LHC GROUP, INC") == "UNITEDHEALTH GROUP"
+
+
+def test_approve_link_keeps_the_export_name_links(monkeypatch):
+    """2026-12-15: hand-linking Greenbriar to the Ohio CommuniCare card dropped
+    the 3 homes the export had matched by name (name matching runs only while
+    a card has no stored links). approve_link now stores them too."""
+    import importlib, sys as _sys
+    _sys.path.insert(0, "scripts")
+    approve_link = importlib.import_module("approve_link")
+    import pipeline.cms_confirm as cc
+
+    class Index:
+        def __init__(self, conn): pass
+        def ccns_by_name(self, names, states):
+            return ["365732", "365972"] if "Austintown Healthcare Center" in names else []
+        def ccns_for_notice(self, names, states, text): return [], None
+
+    class Cur:
+        def __init__(self, row): self.row = row
+        def execute(self, *a): pass
+        def fetchone(self): return self.row
+
+    monkeypatch.setattr(cc, "CmsIndex", Index)
+    names = ["Greenbriar Healthcare Center", "Austintown Healthcare Center"]
+    rss = Cur((names, None, ["OH"], "rss", "summary", "title"))
+    assert approve_link.export_name_links(rss, None, "x") == ["365732", "365972"]
+    ucc = Cur((names, None, ["OH"], "ucc", "summary", "title"))
+    assert approve_link.export_name_links(ucc, None, "x") == []
