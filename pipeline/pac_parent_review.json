@@ -62,7 +62,9 @@
   "THE PENNANT GROUP INC": "THE PENNANT GROUP",
   "UNIVERSAL HEALTH SERVICES INC": "UNIVERSAL HEALTH SERVICES",
   "GBMC HEALTHCARE INC": "GBMC HEALTHCARE",
-  "ADVOCATE AURORA HEALTH, INC.": "ADVOCATE HEALTH"
+  "ADVOCATE AURORA HEALTH, INC.": "ADVOCATE HEALTH",
+  "DOVER HEALTH, LLC": "DOVER HEALTH",
+  "FIRST PLACE PEDIATRIC SOLUTIONS, INC": "FIRST PLACE PEDIATRIC SOLUTIONS"
  },
  "rejected": {
   "ASCENSION HEALTH ALLIANCE": "joint-venture partner in Compassus, not the operator",
@@ -99,7 +101,7 @@
   "AKRON ASSURANCE HOSPITAL COMPANY LLC": "shell holding company, not a group (person 2026-12-15)"
  },
  "subsidiaries": {
-  "_note": "Companies that are top owners somewhere but CMS also lists under a bigger owner (pac_parents.candidate). approved: company key -> CMS parent name; rejected: company key -> why. Decided by the person 2026-12-15.",
+  "_note": "Companies that are top owners somewhere but CMS also lists under a bigger owner (pac_parents.candidate). approved: company key -> CMS parent name; rejected: company key -> why. Decided by the person 2026-12-15. rejected also works for a company that is not a subsidiary pair: its CMS parent is never shown for it (St. Joseph Health System / CHS, 2026-12-15).",
   "approved": {
    "LHCGROUP": "UNITEDHEALTH GROUP INCORPORATED",
    "AMEDISYS": "UNITEDHEALTH GROUP INCORPORATED",
@@ -108,10 +110,15 @@
    "CORNERSTONEHEALTHCARE": "THE PENNANT GROUP INC",
    "ASCENDHEALTH": "UNIVERSAL HEALTH SERVICES INC",
    "GILCHRISTHOSPICECARE": "GBMC HEALTHCARE INC",
-   "ADVOCATEHEALTHANDHOSPITALS": "ADVOCATE AURORA HEALTH, INC."
+   "ADVOCATEHEALTHANDHOSPITALS": "ADVOCATE AURORA HEALTH, INC.",
+   "VICTORIAHEALTHCARE": "SELECT MEDICAL CORPORATION",
+   "DOVERHOSPICE": "DOVER HEALTH, LLC"
   },
   "rejected": {
-   "PROVIDENCEHEALTHSERVICESWASHINGTON": "joint-venture partner of Compassus, not owned by it"
+   "PROVIDENCEHEALTHSERVICESWASHINGTON": "joint-venture partner of Compassus, not owned by it",
+   "FAMILYHOSPICE": "a different company: Family Hospice LLC of Macon, GA (family trusts), not Gentiva's Texas Family Hospice, Ltd. (person 2026-12-15)",
+   "KINDREDHEALTHCARE": "Knight Health (ScionHealth) owns Kindred's hospitals only from 2021-12-23; the Kindred cards are 2016 hospice purchases (person 2026-12-15)",
+   "STJOSEPHHEALTHSYSTEM": "the Orange, CA St. Joseph Health System joined Providence in 2016, not Community Health Systems (person 2026-12-15)"
   }
  }
 }

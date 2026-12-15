@@ -2616,7 +2616,7 @@ def test_pac_parent_only_shows_when_approved_and_never_maps_a_parent_down(monkey
     import pipeline.pac_parents as P
     from pipeline.deal_labels import party_groups
     idx = {"by_ccn": {"671592": {"VITASHOSPICESERVICES": "CHEMED CORPORATION"}},
-           "by_name": {"ODYSSEYHEALTHCARE": "HUMANA INC", "CORNERSTONEHEALTHCARE": "SOME FUND LLC"},
+           "by_name": {"EXAMPLEHOSPICECARE": "HUMANA INC", "CORNERSTONEHEALTHCARE": "SOME FUND LLC"},
            "reach": {}, "parents_keys": ["THEPENNANTGROUP"]}
     monkeypatch.setattr(P, "_index", lambda: idx)
     monkeypatch.setattr(P, "_review", lambda: {"approved": {"CHEMED CORPORATION": "CHEMED (VITAS)", "HUMANA INC": "HUMANA"},
@@ -2624,11 +2624,11 @@ def test_pac_parent_only_shows_when_approved_and_never_maps_a_parent_down(monkey
     monkeypatch.setattr(P, "_key", lambda n: "".join(ch for ch in n.upper() if ch.isalnum()).removesuffix("LLC").removesuffix("INC"))
     g = lambda buyer, ccns=(): party_groups({"facility_type": "hospice", "buyer": buyer, "provider_ccns": list(ccns)}, None)["buyer_group"]
     assert g("VITAS HOSPICE SERVICES, LLC", ["671592"]) == "CHEMED (VITAS)"
-    assert g("ODYSSEY HEALTHCARE INC") == "HUMANA"
+    assert g("EXAMPLE HOSPICE CARE INC") == "HUMANA"
     assert g("CORNERSTONE HEALTHCARE INC") is None          # rejected parent: nothing shown
     assert g("THE PENNANT GROUP") is None                   # a parent itself: not mapped down
     assert g("REVELSTOKE CAPITAL PARTNERS FUND II, L.P.") is None   # an investor buyer
-    assert party_groups({"facility_type": "skilled_nursing", "buyer": "ODYSSEY HEALTHCARE INC"}, None)["buyer_group"] is None
+    assert party_groups({"facility_type": "skilled_nursing", "buyer": "EXAMPLE HOSPICE CARE INC"}, None)["buyer_group"] is None
 
 
 def test_later_article_saying_closed_ends_pending():
@@ -2934,3 +2934,18 @@ def test_approve_link_keeps_the_export_name_links(monkeypatch):
     assert approve_link.export_name_links(rss, None, "x") == ["365732", "365972"]
     ucc = Cur((names, None, ["OH"], "ucc", "summary", "title"))
     assert approve_link.export_name_links(ucc, None, "x") == []
+
+
+def test_pac_parent_rejected_for_one_company_only(monkeypatch):
+    """2026-12-15: CMS put Community Health Systems above "St. Joseph Health
+    System" (a different St. Joseph); rejecting CHS outright would drop it
+    from its own hospitals, so the rejection is for that one company."""
+    import pipeline.pac_parents as P
+    idx = {"by_ccn": {}, "by_name": {"STJOSEPHHEALTHSYSTEM": "CHS INC", "SOMEHOSPITAL": "CHS INC"},
+           "reach": {}, "parents_keys": []}
+    monkeypatch.setattr(P, "_index", lambda: idx)
+    monkeypatch.setattr(P, "_review", lambda: {"approved": {"CHS INC": "CHS"}, "rejected": {},
+                                               "subsidiaries": {"approved": {}, "rejected": {"STJOSEPHHEALTHSYSTEM": "different St. Joseph"}}})
+    monkeypatch.setattr(P, "_key", lambda n: "".join(ch for ch in n.upper() if ch.isalnum()))
+    assert P.parent_of("ST. JOSEPH HEALTH SYSTEM") is None
+    assert P.parent_of("SOME HOSPITAL") == "CHS"

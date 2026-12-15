@@ -187,6 +187,8 @@ def parent_of(name: str | None, ccns=()) -> str | None:
     if not p:
         return None
     rv = _review()
+    if _key(name) in rv.get("subsidiaries", {}).get("rejected", {}):
+        return None     # this company's CMS parent was checked and is wrong for it (any company, 2026-12-15)
     if _is_subsidiary_pair(name) and rv.get("subsidiaries", {}).get("approved", {}).get(_key(name)) != p:
         return None
     return rv["approved"].get(p)
@@ -202,6 +204,8 @@ def undecided(deals: list[dict]) -> dict[str, set]:
         for side in ("buyer", "seller"):
             p = candidate(d.get(side), d.get("provider_ccns") or d.get("ccns") or ())
             if not p or same_party(d[side], p):
+                continue
+            if _key(d[side]) in rv.get("subsidiaries", {}).get("rejected", {}):
                 continue
             if p not in rv["approved"] and p not in rv["rejected"]:
                 seen[p].add(d[side])
