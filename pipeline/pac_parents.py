@@ -126,6 +126,9 @@ def build() -> dict:
                 by_ccn[c][k] = parent
     out = {"sources": sources, "by_ccn": by_ccn,
            "by_name": {k: v.most_common(1)[0][0] for k, v in votes.items()},
+           # how many providers list the name under that parent (candidate()
+           # weighs it against the name's own reach)
+           "by_name_votes": {k: v.most_common(1)[0][1] for k, v in votes.items()},
            "reach": {p: reach[p] for p in {p for v in votes.values() for p in v}}}
     out["parents_keys"] = sorted({_key(p) for p in out["reach"]})
     INDEX.write_text(json.dumps(out))
@@ -153,7 +156,18 @@ def candidate(name: str | None, ccns=()) -> str | None:
         return None
     k, idx = _key(name), _index()
     if k in idx.get("parents_keys", ()):
-        return None          # the name is itself a parent somewhere: it's the group
+        # The name is the top owner of some providers. It is still a
+        # subsidiary when other files list a bigger owner above it (LHC Group
+        # under UnitedHealth, Cornerstone under Pennant: 26 cards showed no
+        # parent until 2026-12-15); else it is the group itself.
+        up = idx["by_name"].get(k)
+        reach = idx.get("reach", {})
+        mine = max((n for p, n in reach.items() if _key(p) == k), default=0)
+        # CMS can't tell a true subsidiary (LHC under UnitedHealth in only 15
+        # of its 420 agencies) from a joint-venture partner (Providence under
+        # Compassus in 13 of 35): each such pair waits for a person
+        # (review["subsidiaries"]), see parent_of / undecided
+        return up if up and _key(up) != k and reach.get(up, 0) >= mine else None
     for c in ccns or ():
         p = idx["by_ccn"].get(c, {}).get(k)
         if p:
@@ -161,10 +175,21 @@ def candidate(name: str | None, ccns=()) -> str | None:
     return idx["by_name"].get(k)
 
 
+def _is_subsidiary_pair(name: str) -> bool:
+    """The name is itself a top owner somewhere, so its parent came from the
+    subsidiary rule and needs its own approval."""
+    return _key(name) in _index().get("parents_keys", ())
+
+
 def parent_of(name: str | None, ccns=()) -> str | None:
     """The approved parent group to show, or None."""
     p = candidate(name, ccns)
-    return _review()["approved"].get(p) if p else None
+    if not p:
+        return None
+    rv = _review()
+    if _is_subsidiary_pair(name) and rv.get("subsidiaries", {}).get("approved", {}).get(_key(name)) != p:
+        return None
+    return rv["approved"].get(p)
 
 
 def undecided(deals: list[dict]) -> dict[str, set]:
@@ -176,8 +201,15 @@ def undecided(deals: list[dict]) -> dict[str, set]:
             continue
         for side in ("buyer", "seller"):
             p = candidate(d.get(side), d.get("provider_ccns") or d.get("ccns") or ())
-            if p and not same_party(d[side], p) and p not in rv["approved"] and p not in rv["rejected"]:
+            if not p or same_party(d[side], p):
+                continue
+            if p not in rv["approved"] and p not in rv["rejected"]:
                 seen[p].add(d[side])
+            elif p in rv["approved"] and _is_subsidiary_pair(d[side]):
+                sub = rv.get("subsidiaries", {})
+                k = _key(d[side])
+                if sub.get("approved", {}).get(k) != p and k not in sub.get("rejected", {}):
+                    seen[f"{p} (as parent of {d[side].upper()}: add to subsidiaries)"].add(d[side])
     return seen
 
 

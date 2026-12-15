@@ -2887,3 +2887,22 @@ def test_home_health_licence_cards_count_as_after_closing():
                    "#ny-chha-licensee-7-x"):
         assert after_closing({"source_url": base + anchor, "source_type": "con"}), anchor
     assert after_closing({"source_url": base + "#notice-12", "source_type": "con"}) is None
+
+
+def test_pac_parent_subsidiary_needs_its_own_approval(monkeypatch):
+    """LHC Group is the top owner of most of its agencies, but CMS lists it
+    under UnitedHealth elsewhere: the rule proposes the pair, and it shows only
+    once that pair is approved (Providence under Compassus is a joint venture,
+    not a parent: 2026-12-15)."""
+    import pipeline.pac_parents as pp
+    idx = {"parents_keys": [pp._key("LHC GROUP INC"), pp._key("UNITEDHEALTH GROUP INCORPORATED")],
+           "by_name": {pp._key("LHC GROUP INC"): "UNITEDHEALTH GROUP INCORPORATED"},
+           "reach": {"LHC GROUP INC": 420, "UNITEDHEALTH GROUP INCORPORATED": 700}, "by_ccn": {}}
+    monkeypatch.setattr(pp, "_index", lambda: idx)
+    review = {"approved": {"UNITEDHEALTH GROUP INCORPORATED": "UNITEDHEALTH GROUP"}, "rejected": {}}
+    monkeypatch.setattr(pp, "_review", lambda: review)
+    assert pp.candidate("LHC GROUP, INC") == "UNITEDHEALTH GROUP INCORPORATED"
+    assert pp.candidate("UNITEDHEALTH GROUP INCORPORATED") is None      # never maps downward
+    assert pp.parent_of("LHC GROUP, INC") is None                        # pair not approved yet
+    review["subsidiaries"] = {"approved": {pp._key("LHC GROUP INC"): "UNITEDHEALTH GROUP INCORPORATED"}}
+    assert pp.parent_of("LHC GROUP, INC") == "UNITEDHEALTH GROUP"

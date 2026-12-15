@@ -58,7 +58,11 @@
   "UPMC": "UPMC",
   "WELLSTAR HEALTH SYSTEM INC": "WELLSTAR HEALTH SYSTEM",
   "KAH HOSPICE COMPANY, INC": "GENTIVA",
-  "FC COMPASSUS LLC": "COMPASSUS"
+  "FC COMPASSUS LLC": "COMPASSUS",
+  "THE PENNANT GROUP INC": "THE PENNANT GROUP",
+  "UNIVERSAL HEALTH SERVICES INC": "UNIVERSAL HEALTH SERVICES",
+  "GBMC HEALTHCARE INC": "GBMC HEALTHCARE",
+  "ADVOCATE AURORA HEALTH, INC.": "ADVOCATE HEALTH"
  },
  "rejected": {
   "ASCENSION HEALTH ALLIANCE": "joint-venture partner in Compassus, not the operator",
@@ -91,6 +95,23 @@
   "COMMCARE LOUISIANA": "can't tell it is the group",
   "DLB LEGACY LLC": "holding LLC, not an identifiable group",
   "CARE ALTERNATIVES HOSPICE SERVICES, LLC": "mapped from a family trust (backwards)",
-  "CREATIVE HOSPICE CARE, INC.": "mapped from its own holding company (backwards)"
+  "CREATIVE HOSPICE CARE, INC.": "mapped from its own holding company (backwards)",
+  "AKRON ASSURANCE HOSPITAL COMPANY LLC": "shell holding company, not a group (person 2026-12-15)"
+ },
+ "subsidiaries": {
+  "_note": "Companies that are top owners somewhere but CMS also lists under a bigger owner (pac_parents.candidate). approved: company key -> CMS parent name; rejected: company key -> why. Decided by the person 2026-12-15.",
+  "approved": {
+   "LHCGROUP": "UNITEDHEALTH GROUP INCORPORATED",
+   "AMEDISYS": "UNITEDHEALTH GROUP INCORPORATED",
+   "ADVANCEDHOMECAREMANAGEMENT": "ENHABIT INC",
+   "MCHSHOSPITALS": "SANFORD",
+   "CORNERSTONEHEALTHCARE": "THE PENNANT GROUP INC",
+   "ASCENDHEALTH": "UNIVERSAL HEALTH SERVICES INC",
+   "GILCHRISTHOSPICECARE": "GBMC HEALTHCARE INC",
+   "ADVOCATEHEALTHANDHOSPITALS": "ADVOCATE AURORA HEALTH, INC."
+  },
+  "rejected": {
+   "PROVIDENCEHEALTHSERVICESWASHINGTON": "joint-venture partner of Compassus, not owned by it"
+  }
  }
 }
