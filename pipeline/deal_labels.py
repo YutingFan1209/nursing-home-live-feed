@@ -458,6 +458,7 @@ POSSIBLE_PARTIES = {
 # Traced 2026-12-02: 1,128 untraced buyers by name, 530 by the home's address;
 # kept when the group covers >=2 sister homes and >=3x any other group (99 buyers).
 TRACED_GROUPS = {
+    "ERNESTHEALTH": {"group": "ONE EQUITY PARTNERS", "evidence": "CMS Hospital All Owners file (2026-09-29): One Equity Partners VII funds own Ernest Health through Epoch Parent / Epoch Acquisition; Ernest Health became indirect owner of the Reunion rehab hospitals from 2026-07-31."},  # Ernest Health (gold check, person 2026-12-15)
     "COTTAGEHILLPOSTACUTE": {"group": "PRESTIGE HEALTHCARE ADMINISTRATIVE SERVICES", "evidence": "PA DOH licence application: owned by Star PA I Holdings LLC and the Gold, Silver and Copper PA Trusts; CMS lists the 6 other PA homes Star PA I Holdings owns under the Prestige Healthcare Administrative Services chain (plus 3 DE homes of its sister Star DE I Holdings)."},  # Cottage Hill Post Acute LLC (traced 2026-12-14)
     "HANOVERPOSTACUTE": {"group": "PRESTIGE HEALTHCARE ADMINISTRATIVE SERVICES", "evidence": "PA DOH licence application: owned by Star PA I Holdings LLC and the Gold, Silver and Copper PA Trusts; CMS lists the 6 other PA homes Star PA I Holdings owns under the Prestige Healthcare Administrative Services chain (plus 3 DE homes of its sister Star DE I Holdings)."},  # Hanover Post Acute LLC (traced 2026-12-14)
     "HILLSIDENORTHPOSTACUTE": {"group": "PRESTIGE HEALTHCARE ADMINISTRATIVE SERVICES", "evidence": "PA DOH licence application: owned by Star PA I Holdings LLC and the Gold, Silver and Copper PA Trusts; CMS lists the 6 other PA homes Star PA I Holdings owns under the Prestige Healthcare Administrative Services chain (plus 3 DE homes of its sister Star DE I Holdings)."},  # Hillside North Post Acute LLC (traced 2026-12-14)
@@ -895,7 +896,10 @@ def after_closing(d: dict) -> str | None:
     url = d.get("source_url") or ""
     if "#alf-licensee-" in url:  # FL / MO assisted living (scraper/licence_lists.AL_LISTS)
         return "State licence list shows a new owner"
-    if re.search(r"#(?:hospice-)?licensee-", url):
+    # nursing home "#licensee-", hospice "#hospice-licensee-", home health
+    # "#fl-hha-licensee-" / "#ny-chha-licensee-" etc. (PAC_LISTS; the FL home
+    # health cards showed "Expected ... to acquire" until 2026-12-15)
+    if re.search(r"#(?:[a-z]+-)*licensee-", url):
         return "State licence list shows a new licensee"
     if re.search(r"#licence-\d", url):  # IA: a new licence off the renewal anniversary
         return "State licence list shows a new licence"

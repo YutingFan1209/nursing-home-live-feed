@@ -2876,3 +2876,14 @@ def test_weekly_digest_counts_match_the_week_page_rules(tmp_path):
     text = as_text(s, "https://x/")
     assert "Prestige Healthcare: 2 homes (PA)" in text and "- Note" in text and "w=2026-12-07" in text
     assert write_weekly_feed(deals, [], str(tmp_path / "weekly.xml"), "now", "https://x/", today=date(2026, 12, 15)) == 1
+
+
+def test_home_health_licence_cards_count_as_after_closing():
+    """FL home health licence cards (anchor #fl-hha-licensee-) showed
+    "Expected ... to acquire" though the new licence was already issued."""
+    from pipeline.deal_labels import after_closing
+    base = "https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch"
+    for anchor in ("#licensee-105597-x", "#hospice-licensee-1-x", "#fl-hha-licensee-21305096-x",
+                   "#ny-chha-licensee-7-x"):
+        assert after_closing({"source_url": base + anchor, "source_type": "con"}), anchor
+    assert after_closing({"source_url": base + "#notice-12", "source_type": "con"}) is None

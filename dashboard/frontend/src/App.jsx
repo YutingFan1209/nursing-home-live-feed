@@ -1081,7 +1081,10 @@ function UccExplainer() {
 // One buyer group taking over several homes, filed home by home (person's
 // decision 2026-12-15): the feed lists one card, with the homes underneath.
 // Every home keeps its own card and link.
-function PortfolioBand({ portfolio: p }) {
+const PORTFOLIO_NOUN = { hospice: ["hospice", "hospices"], home_health: ["agency", "agencies"],
+  rehab: ["hospital", "hospitals"], outpatient_rehab: ["clinic", "clinics"] };
+function PortfolioBand({ portfolio: p, facilityType, leadStatus }) {
+  const [one, many] = PORTFOLIO_NOUN[facilityType] || ["home", "homes"];
   const [open, setOpen] = useState(false);
   const yr = (day) => day.slice(0, 4);
   const thisYear = String(new Date().getFullYear());
@@ -1090,7 +1093,8 @@ function PortfolioBand({ portfolio: p }) {
     : yr(p.first) !== yr(p.last) ? `${withYr(p.first, true)} – ${withYr(p.last, true)}`
     : `${fmtDay(p.first)} – ${withYr(p.last)}`;
   const records = p.homes.length;
-  const what = records === p.home_count ? `${p.home_count} homes` : `${p.home_count} homes in ${records} records`;
+  const n = `${p.home_count} ${p.home_count === 1 ? one : many}`;
+  const what = records === p.home_count ? n : `${n} in ${records} records`;
   const where = p.states.length > 4 ? `${p.states.length} states` : p.states.join(", ");
   return (
     <div style={{ borderBottom: "1px solid var(--color-border)", padding: "8px 18px", fontSize: 14, color: "#3F4248", background: "#F6F4EF",
@@ -1104,8 +1108,9 @@ function PortfolioBand({ portfolio: p }) {
         <ul style={{ margin: "6px 0 2px", paddingLeft: 18 }}>
           {p.homes.map(h => (
             <li key={h.id} style={{ margin: "2px 0" }}>
-              <a href={`?id=${h.id}`} style={lnk}>{smartCase(h.facility || h.states.join(", ") || "Record")}</a>
-              <span style={{ color: "#5F636A" }}>{h.states.length ? ` · ${h.states.join(", ")}` : ""}{h.date ? ` · ${fmtDay(h.date)}` : ""}{h.homes > 1 ? ` · ${h.homes} homes` : ""}</span>
+              <a href={`?id=${h.id}`} style={lnk}>{h.facility ? smartCase(h.facility)
+                : `${h.homes} ${h.homes === 1 ? one : many}${h.states.length ? ` in ${h.states.join(", ")}` : ""}`}</a>
+              <span style={{ color: "#5F636A" }}>{h.facility && h.states.length ? ` · ${h.states.join(", ")}` : ""}{h.date ? ` · ${fmtDay(h.date)}` : ""}{h.facility && h.homes > 1 ? ` · ${h.homes} ${many}` : ""}{h.status && h.status !== leadStatus ? ` · ${STATUS_LABEL[h.status] || h.status}` : ""}</span>
             </li>
           ))}
         </ul>
@@ -1126,7 +1131,7 @@ export function DealCard({ deal, expanded, onToggle, searchForms, onEntity, hist
   return (
     <article id={`record-${deal.id}`} data-source={deal.source_type} style={{ background: "var(--color-surface)", border: "1px solid var(--color-border)",
       borderRadius: "var(--radius-lg)", marginBottom: 10 }}>
-      {deal.portfolio && <PortfolioBand portfolio={deal.portfolio} />}
+      {deal.portfolio && <PortfolioBand portfolio={deal.portfolio} facilityType={deal.facility_type} leadStatus={deal.status} />}
       {deal.source_type === "ucc" ? (
         <UccFace deal={deal} facilities={facilities}
           detailsId={detailsId} expanded={expanded} onToggle={onToggle} />
