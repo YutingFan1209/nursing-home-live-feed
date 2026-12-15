@@ -543,6 +543,7 @@ TRACED_GROUPS = {
     "COTTAGEHILLPOSTACUTE": {"group": "PRESTIGE HEALTHCARE ADMINISTRATIVE SERVICES", "evidence": "PA DOH licence application: owned by Star PA I Holdings LLC and the Gold, Silver and Copper PA Trusts; CMS lists the 6 other PA homes Star PA I Holdings owns under the Prestige Healthcare Administrative Services chain (plus 3 DE homes of its sister Star DE I Holdings)."},  # Cottage Hill Post Acute LLC (traced 2026-12-14)
     "HANOVERPOSTACUTE": {"group": "PRESTIGE HEALTHCARE ADMINISTRATIVE SERVICES", "evidence": "PA DOH licence application: owned by Star PA I Holdings LLC and the Gold, Silver and Copper PA Trusts; CMS lists the 6 other PA homes Star PA I Holdings owns under the Prestige Healthcare Administrative Services chain (plus 3 DE homes of its sister Star DE I Holdings)."},  # Hanover Post Acute LLC (traced 2026-12-14)
     "HILLSIDENORTHPOSTACUTE": {"group": "PRESTIGE HEALTHCARE ADMINISTRATIVE SERVICES", "evidence": "PA DOH licence application: owned by Star PA I Holdings LLC and the Gold, Silver and Copper PA Trusts; CMS lists the 6 other PA homes Star PA I Holdings owns under the Prestige Healthcare Administrative Services chain (plus 3 DE homes of its sister Star DE I Holdings)."},  # Hillside North Post Acute LLC (traced 2026-12-14)
+    "PREMIERLIVINGANDHEALTHCARECENTER": {"group": "PRESTIGE HEALTHCARE ADMINISTRATIVE SERVICES", "evidence": "scripts/trace_buyers.py 2026-12-15 (cms_co_owner): CMS owners: 2 other homes of new owner(s) PREMIER LIVING SNF HOLDCO LLC are in the Prestige Healthcare Administrative Services chain, the same group already shown for 3 PA buyers. Checked by hand, person approved 2026-12-15."},  # Premier Living and Healthcare Center LLC (NC)
     "HILLSIDESOUTHPOSTACUTE": {"group": "PRESTIGE HEALTHCARE ADMINISTRATIVE SERVICES", "evidence": "PA DOH licence application: owned by Star PA I Holdings LLC and the Gold, Silver and Copper PA Trusts; CMS lists the 6 other PA homes Star PA I Holdings owns under the Prestige Healthcare Administrative Services chain (plus 3 DE homes of its sister Star DE I Holdings)."},  # Hillside South Post Acute LLC (traced 2026-12-14)
     "LINCOLNPOSTACUTE": {"group": "PRESTIGE HEALTHCARE ADMINISTRATIVE SERVICES", "evidence": "PA DOH licence application: owned by Star PA I Holdings LLC and the Gold, Silver and Copper PA Trusts; CMS lists the 6 other PA homes Star PA I Holdings owns under the Prestige Healthcare Administrative Services chain (plus 3 DE homes of its sister Star DE I Holdings)."},  # Lincoln Post Acute LLC (traced 2026-12-14)
     "LUZERNEPOSTACUTE": {"group": "PRESTIGE HEALTHCARE ADMINISTRATIVE SERVICES", "evidence": "PA DOH licence application: owned by Star PA I Holdings LLC and the Gold, Silver and Copper PA Trusts; CMS lists the 6 other PA homes Star PA I Holdings owns under the Prestige Healthcare Administrative Services chain (plus 3 DE homes of its sister Star DE I Holdings)."},  # Luzerne Post Acute LLC (traced 2026-12-14)
@@ -653,7 +654,15 @@ TRACED_GROUPS = {
     "WOODLANDHEALTHCARE": {"group": "MGM HEALTHCARE", "evidence": "NPI registry (MO): the signer on its record also signs for 10 homes CMS lists under Mgm Healthcare."},  # WOODLAND HEALTHCARE LLC
 }
 
+# Buyers that have only bid: "X bids for Y", not "X to acquire Y". Drop the
+# entry once the sale is awarded (or give the card the winning buyer)
+BID_ONLY = {
+    "285f35fe-de08-4703-a06a-fc9341cb7916",  # Accela / Redeemer Health PA: auction 2027-01-27, other bidders interested (person 2026-12-15)
+}
+
 STATUS_OVERRIDES = {
+    "285f35fe-de08-4703-a06a-fc9341cb7916": ("expected", "Expected: Accela has asked to be the baseline bidder; "
+                                             "the bankruptcy auction is January 27, 2027"),  # person 2026-12-15
     "e458d5f1-8d19-42b5-acdb-18891311daa5": ("confirmed", "Confirmed: CMS's hospice owner records show Mission Healthcare Services "
                                              "as owner of Mission Hospice Services of Bakersfield from 2025-12-03"),  # 2026-12-14: CMS lumps Vistria's buyers under At Home Holdings
     "ebe1f325-fa5d-409a-8c10-f79a5ac7024c": ("confirmed", "Confirmed: CMS's hospice owner records show Mission Healthcare Services "
@@ -1201,7 +1210,7 @@ def headline(d: dict, facilities: list[str], show_individual_names: bool = True)
         # (a stock transfer can give a facility new owners of record too)
         return [[place, ""], [" — new owner per CMS: ", "muted"], [buyer, ""]]
     if buyer:
-        verb = " to acquire " if expected else " acquire " if _two_parties(buyer) else " acquires "
+        verb = " bids for " if d.get("id") in BID_ONLY else " to acquire " if expected else " acquire " if _two_parties(buyer) else " acquires "
         if target:
             out = [[buyer, ""], [verb, "muted"], [target, ""]]
             return out + ([[" from ", "muted"], [seller, ""]] if seller else [])

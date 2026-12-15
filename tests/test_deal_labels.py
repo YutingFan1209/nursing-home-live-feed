@@ -628,3 +628,15 @@ def test_party_groups_traced_when_cms_has_none():
 def test_iowa_licence_date_card_is_after_closing():
     from pipeline.deal_labels import after_closing
     assert after_closing({"source_url": "https://dia-hfd.iowa.gov/#licence-165525-2026-12-01"}) == "State licence list shows a new licence"
+
+
+def test_a_bid_is_not_shown_as_an_agreed_purchase(monkeypatch):
+    # Accela asked to be the baseline bidder for Redeemer Health's assets; the
+    # card said "Accela Healthcare to acquire ..." (2026-12-15)
+    from pipeline import deal_labels
+    card = {"id": "x", "deal_type": "ownership_change", "status": "expected", "buyer": "Accela Healthcare",
+            "seller": "Redeemer Health", "states": ["PA"]}
+    homes = ["Redeemer Lafayette", "St. Joseph's Manor"]
+    assert " to acquire " in text(deal_labels.headline(card, homes))
+    monkeypatch.setattr(deal_labels, "BID_ONLY", {"x"})
+    assert text(deal_labels.headline(card, homes)) == "Accela Healthcare bids for Redeemer Lafayette and 1 more from Redeemer Health"
