@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-15T15:00:19.642824+00:00</updated>
+  <updated>2026-12-15T15:02:09.577776+00:00</updated>
+  <entry>
+    <id>urn:uuid:c5cbd825-58c0-40c6-ab22-97eab75b16fa</id>
+    <title>Onelife Senior Living acquires Waverly Place Assisted Living &amp; Memory Care (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5cbd825-58c0-40c6-ab22-97eab75b16fa"/>
+    <updated>2026-12-15T14:59:24.972734+00:00</updated>
+    <summary>Facilities: Waverly Place Assisted Living &amp; Memory Care; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/14/senior-living-dealbook-nhp-completes-56-building-sale-focus-healthcare-partners-closes-850m-fund-raise/#:~:text=Waverly%20Place%20Assisted%20Living%20%26%20Memory%20Care</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9700116d-e13a-4ae0-9ccd-f85c3730ea2f</id>
+    <title>KCP Advisory Group sells 3 facilities in MA (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9700116d-e13a-4ae0-9ccd-f85c3730ea2f"/>
+    <updated>2026-12-15T14:59:24.861401+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=KCP%20Advisory%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:241d2cdd-028f-4559-8200-f9cf0ea187dd</id>
+    <title>Sale of Greenbriar Healthcare Center and 3 more (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=241d2cdd-028f-4559-8200-f9cf0ea187dd"/>
+    <updated>2026-12-15T14:59:24.861401+00:00</updated>
+    <summary>Facilities: Greenbriar Healthcare Center, Austintown Healthcare Center, Canfield Healthcare Center, Addison Healthcare Center; $78.20M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=Greenbriar%20Healthcare%20Center</summary>
+  </entry>
   <entry>
     <id>urn:uuid:3ef3edbb-b7f3-481d-897c-36d51e234244</id>
     <title>MSLA Pompano Operating, LLC acquires THE PRESERVE AT PALM AIRE from CRP PRESERVE PALM AIRE, LLC (FL)</title>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11a7ca80-5259-4e3a-8d33-ebe704e8fc4d"/>
     <updated>2026-12-10T14:11:05.726506+00:00</updated>
     <summary>Effective 2026-12-01; Facilities: Aventura at Creekside, Fern Hill Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6838791&amp;IPA_PUBLIC=y#:~:text=Aventura%20at%20Creekside</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f5da1c6c-555f-4e43-b39a-f4bcc7aaea66</id>
-    <title>AWARD CARE AT HARTS HARBOR LLC acquires AWARD CARE AT HARTS HARBOR from 11565 HARTS ROAD OPCO LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f5da1c6c-555f-4e43-b39a-f4bcc7aaea66"/>
-    <updated>2026-12-08T17:51:59.539555+00:00</updated>
-    <summary>Effective 2026-12-07; Facilities: AWARD CARE AT HARTS HARBOR; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28647</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ef5766db-af7e-4223-b3e5-2af376f9bad3</id>
-    <title>DELAND ATHENS OPCO LLC acquires ATHENS NURSING AND REHAB from ATHENS POST ACUTE, LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ef5766db-af7e-4223-b3e5-2af376f9bad3"/>
-    <updated>2026-12-08T17:51:54.308822+00:00</updated>
-    <summary>Effective 2026-08-01; Facilities: ATHENS NURSING AND REHAB; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28685</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:df1813ce-3251-4bd7-8cf7-0e6f98f56abc</id>
-    <title>NORTHAMPTON POST ACUTE — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=df1813ce-3251-4bd7-8cf7-0e6f98f56abc"/>
-    <updated>2026-12-07T21:00:19.713921+00:00</updated>
-    <summary>Effective 2026-11-20; Facilities: NORTHAMPTON POST ACUTE; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
   </entry>
 </feed>

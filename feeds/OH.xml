@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OH"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH</id>
-  <updated>2026-12-15T15:00:19.642824+00:00</updated>
+  <updated>2026-12-15T15:02:09.577776+00:00</updated>
+  <entry>
+    <id>urn:uuid:241d2cdd-028f-4559-8200-f9cf0ea187dd</id>
+    <title>Sale of Greenbriar Healthcare Center and 3 more (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=241d2cdd-028f-4559-8200-f9cf0ea187dd"/>
+    <updated>2026-12-15T14:59:24.861401+00:00</updated>
+    <summary>Facilities: Greenbriar Healthcare Center, Austintown Healthcare Center, Canfield Healthcare Center, Addison Healthcare Center; $78.20M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=Greenbriar%20Healthcare%20Center</summary>
+  </entry>
   <entry>
     <id>urn:uuid:a3cd10f2-bd8c-4fed-b38a-1f98cd0d6298</id>
     <title>Sale of ASEDARA HEALTHCARE SERVICES, LLC to an individual owner (OH)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f58e1e4a-aa77-46d4-948a-b20b4b84c6be"/>
     <updated>2026-11-30T17:18:56.874927+00:00</updated>
     <summary>Facilities: Kensington Place, Lutheran Village of Ashland, The Good Shepherd Health and Rehabilitation Center; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/02/skilled-nursing-dealbook-arizona-nonprofit-sells-for-30m-plus-viventium-acquires-apploi/#:~:text=Kensington%20Place</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3b72d506-d3a4-42b2-b23a-0394594b699d</id>
-    <title>CFG Bank finances acquisition of 17 facilities in OH (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b72d506-d3a4-42b2-b23a-0394594b699d"/>
-    <updated>2026-11-30T17:10:56.338723+00:00</updated>
-    <summary>Effective 2026-06-30; $16.90M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
   </entry>
 </feed>

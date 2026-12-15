@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MA</id>
-  <updated>2026-12-15T15:00:19.642824+00:00</updated>
+  <updated>2026-12-15T15:02:09.577776+00:00</updated>
+  <entry>
+    <id>urn:uuid:9700116d-e13a-4ae0-9ccd-f85c3730ea2f</id>
+    <title>KCP Advisory Group sells 3 facilities in MA (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9700116d-e13a-4ae0-9ccd-f85c3730ea2f"/>
+    <updated>2026-12-15T14:59:24.861401+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=KCP%20Advisory%20Group</summary>
+  </entry>
   <entry>
     <id>urn:uuid:9f01da1d-0b76-4f94-8dcb-552f912bdcd7</id>
     <title>Sale of MERIDIAN NURSES to an individual owner (MA)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=269a8675-7351-40ff-81bf-17077ce519a8"/>
     <updated>2026-11-06T15:49:26.683154+00:00</updated>
     <summary>Effective 2026-04-22; Facilities: OXFORD REHABILITATION &amp; HEALTH CARE CENTER; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:565d46a7-3c10-4cdb-a800-37c44e2dbb65</id>
-    <title>Premier Healthcare at Harrington House — acquisition financing (MA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=565d46a7-3c10-4cdb-a800-37c44e2dbb65"/>
-    <updated>2026-11-06T15:49:26.676611+00:00</updated>
-    <summary>Effective 2025-08-29; Facilities: Premier Healthcare at Harrington House; Source: State UCC-1 Filings; Source link: https://corp.sec.state.ma.us/corpweb/UCCSearch/UCCSearch.aspx</summary>
   </entry>
 </feed>
