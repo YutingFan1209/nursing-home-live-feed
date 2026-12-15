@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
-  <updated>2026-12-15T14:45:57.869584+00:00</updated>
+  <updated>2026-12-15T15:00:19.642824+00:00</updated>
   <entry>
     <id>urn:uuid:28b84f44-2375-4a2d-9ae7-e6d1d8267208</id>
     <title>LAKEVIEW HOSPICE CARE, INC. — UCC-1 financing (CA)</title>
@@ -41,18 +41,18 @@
     <summary>Effective 2026-06-03; Facilities: D&amp;A HOME HEALTH SERVICES; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559688-2026-06-03</summary>
   </entry>
   <entry>
-    <id>urn:uuid:cd0facbf-f25b-47a6-90bf-3b6528983084</id>
-    <title>Sale of AME HOME HEALTH CARE INC to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd0facbf-f25b-47a6-90bf-3b6528983084"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-06-01; Facilities: AME HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757370-2026-06-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:a3ecff75-785e-4782-835d-5fca2f3d8226</id>
     <title>Sale of SEVENTH OCEAN HOME HEALTH, INC to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a3ecff75-785e-4782-835d-5fca2f3d8226"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-06-01; Facilities: SEVENTH OCEAN HOME HEALTH, INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757034-2026-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:cd0facbf-f25b-47a6-90bf-3b6528983084</id>
+    <title>Sale of AME HOME HEALTH CARE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd0facbf-f25b-47a6-90bf-3b6528983084"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-06-01; Facilities: AME HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757370-2026-06-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:7ffdea52-6182-4398-a522-5a1a429d7766</id>
@@ -167,18 +167,18 @@
     <summary>Effective 2026-02-16; Facilities: GOLDEN DAY HOME HEALTH, INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757181-2026-02-16</summary>
   </entry>
   <entry>
-    <id>urn:uuid:053640b9-7bea-46aa-abae-0eeb04854b2e</id>
-    <title>Sale of ODYSSEY HOME HEALTH CARE INC to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=053640b9-7bea-46aa-abae-0eeb04854b2e"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-02-15; Facilities: ODYSSEY HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757079-2026-02-15</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:acc72d05-f489-4e17-bc3f-80321823a0da</id>
     <title>Sale of PARENTS HOME HEALTH CARE INC to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=acc72d05-f489-4e17-bc3f-80321823a0da"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-02-15; Facilities: PARENTS HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757089-2026-02-15</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:053640b9-7bea-46aa-abae-0eeb04854b2e</id>
+    <title>Sale of ODYSSEY HOME HEALTH CARE INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=053640b9-7bea-46aa-abae-0eeb04854b2e"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-15; Facilities: ODYSSEY HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757079-2026-02-15</summary>
   </entry>
   <entry>
     <id>urn:uuid:d2eb4eb6-dde0-41da-ae79-f6c1ab5cf00b</id>
@@ -321,18 +321,18 @@
     <summary>Effective 2020-12-01; Facilities: Glenoaks Hospice Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-A01750-2020-12-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:686d6eb1-11a4-4300-b847-1c330cfcfeed</id>
-    <title>SCRIPPS HEALTH acquires Seaport Hospice (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=686d6eb1-11a4-4300-b847-1c330cfcfeed"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2020-10-01; Facilities: Seaport Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551745-2020-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:749d46e0-5fc0-45d1-a949-0c6219ef6226</id>
     <title>THE PENNANT GROUP INC acquires Peaceful Heart Hospice and 1 more (CA, NV)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=749d46e0-5fc0-45d1-a949-0c6219ef6226"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2020-10-01; Facilities: Peaceful Heart Hospice, Spanish Meadows Healthcare Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551620-2020-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:686d6eb1-11a4-4300-b847-1c330cfcfeed</id>
+    <title>SCRIPPS HEALTH acquires Seaport Hospice (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=686d6eb1-11a4-4300-b847-1c330cfcfeed"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2020-10-01; Facilities: Seaport Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-551745-2020-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:d407eb12-7d87-4009-8d44-f80d4c5fb92a</id>

@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-15T14:45:57.869584+00:00</updated>
+  <updated>2026-12-15T15:00:19.642824+00:00</updated>
+  <entry>
+    <id>urn:uuid:3ef3edbb-b7f3-481d-897c-36d51e234244</id>
+    <title>MSLA Pompano Operating, LLC acquires THE PRESERVE AT PALM AIRE from CRP PRESERVE PALM AIRE, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3ef3edbb-b7f3-481d-897c-36d51e234244"/>
+    <updated>2026-12-15T14:59:06.006204+00:00</updated>
+    <summary>Effective 2026-08-19; Facilities: THE PRESERVE AT PALM AIRE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11911749-msla-pompano-operating</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4a28132d-8ee0-49e4-8ec2-1d3089d63252</id>
+    <title>FPPS - FLORIDA LLC acquires MEDICAL SERVICES OF NORTHWEST FLORIDA INC from MEDICAL SERVICES OF NORTHWEST FLORIDA INC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4a28132d-8ee0-49e4-8ec2-1d3089d63252"/>
+    <updated>2026-12-15T14:59:05.992083+00:00</updated>
+    <summary>Effective 1995-08-10; Facilities: MEDICAL SERVICES OF NORTHWEST FLORIDA INC; Source: Florida AHCA Home Health Agency List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#fl-hha-licensee-21831096-fpps-florida-llc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:99c3ca9f-aeb9-4029-8196-1058433ca38b</id>
+    <title>GTB HOME HEALTHCARE SOLUTIONS, INC. acquires HOME CARE NOW from FPPS-FLORIDA LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=99c3ca9f-aeb9-4029-8196-1058433ca38b"/>
+    <updated>2026-12-15T14:59:05.818664+00:00</updated>
+    <summary>Effective 2025-12-19; Facilities: HOME CARE NOW; Source: Florida AHCA Home Health Agency List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#fl-hha-licensee-299994093-gtb-home-healthcare-solutions-inc</summary>
+  </entry>
   <entry>
     <id>urn:uuid:28b84f44-2375-4a2d-9ae7-e6d1d8267208</id>
     <title>LAKEVIEW HOSPICE CARE, INC. — UCC-1 financing (CA)</title>
@@ -230,9 +251,9 @@
     <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
   </entry>
   <entry>
-    <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
-    <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dfe42b-68c5-4a9a-93d3-81879428d768"/>
+    <id>urn:uuid:84694018-c5a2-4a1c-862c-a36c8982ca6b</id>
+    <title>PACS Group acquires a facility in UT from Eduro Healthcare (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84694018-c5a2-4a1c-862c-a36c8982ca6b"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
@@ -244,9 +265,9 @@
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
   <entry>
-    <id>urn:uuid:67071e5d-9128-4e55-bb23-6c8dc5859660</id>
-    <title>PACS Group acquires a facility in ND from Eduro Healthcare (ND)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=67071e5d-9128-4e55-bb23-6c8dc5859660"/>
+    <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
+    <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dfe42b-68c5-4a9a-93d3-81879428d768"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=df1813ce-3251-4bd7-8cf7-0e6f98f56abc"/>
     <updated>2026-12-07T21:00:19.713921+00:00</updated>
     <summary>Effective 2026-11-20; Facilities: NORTHAMPTON POST ACUTE; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:69802d27-10ff-4f2f-8d7b-584f31230e18</id>
-    <title>ALLIED HEALTH CARE SERVICES — acquisition financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=69802d27-10ff-4f2f-8d7b-584f31230e18"/>
-    <updated>2026-12-07T21:00:17.608309+00:00</updated>
-    <summary>Effective 2019-10-03; Facilities: ALLIED HEALTH CARE SERVICES; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ee208e2c-40b1-4cef-ab8e-cd5ab42e6a35</id>
-    <title>COMMONWEALTH HOSPICE LLC — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ee208e2c-40b1-4cef-ab8e-cd5ab42e6a35"/>
-    <updated>2026-12-07T20:18:26.696346+00:00</updated>
-    <summary>Effective 2025-04-01; Facilities: COMMONWEALTH HOSPICE LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:d35692a5-ce41-4029-a7d5-88151dcd969d</id>
-    <title>COUNTRYSIDE CONVALESCENT HOME LIMITED PARTNERSHIP — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d35692a5-ce41-4029-a7d5-88151dcd969d"/>
-    <updated>2026-12-07T20:18:24.102797+00:00</updated>
-    <summary>Effective 2026-11-24; Facilities: COUNTRYSIDE CONVALESCENT HOME LIMITED PARTNERSHIP; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
   </entry>
 </feed>

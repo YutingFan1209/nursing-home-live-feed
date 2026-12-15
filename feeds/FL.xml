@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-15T14:45:57.869584+00:00</updated>
+  <updated>2026-12-15T15:00:19.642824+00:00</updated>
+  <entry>
+    <id>urn:uuid:3ef3edbb-b7f3-481d-897c-36d51e234244</id>
+    <title>MSLA Pompano Operating, LLC acquires THE PRESERVE AT PALM AIRE from CRP PRESERVE PALM AIRE, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3ef3edbb-b7f3-481d-897c-36d51e234244"/>
+    <updated>2026-12-15T14:59:06.006204+00:00</updated>
+    <summary>Effective 2026-08-19; Facilities: THE PRESERVE AT PALM AIRE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11911749-msla-pompano-operating</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4a28132d-8ee0-49e4-8ec2-1d3089d63252</id>
+    <title>FPPS - FLORIDA LLC acquires MEDICAL SERVICES OF NORTHWEST FLORIDA INC from MEDICAL SERVICES OF NORTHWEST FLORIDA INC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4a28132d-8ee0-49e4-8ec2-1d3089d63252"/>
+    <updated>2026-12-15T14:59:05.992083+00:00</updated>
+    <summary>Effective 1995-08-10; Facilities: MEDICAL SERVICES OF NORTHWEST FLORIDA INC; Source: Florida AHCA Home Health Agency List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#fl-hha-licensee-21831096-fpps-florida-llc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:99c3ca9f-aeb9-4029-8196-1058433ca38b</id>
+    <title>GTB HOME HEALTHCARE SOLUTIONS, INC. acquires HOME CARE NOW from FPPS-FLORIDA LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=99c3ca9f-aeb9-4029-8196-1058433ca38b"/>
+    <updated>2026-12-15T14:59:05.818664+00:00</updated>
+    <summary>Effective 2025-12-19; Facilities: HOME CARE NOW; Source: Florida AHCA Home Health Agency List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#fl-hha-licensee-299994093-gtb-home-healthcare-solutions-inc</summary>
+  </entry>
   <entry>
     <id>urn:uuid:dfde73ed-590c-441b-8691-ae0d93e39281</id>
     <title>REGENTS PARK OF WINTER PARK — UCC-1 financing (FL)</title>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=066394af-4978-4f0f-be2a-59c8ca60a6be"/>
     <updated>2026-12-01T15:04:47.465484+00:00</updated>
     <summary>Effective 2026-03-07; Facilities: PENSA NUWIND, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-merit-gala-limited-inc-2026-03-07</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:03bea62c-6513-4919-b31e-16cf13a26d5f</id>
-    <title>SPC CAPITAL, INC. acquires SHREVEPORT REHABILITATION HOSPITAL, LLC and 2 more from M2123, LLC (FL, IN, LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03bea62c-6513-4919-b31e-16cf13a26d5f"/>
-    <updated>2026-12-01T15:04:47.465484+00:00</updated>
-    <summary>Effective 2025-07-28; Facilities: SHREVEPORT REHABILITATION HOSPITAL, LLC, NOBIS REHABILITATION PARTNERS, LLC, INDIANAPOLIS REHABILITATION HOSPITAL, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-spc-capital-inc-2025-07-28</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e341241a-214e-4ca3-9da7-7a4475347559</id>
-    <title>VITAS HOSPICE SERVICES, LLC acquires ROTO-ROOTER, INC from COVENANT HOSPICE, INC. (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e341241a-214e-4ca3-9da7-7a4475347559"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ROTO-ROOTER, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-vitas-hospice-services-llc-2025-10-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c5695c9a-6f65-48fc-b5a3-564cb2394972</id>
-    <title>ODYSSEY HEALTHCARE INC. acquires HEARTLAND HOSPICE (JACKSONVILLE) from HCR MANOR CARE SERVICES OF FLORIDA LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5695c9a-6f65-48fc-b5a3-564cb2394972"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HEARTLAND HOSPICE (JACKSONVILLE); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-inc-2025-07-01</summary>
   </entry>
 </feed>

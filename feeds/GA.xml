@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=GA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/GA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/GA</id>
-  <updated>2026-12-15T14:45:57.869584+00:00</updated>
+  <updated>2026-12-15T15:00:19.642824+00:00</updated>
   <entry>
     <id>urn:uuid:4efb924c-cf07-45d6-a449-674866b49e70</id>
     <title>Senior Living Transformation Company and Sabal Investment Holdings acquires Orchard at Brookhaven and 1 more from Inspired Healthcare Capital (GA)</title>
@@ -62,18 +62,18 @@
     <summary>Effective 2017-07-01; Facilities: Inspiring Hospice Partners Of Georgia; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-111782-2017-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:76ebde8f-9d4a-45a5-89af-427d100b341c</id>
-    <title>COMPASSUS acquires Compassus Hospice And Palliative Care-Atlanta (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76ebde8f-9d4a-45a5-89af-427d100b341c"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-01-01; Facilities: Compassus Hospice And Palliative Care-Atlanta; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-111639-2017-01-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:41db26db-7022-4d57-9056-e0792c0e5834</id>
     <title>FC COMPASSUS LLC acquires Compassus - Phoenix and 2 more (AZ, GA, OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=41db26db-7022-4d57-9056-e0792c0e5834"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2017-01-01; Facilities: Compassus - Phoenix, Compassus Hospice And Palliative Care-Macon, Compassus - Western Ohio; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031555-2017-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:76ebde8f-9d4a-45a5-89af-427d100b341c</id>
+    <title>COMPASSUS acquires Compassus Hospice And Palliative Care-Atlanta (GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76ebde8f-9d4a-45a5-89af-427d100b341c"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2017-01-01; Facilities: Compassus Hospice And Palliative Care-Atlanta; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-111639-2017-01-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:fcb7f430-3d79-4b16-b114-373258d4fa3a</id>
