@@ -76,7 +76,7 @@ def show_score(now: dict, before: dict | None) -> list[str]:
 
 
 # What scripts/export_deals.py writes next to deals.json, all published
-SITE_DATA = ["deals.json", "facilities.json", "corrections.json", "feed.xml"]
+SITE_DATA = ["deals.json", "facilities.json", "corrections.json", "feed.xml", "weekly.xml"]
 
 
 def main() -> None:

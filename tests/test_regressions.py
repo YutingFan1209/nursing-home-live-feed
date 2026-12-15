@@ -2799,3 +2799,80 @@ def test_whats_next_reads_ucc_run_dates_and_sorts_due_first():
     assert wn.last_run(("ucc", "KY"), None, runs) == date(2026, 12, 5)
     assert wn.last_run(("ucc", "NM"), None, runs) == date(2026, 12, 5)
     assert wn.last_run(("ucc", "NM"), None, {}) is None
+
+
+def test_pac_link_name_rule_links_only_a_unique_provider_name_in_the_state():
+    from pipeline.pac_link import link
+    idx = {"hospice": {("OR", "south coast hospice and palliative care services"): {"381530"},
+                       ("TX", "faith hospice"): {"451111", "451112"}},
+           "home_health": {}}
+    deals = [
+        {"id": "a", "source_type": "rss", "facility_type": "hospice", "states": ["OR"],
+         "facility_names": ["South Coast Hospice & Palliative Care Services, Inc."], "deal_type": "ownership_change"},
+        {"id": "b", "source_type": "rss", "facility_type": "hospice", "states": ["TX"],
+         "facility_names": ["Faith Hospice"], "deal_type": "ownership_change"},      # two providers share it
+        {"id": "c", "source_type": "ucc", "facility_type": "hospice", "states": ["OR"],
+         "facility_names": ["South Coast Hospice"], "deal_type": "financing"},       # not the full name
+        {"id": "d", "source_type": "rss", "facility_type": "hospice", "states": ["OR"], "provider_ccns": ["999999"],
+         "facility_names": ["South Coast Hospice & Palliative Care Services"], "deal_type": "ownership_change"},
+    ]
+    assert link(deals, idx) == {"name": 1, "party": 0}
+    assert deals[0]["provider_ccns"] == ["381530"] and deals[0]["pac_link"] == "name"
+    assert not deals[1].get("provider_ccns") and not deals[2].get("provider_ccns")
+    assert deals[3]["provider_ccns"] == ["999999"]          # a person's link is kept
+
+
+def test_pac_link_party_rule_needs_one_cms_sale_with_the_same_buyer_and_seller():
+    from pipeline.pac_link import link
+    cms = {"id": "c1", "source_type": "chow", "facility_type": "hospice", "states": ["TN"], "provider_ccns": ["441529"],
+           "buyer": "THE PENNANT GROUP INC", "seller": "LHC GROUP, INC", "acquisition_date": "2025-10-01"}
+    same = {"id": "n1", "source_type": "rss", "facility_type": "hospice", "states": ["TN"], "deal_type": "ownership_change",
+            "buyer": "The Pennant Group", "seller": "LHC Group", "published_at": "2025-11-20"}
+    other_seller = dict(same, id="n2", seller="UnitedHealth Group")
+    too_far = dict(same, id="n3", published_at="2024-01-01")
+    deals = [cms, same, other_seller, too_far]
+    assert link(deals, {"hospice": {}, "home_health": {}}) == {"name": 0, "party": 1}
+    assert same["provider_ccns"] == ["441529"] and same["pac_link"] == "party"
+    assert not other_seller.get("provider_ccns") and not too_far.get("provider_ccns")
+
+
+def test_portfolio_folds_one_buyer_groups_homes_within_30_days():
+    """Person's decision 2026-12-15: one buyer group's homes, same source, filed
+    within 30 days of each other, show as one portfolio card; each keeps its card."""
+    from pipeline.portfolios import portfolios
+    def row(i, day, buyer, group=None, ftype="skilled_nursing", src="con"):
+        return {"id": f"p{i}", "deal_type": "ownership_change", "source_type": src, "source_name": "Pennsylvania DOH",
+                "facility_type": ftype, "states": ["PA"], "acquisition_date": day, "buyer": buyer, "buyer_group": group,
+                "facility_names": [f"HOME {i}"], "status": "expected"}
+    rows = [row(0, "2026-12-01", "Cottage Hill LLC", "PRESTIGE HEALTHCARE"),
+            row(1, "2026-12-09", "Hanover LLC", "PRESTIGE HEALTHCARE"),
+            row(2, "2026-12-31", "Lincoln LLC", "PRESTIGE HEALTHCARE"),      # 22 days after the last: same run
+            row(3, "2027-03-01", "Ridley LLC", "PRESTIGE HEALTHCARE"),       # 2 months later: apart
+            row(4, "2026-12-02", "Fern Hill LLC", "PRESTIGE HEALTHCARE", ftype="hospice"),  # other care type
+            row(5, "2026-12-02", "Home5 HCC LLC"), row(6, "2026-12-02", "Home6 HCC LLC")]   # no group, different LLCs
+    assert portfolios(rows) == {"portfolios": 1, "cards": 3}
+    lead = next(r for r in rows if r.get("portfolio"))
+    assert lead["portfolio"]["home_count"] == 3 and lead["portfolio"]["first"] == "2026-12-01"
+    assert {r["id"] for r in rows if r.get("portfolio_of") == lead["id"]} == {"p0", "p1", "p2"} - {lead["id"]}
+    assert not any(rows[i].get("portfolio_of") or rows[i].get("portfolio") for i in (3, 4, 5, 6))
+
+
+def test_weekly_digest_counts_match_the_week_page_rules(tmp_path):
+    """Person's decision 2026-12-15: a weekly digest feed + paste text, same numbers as the This week page."""
+    from datetime import date
+    from pipeline.weekly import summary, as_text, write_weekly_feed
+    def row(i, day, deal_type="ownership_change", src="con", buyer=None, group=None, **kw):
+        return {"id": f"w{i}", "created_at": f"{day}T10:00:00", "deal_type": deal_type, "source_type": src,
+                "buyer": buyer or f"B{i}", "buyer_group": group, "states": ["PA"], "status": "expected",
+                "headline": [[f"Deal {i}", ""]], **kw}
+    deals = [row(1, "2026-12-07", buyer="Cottage LLC", group="PRESTIGE HEALTHCARE"),
+             row(2, "2026-12-09", buyer="Hanover LLC", group="PRESTIGE HEALTHCARE"),
+             row(3, "2026-12-13", deal_type="acquisition_financing", src="ucc"),
+             row(4, "2026-12-14"),                                         # next week
+             row(5, "2026-12-08", deal_type="non_deal_lien", src="ucc"),   # not counted
+             row(6, "2026-12-08", grouped_into="w1")]                      # another source of w1
+    s = summary(deals, [{"date": "2026-12-10", "text": "Note"}], date(2026, 12, 7))
+    assert (s["owner"], s["financing"], s["early_total"]) == (2, 1, 3)
+    text = as_text(s, "https://x/")
+    assert "Prestige Healthcare: 2 homes (PA)" in text and "- Note" in text and "w=2026-12-07" in text
+    assert write_weekly_feed(deals, [], str(tmp_path / "weekly.xml"), "now", "https://x/", today=date(2026, 12, 15)) == 1

@@ -1005,12 +1005,17 @@ def main():
             if deal["source_type"] in ("rss", "edgar") and is_arranger(deal["lender"], deal.get("summary")):
                 deal["lender"] = None
         from pipeline.deal_labels import confirm_pac
+        from pipeline.pac_link import link as pac_link
+        print(f"Hospice / home health cards linked to CMS providers: {pac_link(deals)}")
         print(f"Hospice / rehab cards confirmed by CMS: {confirm_pac(deals)}")
         counts = group(deals, merged)
         for deal in deals:
             if deal.get("group_ccns") and deal["source_type"] != "ucc":
                 deal["beds"] = cms.beds(deal["group_ccns"], deal.get("facility_count"))
         print(f"Grouped {counts['grouped_records']} records into {counts['groups']} multi-source deals")
+        from pipeline.portfolios import portfolios
+        p = portfolios(deals)
+        print(f"Portfolios: {p['cards']} records shown as {p['portfolios']} portfolio cards")
 
     # Links that open the record itself (pipeline/record_links.py)
     from pipeline.record_links import record_url
@@ -1070,6 +1075,11 @@ def main():
     os.makedirs(feeds_dir, exist_ok=True)
     for st in sorted({s for d in deals for s in d.get("states") or [] if re.fullmatch(r"[A-Z]{2}", s)}):
         write_atom_feed(deals, os.path.join(feeds_dir, f"{st}.xml"), freshness["exported_at"], state=st)
+    # Weekly digest feed: the "This week" page, one entry per finished week
+    from pipeline.weekly import write_weekly_feed
+    weeks = write_weekly_feed(deals, _site_notes(), os.path.join(os.path.dirname(feed_path), "weekly.xml"),
+                              freshness["exported_at"], SITE_URL)
+    print(f"Weekly digest feed: {weeks} week(s)")
 
     print(f"Exported {len(deals)} deals to {out_path} and {feed_path} (UCC search forms: {', '.join(ucc_search_forms) or 'none'})")
 

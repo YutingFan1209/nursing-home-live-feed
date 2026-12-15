@@ -301,3 +301,22 @@ test("(week) This week lists the records found Monday-Sunday, with counts and th
   await page.getByRole("button", { name: "← Previous week" }).click();
   await expect(page.getByRole("heading", { name: /This week: Sep 28 – Oct 4/ })).toBeVisible();
 });
+
+test("(portfolio) one buyer group's homes fold under one card that expands to each home's link", async ({ page }) => {
+  const deals = fixture.deals.map(d => ({ ...d }));
+  const [lead, other] = [deals.find(d => d.id === IDS.cmsSale), deals.find(d => d.id === IDS.oldCon)];
+  lead.portfolio = { buyer: "TEST CARE GROUP", home_count: 2, states: ["PA"], first: "2026-12-01", last: "2026-12-09",
+    homes: [{ id: lead.id, facility: "HOME ONE", states: ["PA"], date: "2026-12-01", homes: 1 },
+            { id: other.id, facility: "HOME TWO", states: ["PA"], date: "2026-12-09", homes: 1 }] };
+  other.portfolio_of = lead.id;
+  await page.route(/deals\.json/, route => route.fulfill({ json: { ...fixture, deals } }));
+  await page.goto("./");
+  await page.locator('article[id^="record-"]').first().waitFor();
+  await expect(card(page, other.id)).toHaveCount(0);
+  const band = card(page, lead.id);
+  await expect(band.getByText(/Test Care Group/)).toBeVisible();
+  await band.getByRole("button", { name: /2 records/ }).click();
+  await expect(band.locator(`a[href="?id=${other.id}"]`)).toBeVisible();
+  await page.goto(`./?id=${other.id}`);
+  await expect(page.getByRole("link", { name: "See them all" })).toHaveAttribute("href", `?id=${lead.id}`);
+});

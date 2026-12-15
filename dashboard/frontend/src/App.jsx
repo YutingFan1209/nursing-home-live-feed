@@ -1078,6 +1078,42 @@ function UccExplainer() {
   );
 }
 
+// One buyer group taking over several homes, filed home by home (person's
+// decision 2026-12-15): the feed lists one card, with the homes underneath.
+// Every home keeps its own card and link.
+function PortfolioBand({ portfolio: p }) {
+  const [open, setOpen] = useState(false);
+  const yr = (day) => day.slice(0, 4);
+  const thisYear = String(new Date().getFullYear());
+  const withYr = (day, force) => fmtDay(day) + (force || yr(day) !== thisYear ? `, ${yr(day)}` : "");
+  const range = p.first === p.last ? withYr(p.first)
+    : yr(p.first) !== yr(p.last) ? `${withYr(p.first, true)} – ${withYr(p.last, true)}`
+    : `${fmtDay(p.first)} – ${withYr(p.last)}`;
+  const records = p.homes.length;
+  const what = records === p.home_count ? `${p.home_count} homes` : `${p.home_count} homes in ${records} records`;
+  const where = p.states.length > 4 ? `${p.states.length} states` : p.states.join(", ");
+  return (
+    <div style={{ borderBottom: "1px solid var(--color-border)", padding: "8px 18px", fontSize: 14, color: "#3F4248", background: "#F6F4EF",
+      borderRadius: "var(--radius-lg) var(--radius-lg) 0 0" }}>
+      <span style={{ fontWeight: 600 }}>{smartCase(p.buyer)}</span>: {what}{where ? ` in ${where}` : ""}, {range}{" "}
+      <button type="button" onClick={() => setOpen(o => !o)} aria-expanded={open}
+        style={{ ...linkBtn, color: "#23406F", fontSize: 14, padding: "0 4px" }}>
+        {open ? "▾" : "▸"} {records} {records === 1 ? "record" : "records"}
+      </button>
+      {open && (
+        <ul style={{ margin: "6px 0 2px", paddingLeft: 18 }}>
+          {p.homes.map(h => (
+            <li key={h.id} style={{ margin: "2px 0" }}>
+              <a href={`?id=${h.id}`} style={lnk}>{smartCase(h.facility || h.states.join(", ") || "Record")}</a>
+              <span style={{ color: "#5F636A" }}>{h.states.length ? ` · ${h.states.join(", ")}` : ""}{h.date ? ` · ${fmtDay(h.date)}` : ""}{h.homes > 1 ? ` · ${h.homes} homes` : ""}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
 export function DealCard({ deal, expanded, onToggle, searchForms, onEntity, history, facilities, chowFreshness, cmsThrough }) {
   const detailsId = `details-${deal.id}`;
   const individual = deal.individual_filing;
@@ -1090,6 +1126,7 @@ export function DealCard({ deal, expanded, onToggle, searchForms, onEntity, hist
   return (
     <article id={`record-${deal.id}`} data-source={deal.source_type} style={{ background: "var(--color-surface)", border: "1px solid var(--color-border)",
       borderRadius: "var(--radius-lg)", marginBottom: 10 }}>
+      {deal.portfolio && <PortfolioBand portfolio={deal.portfolio} />}
       {deal.source_type === "ucc" ? (
         <UccFace deal={deal} facilities={facilities}
           detailsId={detailsId} expanded={expanded} onToggle={onToggle} />
@@ -1551,6 +1588,9 @@ function WeekPage({ allDeals, notes, week, onWeek, onOpen, onBack }) {
       </div>
       <p style={p}>Records this tracker found during the week, whatever date the deal itself carries. A record found
         this week can describe a sale that closed months ago: CMS records arrive late.</p>
+      <p style={{ ...p, fontSize: 13 }}>
+        <a href={import.meta.env.BASE_URL + "weekly.xml"} style={{ color: "#23406F" }}>Get this summary every Monday (Atom feed)</a>
+      </p>
 
       <h3 style={h}>In numbers</h3>
       {found.length === 0 ? <p style={p}>Nothing new was found this week.</p> : (<>
@@ -2020,6 +2060,14 @@ export default function App() {
         const deals = (data.deals || data || []).map(withDisplayCase)
           .map(d => ({ ...d, _date: primaryDate(d).date || d.created_at?.slice(0, 10) || "" }))
           .sort((a, b) => pendingFirst(a) - pendingFirst(b) || b._date.localeCompare(a._date));
+        // a portfolio lists only homes whose cards are on the site (a held card isn't)
+        const ids = new Set(deals.map(d => d.id));
+        for (const d of deals) if (d.portfolio) {
+          const homes = d.portfolio.homes.filter(h => ids.has(h.id));
+          d.portfolio = homes.length >= 2 ? { ...d.portfolio, homes, home_count: homes.reduce((n, h) => n + h.homes, 0) } : null;
+        }
+        const leadIds = new Set(deals.filter(d => d.portfolio).map(d => d.id));
+        for (const d of deals) if (d.portfolio_of && !leadIds.has(d.portfolio_of)) d.portfolio_of = null;
         setAllDeals(deals);
         setSearchForms(data.ucc_search_forms || {});
         setFreshness(data.freshness || {});
@@ -2127,7 +2175,10 @@ export default function App() {
     [allDeals, ...filterDeps]
   );
   const filtered = useMemo(() => {
-    const rows = filteredAnyTab.filter(d => inTab(d, tab));
+    const all = filteredAnyTab.filter(d => inTab(d, tab));
+    // a portfolio's other homes show under its lead card, when that card is listed
+    const leads = new Set(all.filter(d => d.portfolio).map(d => d.id));
+    const rows = all.filter(d => !(d.portfolio_of && leads.has(d.portfolio_of)));
     const by = SORTS.find(o => o.key === sort)?.value;
     // stable sort: ties keep the default (date) order
     return by ? rows.map((d, i) => [d, i]).sort(([a, i], [b, j]) => {
@@ -2335,6 +2386,12 @@ export default function App() {
                   <p style={{ fontSize: 14, color: "#3F4248", margin: "4px 0 10px" }}>
                     This record is one of several sources for the same deal.{" "}
                     <a href={`?id=${focused.grouped_into}`} style={lnk}>See the deal's card</a>
+                  </p>
+                )}
+                {focused.portfolio_of && (
+                  <p style={{ fontSize: 14, color: "#3F4248", margin: "4px 0 10px" }}>
+                    One of several homes this buyer took over around the same time.{" "}
+                    <a href={`?id=${focused.portfolio_of}`} style={lnk}>See them all</a>
                   </p>
                 )}
                 <DealCard deal={focused} expanded={expanded.has(focused.id)} onToggle={toggleExpand}
