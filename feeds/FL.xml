@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-15T15:02:58.060758+00:00</updated>
+  <updated>2026-12-15T15:36:50.766994+00:00</updated>
   <entry>
     <id>urn:uuid:3ef3edbb-b7f3-481d-897c-36d51e234244</id>
     <title>MSLA Pompano Operating, LLC acquires THE PRESERVE AT PALM AIRE from CRP PRESERVE PALM AIRE, LLC (FL)</title>
@@ -18,13 +18,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4a28132d-8ee0-49e4-8ec2-1d3089d63252"/>
     <updated>2026-12-15T14:59:05.992083+00:00</updated>
     <summary>Effective 1995-08-10; Facilities: MEDICAL SERVICES OF NORTHWEST FLORIDA INC; Source: Florida AHCA Home Health Agency List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#fl-hha-licensee-21831096-fpps-florida-llc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:99c3ca9f-aeb9-4029-8196-1058433ca38b</id>
-    <title>GTB HOME HEALTHCARE SOLUTIONS, INC. acquires HOME CARE NOW from FPPS-FLORIDA LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=99c3ca9f-aeb9-4029-8196-1058433ca38b"/>
-    <updated>2026-12-15T14:59:05.818664+00:00</updated>
-    <summary>Effective 2025-12-19; Facilities: HOME CARE NOW; Source: Florida AHCA Home Health Agency List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#fl-hha-licensee-299994093-gtb-home-healthcare-solutions-inc</summary>
   </entry>
   <entry>
     <id>urn:uuid:dfde73ed-590c-441b-8691-ae0d93e39281</id>
@@ -354,5 +347,12 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=066394af-4978-4f0f-be2a-59c8ca60a6be"/>
     <updated>2026-12-01T15:04:47.465484+00:00</updated>
     <summary>Effective 2026-03-07; Facilities: PENSA NUWIND, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-merit-gala-limited-inc-2026-03-07</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:03bea62c-6513-4919-b31e-16cf13a26d5f</id>
+    <title>SPC CAPITAL, INC. acquires SHREVEPORT REHABILITATION HOSPITAL, LLC and 2 more from M2123, LLC (FL, IN, LA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03bea62c-6513-4919-b31e-16cf13a26d5f"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2025-07-28; Facilities: SHREVEPORT REHABILITATION HOSPITAL, LLC, NOBIS REHABILITATION PARTNERS, LLC, INDIANAPOLIS REHABILITATION HOSPITAL, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-spc-capital-inc-2025-07-28</summary>
   </entry>
 </feed>
