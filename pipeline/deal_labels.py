@@ -1053,6 +1053,17 @@ _ROLE_RE = re.compile(r"\b(?:to|as the(?: new)?) (active parent|sole member|acti
 _DBA_RE = re.compile(r"\bd/b/a ([A-Z][\w&'.-]*(?: (?!Status\b|It\b|The\b|This\b)[A-Z][\w&'.-]*)*)")
 
 
+_CO_END = re.compile(r"\b(LLC|L\.L\.C|Inc|Corp|Corporation|Company|Holdings|Partners|LP|L\.P|Trust|Exempt|REIT)\.?,?$", re.I)
+
+
+def _two_parties(name: str | None) -> bool:
+    """ "Sunny View Opco LLC and Sunny View Propco LLC" is two companies, so the
+    verb is plural; "Tetra Health and Rehab Center, LLC" is one (2026-12-15:
+    "...Company and Sabal Investment Holdings acquires" in the weekly digest)."""
+    parts = re.split(r",? and (?:the )?", name or "")
+    return len(parts) == 2 and all(_CO_END.search(p.strip()) for p in parts)
+
+
 def headline(d: dict, facilities: list[str], show_individual_names: bool = True) -> list[list[str]]:
     dt, b = d["deal_type"], d
     target = _target(d, facilities)
@@ -1116,18 +1127,18 @@ def headline(d: dict, facilities: list[str], show_individual_names: bool = True)
         # (a stock transfer can give a facility new owners of record too)
         return [[place, ""], [" — new owner per CMS: ", "muted"], [buyer, ""]]
     if buyer:
-        verb = " to acquire " if expected else " acquires "
+        verb = " to acquire " if expected else " acquire " if _two_parties(buyer) else " acquires "
         if target:
             out = [[buyer, ""], [verb, "muted"], [target, ""]]
             return out + ([[" from ", "muted"], [seller, ""]] if seller else [])
         if seller:
             # no home or count: name the state, or one sale split by state
             # reads as the same card twice (Mission / Traditions, CA and OR, 2026-12-10)
-            return ([[seller, ""], [" to sell to " if expected else " sells to ", "muted"], [buyer, ""]]
+            return ([[seller, ""], [" to sell to " if expected else " sell to " if _two_parties(seller) else " sells to ", "muted"], [buyer, ""]]
                     + ([[_in_states(d), "muted"]] if d.get("states") else []))
         return [[buyer, ""], [f" — new owner{_in_states(d)}", "muted"]]
     if seller:
-        out = [[seller, ""], [" to sell " if expected else " sells ", "muted"], [target or "facility", ""]]
+        out = [[seller, ""], [" to sell " if expected else " sell " if _two_parties(seller) else " sells ", "muted"], [target or "facility", ""]]
     else:
         out = [["Pending sale of " if expected else "Sale of ", "muted"], [place, ""]]
     disclosure = b.get("buyer_disclosure")

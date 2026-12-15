@@ -2949,3 +2949,15 @@ def test_pac_parent_rejected_for_one_company_only(monkeypatch):
     monkeypatch.setattr(P, "_key", lambda n: "".join(ch for ch in n.upper() if ch.isalnum()))
     assert P.parent_of("ST. JOSEPH HEALTH SYSTEM") is None
     assert P.parent_of("SOME HOSPITAL") == "CHS"
+
+
+def test_two_buyers_take_a_plural_verb():
+    """Weekly digest 2026-12-15: "Senior Living Transformation Company and Sabal
+    Investment Holdings acquires"; one company with "and" in its name stays singular."""
+    from pipeline.deal_labels import _two_parties
+    assert _two_parties("Senior Living Transformation Company and Sabal Investment Holdings")
+    assert _two_parties("Sunny View Opco LLC and Sunny View Propco LLC")
+    assert _two_parties("Brandon Jackson 2026 Trust – GST Exempt and the Blake Jackson 2026 Trust – GST Exempt")
+    assert not _two_parties("Tetra Health and Rehab Center, LLC")
+    assert not _two_parties("Green Palms Health and Rehab Center of Shelby Propco LLC")
+    assert not _two_parties("The Ensign Group")
