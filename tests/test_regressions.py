@@ -2973,3 +2973,11 @@ def test_trace_buyers_ignores_landlords_and_split_chains():
     assert not NOT_GROUP.search("CC LIVING HOLDING COMPANY LLC")
     assert _clear(Counter({"VI LIVING": 5})) == Counter({"VI LIVING": 5})
     assert _clear(Counter({"AVIR": 110, "PACS GROUP": 13, "ENSIGN": 60})) == Counter()
+
+
+def test_operator_names_are_companies_not_people():
+    # "Graduate Operator" (PA, 2025) read as a person, so its traced group
+    # (Marquis) never showed (2026-12-15)
+    from pipeline.ucc_category import is_person
+    assert not is_person("Graduate Operator")
+    assert is_person("JEFFREY RUBIN")
