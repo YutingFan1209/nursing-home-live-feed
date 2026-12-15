@@ -2961,3 +2961,15 @@ def test_two_buyers_take_a_plural_verb():
     assert not _two_parties("Tetra Health and Rehab Center, LLC")
     assert not _two_parties("Green Palms Health and Rehab Center of Shelby Propco LLC")
     assert not _two_parties("The Ensign Group")
+
+
+def test_trace_buyers_ignores_landlords_and_split_chains():
+    """2026-12-15: Welltower OP's other homes suggested "AVIR"; an owner spread
+    over several chains (a landlord or investor) says nothing about the group."""
+    from collections import Counter
+    from scripts.trace_buyers import LANDLORD, NOT_GROUP, _clear
+    assert LANDLORD.search("Welltower OP LLC") and LANDLORD.search("OMEGA HEALTHCARE INVESTORS")
+    assert NOT_GROUP.search("BLACKROCK INC") and NOT_GROUP.search("BRANDYWINE PROPCO 1, LLC")
+    assert not NOT_GROUP.search("CC LIVING HOLDING COMPANY LLC")
+    assert _clear(Counter({"VI LIVING": 5})) == Counter({"VI LIVING": 5})
+    assert _clear(Counter({"AVIR": 110, "PACS GROUP": 13, "ENSIGN": 60})) == Counter()
