@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-15T22:26:26.679137+00:00</updated>
+  <updated>2026-12-15T22:32:47.618573+00:00</updated>
+  <entry>
+    <id>urn:uuid:285f35fe-de08-4703-a06a-fc9341cb7916</id>
+    <title>Accela Healthcare bids for Redeemer Lafayette and 1 more from Redeemer Health (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=285f35fe-de08-4703-a06a-fc9341cb7916"/>
+    <updated>2026-12-15T22:23:55.647449+00:00</updated>
+    <summary>Facilities: Redeemer Lafayette, St. Joseph's Manor; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.inquirer.com/health/redeemer-health-bankruptcy-auction-bidders-20261215.html#:~:text=Redeemer%20Lafayette</summary>
+  </entry>
   <entry>
     <id>urn:uuid:61d9d06e-c595-4175-bfd3-83fe9d7abfb9</id>
     <title>Luzerne Post Acute LLC to acquire Edenbrook on Second Ave (PA)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=34a78e24-c33f-41a2-b2da-4bd707e323d9"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2025-06-06; Facilities: 1ST CARE PALLIATIVE AND HOSPICE SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-srs-healthcare-holding-llc-2025-06-06</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:351cadbb-b9d6-4477-98bd-43b3698c1728</id>
-    <title>CAPSTONE HOLDINGS, LLC acquires CAPSTONE HOLDINGS, LLC from VIAQUEST EQUITY LLC (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=351cadbb-b9d6-4477-98bd-43b3698c1728"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2025-01-17; Facilities: CAPSTONE HOLDINGS, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-capstone-holdings-llc-2025-01-17</summary>
   </entry>
 </feed>

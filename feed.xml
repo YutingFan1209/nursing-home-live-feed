@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-15T22:26:26.679137+00:00</updated>
+  <updated>2026-12-15T22:32:47.618573+00:00</updated>
+  <entry>
+    <id>urn:uuid:285f35fe-de08-4703-a06a-fc9341cb7916</id>
+    <title>Accela Healthcare bids for Redeemer Lafayette and 1 more from Redeemer Health (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=285f35fe-de08-4703-a06a-fc9341cb7916"/>
+    <updated>2026-12-15T22:23:55.647449+00:00</updated>
+    <summary>Facilities: Redeemer Lafayette, St. Joseph's Manor; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.inquirer.com/health/redeemer-health-bankruptcy-auction-bidders-20261215.html#:~:text=Redeemer%20Lafayette</summary>
+  </entry>
   <entry>
     <id>urn:uuid:44243912-7447-4c77-b820-7a0865adaedc</id>
     <title>OVERLAND PARK OPCO 1 LLC acquires Pegasus Landing Of Overland Park from PSL OVERLAND PARK TENANT LLC (KS)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77afd752-4953-4ba7-aa34-195298d3c9e2"/>
     <updated>2026-12-10T14:11:14.330523+00:00</updated>
     <summary>Effective 2026-12-01; Facilities: Aventura at Pembrooke, Milestone Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6841655&amp;IPA_PUBLIC=y#:~:text=Aventura%20at%20Pembrooke</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:11a7ca80-5259-4e3a-8d33-ebe704e8fc4d</id>
-    <title>Fern Hill Post Acute LLC to acquire Aventura at Creekside (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11a7ca80-5259-4e3a-8d33-ebe704e8fc4d"/>
-    <updated>2026-12-10T14:11:05.726506+00:00</updated>
-    <summary>Effective 2026-12-01; Facilities: Aventura at Creekside, Fern Hill Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6838791&amp;IPA_PUBLIC=y#:~:text=Aventura%20at%20Creekside</summary>
   </entry>
 </feed>
