@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
-  <updated>2026-12-15T19:58:10.741908+00:00</updated>
+  <updated>2026-12-15T22:26:26.679137+00:00</updated>
   <entry>
     <id>urn:uuid:28b84f44-2375-4a2d-9ae7-e6d1d8267208</id>
     <title>LAKEVIEW HOSPICE CARE, INC. — UCC-1 financing (CA)</title>
@@ -41,18 +41,18 @@
     <summary>Effective 2026-06-03; Facilities: D&amp;A HOME HEALTH SERVICES; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559688-2026-06-03</summary>
   </entry>
   <entry>
-    <id>urn:uuid:a3ecff75-785e-4782-835d-5fca2f3d8226</id>
-    <title>Sale of SEVENTH OCEAN HOME HEALTH, INC to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a3ecff75-785e-4782-835d-5fca2f3d8226"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-06-01; Facilities: SEVENTH OCEAN HOME HEALTH, INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757034-2026-06-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:cd0facbf-f25b-47a6-90bf-3b6528983084</id>
     <title>Sale of AME HOME HEALTH CARE INC to an individual owner (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=cd0facbf-f25b-47a6-90bf-3b6528983084"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-06-01; Facilities: AME HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757370-2026-06-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a3ecff75-785e-4782-835d-5fca2f3d8226</id>
+    <title>Sale of SEVENTH OCEAN HOME HEALTH, INC to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a3ecff75-785e-4782-835d-5fca2f3d8226"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-06-01; Facilities: SEVENTH OCEAN HOME HEALTH, INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757034-2026-06-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:3fcaf75b-5dd1-49cf-b5e0-ea2da7b02d76</id>
@@ -76,18 +76,18 @@
     <summary>Effective 2026-05-06; Facilities: ASAP HOME HEALTH CARE INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559299-2026-05-06</summary>
   </entry>
   <entry>
-    <id>urn:uuid:a8f5b7ea-7ada-4bcd-ba66-da419760a883</id>
-    <title>Sale of EGEIA HOME HEALTH, INC. to an individual owner (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a8f5b7ea-7ada-4bcd-ba66-da419760a883"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-05-01; Facilities: EGEIA HOME HEALTH, INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-059445-2026-05-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:057c8424-b6a6-424f-874d-1c7ce73ed786</id>
     <title>Control change at a facility in CA (ETHOS HOME HEALTH CARE) (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=057c8424-b6a6-424f-874d-1c7ce73ed786"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-05-01; Facilities: ETHOS HOME HEALTH CARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#control-ethos-home-health-care-2026-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a8f5b7ea-7ada-4bcd-ba66-da419760a883</id>
+    <title>Sale of EGEIA HOME HEALTH, INC. to an individual owner (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a8f5b7ea-7ada-4bcd-ba66-da419760a883"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-05-01; Facilities: EGEIA HOME HEALTH, INC.; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-059445-2026-05-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:324739e8-0383-4bc5-92d2-0c1c42d3a210</id>
@@ -188,18 +188,18 @@
     <summary>Effective 2026-02-13; Facilities: INFINITY HEALTHCARE SOLUTIONS INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-053196-2026-02-13</summary>
   </entry>
   <entry>
-    <id>urn:uuid:11f660bd-1920-43b3-928a-d6e6ae2cb6e5</id>
-    <title>DG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016; DH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; JH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; NG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016 sells ALTRUITY HOME HEALTH &amp; HOSPICE, LLC to 2 individual owners (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11f660bd-1920-43b3-928a-d6e6ae2cb6e5"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-02-01; Facilities: ALTRUITY HOME HEALTH &amp; HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559487-2026-02-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:36e86d79-7e92-4f0b-a3eb-c703e4ba4111</id>
     <title>Sale of FIRSTMED HOME HEALTH to 2 individual owners (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36e86d79-7e92-4f0b-a3eb-c703e4ba4111"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-02-01; Facilities: FIRSTMED HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757232-2026-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:11f660bd-1920-43b3-928a-d6e6ae2cb6e5</id>
+    <title>DG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016; DH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; JH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; NG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016 sells ALTRUITY HOME HEALTH &amp; HOSPICE, LLC to 2 individual owners (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11f660bd-1920-43b3-928a-d6e6ae2cb6e5"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: ALTRUITY HOME HEALTH &amp; HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559487-2026-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:b2295678-e635-4cf1-b9de-853d5a77e89a</id>

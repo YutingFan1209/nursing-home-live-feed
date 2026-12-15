@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=KS"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/KS.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/KS</id>
-  <updated>2026-12-15T19:58:10.741908+00:00</updated>
+  <updated>2026-12-15T22:26:26.679137+00:00</updated>
+  <entry>
+    <id>urn:uuid:44243912-7447-4c77-b820-7a0865adaedc</id>
+    <title>OVERLAND PARK OPCO 1 LLC acquires Pegasus Landing Of Overland Park from PSL OVERLAND PARK TENANT LLC (KS)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=44243912-7447-4c77-b820-7a0865adaedc"/>
+    <updated>2026-12-15T22:23:33.063157+00:00</updated>
+    <summary>Facilities: Pegasus Landing Of Overland Park; Source: Kansas KDADS Assisted Living Directory; Source link: https://kdads.ks.gov/licensing-policy/adult-care-home-directory#alf-licensee-N046048-overland-park-opco-1</summary>
+  </entry>
   <entry>
     <id>urn:uuid:3bb08d3d-b9be-4374-aa79-d000aaf44fc7</id>
     <title>NAUTIC PARTNERS IX, LP acquires VITALCARING GROUP from TRADITIONS HEALTH, LLC (KS)</title>
