@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=CA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/CA</id>
-  <updated>2026-12-15T15:49:23.119277+00:00</updated>
+  <updated>2026-12-15T15:57:52.555814+00:00</updated>
   <entry>
     <id>urn:uuid:28b84f44-2375-4a2d-9ae7-e6d1d8267208</id>
     <title>LAKEVIEW HOSPICE CARE, INC. — UCC-1 financing (CA)</title>
@@ -188,18 +188,18 @@
     <summary>Effective 2026-02-13; Facilities: INFINITY HEALTHCARE SOLUTIONS INC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-053196-2026-02-13</summary>
   </entry>
   <entry>
-    <id>urn:uuid:36e86d79-7e92-4f0b-a3eb-c703e4ba4111</id>
-    <title>Sale of FIRSTMED HOME HEALTH to 2 individual owners (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36e86d79-7e92-4f0b-a3eb-c703e4ba4111"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Effective 2026-02-01; Facilities: FIRSTMED HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757232-2026-02-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:11f660bd-1920-43b3-928a-d6e6ae2cb6e5</id>
     <title>DG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016; DH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; JH 2016 HOLDINGS TRUST DATED NOVEMBER 28, 2016; NG 2016 HOLDINGS TRUST DATED SEPTEMBER 14, 2016 sells ALTRUITY HOME HEALTH &amp; HOSPICE, LLC to 2 individual owners (CA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=11f660bd-1920-43b3-928a-d6e6ae2cb6e5"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Effective 2026-02-01; Facilities: ALTRUITY HOME HEALTH &amp; HOSPICE, LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-559487-2026-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:36e86d79-7e92-4f0b-a3eb-c703e4ba4111</id>
+    <title>Sale of FIRSTMED HOME HEALTH to 2 individual owners (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=36e86d79-7e92-4f0b-a3eb-c703e4ba4111"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: FIRSTMED HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#individuals-757232-2026-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:b2295678-e635-4cf1-b9de-853d5a77e89a</id>

@@ -4,10 +4,10 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=GA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/GA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/GA</id>
-  <updated>2026-12-15T15:49:23.119277+00:00</updated>
+  <updated>2026-12-15T15:57:52.555814+00:00</updated>
   <entry>
     <id>urn:uuid:4efb924c-cf07-45d6-a449-674866b49e70</id>
-    <title>Senior Living Transformation Company and Sabal Investment Holdings acquires Orchard at Brookhaven and 1 more from Inspired Healthcare Capital (GA)</title>
+    <title>Senior Living Transformation Company and Sabal Investment Holdings acquire Orchard at Brookhaven and 1 more from Inspired Healthcare Capital (GA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4efb924c-cf07-45d6-a449-674866b49e70"/>
     <updated>2026-12-12T15:12:35.648793+00:00</updated>
     <summary>Facilities: Orchard at Brookhaven, Orchard at Athens; $60.20M; Source: Google Alerts (Gmail); Source link: https://metroatlantaceo.com/news/2026/12/senior-living-transformation-company-and-sabal-investment-holdings-acquire-two-orchard-communities-georgia-602m/#:~:text=Orchard%20at%20Brookhaven</summary>
@@ -181,18 +181,18 @@
     <summary>Facilities: ARCUTRUS HOSPICE &amp; PALLIATIVE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-ahs-ga-operations-llc-2025-04-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:300f39a6-5019-4a04-ae11-36503e4a6332</id>
-    <title>PROHEALTH HOME HEALTH &amp; HOSPICE, LLC acquires a facility in GA from ULTRA CARE HOSPICE LLC (GA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=300f39a6-5019-4a04-ae11-36503e4a6332"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: PROHEALTH HOSPICE-GEORGIA LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-prohealth-home-health-hospice-llc-2024-10-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:b46b4b8a-16ef-4401-becc-64e9121906ac</id>
     <title>BLUE SUMMIT HOSPICE AND PALLIATIVE CARE, INC acquires a facility in GA from THE AGING GROUP LLC (GA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b46b4b8a-16ef-4401-becc-64e9121906ac"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: BLUE SUMMIT HOSPICE AND PALLIATIVE CARE, INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-blue-summit-hospice-and-palliative-care-inc-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:300f39a6-5019-4a04-ae11-36503e4a6332</id>
+    <title>PROHEALTH HOME HEALTH &amp; HOSPICE, LLC acquires a facility in GA from ULTRA CARE HOSPICE LLC (GA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=300f39a6-5019-4a04-ae11-36503e4a6332"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: PROHEALTH HOSPICE-GEORGIA LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-prohealth-home-health-hospice-llc-2024-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:07a879ba-cffa-4812-beaf-bb6e491dfd5a</id>
@@ -353,6 +353,6 @@
     <title>LTC Properties acquires 3 facilities in GA (GA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b318f2c4-2cec-4e83-88d1-c16a5b2eb1d9"/>
     <updated>2026-11-04T14:59:18.060466+00:00</updated>
-    <summary>$108.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
+    <summary>Effective 2026-01-01; $108.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122029/ltc-ex99d2.htm#:~:text=LTC%20Properties</summary>
   </entry>
 </feed>
