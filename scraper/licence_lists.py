@@ -1338,12 +1338,21 @@ def hospice_record_url(state: str, row: dict) -> str:
     return f"{HOSPICE_LISTS[state]['page_url']}-licensee-{row['key']}-{key}"
 
 
-def detect_hospice_changes(state: str, rows: list[dict], previous: dict, is_known) -> tuple[list[dict], list[dict]]:
+def same_licence_date(row_date, stored_date) -> bool:
+    """A new name on a licence whose date didn't move is the list renaming
+    the licensee, not a sale (FL home health 2026-12-17: NAVEN HEALTH INC <->
+    SPNN HOLDINGS, LLC; FL AL Rivertown Senior Care, 'since 2014')."""
+    return row_date is not None and stored_date is not None and row_date == stored_date
+
+
+def detect_hospice_changes(state: str, rows: list[dict], previous: dict, is_known,
+                           prev_dates: dict | None = None) -> tuple[list[dict], list[dict]]:
     """-> (changed rows with "seller", snapshot rows). No previous = baseline."""
     changes, snapshot = [], []
     for row in rows:
         prev = previous.get(row["key"])
-        if (prev is not None and not any(same_entity(n, prev) for n in [row["licensee"], *row.get("also", [])])
+        if (prev is not None and not same_licence_date(row.get("since"), (prev_dates or {}).get(row["key"]))
+                and not any(same_entity(n, prev) for n in [row["licensee"], *row.get("also", [])])
                 and not is_known(hospice_record_url(state, row))):
             changes.append({**row, "seller": prev})
             continue  # snapshot moves on once the record is stored
@@ -1397,9 +1406,10 @@ def hospice_list_deals(state: str, conn, is_known, text: str | None = None, enro
         health.source_failed(f"{state} hospice licence list", f"only {len(rows)} hospices (layout change?)")
         return []
     with conn.cursor() as cur:
-        cur.execute("SELECT ccn, licensee FROM licence_list_snapshot WHERE state = %s", (cfg["key"],))
-        previous = dict(cur.fetchall())
-    changes, snapshot = detect_hospice_changes(state, rows, previous, is_known)
+        cur.execute("SELECT ccn, licensee, licence_date FROM licence_list_snapshot WHERE state = %s", (cfg["key"],))
+        stored = cur.fetchall()
+    previous, prev_dates = {c: lic for c, lic, _ in stored}, {c: d for c, _, d in stored}
+    changes, snapshot = detect_hospice_changes(state, rows, previous, is_known, prev_dates=prev_dates)
     with conn.cursor() as cur:
         for row in snapshot:
             cur.execute("""INSERT INTO licence_list_snapshot (state, ccn, licensee, licence_date, seen_at)
@@ -1642,7 +1652,7 @@ def pac_list_deals(key: str, conn, is_known, text=None) -> list[dict]:
         # SPNN HOLDINGS, LLC on 5 agencies, and CARING CONNECTIONS -> its d/b/a
         # PARX HOME CARE, all keeping their dates (2026-12-17). Real FL sales
         # carry a new date (CLJ Care 2026-11-09, Better Choice 2026-11-10)
-        renamed = (row.get("since") is not None and stored.get(row["key"], (None, None))[1] == row["since"])
+        renamed = same_licence_date(row.get("since"), stored.get(row["key"], (None, None))[1])
         if (prev is not None and not renamed
                 and not any(same_entity(n, prev) for n in [row["licensee"], *row.get("also", [])])
                 and not is_known(pac_record_url(key, row))):
@@ -1843,7 +1853,7 @@ def al_record_url(state: str, row: dict) -> str:
 
 
 def detect_al_changes(state: str, rows: list[dict], previous: dict, is_known,
-                      today: date | None = None) -> tuple[list[dict], list[dict]]:
+                      today: date | None = None, prev_dates: dict | None = None) -> tuple[list[dict], list[dict]]:
     """-> (changed rows with "seller", snapshot rows). previous: key -> owner."""
     today = today or date.today()
     seed_since = today - timedelta(days=SEED_DAYS)
@@ -1854,7 +1864,9 @@ def detect_al_changes(state: str, rows: list[dict], previous: dict, is_known,
     for row in rows:
         prev = previous.get(row["key"])
         if previous:
-            changed, seller = prev is not None and not same_entity(row["licensee"], prev), prev
+            changed = (prev is not None and not same_entity(row["licensee"], prev)
+                       and not same_licence_date(row.get("licence_date"), (prev_dates or {}).get(row["key"])))
+            seller = prev
         else:
             changed = (state == "FL" and bool(row["licence_date"]) and row["licence_date"] >= seed_since
                        and 0 < row["licence_no"] <= old_numbers)
@@ -1921,9 +1933,10 @@ def al_licence_deals(state: str, conn, is_known, csv_text: str | None = None,
         health.source_failed(f"{state} AL licence list", f"only {len(rows)} homes (layout change?)")
         return []
     with conn.cursor() as cur:
-        cur.execute("SELECT ccn, licensee FROM licence_list_snapshot WHERE state = %s", (cfg["key"],))
-        previous = dict(cur.fetchall())
-    changes, snapshot = detect_al_changes(state, rows, previous, is_known)
+        cur.execute("SELECT ccn, licensee, licence_date FROM licence_list_snapshot WHERE state = %s", (cfg["key"],))
+        stored = cur.fetchall()
+    previous, prev_dates = {c: lic for c, lic, _ in stored}, {c: d for c, _, d in stored}
+    changes, snapshot = detect_al_changes(state, rows, previous, is_known, prev_dates=prev_dates)
     if state == "TX":
         changes = _group_same_home(changes)
     if not write_snapshot:

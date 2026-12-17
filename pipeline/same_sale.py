@@ -180,7 +180,8 @@ def merge(keep: dict, drop: dict, conn) -> bool:
                     ucc_confirmed = ucc_confirmed OR %s, updated_at = NOW()
                 WHERE id = %s
             """, (drop["acquiring_entity"], drop["seller_entity"], union("operator_names"),
-                  union("facility_names"), union("states"), max(counts) if counts else None,
+                  merge_facility_names(keep["facility_names"], drop["facility_names"], max(counts) if counts else None),
+                  union("states"), max(counts) if counts else None,
                   drop["deal_value_m"], min(dates) if dates else None, drop["stage"],
                   bool(drop["ucc_confirmed"]), keep["id"]))
             cur.execute("""

@@ -2987,3 +2987,34 @@ def test_operator_names_are_companies_not_people():
     from pipeline.ucc_category import is_person
     assert not is_person("Graduate Operator")
     assert is_person("JEFFREY RUBIN")
+
+
+def test_merge_does_not_list_one_home_twice():
+    # Same-sale merges listed one home under two names (2026-12-17): AdviniaCare RI
+    # "Greenville Center" next to "Greenville Skilled Nursing and Rehabilitation",
+    # DataMEDS "1201 Wilson Avenue, Bristol" next to "1201 Wilson Ave, Bristol, PA"
+    from pipeline.dedup import merge_facility_names as m
+    three = ["Greenville Skilled Nursing and Rehabilitation", "Respiratory and Rehabilitation Center of Rhode Island",
+             "Warren Center"]
+    assert m(three, ["Greenville Center"], 3) == three
+    assert m(["1201 Wilson Ave, Bristol, PA"], ["1201 Wilson Avenue, Bristol"], 2) == ["1201 Wilson Ave, Bristol, PA"]
+    # two real homes with a shared word stay, when the card has room for both or no count
+    assert m(["Greenville Center"], ["Greenville North"], 2) == ["Greenville Center", "Greenville North"]
+    assert m(["Greenville Skilled Nursing"], ["Greenville Center"], None) == ["Greenville Center", "Greenville Skilled Nursing"]
+    assert m(["A Home"], [], 1) == ["A Home"] and m(None, None, None) == []
+    assert m(["Birmingham Nursing and Rehabilitation Center East"], ["Birmingham Nursing and Rehabilitation Ctr LLC"], 1) == \
+        ["Birmingham Nursing and Rehabilitation Center East", "Birmingham Nursing and Rehabilitation Ctr LLC"]
+
+
+def test_al_and_hospice_lists_skip_a_rename_with_the_same_date():
+    # FL AL Rivertown Senior Care: SARAH A ROPER -> RIVERTOWN SENIOR CARE, LLC "since 05/05/2014", read as a sale 2026-11-30
+    from datetime import date
+    from scraper import licence_lists as L
+    row = {"key": "1", "licensee": "RIVERTOWN SENIOR CARE, LLC", "licence_date": date(2014, 5, 5), "licence_no": 1}
+    prev = {"1": "SARAH A ROPER"}
+    assert L.detect_al_changes("FL", [row], prev, lambda u: False, prev_dates={"1": date(2014, 5, 5)})[0] == []
+    assert len(L.detect_al_changes("FL", [{**row, "licence_date": date(2026, 11, 1)}], prev, lambda u: False,
+                                   prev_dates={"1": date(2014, 5, 5)})[0]) == 1
+    h = {"key": "9", "licensee": "New Hospice LLC", "since": date(2020, 1, 1)}
+    assert L.detect_hospice_changes("FL", [h], {"9": "Old Hospice Inc"}, lambda u: False, prev_dates={"9": date(2020, 1, 1)})[0] == []
+    assert len(L.detect_hospice_changes("FL", [h], {"9": "Old Hospice Inc"}, lambda u: False)[0]) == 1

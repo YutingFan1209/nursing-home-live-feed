@@ -6,6 +6,7 @@ reported by multiple sources is stored only once.
 
 import hashlib
 import logging
+import re
 from rapidfuzz import fuzz
 
 
@@ -240,6 +241,37 @@ def _merge_array_union(a: list, b: list) -> list:
     return sorted(set(a or []) | set(b or []))
 
 
+_NAME_NOISE = re.compile(r"\b(LLC|INC|THE|OF|AND|CENTER|CTR|NURSING|REHABILITATION|REHAB|HEALTHCARE|HEALTH|CARE|"
+                         r"FOR|AT|SKILLED|HOME|FACILITY|[A-Z]{2}$)\b")
+_STREET = {"AVENUE": "AVE", "STREET": "ST", "ROAD": "RD", "DRIVE": "DR", "BOULEVARD": "BLVD", "LANE": "LN"}
+
+
+def _name_tokens(name: str) -> set[str]:
+    words = re.sub(r"[^A-Z0-9 ]", " ", (name or "").upper()).split()
+    return set(_NAME_NOISE.sub(" ", " ".join(_STREET.get(w, w) for w in words)).split())
+
+
+def merge_facility_names(a: list, b: list, facility_count=None) -> list:
+    """Union of two cards' home names without listing one home twice: the
+    same street address (town or state may be missing), or the same name
+    words when keeping both would list more homes than the card has ("Greenville Center" next to "Greenville Skilled Nursing and
+    Rehabilitation" on a 3-home card; "1201 Wilson Avenue, Bristol" next to
+    "1201 Wilson Ave, Bristol, PA", 2026-12-17). The fuller name is kept.
+    "Greenville Center" and "Greenville North" on a 2-home card both stay."""
+    names = _merge_array_union(a, b)
+    over = facility_count is not None and len(names) > facility_count
+    keep = []
+    for n in sorted(names, key=lambda x: (-len(_name_tokens(x)), -len(x))):
+        t = _name_tokens(n)
+        # a street address may drop its town or state; a name must match word for
+        # word, since one extra word ("... Center East") can be another home
+        dup = any(t and ((n.strip()[:1].isdigit() and t <= _name_tokens(k)) or (over and t == _name_tokens(k)))
+                  for k in keep)
+        if not dup:
+            keep.append(n)
+    return sorted(keep)
+
+
 def _merge_higher_count(a, b):
     """Take the larger facility_count; missing on either side is 'no info'."""
     if a is None:
@@ -364,7 +396,8 @@ def find_and_resolve_fuzzy_duplicate(deal_id, conn, ccns=None) -> str:
         merged_facility_count = _merge_higher_count(keep["facility_count"], drop["facility_count"])
         merged_deal_value = _merge_first_non_null(keep["deal_value_m"], drop["deal_value_m"])
         merged_operator_names = _merge_array_union(keep["operator_names"], drop["operator_names"])
-        merged_facility_names = _merge_array_union(keep["facility_names"], drop["facility_names"])
+        merged_facility_names = merge_facility_names(keep["facility_names"], drop["facility_names"],
+                                                     merged_facility_count)
         merged_date = _merge_first_non_null(keep["acquisition_date"], drop["acquisition_date"])
         merged_created = min(c for c in (keep["created_at"], drop["created_at"]) if c) \
             if (keep["created_at"] or drop["created_at"]) else None
