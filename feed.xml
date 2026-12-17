@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-17T16:12:11.176154+00:00</updated>
+  <updated>2026-12-17T18:46:39.985138+00:00</updated>
+  <entry>
+    <id>urn:uuid:76316bf2-6647-4dd9-b46e-9b5fbff51a19</id>
+    <title>DataMEDS AI to acquire 1201 Wilson Ave, Bristol, PA from MD Healthcare (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76316bf2-6647-4dd9-b46e-9b5fbff51a19"/>
+    <updated>2026-12-17T15:19:26.168283+00:00</updated>
+    <summary>Facilities: 1201 Wilson Ave, Bristol, PA; $150.00M; Source: Google Alerts (Gmail); Source link: https://www.unite.ai/datameds-ai-proposes-md-healthcare-asset-acquisition-to-expand-ai-care/#:~:text=DataMEDS%20AI</summary>
+  </entry>
   <entry>
     <id>urn:uuid:1a1c71f7-276d-4ec5-bb9a-2bc05910d32d</id>
     <title>Welltower acquires a facility in PA (PA)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c069674c-00d7-4909-b791-6c91890e6252"/>
     <updated>2026-12-10T14:14:14.453011+00:00</updated>
     <summary>$1060.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/breaking-ensign-to-acquire-cantexs-38-texas-nursing-facilities-in-1-06-billion-deal/#:~:text=The%20Ensign%20Group</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:22205f60-0c12-4bd8-80ff-7a4bbac738c4</id>
-    <title>Maravida Sarasota MGT LLC acquires MARAVIDA SARASOTA MGT LLC from SENIOR LIVING PROPERTIES IV, LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=22205f60-0c12-4bd8-80ff-7a4bbac738c4"/>
-    <updated>2026-12-10T14:11:14.410254+00:00</updated>
-    <summary>Effective 2025-12-12; Facilities: MARAVIDA SARASOTA MGT LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11953679-maravida-sarasota-mgt</summary>
   </entry>
 </feed>

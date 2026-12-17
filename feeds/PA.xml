@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-17T16:12:11.176154+00:00</updated>
+  <updated>2026-12-17T18:46:39.985138+00:00</updated>
+  <entry>
+    <id>urn:uuid:76316bf2-6647-4dd9-b46e-9b5fbff51a19</id>
+    <title>DataMEDS AI to acquire 1201 Wilson Ave, Bristol, PA from MD Healthcare (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76316bf2-6647-4dd9-b46e-9b5fbff51a19"/>
+    <updated>2026-12-17T15:19:26.168283+00:00</updated>
+    <summary>Facilities: 1201 Wilson Ave, Bristol, PA; $150.00M; Source: Google Alerts (Gmail); Source link: https://www.unite.ai/datameds-ai-proposes-md-healthcare-asset-acquisition-to-expand-ai-care/#:~:text=DataMEDS%20AI</summary>
+  </entry>
   <entry>
     <id>urn:uuid:1a1c71f7-276d-4ec5-bb9a-2bc05910d32d</id>
     <title>Welltower acquires a facility in PA (PA)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c805c9a-f2b1-410d-bbe1-655a4b50e19e"/>
     <updated>2026-12-01T16:05:35.567555+00:00</updated>
     <summary>Effective 2017-07-01; Facilities: UPMC CARLISLE; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-39T058-2017-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
-    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
   </entry>
 </feed>
