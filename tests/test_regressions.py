@@ -3032,3 +3032,30 @@ def test_old_state_filing_does_not_join_a_new_story_by_storage_date():
               "ccns": ["415087"], "created_at": "2026-11-25", "published_at": "2023-11-08"}
     assert same_deal(story, filing) is None
     assert same_deal(story, {**filing, "published_at": "2026-11-01"}) == "news and state filing name the same home"
+
+
+def test_suggest_ccn_links_checks():
+    """2026-12-17: scripts/suggest_ccn_links.py, the three checks used to hand-link 35 cards."""
+    import importlib.util
+    from datetime import date
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location("scl", Path(__file__).resolve().parent.parent / "scripts" / "suggest_ccn_links.py")
+    scl = importlib.util.module_from_spec(spec); spec.loader.exec_module(scl)
+    homes = [("335130", "CareRite Center for Rehab", "QUEENS OPCO LLC", "157-15 19th Ave", "Whitestone", "NY", 120, None),
+             ("335999", "CareRite Center for Rehab", "OTHER LLC", "9 Main St", "Albany", "NY", 80, None)]
+    card = {"states": ["NY"], "facility_names": ["CareRite Center"]}
+    # name + the street number in the text picks the right home of two
+    assert scl.name_check(card, "the home at 157-15 19th Ave in Queens", homes) == [
+        ("335130", scl.name_check(card, "the home at 157-15 19th Ave in Queens", homes)[0][1])]
+    # name alone, nothing in the text to back it: no suggestion
+    assert scl.name_check(card, "a home in New York", homes) == []
+    idx = {"CA": {"CAMBRIDGE SIERRA HOLDINGS LLC": ("555435", "The Canyons Post-Acute", "Colton")}}
+    assert scl.legal_check({"states": ["CA"]}, "Cambridge Sierra Holdings, LLC operates the home", idx)[0][0] == "555435"
+    rows = [("676229", "THE ENSIGN GROUP INC", date(2026, 5, 1), "Trucare", "Columbus", "TX"),
+            ("676257", "THE ENSIGN GROUP INC", date(2026, 5, 1), "Trucare", "Palestine", "TX")]
+    c = {"buyer": "The Ensign Group", "deal_type": "ownership_change", "states": ["TX"], "acquisition_date": "2026-05-01"}
+    assert {h[0] for h in scl.owner_check({**c, "facility_count": 17}, rows)} == {"676229", "676257"}
+    # more CMS homes than the card counts: not this deal's homes
+    assert scl.owner_check({**c, "facility_count": 1}, rows) == []
+    # a refinancing has no new owner to look for
+    assert scl.owner_check({**c, "deal_type": "refinancing", "facility_count": 17}, rows) == []
