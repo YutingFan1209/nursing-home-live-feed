@@ -3097,3 +3097,21 @@ def test_bankruptcy_capture_gap_is_flagged(tmp_path):
     f.write_text(json.dumps({"at": "2026-12-17T19:00:00+00:00", "courts_failed": {}}))
     assert check_bankruptcy_capture(f, now=datetime(2026, 12, 18, 20, tzinfo=timezone.utc)) == []
     assert "2 days ago" in check_bankruptcy_capture(f, now=datetime(2026, 12, 19, 20, tzinfo=timezone.utc))[0]
+
+
+def test_bankruptcy_match_scope_and_watch_list():
+    """2026-12-17: a Chapter 11 debtor is in scope by exact known name (CMS legal
+    name/owner, card buyer/seller) or a care word; 'health'/'medical' alone isn't."""
+    from pipeline.bankruptcy_match import in_scope, watch_list
+    from pipeline.cms_confirm import entity_key
+    names = {entity_key("Transitions Healthcare, LLC"): {"ccns": {"395585"}, "why": {"CMS owner of 1 nursing home(s)"}}}
+    assert in_scope("TRANSITIONS HEALTHCARE LLC", names)["ccns"] == ["395585"]
+    assert in_scope("Global Home Hospice Service, Incorporated", names)["why"] == ["care word in name"]
+    assert in_scope("Platinum Healthcare Physical Medicine, PLLC", names) is None
+    assert in_scope("White Wilson Medical Center PA", names) is None
+    rows = watch_list([
+        {"court": "flsb", "case": "26-1", "debtor": "Transitions Healthcare, LLC", "link": "x", "event": "Voluntary Petition (Chapter 11)", "published": "2026-12-16"},
+        {"court": "flsb", "case": "26-1", "debtor": "Transitions Healthcare, LLC", "link": "x", "event": "Sell", "published": "2026-12-17"},
+        {"court": "deb", "case": "26-2", "debtor": "Some Retailer LLC", "link": "y", "event": "Sell", "published": "2026-12-17"},
+    ], names)
+    assert [(r["case"], r["petition"], r["sale"]) for r in rows] == [("26-1", True, True)]
