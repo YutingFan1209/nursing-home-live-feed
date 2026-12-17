@@ -1631,12 +1631,20 @@ def pac_list_deals(key: str, conn, is_known, text=None) -> list[dict]:
         health.source_failed(cfg["source_name"], f"only {len(rows)} rows (layout change?)")
         return []
     with conn.cursor() as cur:
-        cur.execute("SELECT ccn, licensee FROM licence_list_snapshot WHERE state = %s", (key,))
-        previous = dict(cur.fetchall())
+        cur.execute("SELECT ccn, licensee, licence_date FROM licence_list_snapshot WHERE state = %s", (key,))
+        stored = {c: (lic, d) for c, lic, d in cur.fetchall()}
+    previous = {c: lic for c, (lic, _) in stored.items()}
     changes, snapshot = [], []
     for row in rows:
         prev = previous.get(row["key"])
-        if (prev is not None and not any(same_entity(n, prev) for n in [row["licensee"], *row.get("also", [])])
+        # Same licence date, other name: the list renamed the licensee, nobody
+        # bought it. FL's list flipped NAVEN HEALTH INC <-> its holding company
+        # SPNN HOLDINGS, LLC on 5 agencies, and CARING CONNECTIONS -> its d/b/a
+        # PARX HOME CARE, all keeping their dates (2026-12-17). Real FL sales
+        # carry a new date (CLJ Care 2026-11-09, Better Choice 2026-11-10)
+        renamed = (row.get("since") is not None and stored.get(row["key"], (None, None))[1] == row["since"])
+        if (prev is not None and not renamed
+                and not any(same_entity(n, prev) for n in [row["licensee"], *row.get("also", [])])
                 and not is_known(pac_record_url(key, row))):
             changes.append({**row, "seller": prev})
             continue  # snapshot moves on once the record is stored

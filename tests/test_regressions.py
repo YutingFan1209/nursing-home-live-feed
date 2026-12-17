@@ -2571,18 +2571,21 @@ def test_headline_names_state_when_no_home_or_count():
 
 
 def test_fl_pac_list_reports_owner_change_after_baseline():
-    # Florida home health / outpatient rehab lists (2026-12-10): baseline first, then a new owner on a licence is a card
+    # Florida home health / outpatient rehab lists (2026-12-10): baseline first, then a new owner on a licence is a card.
+    # A new name with the same Owner Since date is the list renaming the licensee, not a sale (2026-12-17:
+    # NAVEN HEALTH INC <-> SPNN HOLDINGS, LLC flipped on 5 agencies, dates unchanged)
+    from datetime import date
     from scraper import licence_lists as L
     head = "Name,Facility Type,License Number,Closed Date,Street City,Street Address,Owner,Owner Since\n"
-    row = "Sunny HHA,Home Health Agency,299990001,,Tampa,1 Main St,{},6/1/2026 12:00:00 AM\n"
+    row = "Sunny HHA,Home Health Agency,299990001,,Tampa,1 Main St,{},{} 12:00:00 AM\n"
 
     class Cur:
         def __init__(s, store): s.store = store
         def __enter__(s): return s
         def __exit__(s, *a): pass
         def execute(s, q, args=None):
-            if q.startswith("SELECT"): s.rows = list(s.store.items())
-            else: s.store[args[1]] = args[2]
+            if q.startswith("SELECT"): s.rows = [(k, lic, d) for k, (lic, d) in s.store.items()]
+            else: s.store[args[1]] = (args[2], args[3])
         def fetchall(s): return s.rows
 
     class Conn:
@@ -2593,9 +2596,12 @@ def test_fl_pac_list_reports_owner_change_after_baseline():
     L.PAC_LISTS["FL_HHA"]["min_rows"], keep = 1, L.PAC_LISTS["FL_HHA"]["min_rows"]
     try:
         c = Conn()
-        assert L.pac_list_deals("FL_HHA", c, lambda u: False, text=head + row.format("Old Owner LLC")) == []
-        cards = L.pac_list_deals("FL_HHA", c, lambda u: False, text=head + row.format("New Owner Inc"))
-        assert len(cards) == 1 and cards[0]["seller_entity"] == "Old Owner LLC"
+        assert L.pac_list_deals("FL_HHA", c, lambda u: False, text=head + row.format("Old Owner LLC", "6/1/2024")) == []
+        # renamed on the list, same date: no card, and the snapshot takes the new name
+        assert L.pac_list_deals("FL_HHA", c, lambda u: False, text=head + row.format("Old Owner Holdings Inc", "6/1/2024")) == []
+        assert c.store["299990001"] == ("Old Owner Holdings Inc", date(2024, 6, 1))
+        cards = L.pac_list_deals("FL_HHA", c, lambda u: False, text=head + row.format("New Owner Inc", "6/1/2026"))
+        assert len(cards) == 1 and cards[0]["seller_entity"] == "Old Owner Holdings Inc"
         assert cards[0]["extraction_model"] == "con_home_health_licence"
         assert cards[0]["title"].startswith("[FL home health licence] ")
     finally:
@@ -2679,8 +2685,8 @@ def test_ca_ny_wi_pac_lists_parse_and_report_changes():
         def __enter__(s): return s
         def __exit__(s, *a): pass
         def execute(s, q, args=None):
-            if q.startswith("SELECT"): s.rows = list(s.store.items())
-            else: s.store[args[1]] = args[2]
+            if q.startswith("SELECT"): s.rows = [(k, lic, d) for k, (lic, d) in s.store.items()]
+            else: s.store[args[1]] = (args[2], args[3])
         def fetchall(s): return s.rows
 
     class Conn:
