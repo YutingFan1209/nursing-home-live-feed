@@ -135,6 +135,14 @@ def main() -> None:
                 sys.exit("\nStopped: predeploy check failed. Nothing was deployed.")
     if prior:
         print(f"  {len(prior)} card(s) still held from earlier deploys: python -m evals.holds")
+    # Bankruptcy court cards (2026-12-17) need the frontend that knows their
+    # label and PACER link; the bundle ships separately (README Deployment)
+    if any(d.get("source_type") == "court" for d in json.loads(deals.read_text())["deals"]):
+        js = [f for f in git("ls-tree", "--name-only", "gh-pages", "assets/").splitlines() if f.endswith(".js")]
+        if not any("Bankruptcy court" in git("show", f"gh-pages:{f}") for f in js):
+            sys.exit("\nStopped: a bankruptcy court card is ready but the live site's bundle predates the "
+                     "'Bankruptcy court' label. Deploy the new frontend bundle first (README, Deployment). "
+                     "Nothing was deployed.")
     from pipeline.pac_parents import undecided
     if n := len(undecided(export["deals"])):
         print(f"  {n} hospice / home health / rehab parent(s) to decide on: python -m pipeline.pac_parents review")

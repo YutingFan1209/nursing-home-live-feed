@@ -28,6 +28,7 @@
   --source-ucc: #6B4E9B;
   --source-edgar: #2F5D9E;
   --source-rss: #B9722A;
+  --source-court: #8A3B4F;
 
   /* Status text (src/derive.js STATUS_COLOR) */
   --status-confirmed: #14543F;

@@ -35,7 +35,7 @@ JUDGED = OUT / "judged_new.jsonl"
 HOLDS = OUT / "holds.json"
 RELEASED = OUT / "released.jsonl"
 SHIP = {"right", "minor"}
-APPROVE_SOURCES = {"rss", "edgar"}   # a person approves every one of these
+APPROVE_SOURCES = {"rss", "edgar", "court"}   # a person approves every one of these (court: 2026-12-17)
 
 
 def needs_approval(c: dict) -> bool:

@@ -726,7 +726,7 @@ def main():
             else:
                 for k in ("ucc_detail_url", "ucc_debtor", "ucc_filing_type", "ucc_collateral", "ucc_collateral_source"):
                     deal.pop(k, None)
-                deal["deal_type"] = "ownership_change" if deal["source_type"] in ("chow", "con") else _news_deal_type(deal)
+                deal["deal_type"] = "ownership_change" if deal["source_type"] in ("chow", "con", "court") else _news_deal_type(deal)
             deals.append(deal)
 
         # Mississippi's record key is its old report index, gone since MSDH's

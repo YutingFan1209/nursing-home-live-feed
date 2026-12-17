@@ -589,6 +589,25 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
             deal["source_id"] = con_pa_source_id
             new_articles.append(deal)
 
+        # Bankruptcy court RSS: Chapter 11 entries saved daily by launchd
+        # (scripts/bankruptcy_capture.py). A sale filing of a debtor we know
+        # (CMS legal name/owner, card party, care word) becomes a held card
+        # (pipeline/bankruptcy_match.py); petitions stay on the watch list.
+        try:
+            from pipeline import bankruptcy_match as bk
+            court_source_id = _ensure_source(
+                type("S", (), {"name": bk.SOURCE_NAME, "url": bk.SOURCE_URL, "source_type": "court"})(), conn)
+            with conn.cursor() as cur:
+                cases = bk.watch_list(bk.load_entries(), bk.known_names(cur))
+                for art in bk.sale_cards(cases, cur, lambda url: _article_exists(url, conn)):
+                    art["source_id"] = court_source_id
+                    new_articles.append(art)
+            logger.info(f"Bankruptcy courts: {len(cases)} in-scope cases, "
+                        f"{sum(c['sale'] for c in cases)} with a sale filing")
+        except Exception as e:
+            logger.error(f"Bankruptcy court step failed: {e}")
+            health.source_failed("Bankruptcy court RSS", str(e))
+
         # Philadelphia's own notices of nursing home ownership changes,
         # filed with the city before the transfer (scraper/con_phl.py)
         con_phl_source_id = _ensure_source(
@@ -1435,6 +1454,10 @@ def _con_confirming_matches(deal_id, matches: list[dict], conn) -> list[dict]:
 def _run_cms_matching(deal: dict, deal_id, conn):
     if deal.get("ccn") or deal.get("ccns"):
         matches = _build_known_ccn_match(deal, conn)
+    elif deal.get("extraction_model") == "court_rss":
+        # a big owner's bankruptcy (Genesis: 180 homes) doesn't say which
+        # homes are sold; name matching would link them all
+        matches = []
     else:
         matches = match_deal(deal, conn)
         if deal.get("extraction_model") == "ucc_filing":

@@ -3115,3 +3115,33 @@ def test_bankruptcy_match_scope_and_watch_list():
         {"court": "deb", "case": "26-2", "debtor": "Some Retailer LLC", "link": "y", "event": "Sell", "published": "2026-12-17"},
     ], names)
     assert [(r["case"], r["petition"], r["sale"]) for r in rows] == [("26-1", True, True)]
+
+
+def test_bankruptcy_sale_cards_and_status():
+    """2026-12-17: only sale filings make cards (held, expected); a big owner's
+    case links no homes; the debtor is the seller."""
+    from datetime import date
+    from pipeline.bankruptcy_match import sale_cards
+    from pipeline.deal_labels import status
+
+    class Cur:
+        def execute(self, sql, args=None): self.args = args
+        def fetchall(self): return [("PA",)]
+    base = {"court": "flsb", "link": "https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?1", "petition": True}
+    cases = [
+        {**base, "case": "26-1", "debtor": "Transitions Healthcare, LLC", "sale": True,
+         "scope": {"ccns": ["395585", "395692"], "why": ["CMS owner of 2 nursing home(s)"]},
+         "events": ["2026-12-16 Voluntary Petition (Chapter 11)", "2026-12-17 Motion to Sell"]},
+        {**base, "case": "26-2", "debtor": "Genesis Healthcare, Inc.", "sale": True, "link": "https://x/2",
+         "scope": {"ccns": [str(i) for i in range(180)], "why": ["CMS owner of 180 nursing home(s)"]},
+         "events": ["2026-12-17 Notice, Sale"]},
+        {**base, "case": "26-3", "debtor": "Oakview Nursing LLC", "sale": False, "link": "https://x/3",
+         "scope": {"ccns": [], "why": ["care word in name"]}, "events": ["2026-12-17 Voluntary Petition (Chapter 11)"]},
+    ]
+    cards = sale_cards(cases, Cur(), lambda url: False)
+    assert [c["seller_entity"] for c in cards] == ["Transitions Healthcare, LLC", "Genesis Healthcare, Inc."]
+    assert (cards[0]["ccns"], cards[0]["states"], cards[0]["source_type"]) == (["395585", "395692"], ["PA"], "court")
+    assert (cards[1]["ccns"], cards[1]["states"], cards[1]["facility_count"]) == ([], ["FL"], None)
+    assert sale_cards(cases, Cur(), lambda url: True) == []
+    s = status({"source_type": "court", "deal_type": "ownership_change"}, None, today=date(2026, 12, 17))
+    assert s["status"] == "expected" and "court's approval" in s["status_detail"]

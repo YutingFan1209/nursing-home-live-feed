@@ -5,7 +5,7 @@
 
 // Short source labels and their dot colors (always shown with the label)
 export const SOURCE_LABEL = {
-  chow: "CMS", con: "State CON", ucc: "State UCC-1", edgar: "SEC EDGAR", rss: "News",
+  chow: "CMS", con: "State CON", ucc: "State UCC-1", edgar: "SEC EDGAR", rss: "News", court: "Bankruptcy court",
 };
 // CSS variables from src/tokens.css
 // State licence lists (scraper/licence_lists.py): a new licensee appeared on
@@ -18,6 +18,7 @@ export const sourceLabel = (d) => isLicenceList(d) ? "State licence list" : (SOU
 
 export const SOURCE_COLOR = {
   chow: "var(--source-chow)", con: "var(--source-con)", ucc: "var(--source-ucc)", edgar: "var(--source-edgar)", rss: "var(--source-rss)",
+  court: "var(--source-court)",
 };
 
 // Text colors on white, all 4.5:1 or better
@@ -59,6 +60,7 @@ function sourceDate(d) {
       if (isLicenceList(d)) return { role: "Seen on list", date: published || day(d.found_date) };
       return { role: d.source_name?.startsWith("Hawaii") ? "Decision posted" : "Filed", date: published };
     case "edgar":
+    case "court":
       return { role: "Filed", date: published };
     default:
       if (["expected", "unconfirmed"].includes(d.status) && d.acquisition_date) {
@@ -106,6 +108,7 @@ export function statusMeaning(d) {
       : "CMS ownership data shows a new owner at the facility within 6 months of this record.";
   }
   if (s === "expected") {
+    if (d.source_type === "court") return "A sale was filed in a bankruptcy case. It needs the court's approval and may go to auction; it is not a completed ownership transfer.";
     return d.source_type === "con"
       ? "Filed with the state before closing. This is not a completed ownership transfer."
       : "Reported as pending. This is not a completed ownership transfer.";
@@ -135,6 +138,7 @@ export function howCollected(d) {
   }
   if (d.source_type === "con") return `${d.source_name}, checked by this tracker`;
   if (d.source_type === "edgar") return "SEC EDGAR full-text search of 8-K filings";
+  if (d.source_type === "court") return "Federal bankruptcy courts' daily RSS feeds (Chapter 11 cases), matched to known nursing home operators and owners";
   if (/google alert/i.test(d.source_name || "")) return "Google Alerts email; extracted automatically from the article";
   return `${d.source_name || "News"} RSS feed; extracted automatically from the article`;
 }
