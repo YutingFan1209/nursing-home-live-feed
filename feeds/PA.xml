@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-17T15:30:35.126084+00:00</updated>
+  <updated>2026-12-17T15:42:28.761797+00:00</updated>
   <entry>
     <id>urn:uuid:285f35fe-de08-4703-a06a-fc9341cb7916</id>
     <title>Accela Healthcare bids for Redeemer Lafayette and 1 more from Redeemer Health (PA)</title>
@@ -265,18 +265,18 @@
     <summary>Effective 2018-08-01; Facilities: Susquehanna Home Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391513-2018-08-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c763b438-df7a-45c4-beb1-f1dc94d778f8</id>
-    <title>Sale of Lehigh Valley Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c763b438-df7a-45c4-beb1-f1dc94d778f8"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:302dd4ce-49f4-4533-80e2-8ab887267802</id>
     <title>Sale of Crozer Keystone Hospice · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=302dd4ce-49f4-4533-80e2-8ab887267802"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-05-01; Facilities: Crozer Keystone Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391567-2018-05-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c763b438-df7a-45c4-beb1-f1dc94d778f8</id>
+    <title>Sale of Lehigh Valley Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c763b438-df7a-45c4-beb1-f1dc94d778f8"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>

@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-17T15:30:35.126084+00:00</updated>
+  <updated>2026-12-17T15:42:28.761797+00:00</updated>
   <entry>
     <id>urn:uuid:c0fede4d-2726-4564-9a35-e77933e98aae</id>
     <title>Hearthstone Assisted Living Propco LLC to acquire Hearthstone Assisted Living (NC)</title>
@@ -41,13 +41,6 @@
     <summary>Facilities: Waverly Place Assisted Living &amp; Memory Care; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/14/senior-living-dealbook-nhp-completes-56-building-sale-focus-healthcare-partners-closes-850m-fund-raise/#:~:text=Waverly%20Place%20Assisted%20Living%20%26%20Memory%20Care</summary>
   </entry>
   <entry>
-    <id>urn:uuid:9700116d-e13a-4ae0-9ccd-f85c3730ea2f</id>
-    <title>KCP Advisory Group sells 3 facilities in MA (MA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9700116d-e13a-4ae0-9ccd-f85c3730ea2f"/>
-    <updated>2026-12-15T14:59:24.861401+00:00</updated>
-    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=KCP%20Advisory%20Group</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:241d2cdd-028f-4559-8200-f9cf0ea187dd</id>
     <title>Sale of Greenbriar Healthcare Center and 3 more (OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=241d2cdd-028f-4559-8200-f9cf0ea187dd"/>
@@ -55,18 +48,18 @@
     <summary>Facilities: Greenbriar Healthcare Center, Austintown Healthcare Center, Canfield Healthcare Center, Addison Healthcare Center; $78.20M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=Greenbriar%20Healthcare%20Center</summary>
   </entry>
   <entry>
+    <id>urn:uuid:9700116d-e13a-4ae0-9ccd-f85c3730ea2f</id>
+    <title>KCP Advisory Group sells 3 facilities in MA (MA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9700116d-e13a-4ae0-9ccd-f85c3730ea2f"/>
+    <updated>2026-12-15T14:59:24.861401+00:00</updated>
+    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=KCP%20Advisory%20Group</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:3ef3edbb-b7f3-481d-897c-36d51e234244</id>
     <title>MSLA Pompano Operating, LLC acquires THE PRESERVE AT PALM AIRE from CRP PRESERVE PALM AIRE, LLC (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3ef3edbb-b7f3-481d-897c-36d51e234244"/>
     <updated>2026-12-15T14:59:06.006204+00:00</updated>
     <summary>Effective 2026-08-19; Facilities: THE PRESERVE AT PALM AIRE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11911749-msla-pompano-operating</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4a28132d-8ee0-49e4-8ec2-1d3089d63252</id>
-    <title>FPPS - FLORIDA LLC acquires MEDICAL SERVICES OF NORTHWEST FLORIDA INC from MEDICAL SERVICES OF NORTHWEST FLORIDA INC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4a28132d-8ee0-49e4-8ec2-1d3089d63252"/>
-    <updated>2026-12-15T14:59:05.992083+00:00</updated>
-    <summary>Effective 1995-08-10; Facilities: MEDICAL SERVICES OF NORTHWEST FLORIDA INC; Source: Florida AHCA Home Health Agency List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#fl-hha-licensee-21831096-fpps-florida-llc</summary>
   </entry>
   <entry>
     <id>urn:uuid:9f46eb0c-528b-4585-858b-dfa5555da38d</id>
@@ -300,16 +293,9 @@
     <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
-    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
-    <updated>2026-12-10T14:38:59.688469+00:00</updated>
-    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:67071e5d-9128-4e55-bb23-6c8dc5859660</id>
-    <title>PACS Group acquires a facility in ND from Eduro Healthcare (ND)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=67071e5d-9128-4e55-bb23-6c8dc5859660"/>
+    <id>urn:uuid:c43cad46-f835-4081-a1bb-51e77b9660df</id>
+    <title>PACS Group acquires a facility in NM from Eduro Healthcare (NM)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c43cad46-f835-4081-a1bb-51e77b9660df"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
@@ -317,6 +303,13 @@
     <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
     <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dfe42b-68c5-4a9a-93d3-81879428d768"/>
+    <updated>2026-12-10T14:38:59.688469+00:00</updated>
+    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
+    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
@@ -354,5 +347,12 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=22205f60-0c12-4bd8-80ff-7a4bbac738c4"/>
     <updated>2026-12-10T14:11:14.410254+00:00</updated>
     <summary>Effective 2025-12-12; Facilities: MARAVIDA SARASOTA MGT LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11953679-maravida-sarasota-mgt</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c46bc0c2-f936-4ac5-8d09-902a80d01021</id>
+    <title>AWARD CARE AT BIG BEND LLC acquires AVIATA AT BIG BEND from MARSHALL DRIVE OPCO LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c46bc0c2-f936-4ac5-8d09-902a80d01021"/>
+    <updated>2026-12-10T14:11:14.384701+00:00</updated>
+    <summary>Effective 2026-04-16; Facilities: AVIATA AT BIG BEND; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28496</summary>
   </entry>
 </feed>
