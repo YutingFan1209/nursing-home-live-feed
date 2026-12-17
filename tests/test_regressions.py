@@ -3104,7 +3104,7 @@ def test_bankruptcy_match_scope_and_watch_list():
     name/owner, card buyer/seller) or a care word; 'health'/'medical' alone isn't."""
     from pipeline.bankruptcy_match import in_scope, watch_list
     from pipeline.cms_confirm import entity_key
-    names = {entity_key("Transitions Healthcare, LLC"): {"ccns": {"395585"}, "why": {"CMS owner of 1 nursing home(s)"}}}
+    names = {entity_key("Transitions Healthcare, LLC"): {"ccns": {"395585"}, "states": {"FL"}, "why": {"CMS owner of 1 nursing home(s)"}}}
     assert in_scope("TRANSITIONS HEALTHCARE LLC", names)["ccns"] == ["395585"]
     assert in_scope("Global Home Hospice Service, Incorporated", names)["why"] == ["care word in name"]
     assert in_scope("Platinum Healthcare Physical Medicine, PLLC", names) is None
@@ -3145,3 +3145,21 @@ def test_bankruptcy_sale_cards_and_status():
     assert sale_cards(cases, Cur(), lambda url: True) == []
     s = status({"source_type": "court", "deal_type": "ownership_change"}, None, today=date(2026, 12, 17))
     assert s["status"] == "expected" and "court's approval" in s["status_detail"]
+
+
+def test_bankruptcy_same_name_in_another_state_is_flagged_and_not_linked():
+    """2026-12-17: 'Transitions Healthcare, LLC' (S.D. Fla.) was a Clearwater
+    medical practice, not the manager of 5 PA homes with the same name."""
+    from pipeline.bankruptcy_match import in_scope, sale_cards
+    from pipeline.cms_confirm import entity_key
+    names = {entity_key("Transitions Healthcare, LLC"): {"ccns": {"395585", "395692"}, "states": {"PA"},
+                                                          "why": {"CMS manager of 2 nursing home(s)"}}}
+    scope = in_scope("Transitions Healthcare, LLC", names, "flsb")
+    assert "different company" in scope["check"]
+    assert in_scope("Transitions Healthcare, LLC", names, "pawb")["check"] is None
+    big = {entity_key("Genesis Healthcare, Inc."): {"ccns": {str(i) for i in range(180)}, "states": {"PA", "MD"}, "why": set()}}
+    assert in_scope("Genesis Healthcare, Inc.", big, "txnb")["check"] is None   # chains file anywhere
+    case = {"court": "flsb", "case": "26-26564", "debtor": "Transitions Healthcare, LLC", "link": "https://x",
+            "scope": scope, "events": ["2026-12-17 Motion to Sell"], "sale": True, "petition": False}
+    card = sale_cards([case], None, lambda u: False)[0]
+    assert card["ccns"] == [] and card["states"] == ["FL"] and "To check" in card["raw_text"]

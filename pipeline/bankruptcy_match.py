@@ -43,38 +43,67 @@ def load_entries(days: int = 30, out_dir: Path = OUT_DIR) -> list[dict]:
 
 
 def known_names(cur) -> dict[str, dict]:
-    """entity_key -> what we know about that company."""
-    names: dict[str, dict] = defaultdict(lambda: {"ccns": set(), "why": set()})
-    cur.execute("select ccn, legal_business_name from cms_facilities where legal_business_name is not null")
-    for ccn, ln in cur.fetchall():
+    """entity_key -> what we know about that company: linked CCNs, the
+    states of those homes, and why (owner vs. manager kept apart: a manager
+    isn't the seller, person's rule 12-02)."""
+    names: dict[str, dict] = defaultdict(lambda: {"ccns": set(), "states": set(), "why": set(),
+                                                  "owner": set(), "manager": set()})
+    cur.execute("select ccn, legal_business_name, provider_state from cms_facilities where legal_business_name is not null")
+    state_of = {}
+    for ccn, ln, st in cur.fetchall():
+        state_of[ccn] = st
         k = entity_key(ln)
         if len(k) >= 6:
             names[k]["ccns"].add(ccn)
+            names[k]["states"].add(st)
             names[k]["why"].add("CMS legal name of a nursing home")
-    cur.execute("""select owner_name, array_agg(distinct ccn) from cms_ownership_records
-                   where owner_type ilike 'org%' group by owner_name""")
-    for owner, ccns in cur.fetchall():
+    cur.execute("""select owner_name, owner_role not ilike '%%OWNERSHIP%%',
+                          array_agg(distinct ccn)
+                   from cms_ownership_records where owner_type ilike 'org%%' group by 1, 2""")
+    for owner, manager, ccns in cur.fetchall():
         k = entity_key(owner)
         if len(k) >= 6:
             names[k]["ccns"].update(ccns)
-            names[k]["why"].add(f"CMS owner of {len(ccns)} nursing home(s)")
-    cur.execute("""select acquiring_entity, seller_entity from deals
+            names[k]["states"].update(state_of[c] for c in ccns if state_of.get(c))
+            # anything but an ownership interest (managerial control, ADP) isn't
+            # an owner; one company under several CMS spellings counts once
+            names[k]["manager" if manager else "owner"].update(ccns)
+    cur.execute("""select acquiring_entity, seller_entity, states from deals
                    where coalesce(stage, '') <> 'dismissed' and (acquiring_entity is not null or seller_entity is not null)""")
-    for buyer, seller in cur.fetchall():
+    for buyer, seller, states in cur.fetchall():
         for n, role in ((buyer, "buyer"), (seller, "seller")):
             k = entity_key(n or "")
             if len(k) >= 6:
                 names[k]["why"].add(f"{role} on a card")
+                names[k]["states"].update(states or [])
+    for v in names.values():
+        for role in ("owner", "manager"):
+            if v[role]:
+                v["why"].add(f"CMS {role} of {len(v[role])} nursing home(s)")
     return names
 
 
-def in_scope(debtor: str, names: dict) -> dict | None:
+SMALL_OPERATOR = 20
+
+
+def in_scope(debtor: str, names: dict, court: str | None = None) -> dict | None:
+    """A known name filed in a court outside every state where it has homes
+    or cards may be a different company with the same name (Transitions
+    Healthcare, 2026-12-17: a Clearwater FL medical practice, not the PA
+    homes' manager). Big operators do file in DE, NJ, TX or NY, so the case
+    stays, marked to check."""
     k = entity_key(debtor or "")
     hit = names.get(k)
     if hit:
-        return {"ccns": sorted(hit["ccns"]), "why": sorted(hit["why"])}
+        out = {"ccns": sorted(hit["ccns"]), "why": sorted(hit["why"]), "check": None}
+        cs = court_state(court) if court else None
+        # chains with many homes file wherever they choose (Genesis: N.D. Tex.)
+        if cs and hit["states"] and cs not in hit["states"] and len(hit["ccns"]) <= SMALL_OPERATOR:
+            out["check"] = (f"filed in {cs}, but its homes/cards are in {', '.join(sorted(hit['states'])[:6])}: "
+                            "may be a different company with the same name")
+        return out
     if CARE_WORDS.search(debtor or ""):
-        return {"ccns": [], "why": ["care word in name"]}
+        return {"ccns": [], "why": ["care word in name"], "check": None}
     return None
 
 
@@ -83,7 +112,7 @@ def watch_list(entries: list[dict], names: dict) -> list[dict]:
     a sale signal."""
     cases: dict[tuple, dict] = {}
     for e in entries:
-        scope = in_scope(e["debtor"], names)
+        scope = in_scope(e["debtor"], names, e["court"])
         if not scope:
             continue
         c = cases.setdefault((e["court"], e["case"]), {
@@ -93,20 +122,6 @@ def watch_list(entries: list[dict], names: dict) -> list[dict]:
         c["petition"] |= bool(PETITION.search(e["event"]))
         c["sale"] |= is_sale_signal(e["event"]) and not PETITION.search(e["event"])
     return sorted(cases.values(), key=lambda c: (not c["sale"], not c["petition"], c["debtor"]))
-
-
-if __name__ == "__main__":
-    import psycopg2
-    from config import get_config
-    cur = psycopg2.connect(get_config().database_url).cursor()
-    rows = watch_list(load_entries(), known_names(cur))
-    print(f"{len(rows)} in-scope Chapter 11 cases in the last 30 days of saved court entries")
-    for c in rows:
-        flag = "SALE" if c["sale"] else "PETITION" if c["petition"] else "case"
-        print(f"\n[{flag}] {c['debtor']} ({c['court']} {c['case']}) — {'; '.join(c['scope']['why'])}"
-              + (f" — CCNs {', '.join(c['scope']['ccns'][:8])}" if c["scope"]["ccns"] else ""))
-        for ev in c["events"][-5:]:
-            print("    ", ev)
 
 
 # ── Cards ────────────────────────────────────────────────────────────────
@@ -135,7 +150,8 @@ def sale_cards(cases: list[dict], cur, is_known) -> list[dict]:
     for c in cases:
         if not c["sale"] or is_known(c["link"]):
             continue
-        ccns = c["scope"]["ccns"] if len(c["scope"]["ccns"]) <= MAX_LINKED_HOMES else []
+        check = c["scope"].get("check")
+        ccns = c["scope"]["ccns"] if len(c["scope"]["ccns"]) <= MAX_LINKED_HOMES and not check else []
         states = []
         if ccns:
             cur.execute("select distinct provider_state from cms_facilities where ccn = any(%s)", (ccns,))
@@ -146,6 +162,7 @@ def sale_cards(cases: list[dict], cur, is_known) -> list[dict]:
             f"Chapter 11 case {c['case']} of {c['debtor']} in the U.S. Bankruptcy Court ({c['court'].upper()}). "
             f"Sale filing(s) on the docket: {'; '.join(sale_events[-3:])}. "
             f"In scope because: {'; '.join(c['scope']['why'])}. "
+            + (f"To check: {check}. " if check else "") +
             "The court's free feed gives the filing type only; the buyer, price and homes are in the filing itself "
             "(PACER, login required) or in news coverage. A sale in bankruptcy needs the court's approval, "
             "often after an auction."
@@ -174,3 +191,18 @@ def sale_cards(cases: list[dict], cur, is_known) -> list[dict]:
             "rationale": summary,
         })
     return out
+
+
+if __name__ == "__main__":
+    import psycopg2
+    from config import get_config
+    cur = psycopg2.connect(get_config().database_url).cursor()
+    rows = watch_list(load_entries(), known_names(cur))
+    print(f"{len(rows)} in-scope Chapter 11 cases in the last 30 days of saved court entries")
+    for c in rows:
+        flag = "SALE" if c["sale"] else "PETITION" if c["petition"] else "case"
+        print(f"\n[{flag}] {c['debtor']} ({c['court']} {c['case']}) — {'; '.join(c['scope']['why'])}"
+              + (f" — CCNs {', '.join(c['scope']['ccns'][:8])}" if c["scope"]["ccns"] else "")
+              + (f"\n    CHECK: {c['scope']['check']}" if c["scope"].get("check") else ""))
+        for ev in c["events"][-5:]:
+            print("    ", ev)
