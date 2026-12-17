@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-15T22:32:47.618573+00:00</updated>
+  <updated>2026-12-17T15:30:35.126084+00:00</updated>
+  <entry>
+    <id>urn:uuid:477dcfec-a6bb-4901-bf89-ba87e5a0f64b</id>
+    <title>SS LEE I COMMUNITY HC, LLC acquires REHAB &amp; HEALTHCARE CENTER OF CAPE CORAL from FI-CAPE CORAL, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=477dcfec-a6bb-4901-bf89-ba87e5a0f64b"/>
+    <updated>2026-12-17T15:16:41.594245+00:00</updated>
+    <summary>Effective 2026-12-15; Facilities: REHAB &amp; HEALTHCARE CENTER OF CAPE CORAL; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28950</summary>
+  </entry>
   <entry>
     <id>urn:uuid:3ef3edbb-b7f3-481d-897c-36d51e234244</id>
     <title>MSLA Pompano Operating, LLC acquires THE PRESERVE AT PALM AIRE from CRP PRESERVE PALM AIRE, LLC (FL)</title>
@@ -125,18 +132,18 @@
     <summary>Effective 2026-11-25; Facilities: NEW ERA; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966320-new-era-786</summary>
   </entry>
   <entry>
-    <id>urn:uuid:055eee89-a965-4dce-a97a-94c5bd1b6ca6</id>
-    <title>PATIENTS FIRST HOME CARE LLC acquires a facility in FL from COASTAL HOME CARE, INC. (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=055eee89-a965-4dce-a97a-94c5bd1b6ca6"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: PATIENTS FIRST HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-patients-first-home-care-llc-2026-01-21</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
     <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:055eee89-a965-4dce-a97a-94c5bd1b6ca6</id>
+    <title>PATIENTS FIRST HOME CARE LLC acquires a facility in FL from COASTAL HOME CARE, INC. (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=055eee89-a965-4dce-a97a-94c5bd1b6ca6"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: PATIENTS FIRST HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-patients-first-home-care-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:00a2c27a-f250-4a06-b779-4108dbc1ea0f</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=066394af-4978-4f0f-be2a-59c8ca60a6be"/>
     <updated>2026-12-01T15:04:47.465484+00:00</updated>
     <summary>Effective 2026-03-07; Facilities: PENSA NUWIND, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-merit-gala-limited-inc-2026-03-07</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:03bea62c-6513-4919-b31e-16cf13a26d5f</id>
-    <title>SPC CAPITAL, INC. acquires SHREVEPORT REHABILITATION HOSPITAL, LLC and 2 more from M2123, LLC (FL, IN, LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03bea62c-6513-4919-b31e-16cf13a26d5f"/>
-    <updated>2026-12-01T15:04:47.465484+00:00</updated>
-    <summary>Effective 2025-07-28; Facilities: SHREVEPORT REHABILITATION HOSPITAL, LLC, NOBIS REHABILITATION PARTNERS, LLC, INDIANAPOLIS REHABILITATION HOSPITAL, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-spc-capital-inc-2025-07-28</summary>
   </entry>
 </feed>

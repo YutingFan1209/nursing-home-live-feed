@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NC"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC</id>
-  <updated>2026-12-15T22:32:47.618573+00:00</updated>
+  <updated>2026-12-17T15:30:35.126084+00:00</updated>
+  <entry>
+    <id>urn:uuid:c0fede4d-2726-4564-9a35-e77933e98aae</id>
+    <title>Hearthstone Assisted Living Propco LLC to acquire Hearthstone Assisted Living (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c0fede4d-2726-4564-9a35-e77933e98aae"/>
+    <updated>2026-12-17T15:16:46.307040+00:00</updated>
+    <summary>Effective 2026-10-16; Facilities: Hearthstone Assisted Living; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5350</summary>
+  </entry>
   <entry>
     <id>urn:uuid:da51234e-dbe0-483d-a28a-7044f59ced9f</id>
     <title>Control change at Salemtowne (LifeSpire of Virginia) (NC)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=50dda365-40ed-4354-a098-b6dd85a8d4bc"/>
     <updated>2026-09-22T15:57:26.317190+00:00</updated>
     <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345175&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:46006941-820a-4441-a63e-34e06e841124</id>
-    <title>511 WINDMILL STREET OPCO LLC acquires a facility in NC from WALNUT COVE HEALTHCARE, LLC (NC)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46006941-820a-4441-a63e-34e06e841124"/>
-    <updated>2026-09-22T15:57:26.242510+00:00</updated>
-    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345089&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
   </entry>
 </feed>

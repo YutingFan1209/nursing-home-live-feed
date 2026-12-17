@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-15T22:32:47.618573+00:00</updated>
+  <updated>2026-12-17T15:30:35.126084+00:00</updated>
+  <entry>
+    <id>urn:uuid:c0fede4d-2726-4564-9a35-e77933e98aae</id>
+    <title>Hearthstone Assisted Living Propco LLC to acquire Hearthstone Assisted Living (NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c0fede4d-2726-4564-9a35-e77933e98aae"/>
+    <updated>2026-12-17T15:16:46.307040+00:00</updated>
+    <summary>Effective 2026-10-16; Facilities: Hearthstone Assisted Living; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/index.html#:~:text=5350</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:477dcfec-a6bb-4901-bf89-ba87e5a0f64b</id>
+    <title>SS LEE I COMMUNITY HC, LLC acquires REHAB &amp; HEALTHCARE CENTER OF CAPE CORAL from FI-CAPE CORAL, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=477dcfec-a6bb-4901-bf89-ba87e5a0f64b"/>
+    <updated>2026-12-17T15:16:41.594245+00:00</updated>
+    <summary>Effective 2026-12-15; Facilities: REHAB &amp; HEALTHCARE CENTER OF CAPE CORAL; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28950</summary>
+  </entry>
   <entry>
     <id>urn:uuid:285f35fe-de08-4703-a06a-fc9341cb7916</id>
     <title>Accela Healthcare bids for Redeemer Lafayette and 1 more from Redeemer Health (PA)</title>
@@ -53,6 +67,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4a28132d-8ee0-49e4-8ec2-1d3089d63252"/>
     <updated>2026-12-15T14:59:05.992083+00:00</updated>
     <summary>Effective 1995-08-10; Facilities: MEDICAL SERVICES OF NORTHWEST FLORIDA INC; Source: Florida AHCA Home Health Agency List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#fl-hha-licensee-21831096-fpps-florida-llc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9f46eb0c-528b-4585-858b-dfa5555da38d</id>
+    <title>AdviniaCare (3) to acquire Coventry Operations RI LLC DBA Respiratory and Reh and 2 more from Coventry Operations RI LLC; Greenville Operations RI LLC; Warren Operations RI LLC (RI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9f46eb0c-528b-4585-858b-dfa5555da38d"/>
+    <updated>2026-12-15T14:59:03.006349+00:00</updated>
+    <summary>Effective 2026-12-14; Facilities: Coventry Operations RI LLC DBA Respiratory and Reh, Greenville Operations RI LLC DBA Greenville Skille, Warren Operations RI, LLC DBA Warren Center; Source: Rhode Island OHSD Change in Effective Control Applications; Source link: https://docs.google.com/spreadsheets/d/1fdRP2rh34eluTT13k8EIqjJUSnGTH2U5yGD-KwRFi-M/edit#gid=833901994&amp;range=A191</summary>
   </entry>
   <entry>
     <id>urn:uuid:28b84f44-2375-4a2d-9ae7-e6d1d8267208</id>
@@ -279,16 +300,16 @@
     <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c43cad46-f835-4081-a1bb-51e77b9660df</id>
-    <title>PACS Group acquires a facility in NM from Eduro Healthcare (NM)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c43cad46-f835-4081-a1bb-51e77b9660df"/>
+    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
+    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
-    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
+    <id>urn:uuid:67071e5d-9128-4e55-bb23-6c8dc5859660</id>
+    <title>PACS Group acquires a facility in ND from Eduro Healthcare (ND)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=67071e5d-9128-4e55-bb23-6c8dc5859660"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=22205f60-0c12-4bd8-80ff-7a4bbac738c4"/>
     <updated>2026-12-10T14:11:14.410254+00:00</updated>
     <summary>Effective 2025-12-12; Facilities: MARAVIDA SARASOTA MGT LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11953679-maravida-sarasota-mgt</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c46bc0c2-f936-4ac5-8d09-902a80d01021</id>
-    <title>AWARD CARE AT BIG BEND LLC acquires AVIATA AT BIG BEND from MARSHALL DRIVE OPCO LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c46bc0c2-f936-4ac5-8d09-902a80d01021"/>
-    <updated>2026-12-10T14:11:14.384701+00:00</updated>
-    <summary>Effective 2026-04-16; Facilities: AVIATA AT BIG BEND; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28496</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a5c0803f-aa87-404c-925a-47b786603e4a</id>
-    <title>Ridley Post Acute LLC to acquire Aventura at Prospect (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a5c0803f-aa87-404c-925a-47b786603e4a"/>
-    <updated>2026-12-10T14:11:14.359071+00:00</updated>
-    <summary>Effective 2026-12-01; Facilities: Aventura at Prospect, Ridley Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6841656&amp;IPA_PUBLIC=y#:~:text=Aventura%20at%20Prospect</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:77afd752-4953-4ba7-aa34-195298d3c9e2</id>
-    <title>Milestone Post Acute LLC to acquire Aventura at Pembrooke (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=77afd752-4953-4ba7-aa34-195298d3c9e2"/>
-    <updated>2026-12-10T14:11:14.330523+00:00</updated>
-    <summary>Effective 2026-12-01; Facilities: Aventura at Pembrooke, Milestone Post Acute LLC; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6841655&amp;IPA_PUBLIC=y#:~:text=Aventura%20at%20Pembrooke</summary>
   </entry>
 </feed>
