@@ -3059,3 +3059,41 @@ def test_suggest_ccn_links_checks():
     assert scl.owner_check({**c, "facility_count": 1}, rows) == []
     # a refinancing has no new owner to look for
     assert scl.owner_check({**c, "deal_type": "refinancing", "facility_count": 17}, rows) == []
+
+
+def test_bankruptcy_rss_parses_both_title_formats_and_keeps_chapter_11_signals(tmp_path):
+    """2026-12-17: court RSS capture. C.D. Cal. writes "8:26-bk-13858-MH Name",
+    Delaware "26-11603- Name"; only Chapter 11 bk entries are read, and only
+    health care debtors or petition/sale events are saved."""
+    from scraper import bankruptcy_rss as b
+    item = ('<item><title>{t}</title><link>https://x/DktRpt.pl?1</link><description>Type: {ty} Office: 1 '
+            'Chapter: {ch}  [{ev}] (&#x3C;a href=&#x27;x&#x27;&#x3E;1&#x3C;/a&#x3E;)</description>'
+            '<guid>{g}</guid><pubDate>Thu, 17 Dec 2026 03:09:01 GMT</pubDate></item>')
+    xml = "<rss><channel>" + "".join(item.format(**i) for i in [
+        dict(t="8:26-bk-13858-MH Maya Cinemas North America, Inc.   ", ty="bk", ch="11", ev="Voluntary Petition (Chapter 11)", g="a"),
+        dict(t="26-11603- Oakview Nursing Center LLC", ty="bk", ch="11", ev="Certificate of Service", g="b"),
+        dict(t="26-11604- Some Retailer LLC", ty="bk", ch="11", ev="Certificate of Service", g="c"),
+        dict(t="26-11605- Jane Doe", ty="bk", ch="13", ev="Voluntary Petition (Chapter 13)", g="d"),
+        dict(t="26-50001- A v. B", ty="ap", ch="", ev="Order", g="e"),
+    ]) + "</channel></rss>"
+    rows = b.parse_feed(xml, "cacb")
+    assert [(r["case"], r["debtor"]) for r in rows] == [
+        ("8:26-bk-13858-MH", "Maya Cinemas North America, Inc."), ("26-11603", "Oakview Nursing Center LLC"),
+        ("26-11604", "Some Retailer LLC")]
+    assert [b.worth_keeping(r) for r in rows] == [True, True, False]
+    s = b.capture(out_dir=tmp_path, courts=["cacb", "deb"], pause=0,
+                  fetch=lambda c: xml if c == "cacb" else (_ for _ in ()).throw(OSError("down")))
+    assert (s["courts_read"], list(s["courts_failed"]), s["new_entries"]) == (1, ["deb"], 2)
+    # a second read of the same feed saves nothing new
+    assert b.capture(out_dir=tmp_path, courts=["cacb"], pause=0, fetch=lambda c: xml)["new_entries"] == 0
+
+
+def test_bankruptcy_capture_gap_is_flagged(tmp_path):
+    import json
+    from datetime import datetime, timezone
+    from pipeline.source_health import check_bankruptcy_capture
+    f = tmp_path / "last_capture.json"
+    assert "never captured" in check_bankruptcy_capture(f)[0]
+    f.write_text(json.dumps({"at": "2026-12-17T19:00:00+00:00", "courts_failed": {}}))
+    assert check_bankruptcy_capture(f, now=datetime(2026, 12, 18, 20, tzinfo=timezone.utc)) == []
+    assert "2 days ago" in check_bankruptcy_capture(f, now=datetime(2026, 12, 19, 20, tzinfo=timezone.utc))[0]

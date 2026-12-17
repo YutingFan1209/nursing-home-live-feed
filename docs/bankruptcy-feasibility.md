@@ -33,9 +33,9 @@ A feed only shows the last day, so a run must happen **every day** or entries ar
 2. Run only when the pipeline runs and accept gaps (about half of all days missed).
 3. Use CourtListener, which keeps feed history, instead (needs the person's free account token).
 
-Open question for the person: which of these.
+**Decided 2026-12-17: option 1.** Live: `scraper/bankruptcy_rss.py` + `scripts/bankruptcy_capture.py`, run daily at 20:00 by launchd (`scripts/com.nursinghome.bankruptcy.plist`, installed in ~/Library/LaunchAgents). Saved: every entry of a health care-named debtor plus petitions and sale events of any Chapter 11 case (about 60 KB a day; all Chapter 11 entries would be about 1 MB). The pipeline's SOURCE HEALTH check warns when the last capture is 2+ days old. First day: 72 courts, 166 entries, among them Inspired Healthcare Capital Holdings (N.D. Tex.), the seller on the Orchard at Brookhaven card.
 
-## Suggested first version (after that decision)
+## Next: turning entries into cards (not built yet)
 
 - `scraper/bankruptcy_rss.py`: read the 71 feeds; keep Chapter 11 entries whose debtor matches the health care words or a known operator/seller name in the DB; store each new case once, plus later entries of sale motions, auction notices and sale orders.
 - A card only when there is a sale signal (sale motion, stalking-horse, auction, sale order), shown as "expected"; a bare petition is a watch-list item, not a card.

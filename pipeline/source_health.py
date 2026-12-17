@@ -52,9 +52,28 @@ def check_source_health(conn, now: datetime = None) -> list[str]:
     return warnings
 
 
+def check_bankruptcy_capture(path=None, now: datetime = None) -> list[str]:
+    """The daily court RSS job (launchd com.nursinghome.bankruptcy). Each feed
+    shows one day, so a missed day is lost: warn after 2 days."""
+    import json
+    from pathlib import Path
+    now = now or datetime.now(timezone.utc)
+    path = Path(path or Path(__file__).resolve().parent.parent / "data" / "bankruptcy" / "last_capture.json")
+    if not path.exists():
+        return ["Bankruptcy court RSS: never captured (is the launchd job loaded?)"]
+    last = json.loads(path.read_text())
+    days = (now - datetime.fromisoformat(last["at"])).days
+    out = []
+    if days >= 2:
+        out.append(f"Bankruptcy court RSS: last capture {days} days ago, entries from the missed days are lost")
+    if len(last.get("courts_failed") or {}) > 10:
+        out.append(f"Bankruptcy court RSS: {len(last['courts_failed'])} courts failed in the last capture")
+    return out
+
+
 def log_source_health(conn) -> None:
     try:
-        warnings = check_source_health(conn)
+        warnings = check_source_health(conn) + check_bankruptcy_capture()
     except Exception as e:
         logger.warning(f"Source health check failed: {e}")
         return

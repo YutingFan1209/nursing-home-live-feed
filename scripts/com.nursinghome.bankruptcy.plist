@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Daily bankruptcy court RSS capture (scripts/bankruptcy_capture.py). Each
+     feed shows only the last 24 hours, so this runs every day; if the Mac is
+     asleep at 20:00, launchd runs it once on wake. Install:
+       cp scripts/com.nursinghome.bankruptcy.plist ~/Library/LaunchAgents/
+       launchctl load ~/Library/LaunchAgents/com.nursinghome.bankruptcy.plist -->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.nursinghome.bankruptcy</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/kitty/Projects/nursing-home-live-feed/venv/bin/python3</string>
+        <string>/Users/kitty/Projects/nursing-home-live-feed/scripts/bankruptcy_capture.py</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/kitty/Projects/nursing-home-live-feed</string>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>20</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+    <key>StandardOutPath</key>
+    <string>/tmp/nh-bankruptcy.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/nh-bankruptcy.log</string>
+</dict>
+</plist>
