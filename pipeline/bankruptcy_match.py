@@ -138,6 +138,17 @@ COURT_STATE = {"dcb": "DC", "gub": "GU", "nmib": "MP", "prb": "PR"}
 # owner's case (Genesis, 180 homes) sells some of them, which the feed can't tell
 MAX_LINKED_HOMES = 5
 
+# Cases whose sale already closed and is on the site: later docket entries
+# ("sale" motions for leftover property, fee requests) must not make a new
+# "expected" card. Key: (court, case number without the judge suffix).
+CLOSED_CASES = {
+    ("txnb", "25-80185"): "Genesis Healthcare: sale to 101 W. State Street Holdings LLC closed Oct 15, 2026 (card d5d2e456)",
+}
+
+
+def case_closed(court: str, case: str) -> str | None:
+    return CLOSED_CASES.get((court, "-".join(case.split("-")[:2])))
+
 
 def court_state(court: str) -> str:
     return COURT_STATE.get(court, court[:2].upper())
@@ -148,7 +159,7 @@ def sale_cards(cases: list[dict], cur, is_known) -> list[dict]:
     stored. is_known(url) -> bool. One card per case (its docket URL)."""
     out = []
     for c in cases:
-        if not c["sale"] or is_known(c["link"]):
+        if not c["sale"] or is_known(c["link"]) or case_closed(c["court"], c["case"]):
             continue
         check = c["scope"].get("check")
         ccns = c["scope"]["ccns"] if len(c["scope"]["ccns"]) <= MAX_LINKED_HOMES and not check else []
@@ -200,7 +211,8 @@ if __name__ == "__main__":
     rows = watch_list(load_entries(), known_names(cur))
     print(f"{len(rows)} in-scope Chapter 11 cases in the last 30 days of saved court entries")
     for c in rows:
-        flag = "SALE" if c["sale"] else "PETITION" if c["petition"] else "case"
+        flag = ("CLOSED" if case_closed(c["court"], c["case"]) else "SALE" if c["sale"]
+                else "PETITION" if c["petition"] else "case")
         print(f"\n[{flag}] {c['debtor']} ({c['court']} {c['case']}) — {'; '.join(c['scope']['why'])}"
               + (f" — CCNs {', '.join(c['scope']['ccns'][:8])}" if c["scope"]["ccns"] else "")
               + (f"\n    CHECK: {c['scope']['check']}" if c["scope"].get("check") else ""))

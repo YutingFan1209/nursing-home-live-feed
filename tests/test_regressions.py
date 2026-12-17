@@ -3163,3 +3163,14 @@ def test_bankruptcy_same_name_in_another_state_is_flagged_and_not_linked():
             "scope": scope, "events": ["2026-12-17 Motion to Sell"], "sale": True, "petition": False}
     card = sale_cards([case], None, lambda u: False)[0]
     assert card["ccns"] == [] and card["states"] == ["FL"] and "To check" in card["raw_text"]
+
+
+def test_bankruptcy_closed_sale_case_makes_no_new_card():
+    """2026-12-17: Genesis's sale closed Oct 15, 2026; later 'sale' docket
+    entries in 25-80185-sgj11 must not make an 'expected' card."""
+    from pipeline.bankruptcy_match import sale_cards, case_closed
+    assert case_closed("txnb", "25-80185-sgj11") and not case_closed("txnb", "25-80186-sgj11")
+    case = {"court": "txnb", "case": "25-80185-sgj11", "debtor": "Genesis Healthcare, Inc.", "link": "https://x",
+            "scope": {"ccns": [], "why": [], "check": None}, "events": ["2026-12-17 Motion to Sell"],
+            "sale": True, "petition": False}
+    assert sale_cards([case], None, lambda u: False) == []
