@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OH"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH</id>
-  <updated>2026-12-17T15:42:28.761797+00:00</updated>
+  <updated>2026-12-17T15:50:08.501011+00:00</updated>
   <entry>
     <id>urn:uuid:241d2cdd-028f-4559-8200-f9cf0ea187dd</id>
     <title>Sale of Greenbriar Healthcare Center and 3 more (OH)</title>
@@ -279,11 +279,11 @@
     <summary>Effective 2024-04-11; Facilities: CARELINE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-expect-exceptional-llc-2024-04-11</summary>
   </entry>
   <entry>
-    <id>urn:uuid:034fda96-2068-4f5c-9c2e-9d8d8e93b60b</id>
-    <title>ODYSSEY HEALTHCARE LP, LLC acquires HEARTLAND HOSPICE (SYLVANIA) from VISITING NURSE HOSPICE AND HEALTH CARE (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=034fda96-2068-4f5c-9c2e-9d8d8e93b60b"/>
+    <id>urn:uuid:6d6a4ce7-4af1-41f6-8c15-23acd170fb75</id>
+    <title>RESIDENTIAL HEALTHCARE GROUP INC acquires RESIDENTIAL HOSPICE OF NW OH from COMFORTBROOK HOSPICE LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6a4ce7-4af1-41f6-8c15-23acd170fb75"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HEARTLAND HOSPICE (SYLVANIA); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2025-04-01</summary>
+    <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
@@ -293,11 +293,11 @@
     <summary>Facilities: EMUNAH HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-emunah-hospice-llc-2025-04-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6d6a4ce7-4af1-41f6-8c15-23acd170fb75</id>
-    <title>RESIDENTIAL HEALTHCARE GROUP INC acquires RESIDENTIAL HOSPICE OF NW OH from COMFORTBROOK HOSPICE LLC (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6a4ce7-4af1-41f6-8c15-23acd170fb75"/>
+    <id>urn:uuid:034fda96-2068-4f5c-9c2e-9d8d8e93b60b</id>
+    <title>ODYSSEY HEALTHCARE LP, LLC acquires HEARTLAND HOSPICE (SYLVANIA) from VISITING NURSE HOSPICE AND HEALTH CARE (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=034fda96-2068-4f5c-9c2e-9d8d8e93b60b"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
+    <summary>Facilities: HEARTLAND HOSPICE (SYLVANIA); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2025-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>

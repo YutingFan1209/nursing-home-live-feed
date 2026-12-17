@@ -4,13 +4,13 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=RI"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/RI.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/RI</id>
-  <updated>2026-12-17T15:42:28.761797+00:00</updated>
+  <updated>2026-12-17T15:50:08.501011+00:00</updated>
   <entry>
     <id>urn:uuid:9f46eb0c-528b-4585-858b-dfa5555da38d</id>
-    <title>AdviniaCare (3) to acquire Coventry Operations RI LLC DBA Respiratory and Reh and 2 more from Coventry Operations RI LLC; Greenville Operations RI LLC; Warren Operations RI LLC (RI)</title>
+    <title>AdviniaCare to acquire Respiratory and Rehabilitation Center of Rhode Island and 2 more from Mayflower Healthcare (RI)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9f46eb0c-528b-4585-858b-dfa5555da38d"/>
     <updated>2026-12-15T14:59:03.006349+00:00</updated>
-    <summary>Effective 2026-12-14; Facilities: Coventry Operations RI LLC DBA Respiratory and Reh, Greenville Operations RI LLC DBA Greenville Skille, Warren Operations RI, LLC DBA Warren Center; Source: Rhode Island OHSD Change in Effective Control Applications; Source link: https://docs.google.com/spreadsheets/d/1fdRP2rh34eluTT13k8EIqjJUSnGTH2U5yGD-KwRFi-M/edit#gid=833901994&amp;range=A191</summary>
+    <summary>Effective 2026-12-14; Facilities: Respiratory and Rehabilitation Center of Rhode Island, Greenville Skilled Nursing and Rehabilitation, Warren Center; $30.90M; Source: Rhode Island OHSD Change in Effective Control Applications; Source link: https://docs.google.com/spreadsheets/d/1fdRP2rh34eluTT13k8EIqjJUSnGTH2U5yGD-KwRFi-M/edit#gid=833901994&amp;range=A191</summary>
   </entry>
   <entry>
     <id>urn:uuid:b1079095-1fa5-4421-a865-0f48d93425e2</id>
@@ -53,6 +53,20 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ae79a65b-3355-4d97-975d-63a73a473723"/>
     <updated>2026-11-30T17:10:56.338723+00:00</updated>
     <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/09/skilled-nursing-dealbook-413-million-in-financings-across-13-states-2-facility-nursing-home-portfolio-changes-hands/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4b6a3fa5-8c96-46d8-97f5-0154aec08309</id>
+    <title>Greenville Operations RI, LLC acquires Greenville Operations RI LLC DBA Greenville Skille (RI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4b6a3fa5-8c96-46d8-97f5-0154aec08309"/>
+    <updated>2026-11-25T15:12:35.440225+00:00</updated>
+    <summary>Facilities: Greenville Operations RI LLC DBA Greenville Skille; Source: Rhode Island OHSD Change in Effective Control Applications; Source link: https://docs.google.com/spreadsheets/d/1fdRP2rh34eluTT13k8EIqjJUSnGTH2U5yGD-KwRFi-M/edit#gid=833901994&amp;range=A192</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e8f20982-7b10-4d64-952f-91d4060f8ae0</id>
+    <title>AdviniaCare Kingston Rehab Center, LLC (Kingston Center for Rehabilitation and Health Care) acquires a facility in RI from Shady Acres Operations Associates LLC (RI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e8f20982-7b10-4d64-952f-91d4060f8ae0"/>
+    <updated>2026-11-25T15:12:29.389795+00:00</updated>
+    <summary>Source: Rhode Island OHSD Change in Effective Control Applications; Source link: https://docs.google.com/spreadsheets/d/1fdRP2rh34eluTT13k8EIqjJUSnGTH2U5yGD-KwRFi-M/edit#gid=1595076143&amp;range=A204</summary>
   </entry>
   <entry>
     <id>urn:uuid:0a1a6087-85e0-403b-abf2-7c81bba3e4d6</id>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4dec0200-8266-45c2-8953-6fab0386d966"/>
     <updated>2026-10-19T21:19:56.928232+00:00</updated>
     <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=415079&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:f6062a66-6ccf-4cc8-8f29-82e469056f53</id>
-    <title>Nursing Placement and Health Concepts acquires Crystal Lake Rehabilitation and Care Center (RI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f6062a66-6ccf-4cc8-8f29-82e469056f53"/>
-    <updated>2026-10-19T20:57:35.585920+00:00</updated>
-    <summary>Facilities: Crystal Lake Rehabilitation and Care Center; Source: Google Alerts (Gmail); Source link: https://rinewstoday.com/family-owned-nursing-co-purchases-crystal-lake-nursing-home-pascoag/#:~:text=Crystal%20Lake%20Rehabilitation%20and%20Care%20Center</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:631c330b-7bd4-496a-ad7f-a94952548d4c</id>
-    <title>CEDAR HAVEN OPERATIONS LLC acquires Cedar Haven Operations LLC DBA Lake Forest Health from ASLC RI II LLC (RI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=631c330b-7bd4-496a-ad7f-a94952548d4c"/>
-    <updated>2026-09-22T15:57:25.288688+00:00</updated>
-    <summary>Effective 2025-05-29; Facilities: Cedar Haven Operations LLC DBA Lake Forest Health; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=415049&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
   </entry>
 </feed>

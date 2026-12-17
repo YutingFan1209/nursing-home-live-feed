@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-17T15:42:28.761797+00:00</updated>
+  <updated>2026-12-17T15:50:08.501011+00:00</updated>
+  <entry>
+    <id>urn:uuid:1a1c71f7-276d-4ec5-bb9a-2bc05910d32d</id>
+    <title>Welltower acquires a facility in PA (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1a1c71f7-276d-4ec5-bb9a-2bc05910d32d"/>
+    <updated>2026-12-17T15:19:25.793211+00:00</updated>
+    <summary>$30.00M; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.bizjournals.com/philadelphia/news/2026/12/16/welltower-senior-living-main-line-purchase.html</summary>
+  </entry>
   <entry>
     <id>urn:uuid:c0fede4d-2726-4564-9a35-e77933e98aae</id>
     <title>Hearthstone Assisted Living Propco LLC to acquire Hearthstone Assisted Living (NC)</title>
@@ -41,18 +48,18 @@
     <summary>Facilities: Waverly Place Assisted Living &amp; Memory Care; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/14/senior-living-dealbook-nhp-completes-56-building-sale-focus-healthcare-partners-closes-850m-fund-raise/#:~:text=Waverly%20Place%20Assisted%20Living%20%26%20Memory%20Care</summary>
   </entry>
   <entry>
-    <id>urn:uuid:241d2cdd-028f-4559-8200-f9cf0ea187dd</id>
-    <title>Sale of Greenbriar Healthcare Center and 3 more (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=241d2cdd-028f-4559-8200-f9cf0ea187dd"/>
-    <updated>2026-12-15T14:59:24.861401+00:00</updated>
-    <summary>Facilities: Greenbriar Healthcare Center, Austintown Healthcare Center, Canfield Healthcare Center, Addison Healthcare Center; $78.20M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=Greenbriar%20Healthcare%20Center</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:9700116d-e13a-4ae0-9ccd-f85c3730ea2f</id>
     <title>KCP Advisory Group sells 3 facilities in MA (MA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9700116d-e13a-4ae0-9ccd-f85c3730ea2f"/>
     <updated>2026-12-15T14:59:24.861401+00:00</updated>
     <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=KCP%20Advisory%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:241d2cdd-028f-4559-8200-f9cf0ea187dd</id>
+    <title>Sale of Greenbriar Healthcare Center and 3 more (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=241d2cdd-028f-4559-8200-f9cf0ea187dd"/>
+    <updated>2026-12-15T14:59:24.861401+00:00</updated>
+    <summary>Facilities: Greenbriar Healthcare Center, Austintown Healthcare Center, Canfield Healthcare Center, Addison Healthcare Center; $78.20M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=Greenbriar%20Healthcare%20Center</summary>
   </entry>
   <entry>
     <id>urn:uuid:3ef3edbb-b7f3-481d-897c-36d51e234244</id>
@@ -63,10 +70,10 @@
   </entry>
   <entry>
     <id>urn:uuid:9f46eb0c-528b-4585-858b-dfa5555da38d</id>
-    <title>AdviniaCare (3) to acquire Coventry Operations RI LLC DBA Respiratory and Reh and 2 more from Coventry Operations RI LLC; Greenville Operations RI LLC; Warren Operations RI LLC (RI)</title>
+    <title>AdviniaCare to acquire Respiratory and Rehabilitation Center of Rhode Island and 2 more from Mayflower Healthcare (RI)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9f46eb0c-528b-4585-858b-dfa5555da38d"/>
     <updated>2026-12-15T14:59:03.006349+00:00</updated>
-    <summary>Effective 2026-12-14; Facilities: Coventry Operations RI LLC DBA Respiratory and Reh, Greenville Operations RI LLC DBA Greenville Skille, Warren Operations RI, LLC DBA Warren Center; Source: Rhode Island OHSD Change in Effective Control Applications; Source link: https://docs.google.com/spreadsheets/d/1fdRP2rh34eluTT13k8EIqjJUSnGTH2U5yGD-KwRFi-M/edit#gid=833901994&amp;range=A191</summary>
+    <summary>Effective 2026-12-14; Facilities: Respiratory and Rehabilitation Center of Rhode Island, Greenville Skilled Nursing and Rehabilitation, Warren Center; $30.90M; Source: Rhode Island OHSD Change in Effective Control Applications; Source link: https://docs.google.com/spreadsheets/d/1fdRP2rh34eluTT13k8EIqjJUSnGTH2U5yGD-KwRFi-M/edit#gid=833901994&amp;range=A191</summary>
   </entry>
   <entry>
     <id>urn:uuid:28b84f44-2375-4a2d-9ae7-e6d1d8267208</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=22205f60-0c12-4bd8-80ff-7a4bbac738c4"/>
     <updated>2026-12-10T14:11:14.410254+00:00</updated>
     <summary>Effective 2025-12-12; Facilities: MARAVIDA SARASOTA MGT LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11953679-maravida-sarasota-mgt</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c46bc0c2-f936-4ac5-8d09-902a80d01021</id>
-    <title>AWARD CARE AT BIG BEND LLC acquires AVIATA AT BIG BEND from MARSHALL DRIVE OPCO LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c46bc0c2-f936-4ac5-8d09-902a80d01021"/>
-    <updated>2026-12-10T14:11:14.384701+00:00</updated>
-    <summary>Effective 2026-04-16; Facilities: AVIATA AT BIG BEND; Source: Florida AHCA FloridaHealthFinder Nursing Home List; Source link: https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=28496</summary>
   </entry>
 </feed>
