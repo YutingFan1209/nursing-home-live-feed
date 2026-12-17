@@ -3018,3 +3018,17 @@ def test_al_and_hospice_lists_skip_a_rename_with_the_same_date():
     h = {"key": "9", "licensee": "New Hospice LLC", "since": date(2020, 1, 1)}
     assert L.detect_hospice_changes("FL", [h], {"9": "Old Hospice Inc"}, lambda u: False, prev_dates={"9": date(2020, 1, 1)})[0] == []
     assert len(L.detect_hospice_changes("FL", [h], {"9": "Old Hospice Inc"}, lambda u: False)[0]) == 1
+
+
+def test_old_state_filing_does_not_join_a_new_story_by_storage_date():
+    # Mayflower's 2023 RI filing for Greenville (re-read 2026-11-25, undated) joined
+    # Advinia's 2026 story about the same home (2026-12-17)
+    from pipeline.deal_groups import same_deal
+    story = {"deal_type": "ownership_change", "source_type": "rss", "buyer": "Advinia Care", "states": ["RI"],
+             "facility_count": 3, "facility_names": ["Greenville Skilled Nursing and Rehabilitation"],
+             "created_at": "2026-11-16", "published_at": "2026-11-16"}
+    filing = {"deal_type": "ownership_change", "source_type": "con", "buyer": "Greenville Operations RI, LLC",
+              "states": ["RI"], "facility_count": 1, "facility_names": ["Greenville Skilled Nursing and Rehabilitation"],
+              "ccns": ["415087"], "created_at": "2026-11-25", "published_at": "2023-11-08"}
+    assert same_deal(story, filing) is None
+    assert same_deal(story, {**filing, "published_at": "2026-11-01"}) == "news and state filing name the same home"

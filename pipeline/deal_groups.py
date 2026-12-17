@@ -320,8 +320,13 @@ def same_deal(a: dict, b: dict) -> str | None:
     # A news story and a state filing about the same home: the story names the
     # parent and often no CMS link (Ensign's 8 FL homes / Bay Park; Advinia's
     # 3 RI homes / Warren, Greenville, Coventry)
+    # Undated records are dated by when we stored them, and an old state
+    # filing re-read later looks new: compare the filing's and the story's own
+    # dates (Mayflower's 2023 RI filings joined Advinia's 2026 story, 2026-12-17)
+    pub = [_day({"acquisition_date": x.get("acquisition_date") or str(x.get("published_at") or "")[:10]}) for x in (a, b)]
+    stale = all(pub) and abs((pub[0] - pub[1]).days) > LICENSEE_NEWS_DAYS + 30
     if (news_kinds and "con" in kinds and len(kinds) == 2 and not (a.get("ccns") and b.get("ccns"))
-            and set(a.get("states") or []) & set(b.get("states") or [])):
+            and set(a.get("states") or []) & set(b.get("states") or []) and not stale):
         ca, cb = a.get("facility_count"), b.get("facility_count")
         if _homes_meet(a, b) and gap <= LICENSEE_NEWS_DAYS + 30:
             return "news and state filing name the same home"
