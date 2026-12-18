@@ -1507,6 +1507,10 @@ def _run_cms_matching(deal: dict, deal_id, conn):
     matches = enrich_matches(matches, deal.get("states") or [], conn)
     matches = flag_policy_risks(matches)
     stage, confidence = determine_stage(_con_confirming_matches(deal_id, matches, conn))
+    if deal.get("extraction_model") == "nppes_npi" and stage == "confirmed":
+        # the home is known, but the NPI is a sign of a change CMS hasn't
+        # recorded yet: keep rechecking it (2026-12-18)
+        stage = "detected"
 
     if matches:
         _store_cms_matches(deal_id, matches, conn)
