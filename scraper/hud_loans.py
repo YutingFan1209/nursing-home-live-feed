@@ -8,7 +8,7 @@ endorsement date, amount and lender. Section 232 rows are nursing homes,
 assisted living and board and care. A HUD loan usually refinances a recent
 purchase, so on the site it confirms a sale and adds the lender and amount
 (scripts/export_deals.py attaches it to the home's sale card). A loan on a
-CMS home with no sale card in the two years before is a lead: a plain
+CMS home with no sale card in the three years before is a lead: a plain
 refinancing, or a sale we missed. Those are logged as HUD WATCH lines and
 written to data/hud_loan_leads.csv for a person to check; they never make
 cards on their own.
@@ -39,7 +39,7 @@ REFRESH_MAX_AGE_DAYS = 25
 MATCH_MIN = 90
 MARGIN = 4
 LEAD_DAYS = 120          # leads: loans endorsed this recently
-SALE_LOOKBACK_DAYS = 730  # a sale card this long before the loan explains it
+SALE_LOOKBACK_DAYS = 1095  # a sale card this long before the loan explains it (HUD refis come 2-3 years after a purchase: Civita CT, sold Oct 2024, HUD Nov 2026)
 REPO = Path(__file__).resolve().parent.parent
 LEADS_CSV = REPO / "data" / "hud_loan_leads.csv"
 
@@ -174,7 +174,7 @@ def store(cur, loans: list[dict]) -> tuple[int, int]:
 
 
 def leads(cur, today: date | None = None) -> list[dict]:
-    """Recent loans on CMS homes with no live sale card in the two years before."""
+    """Recent loans on CMS homes with no live sale card in the three years before."""
     today = today or date.today()
     cur.execute("""
         SELECT l.project_number, l.property_name, l.city, l.state, l.ccn, l.initial_endorsement, l.amount, l.holder
@@ -213,18 +213,18 @@ def run(conn, force: bool = False) -> dict:
                 f"{len(found)} recent loans with no sale card (data/hud_loan_leads.csv)")
     for ld in found[:15]:
         logger.info(f"HUD WATCH: {ld['property_name']}, {ld['city']} {ld['state']} (CCN {ld['ccn']}): "
-                    f"${float(ld['amount'] or 0) / 1e6:.1f}M from {ld['lender']} on {ld['endorsed']}; no sale card in the 2 years before")
+                    f"${float(ld['amount'] or 0) / 1e6:.1f}M from {ld['lender']} on {ld['endorsed']}; no sale card in the 3 years before")
     return {"in_file": len(loans), "new": new, "matched": matched, "leads": len(found)}
 
 
 CARD_TYPES = {"ownership_change", "control_change", "lease"}
 CARD_BEFORE_DAYS = 90     # a loan endorsed this long before the sale date can be its financing
-CARD_AFTER_DAYS = 730     # ... or this long after (HUD takeouts of a bridge loan)
+CARD_AFTER_DAYS = 1095    # ... or this long after (HUD takeouts of a bridge loan, often 2-3 years on)
 
 
 def attach_loans(deals: list[dict], cur) -> int:
     """Sets deal["hud_loan"] on sale cards whose home got a HUD 232 loan near
-    the sale: the first loan endorsed from 90 days before to 2 years after
+    the sale: the first loan endorsed from 90 days before to 3 years after
     the sale date. Returns how many cards got one."""
     cur.execute("""SELECT ccn, project_number, initial_endorsement, amount, holder, property_name
                    FROM hud_loans WHERE ccn IS NOT NULL AND initial_endorsement IS NOT NULL""")
