@@ -60,3 +60,16 @@ pending on Dec 18).
 Sources: McGuireWoods pre-transaction notice tracker; Bass Berry 2026 session
 summary; OHA HCMO FAQ; NY DOH material transactions page; Indiana AG reporting
 FAQ; HUD multifamily insured mortgages page.
+
+## Built 2026-12-18 (person chose all three)
+
+- HUD: `scraper/hud_loans.py` (monthly, table `hud_loans`). First load: 4,056
+  Section 232 loans, 1,732 tied to a CMS home (city words dropped, portfolio
+  prefixes like "EXTENDICARE16-" stripped, a one-word name must match whole).
+  14 sale cards get a HUD loan note; 35 leads in `data/hud_loan_leads.csv`.
+- WARN: `scraper/warn_notices.py` (weekly, 40 states listed). First read: 37
+  states read, MI / MS / TN failed in warn-scraper itself (MS needs camelot,
+  not installed). 8 care notices in the last 90 days; homes tied by street
+  address + city, by name within the city, or an exact name statewide.
+- MA DPH page: mass.gov answers scripts with "Not allowed" (403); to be read
+  in the person's own Chrome when the extension is connected. Not built.
