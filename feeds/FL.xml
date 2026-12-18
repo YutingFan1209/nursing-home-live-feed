@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-17T18:46:39.985138+00:00</updated>
+  <updated>2026-12-18T16:08:15.284975+00:00</updated>
+  <entry>
+    <id>urn:uuid:b7627fe3-a06f-40f6-b513-8cc84546776f</id>
+    <title>Breuer Health of Jacksonville LLC acquires WESTCHESTER OF JACKSONVILLE from JAX ALF OPCO LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7627fe3-a06f-40f6-b513-8cc84546776f"/>
+    <updated>2026-12-18T15:47:34.142413+00:00</updated>
+    <summary>Effective 2026-11-25; Facilities: WESTCHESTER OF JACKSONVILLE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11942717-breuer-health-of-jacksonville</summary>
+  </entry>
   <entry>
     <id>urn:uuid:477dcfec-a6bb-4901-bf89-ba87e5a0f64b</id>
     <title>SS LEE I COMMUNITY HC, LLC acquires REHAB &amp; HEALTHCARE CENTER OF CAPE CORAL from FI-CAPE CORAL, LLC (FL)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=066394af-4978-4f0f-be2a-59c8ca60a6be"/>
     <updated>2026-12-01T15:04:47.465484+00:00</updated>
     <summary>Effective 2026-03-07; Facilities: PENSA NUWIND, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-merit-gala-limited-inc-2026-03-07</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:03bea62c-6513-4919-b31e-16cf13a26d5f</id>
-    <title>SPC CAPITAL, INC. acquires SHREVEPORT REHABILITATION HOSPITAL, LLC and 2 more from M2123, LLC (FL, IN, LA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=03bea62c-6513-4919-b31e-16cf13a26d5f"/>
-    <updated>2026-12-01T15:04:47.465484+00:00</updated>
-    <summary>Effective 2025-07-28; Facilities: SHREVEPORT REHABILITATION HOSPITAL, LLC, NOBIS REHABILITATION PARTNERS, LLC, INDIANAPOLIS REHABILITATION HOSPITAL, LLC; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-spc-capital-inc-2025-07-28</summary>
   </entry>
 </feed>

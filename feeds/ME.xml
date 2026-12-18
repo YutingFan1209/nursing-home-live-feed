@@ -4,20 +4,13 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=ME"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ME.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/ME</id>
-  <updated>2026-12-17T18:46:39.985138+00:00</updated>
+  <updated>2026-12-18T16:08:15.284975+00:00</updated>
   <entry>
-    <id>urn:uuid:0e711f7b-95a5-49bb-a9d5-8059938bdf72</id>
-    <title>Sale of Hancock County Homecare &amp; Hospice · Buyer not disclosed (ME)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0e711f7b-95a5-49bb-a9d5-8059938bdf72"/>
+    <id>urn:uuid:4f9f11c1-f46f-4a82-9765-1846f7092cba</id>
+    <title>Sale of Hospice Of Eastern Maine · Buyer not disclosed (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f9f11c1-f46f-4a82-9765-1846f7092cba"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-05-01; Facilities: Hancock County Homecare &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201515-2016-05-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b7da77d4-f40f-472b-b529-8725ff554144</id>
-    <title>Sale of Hospice Of Aroostook · Buyer not disclosed (ME)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7da77d4-f40f-472b-b529-8725ff554144"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-05-01; Facilities: Hospice Of Aroostook; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201503-2016-05-01</summary>
+    <summary>Effective 2016-05-01; Facilities: Hospice Of Eastern Maine; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201507-2016-05-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:c6d0a7ff-58d7-45ab-bddf-be16c0e808d8</id>
@@ -27,6 +20,13 @@
     <summary>Effective 2016-05-01; Facilities: V N A  Home Health &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201502-2016-05-01</summary>
   </entry>
   <entry>
+    <id>urn:uuid:0e711f7b-95a5-49bb-a9d5-8059938bdf72</id>
+    <title>Sale of Hancock County Homecare &amp; Hospice · Buyer not disclosed (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0e711f7b-95a5-49bb-a9d5-8059938bdf72"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-05-01; Facilities: Hancock County Homecare &amp; Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201515-2016-05-01</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:1172a08a-4974-4ad6-a22f-cc90b4fc967f</id>
     <title>MAINEHEALTH CARE AT HOME (HOMEHEALTH VISITING NURSES OF SOUTHERN MAINE) acquires Homehealth Visiting Nurses Of Southern Maine (ME)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1172a08a-4974-4ad6-a22f-cc90b4fc967f"/>
@@ -34,11 +34,11 @@
     <summary>Effective 2016-05-01; Facilities: Homehealth Visiting Nurses Of Southern Maine; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201508-2016-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:4f9f11c1-f46f-4a82-9765-1846f7092cba</id>
-    <title>Sale of Hospice Of Eastern Maine · Buyer not disclosed (ME)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4f9f11c1-f46f-4a82-9765-1846f7092cba"/>
+    <id>urn:uuid:b7da77d4-f40f-472b-b529-8725ff554144</id>
+    <title>Sale of Hospice Of Aroostook · Buyer not disclosed (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7da77d4-f40f-472b-b529-8725ff554144"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-05-01; Facilities: Hospice Of Eastern Maine; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201507-2016-05-01</summary>
+    <summary>Effective 2016-05-01; Facilities: Hospice Of Aroostook; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-201503-2016-05-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:cd8c7a9a-85d9-41af-bc26-5f405e4cf757</id>
@@ -88,6 +88,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3d89b537-1120-418a-8c0a-6d00b8324afd"/>
     <updated>2026-09-30T16:06:41.757394+00:00</updated>
     <summary>Effective 2026-08-12; Facilities: Seal Rock Health Care, Hawthorne House, Seaside Rehabilitation, Marshall Health Care, Woodlawn Rehabilitation; $275.00M; Source: Maine DHHS Certificate of Need Reviews; Source link: https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/inline-files/LOI%20EagleLink.pdf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d02c8194-198b-4837-8624-c4412cd444df</id>
+    <title>101 W State Street Holdings LLC acquires Cedar Ridge Center and 10 more from Genesis Healthcare (ME)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d02c8194-198b-4837-8624-c4412cd444df"/>
+    <updated>2026-09-30T16:06:41.718559+00:00</updated>
+    <summary>Effective 2026-06-30; Facilities: Cedar Ridge Center, Harbor Hills Center, Marshwood Center, Oak Grove Center, Orono Commons; $343.00M; Source: Maine DHHS Certificate of Need Reviews; Source link: https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/inline-files/NewGen%20-%20Maine%20CON%20LOI%20%283.19.26%29.pdf#page=5</summary>
   </entry>
   <entry>
     <id>urn:uuid:0b430ac3-210b-4a41-a98e-66574050f9b1</id>

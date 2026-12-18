@@ -4,13 +4,20 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-17T18:46:39.985138+00:00</updated>
+  <updated>2026-12-18T16:08:15.284975+00:00</updated>
+  <entry>
+    <id>urn:uuid:b29cf196-26f3-42d6-8da2-6031a39c441f</id>
+    <title>WCAS XIV LP acquires CLEVELAND CLINIC REHABILITATION HOSPITALS, LLC and 7 more from SELECT SPECIALTY HOSPITALS INC (AZ, IN, LA, OH, PA, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b29cf196-26f3-42d6-8da2-6031a39c441f"/>
+    <updated>2026-12-18T15:47:31.749261+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: CLEVELAND CLINIC REHABILITATION HOSPITALS, LLC, PENN STATE HEALTH REHABILITATION HOSPITAL, NORTH SHORE REHABILITATION HOSPITAL, SELECT MEDICAL REHABILITATION HOSPITAL AT LUTHERAN HOSPITAL, HONORHEALTH REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-wcas-xiv-lp-2026-07-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:76316bf2-6647-4dd9-b46e-9b5fbff51a19</id>
-    <title>DataMEDS AI to acquire 1201 Wilson Ave, Bristol, PA from MD Healthcare (PA)</title>
+    <title>DataMEDS AI to acquire 1201 Wilson Ave, Bristol, PA and 1 more from MD Healthcare (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76316bf2-6647-4dd9-b46e-9b5fbff51a19"/>
     <updated>2026-12-17T15:19:26.168283+00:00</updated>
-    <summary>Facilities: 1201 Wilson Ave, Bristol, PA; $150.00M; Source: Google Alerts (Gmail); Source link: https://www.unite.ai/datameds-ai-proposes-md-healthcare-asset-acquisition-to-expand-ai-care/#:~:text=DataMEDS%20AI</summary>
+    <summary>Facilities: 1201 Wilson Ave, Bristol, PA, Bristol Healthcare Site; $150.00M; Source: Google Alerts (Gmail); Source link: https://www.unite.ai/datameds-ai-proposes-md-healthcare-asset-acquisition-to-expand-ai-care/#:~:text=DataMEDS%20AI</summary>
   </entry>
   <entry>
     <id>urn:uuid:1a1c71f7-276d-4ec5-bb9a-2bc05910d32d</id>
@@ -293,18 +300,18 @@
     <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
-    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
     <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
+    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=59f8370e-65c2-4ddd-929b-8b084f56298a"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-07-01; Facilities: Concordia Hospice Of Washington; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391519-2016-07-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:5c805c9a-f2b1-410d-bbe1-655a4b50e19e</id>
-    <title>UPMC CARLISLE acquires a facility in PA from CARLISLE HMA LLC (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5c805c9a-f2b1-410d-bbe1-655a4b50e19e"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2017-07-01; Facilities: UPMC CARLISLE; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-39T058-2017-07-01</summary>
   </entry>
 </feed>

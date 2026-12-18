@@ -4,13 +4,34 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-17T18:46:39.985138+00:00</updated>
+  <updated>2026-12-18T16:08:15.284975+00:00</updated>
+  <entry>
+    <id>urn:uuid:b7627fe3-a06f-40f6-b513-8cc84546776f</id>
+    <title>Breuer Health of Jacksonville LLC acquires WESTCHESTER OF JACKSONVILLE from JAX ALF OPCO LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7627fe3-a06f-40f6-b513-8cc84546776f"/>
+    <updated>2026-12-18T15:47:34.142413+00:00</updated>
+    <summary>Effective 2026-11-25; Facilities: WESTCHESTER OF JACKSONVILLE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11942717-breuer-health-of-jacksonville</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:ef17b417-85bc-43eb-af69-00a3cc7dd74a</id>
+    <title>CRH OF LONGVIEW LLC acquires LONGVIEW REHABILITATION HOSPITAL from CENTERRE HEALTHCARE LLC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ef17b417-85bc-43eb-af69-00a3cc7dd74a"/>
+    <updated>2026-12-18T15:47:34.118005+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: LONGVIEW REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-crh-of-longview-llc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b29cf196-26f3-42d6-8da2-6031a39c441f</id>
+    <title>WCAS XIV LP acquires CLEVELAND CLINIC REHABILITATION HOSPITALS, LLC and 7 more from SELECT SPECIALTY HOSPITALS INC (AZ, IN, LA, OH, PA, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b29cf196-26f3-42d6-8da2-6031a39c441f"/>
+    <updated>2026-12-18T15:47:31.749261+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: CLEVELAND CLINIC REHABILITATION HOSPITALS, LLC, PENN STATE HEALTH REHABILITATION HOSPITAL, NORTH SHORE REHABILITATION HOSPITAL, SELECT MEDICAL REHABILITATION HOSPITAL AT LUTHERAN HOSPITAL, HONORHEALTH REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-wcas-xiv-lp-2026-07-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:76316bf2-6647-4dd9-b46e-9b5fbff51a19</id>
-    <title>DataMEDS AI to acquire 1201 Wilson Ave, Bristol, PA from MD Healthcare (PA)</title>
+    <title>DataMEDS AI to acquire 1201 Wilson Ave, Bristol, PA and 1 more from MD Healthcare (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76316bf2-6647-4dd9-b46e-9b5fbff51a19"/>
     <updated>2026-12-17T15:19:26.168283+00:00</updated>
-    <summary>Facilities: 1201 Wilson Ave, Bristol, PA; $150.00M; Source: Google Alerts (Gmail); Source link: https://www.unite.ai/datameds-ai-proposes-md-healthcare-asset-acquisition-to-expand-ai-care/#:~:text=DataMEDS%20AI</summary>
+    <summary>Facilities: 1201 Wilson Ave, Bristol, PA, Bristol Healthcare Site; $150.00M; Source: Google Alerts (Gmail); Source link: https://www.unite.ai/datameds-ai-proposes-md-healthcare-asset-acquisition-to-expand-ai-care/#:~:text=DataMEDS%20AI</summary>
   </entry>
   <entry>
     <id>urn:uuid:1a1c71f7-276d-4ec5-bb9a-2bc05910d32d</id>
@@ -55,18 +76,18 @@
     <summary>Facilities: Waverly Place Assisted Living &amp; Memory Care; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/14/senior-living-dealbook-nhp-completes-56-building-sale-focus-healthcare-partners-closes-850m-fund-raise/#:~:text=Waverly%20Place%20Assisted%20Living%20%26%20Memory%20Care</summary>
   </entry>
   <entry>
-    <id>urn:uuid:241d2cdd-028f-4559-8200-f9cf0ea187dd</id>
-    <title>Sale of Greenbriar Healthcare Center and 3 more (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=241d2cdd-028f-4559-8200-f9cf0ea187dd"/>
-    <updated>2026-12-15T14:59:24.861401+00:00</updated>
-    <summary>Facilities: Greenbriar Healthcare Center, Austintown Healthcare Center, Canfield Healthcare Center, Addison Healthcare Center; $78.20M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=Greenbriar%20Healthcare%20Center</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:9700116d-e13a-4ae0-9ccd-f85c3730ea2f</id>
     <title>KCP Advisory Group sells 3 facilities in MA (MA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9700116d-e13a-4ae0-9ccd-f85c3730ea2f"/>
     <updated>2026-12-15T14:59:24.861401+00:00</updated>
     <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=KCP%20Advisory%20Group</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:241d2cdd-028f-4559-8200-f9cf0ea187dd</id>
+    <title>CommuniCare Family of Companies sells Addison Healthcare Center and 3 more (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=241d2cdd-028f-4559-8200-f9cf0ea187dd"/>
+    <updated>2026-12-15T14:59:24.861401+00:00</updated>
+    <summary>Effective 2026-12-08; Facilities: Addison Healthcare Center, Austintown Healthcare Center, Canfield Healthcare Center, Greenbriar Healthcare Center; $78.20M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=Addison%20Healthcare%20Center</summary>
   </entry>
   <entry>
     <id>urn:uuid:3ef3edbb-b7f3-481d-897c-36d51e234244</id>
@@ -307,9 +328,9 @@
     <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c43cad46-f835-4081-a1bb-51e77b9660df</id>
-    <title>PACS Group acquires a facility in NM from Eduro Healthcare (NM)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c43cad46-f835-4081-a1bb-51e77b9660df"/>
+    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
+    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
@@ -321,9 +342,9 @@
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
-    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
+    <id>urn:uuid:84694018-c5a2-4a1c-862c-a36c8982ca6b</id>
+    <title>PACS Group acquires a facility in UT from Eduro Healthcare (UT)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84694018-c5a2-4a1c-862c-a36c8982ca6b"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c0d92b50-6316-4cbb-bee9-2063cc5a9b85"/>
     <updated>2026-12-10T14:27:59.636000+00:00</updated>
     <summary>Effective 2026-12-07; Facilities: REGENTS PARK OF JACKSONVILLE; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=202603795110&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=202603795110</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:60923b6c-0787-41f4-a2c9-529267add0a8</id>
-    <title>Totally Kids Group acquires Totally Kids Rehabilitation Hospital (D/P SNF) from Mountain View Child Care (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=60923b6c-0787-41f4-a2c9-529267add0a8"/>
-    <updated>2026-12-10T14:14:15.278754+00:00</updated>
-    <summary>Effective 2026-12-04; Facilities: Totally Kids Rehabilitation Hospital (D/P SNF); Source: California OHCA Material Change Transaction Notices; Source link: https://hcai.ca.gov/document/december-2026-mountain-view-child-care-inc-mvcc/#:~:text=Totally%20Kids%20Rehabilitation%20Hospital%20%28D%2FP%20SNF%29</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:9dea218b-cb5c-4777-9536-a7474efc8848</id>
-    <title>Pines Senior Living sells The Pines at Columbia to a private equity-backed owner-operator (SC)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9dea218b-cb5c-4777-9536-a7474efc8848"/>
-    <updated>2026-12-10T14:14:14.637860+00:00</updated>
-    <summary>Facilities: The Pines at Columbia; $7.70M; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/09/senior-living-dealbook-cedarhust-expands-in-st-louis-ziegler-advises-on-26-6m-sale/#:~:text=The%20Pines%20at%20Columbia</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c069674c-00d7-4909-b791-6c91890e6252</id>
-    <title>The Ensign Group to acquire 38 facilities in TX from Cantex Continuing Care Network (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c069674c-00d7-4909-b791-6c91890e6252"/>
-    <updated>2026-12-10T14:14:14.453011+00:00</updated>
-    <summary>$1060.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/breaking-ensign-to-acquire-cantexs-38-texas-nursing-facilities-in-1-06-billion-deal/#:~:text=The%20Ensign%20Group</summary>
   </entry>
 </feed>

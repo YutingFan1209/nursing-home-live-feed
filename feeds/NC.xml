@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=NC"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/NC</id>
-  <updated>2026-12-17T18:46:39.985138+00:00</updated>
+  <updated>2026-12-18T16:08:15.284975+00:00</updated>
   <entry>
     <id>urn:uuid:c0fede4d-2726-4564-9a35-e77933e98aae</id>
     <title>Hearthstone Assisted Living Propco LLC to acquire Hearthstone Assisted Living (NC)</title>
@@ -88,6 +88,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6522b5d4-1ec8-417b-8c5d-d31599bb5710"/>
     <updated>2026-12-01T16:05:35.567555+00:00</updated>
     <summary>Effective 2019-01-01; Facilities: ATRIUM HEALTH PINEVILLE REHAB; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-34T098-2019-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9eb8581e-a8e6-4cde-abcb-0c2bc8dc4966</id>
+    <title>FRISCO HOLDING II acquires CAREPARTNERS REHABILITATION HOSPITAL, LLLP and 1 more from HCA HOLDINGS, INC. (CO, NC)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9eb8581e-a8e6-4cde-abcb-0c2bc8dc4966"/>
+    <updated>2026-12-01T15:04:47.465484+00:00</updated>
+    <summary>Effective 2026-02-06; Facilities: CAREPARTNERS REHABILITATION HOSPITAL, LLLP, HCA HEALTHONE SPALDING REHABILITATION; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-frisco-holding-ii-2026-02-06</summary>
   </entry>
   <entry>
     <id>urn:uuid:bcc083d1-fced-4dbe-8d80-51903938f2ee</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bc2ae330-5397-4399-906d-c71ea47942ee"/>
     <updated>2026-09-30T15:48:53.162219+00:00</updated>
     <summary>Effective 2025-10-03; Facilities: Bloomsbury at Hayes Barton Place; Source: North Carolina DHSR CON Exemptions; Source link: https://info.ncdhhs.gov/dhsr/coneed/reviews/2025/oct/4962_Wake_Bloomsbury_at_Hayes_Barton_PLace_200728_No_Review.pdf#page=1</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:50dda365-40ed-4354-a098-b6dd85a8d4bc</id>
-    <title>SMITHFIELD SNF OPERATIONS LLC acquires a facility in NC from SMITHFIELD MANOR, INC. (NC)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=50dda365-40ed-4354-a098-b6dd85a8d4bc"/>
-    <updated>2026-09-22T15:57:26.317190+00:00</updated>
-    <summary>Effective 2025-05-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=345175&amp;filter%5BEFFECTIVE+DATE%5D=2025-05-01</summary>
   </entry>
 </feed>

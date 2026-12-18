@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AZ"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ</id>
-  <updated>2026-12-17T18:46:39.985138+00:00</updated>
+  <updated>2026-12-18T16:08:15.284975+00:00</updated>
+  <entry>
+    <id>urn:uuid:b29cf196-26f3-42d6-8da2-6031a39c441f</id>
+    <title>WCAS XIV LP acquires CLEVELAND CLINIC REHABILITATION HOSPITALS, LLC and 7 more from SELECT SPECIALTY HOSPITALS INC (AZ, IN, LA, OH, PA, TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b29cf196-26f3-42d6-8da2-6031a39c441f"/>
+    <updated>2026-12-18T15:47:31.749261+00:00</updated>
+    <summary>Effective 2026-07-01; Facilities: CLEVELAND CLINIC REHABILITATION HOSPITALS, LLC, PENN STATE HEALTH REHABILITATION HOSPITAL, NORTH SHORE REHABILITATION HOSPITAL, SELECT MEDICAL REHABILITATION HOSPITAL AT LUTHERAN HOSPITAL, HONORHEALTH REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-wcas-xiv-lp-2026-07-01</summary>
+  </entry>
   <entry>
     <id>urn:uuid:0e56da25-26dc-4db5-aa58-8914b120b41d</id>
     <title>Control change at CREEK VIEW HOME HEALTH LLC (GENESIS MANAGEMENT SERVICES LLC) (AZ, NV)</title>
@@ -76,18 +83,18 @@
     <summary>Effective 2019-12-01; Facilities: Casa De La Paz Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031529-2019-12-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:845b79e7-0400-42bc-a46b-4bc94cb95a12</id>
-    <title>TRADITIONS HEALTH acquires Traditions Health (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=845b79e7-0400-42bc-a46b-4bc94cb95a12"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-02-28; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031644-2019-02-28</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:dadff95b-988b-4671-a4e0-4835a0aca53c</id>
     <title>TRADITIONS HEALTH, LLC acquires Traditions Health (AZ)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dadff95b-988b-4671-a4e0-4835a0aca53c"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2019-02-28; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031601-2019-02-28</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:845b79e7-0400-42bc-a46b-4bc94cb95a12</id>
+    <title>TRADITIONS HEALTH acquires Traditions Health (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=845b79e7-0400-42bc-a46b-4bc94cb95a12"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-02-28; Facilities: Traditions Health; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031644-2019-02-28</summary>
   </entry>
   <entry>
     <id>urn:uuid:13564918-43d1-4cc7-9cf0-f0fb4cbe23e9</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=567988be-8df2-4190-87eb-eff9c41ca1fa"/>
     <updated>2026-11-30T18:47:01.864219+00:00</updated>
     <summary>Effective 2023-04-28; Facilities: AFFINITY HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-031741-2023-04-28</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b7538baa-57ff-4887-9fd9-8b61a0ef4c60</id>
-    <title>TRI STAR ENTERPRISE INC sells ASTRA HOSPICE CARE to an individual owner (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7538baa-57ff-4887-9fd9-8b61a0ef4c60"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2023-04-14; Facilities: ASTRA HOSPICE CARE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-031698-2023-04-14</summary>
   </entry>
 </feed>

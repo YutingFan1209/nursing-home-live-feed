@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OK"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK</id>
-  <updated>2026-12-17T18:46:39.985138+00:00</updated>
+  <updated>2026-12-18T16:08:15.284975+00:00</updated>
   <entry>
     <id>urn:uuid:5daa72c5-0fa6-4c53-b64d-ac176956d6f9</id>
     <title>STRONG RIVER, LLC acquires CURA-HPC EDMOND from CURA-HPC, LLC (OK)</title>
@@ -20,18 +20,18 @@
     <summary>Facilities: TRADITIONS HEALTH OF WESTERN OKLAHOMA, TRADITIONS HEALTH OF ENID; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-04-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6a1c4a7c-9c22-4926-aa55-7d857fd2c06a</id>
-    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF IDABEL from HEALTHBACK OF SOUTHERN OKLAHOMA, INC. (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a1c4a7c-9c22-4926-aa55-7d857fd2c06a"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: TRADITIONS HEALTH OF IDABEL; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-01-21</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:0203b652-37e9-4fae-8ca0-f7041bd6a40a</id>
     <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF PONCA CITY from HEALTHBACK OF CENTRAL OKLAHOMA, INC. (OK)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0203b652-37e9-4fae-8ca0-f7041bd6a40a"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: TRADITIONS HEALTH OF PONCA CITY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-10-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6a1c4a7c-9c22-4926-aa55-7d857fd2c06a</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF IDABEL from HEALTHBACK OF SOUTHERN OKLAHOMA, INC. (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a1c4a7c-9c22-4926-aa55-7d857fd2c06a"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: TRADITIONS HEALTH OF IDABEL; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
