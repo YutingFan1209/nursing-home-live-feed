@@ -498,6 +498,12 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
             refresh_ownership_if_stale(conn)
             refresh_provider_info_if_stale(conn)
             try:
+                from pipeline.chain_changes import run as run_chain_changes
+                run_chain_changes(conn)   # CHAIN WATCH: homes that moved to another chain
+            except Exception as e:
+                conn.rollback()
+                logger.warning(f"Chain changes not checked: {e}")
+            try:
                 from matcher.penalties import refresh_penalties_if_stale
                 refresh_penalties_if_stale(conn)   # fines shown on facility pages
             except Exception as e:
