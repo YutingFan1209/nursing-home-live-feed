@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-18T16:08:15.284975+00:00</updated>
+  <updated>2026-12-18T16:30:09.688436+00:00</updated>
+  <entry>
+    <id>urn:uuid:a0625701-597c-4a5f-9b5d-778650f18dfa</id>
+    <title>Welltower acquires Coral Springs Rehabilitation and Healthcare Center (DE)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a0625701-597c-4a5f-9b5d-778650f18dfa"/>
+    <updated>2026-12-18T15:50:49.549584+00:00</updated>
+    <summary>Effective 2026-10-01; Facilities: Coral Springs Rehabilitation and Healthcare Center; $62.30M; Source: Google Alerts (Gmail); Source link: https://townsquaredelaware.com/welltower-acquires-third-delaware-facility/#:~:text=Coral%20Springs%20Rehabilitation%20and%20Healthcare%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a24dfc77-5d99-45ca-b774-9835d3233c40</id>
+    <title>Davion Healthcare PLC to acquire Healthcare Stat Homecare Inc. (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a24dfc77-5d99-45ca-b774-9835d3233c40"/>
+    <updated>2026-12-18T15:50:49.304391+00:00</updated>
+    <summary>Facilities: Healthcare Stat Homecare Inc.; $13.50M; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.stocktitan.net/sec-filings/DAVI/page-2.html#:~:text=Healthcare%20Stat%20Homecare%20Inc.</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4692dc39-1a66-444a-bfda-8074a74a946d</id>
+    <title>LTC Properties acquires a facility in FL (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4692dc39-1a66-444a-bfda-8074a74a946d"/>
+    <updated>2026-12-18T15:50:49.092893+00:00</updated>
+    <summary>$48.00M; Source: Google Alerts — Nursing Home Acquisition; Source link: https://finance.yahoo.com/real-estate/articles/ltc-reaches-1-billion-shop-141500151.html#:~:text=LTC%20Properties</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b7627fe3-a06f-40f6-b513-8cc84546776f</id>
     <title>Breuer Health of Jacksonville LLC acquires WESTCHESTER OF JACKSONVILLE from JAX ALF OPCO LLC (FL)</title>
@@ -328,31 +349,10 @@
     <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
   </entry>
   <entry>
-    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
-    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
-    <updated>2026-12-10T14:38:59.688469+00:00</updated>
-    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:80dfe42b-68c5-4a9a-93d3-81879428d768</id>
-    <title>PACS Group acquires 22 facilities in TX from Eduro Healthcare (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=80dfe42b-68c5-4a9a-93d3-81879428d768"/>
-    <updated>2026-12-10T14:38:59.688469+00:00</updated>
-    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:84694018-c5a2-4a1c-862c-a36c8982ca6b</id>
     <title>PACS Group acquires a facility in UT from Eduro Healthcare (UT)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84694018-c5a2-4a1c-862c-a36c8982ca6b"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c0d92b50-6316-4cbb-bee9-2063cc5a9b85</id>
-    <title>REGENTS PARK OF JACKSONVILLE — UCC-1 financing (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c0d92b50-6316-4cbb-bee9-2063cc5a9b85"/>
-    <updated>2026-12-10T14:27:59.636000+00:00</updated>
-    <summary>Effective 2026-12-07; Facilities: REGENTS PARK OF JACKSONVILLE; Source: State UCC-1 Filings; Source link: https://floridaucc.com/search/details?text=202603795110&amp;searchOptionType=DocumentNumber&amp;searchCategory=Standard&amp;uccNumber=202603795110</summary>
   </entry>
 </feed>

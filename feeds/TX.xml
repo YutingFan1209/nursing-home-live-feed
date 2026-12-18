@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TX"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX</id>
-  <updated>2026-12-18T16:08:15.284975+00:00</updated>
+  <updated>2026-12-18T16:30:09.688436+00:00</updated>
   <entry>
     <id>urn:uuid:ef17b417-85bc-43eb-af69-00a3cc7dd74a</id>
     <title>CRH OF LONGVIEW LLC acquires LONGVIEW REHABILITATION HOSPITAL from CENTERRE HEALTHCARE LLC (TX)</title>
@@ -41,13 +41,6 @@
     <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6a6c37cb-1575-46f3-a954-5854a9f29b65</id>
-    <title>SUNFLOWER HOME CARE LLC acquires a facility in TX from SAFFA HOME CARE INC (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a6c37cb-1575-46f3-a954-5854a9f29b65"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: SUNFLOWER HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-sunflower-home-care-llc-2026-01-21</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:97d5c27f-b4df-45c0-8aea-eff6b1415826</id>
     <title>ANGELS HEALING HOME CARE, LLC acquires HEALTHY ME HOME HEALTH LLC from ALL CARE HOME HEALTH LLC (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=97d5c27f-b4df-45c0-8aea-eff6b1415826"/>
@@ -81,6 +74,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=10204d0c-0074-4123-9991-3bf42bdd46ec"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: ELITE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lhc-group-inc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:6a6c37cb-1575-46f3-a954-5854a9f29b65</id>
+    <title>SUNFLOWER HOME CARE LLC acquires a facility in TX from SAFFA HOME CARE INC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a6c37cb-1575-46f3-a954-5854a9f29b65"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: SUNFLOWER HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-sunflower-home-care-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:ea5f8267-7dc4-453b-bf10-ff552f35cd6f</id>

@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-18T16:08:15.284975+00:00</updated>
+  <updated>2026-12-18T16:30:09.688436+00:00</updated>
+  <entry>
+    <id>urn:uuid:a24dfc77-5d99-45ca-b774-9835d3233c40</id>
+    <title>Davion Healthcare PLC to acquire Healthcare Stat Homecare Inc. (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a24dfc77-5d99-45ca-b774-9835d3233c40"/>
+    <updated>2026-12-18T15:50:49.304391+00:00</updated>
+    <summary>Facilities: Healthcare Stat Homecare Inc.; $13.50M; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.stocktitan.net/sec-filings/DAVI/page-2.html#:~:text=Healthcare%20Stat%20Homecare%20Inc.</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b29cf196-26f3-42d6-8da2-6031a39c441f</id>
     <title>WCAS XIV LP acquires CLEVELAND CLINIC REHABILITATION HOSPITALS, LLC and 7 more from SELECT SPECIALTY HOSPITALS INC (AZ, IN, LA, OH, PA, TX)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a02210ad-5f2a-4c82-8fab-80e1bc9ffa20"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-12-01; Facilities: Arcadia Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391740-2016-12-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:59f8370e-65c2-4ddd-929b-8b084f56298a</id>
-    <title>Sale of Concordia Hospice Of Washington · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=59f8370e-65c2-4ddd-929b-8b084f56298a"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-07-01; Facilities: Concordia Hospice Of Washington; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391519-2016-07-01</summary>
   </entry>
 </feed>
