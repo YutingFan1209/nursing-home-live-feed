@@ -54,8 +54,8 @@ checked for every site that would be read by script.
 | CT, IL, NV, NM, CO, RI, ME, VT | hospitals / practices / not stated | not posted | closed for now |
 
 The only follow-up worth a small scraper: Massachusetts DPH "Information about
-nursing home closures", which lists pending nursing home ownership changes (none
-pending on Dec 18).
+nursing home closures", which lists pending nursing home ownership changes (an
+undated search snippet said none were pending; the page itself wasn't read).
 
 Sources: McGuireWoods pre-transaction notice tracker; Bass Berry 2026 session
 summary; OHA HCMO FAQ; NY DOH material transactions page; Indiana AG reporting
