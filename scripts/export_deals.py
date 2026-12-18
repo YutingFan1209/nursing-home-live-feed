@@ -909,6 +909,11 @@ def main():
             deal["buyer_manager"] = buyer_manager(deal, fl_managers)
             managed += bool(deal["buyer_manager"])
         print(f"Florida management company on {managed} cards")
+        # HUD Section 232 loan on the home near the sale: lender and amount on
+        # the sale card (person's choice 2026-12-18, scraper/hud_loans.py)
+        from scraper.hud_loans import attach_loans
+        with conn.cursor() as hcur:
+            print(f"HUD-insured loan on {attach_loans(deals, hcur)} sale cards")
         # Hospice / rehab CCNs no longer in CMS's current enrollment file:
         # the provider has since left Medicare (CA hospice licence churn)
         from scraper.pac_owner_changes import enrolled_ccns

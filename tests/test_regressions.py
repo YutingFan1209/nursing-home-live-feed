@@ -3186,3 +3186,39 @@ def test_no_undefined_names_in_pipeline_code():
     out = subprocess.run([sys.executable, "-m", "pyflakes", "main.py", "pipeline", "scraper", "scripts", "evals"],
                          capture_output=True, text=True).stdout
     assert [l for l in out.splitlines() if "undefined name" in l] == []
+
+
+def test_hud_loans_parse_match_and_attach():
+    """2026-12-18: HUD Section 232 loans: keep 232 rows, match a home only on a
+    clear name + city win, attach the first loan near the sale to its card."""
+    from datetime import date, datetime
+    from scraper.hud_loans import parse_rows, best_match, attach_loans
+    hdr = ("HUD PROJECT NUMBER", "PROPERTY NAME", "PROPERTY CITY", "PROPERTY STATE", "PROPERTY ZIP", "UNITS",
+           "INITIAL ENDORSEMENT DATE", "FINAL ENDORSEMENT DATE", "ORIGINAL MORTGAGE AMOUNT", "HOLDER NAME",
+           "SERVICER NAME", "SECTION OF ACT CODE", "SOA CATEGORY/SUB CATEGORY")
+    rows = [("FHA_BF90_RM_A", " 3"), hdr,
+            ("04422149", "MEDILODGE OF HOWELL", "HOWELL", "MI", "48843", "120", datetime(2026, 11, 24), None, 33490300.0,
+             "GREYSTONE FUNDING COMPANY LLC", None, "RNQ", "232/ 223(f)/Pur/Refin/ Nursing Hms"),
+            ("1", "SOME APARTMENTS", "HOWELL", "MI", "", "80", datetime(2026, 1, 1), None, 1.0, "X", None, "x", "207/ 223(F) PUR/ REFIN HSG.")]
+    loans = parse_rows(rows)
+    assert [l["project_number"] for l in loans] == ["04422149"] and loans[0]["initial_endorsement"] == date(2026, 11, 24)
+    homes = [("235331", "MEDILODGE OF HOWELL"), ("235999", "HOWELL CARE CENTER")]
+    assert best_match("MEDILODGE OF HOWELL", homes)[0] == "235331"
+    assert best_match("GILLETE NURSING HOME", [("1", "GILLETTE NURSING HOME")])[0] == "1"   # HUD typos
+    # two homes too close to tell apart -> no match
+    assert best_match("PINES", [("1", "THE PINES"), ("2", "PINES NURSING HOME")])[0] is None
+    # a home named after its town is no match for another business in that town
+    assert best_match("BEVERLY HILLS CARMEL RET HOTEL", [("1", "BEVERLY HILLS REHABILITATION CENTRE")], "BEVERLY HILLS")[0] is None
+    assert best_match("MEADOWBROOK MANOR BOLINGBROOK", [("1", "MEADOWBROOK MANOR")], "BOLINGBROOK")[0] == "1"
+    assert best_match("EXTENDICARE16-ARBORS WEST", [("1", "ARBORS WEST")], "WEST JEFFERSON")[0] == "1"
+
+    class Cur:
+        def execute(self, sql, args=None): pass
+        def fetchall(self): return [("235331", "04422149", date(2026, 11, 24), 33490300, "GREYSTONE", "MEDILODGE OF HOWELL"),
+                                    ("235331", "04400001", date(2019, 1, 1), 5000000, "OLD", "MEDILODGE OF HOWELL")]
+    deals = [{"deal_type": "ownership_change", "ccns": ["235331"], "acquisition_date": "2026-03-01"},
+             {"deal_type": "refinancing", "ccns": ["235331"], "acquisition_date": "2026-03-01"},
+             {"deal_type": "ownership_change", "ccns": ["235331"], "acquisition_date": "2010-03-01"}]
+    assert attach_loans(deals, Cur()) == 1
+    assert deals[0]["hud_loan"]["amount_m"] == 33.49 and deals[0]["hud_loan"]["lender"] == "GREYSTONE"
+    assert "hud_loan" not in deals[1] and "hud_loan" not in deals[2]

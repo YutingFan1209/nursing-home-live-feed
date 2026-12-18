@@ -513,6 +513,17 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
             logger.warning(f"CMS ownership changes skipped: {e}")
             health.source_failed("CMS ownership changes", e)
 
+        # HUD Section 232 loans — monthly file; lender + amount go on the
+        # home's sale card at export, loans with no sale card are logged as
+        # HUD WATCH leads (scraper/hud_loans.py, person's choice 2026-12-18)
+        try:
+            from scraper.hud_loans import run as run_hud_loans
+            run_hud_loans(conn)
+        except Exception as e:
+            conn.rollback()
+            logger.warning(f"HUD loans skipped: {e}")
+            health.source_failed("HUD Section 232 loans", e)
+
         # Hospice and inpatient rehab hospital owner changes from CMS's
         # hospice / hospital All Owners files (scraper/pac_owner_changes.py)
         try:
