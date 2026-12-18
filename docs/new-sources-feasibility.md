@@ -73,3 +73,23 @@ FAQ; HUD multifamily insured mortgages page.
   address + city, by name within the city, or an exact name statewide.
 - MA DPH page: mass.gov answers scripts with "Not allowed" (403); to be read
   in the person's own Chrome when the extension is connected. Not built.
+
+## Round 2 (2026-12-18): chain changes and NPI registrations
+
+**CMS chain changes: built as a watch list.** CMS's archive answers scripts
+with 403, so past changes can't be measured. `pipeline/chain_changes.py` keeps
+each home's chain in `cms_chain_history` (seeded with 14,717 homes on Dec 18)
+and logs CHAIN WATCH lines when a home moves to another chain; the first ones
+can show up at the January Provider Information load.
+
+**NPI registrations (NPPES weekly files): strong.** download.cms.gov publishes a
+weekly incremental file (6.6 MB zip; no robots.txt). In the week of Dec 7-13,
+2026: 7,125 organization NPIs, 73 new nursing facility / assisted living NPIs,
+15 of them at the street address of an existing CMS home. 8 are new "OPCO,
+LLC" companies at Pennsylvania homes (Care Pavilion, Cliveden, Milton, York,
+Tucker House, Parkhouse, Maplewood, Watsontown) whose last card is the June
+2025 change to "CL / CP / MA / TH Operating": a second operator change we have
+no card for. Others: Hazen AR Opco (Maple Healthcare), Parma Rehab LLC (OH),
+Careview Transitional Care of Weston (WI), Little River (AR), Warrensville
+Rehab (OH). A new NPI can also be an internal re-registration, so each needs a
+check against CMS / state records before it is called a sale.
