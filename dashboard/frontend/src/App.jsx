@@ -86,6 +86,7 @@ const SOURCE = {
   rss:   { label: "News",           name: "News report", tip: "Trade press or news article" },
   ucc:   { label: "State UCC-1",     name: "State UCC-1 filing", tip: "State UCC-1 financing statement — a record of a loan, not of a sale" },
   con:   { label: "State CON",   name: "State certificate-of-need / change-of-ownership filing", tip: "State certificate-of-need or change-of-ownership notice — filed before the deal closes" },
+  npi: { label: "NPI registry", name: "Federal NPI registry (NPPES)", tip: "A new company registered as the home's nursing facility — a possible operator change, not yet in CMS's ownership records" },
   court: { label: "Bankruptcy court", name: "Federal bankruptcy court docket", tip: "A sale filed in a Chapter 11 case — it needs the court's approval and may go to auction" },
 };
 const LICENCE_SOURCE = { label: "State licence list", name: "State licence list (new licensee)",
@@ -163,7 +164,7 @@ const careLabel = care => { const s = careSet(care);
 const PROVIDER_BASE = { hospice: "https://www.medicare.gov/care-compare/details/hospice",
   home_health: "https://www.medicare.gov/care-compare/details/home-health",
   rehab: "https://www.medicare.gov/care-compare/details/inpatient-rehabilitation" };
-const SOURCE_TAB = { chow: "CMS", con: "CON", ucc: "UCC-1", edgar: "SEC", rss: "News", court: "Court" };
+const SOURCE_TAB = { chow: "CMS", con: "CON", ucc: "UCC-1", edgar: "SEC", rss: "News", court: "Court", npi: "NPI" };
 // a UCC "likely operations transfer" is an operator taking over: ownership tab (person's call 2026-12-03)
 const OWNERSHIP_TYPES = new Set(["ownership_change", "control_change", "lease", "operations_transfer"]);
 const TABS = [
@@ -469,6 +470,7 @@ function SourceLink({ deal, searchForms }) {
   if (deal.ucc_filing_number) return <UccSource deal={deal} searchForm={searchForms?.[deal.ucc_state]} />;
   if (!deal.source_url) return <span>No link available</span>;
   // person's choice 2026-12-17: the court's own docket, marked as needing a login
+  if (deal.source_type === "npi") return <a href={deal.source_url} target="_blank" rel="noreferrer" style={lnkBlock}>NPI registry record ↗</a>;
   if (deal.source_type === "court") return <a href={deal.source_url} target="_blank" rel="noreferrer" style={lnkBlock}>Court docket on PACER (login required) ↗</a>;
   return <a href={deal.source_url} target="_blank" rel="noreferrer" style={lnkBlock}>{publication(deal) || deal.source_url} ↗</a>;
 }
@@ -1445,7 +1447,7 @@ function relTime(iso, now) {
   return diff >= 0 ? `in ${s}` : `${s} ago`;
 }
 
-const FRESH_GROUPS = [["chow", "CMS"], ["con", "State CON"], ["ucc", "State UCC-1"], ["edgar", "SEC EDGAR"], ["rss", "News"], ["court", "Bankruptcy court"]];
+const FRESH_GROUPS = [["chow", "CMS"], ["con", "State CON"], ["ucc", "State UCC-1"], ["edgar", "SEC EDGAR"], ["rss", "News"], ["court", "Bankruptcy court"], ["npi", "NPI registry"]];
 
 // When each source was last checked and when the next check is due. The
 // collection runs by hand, so "due" is when a source's last check goes
@@ -1544,7 +1546,7 @@ function weekStart(day) {
 }
 const addDays = (day, n) => { const dt = new Date(`${day}T12:00:00Z`); dt.setUTCDate(dt.getUTCDate() + n); return isoDay(dt); };
 const fmtDay = (day) => new Date(`${day}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
-const EARLY_SOURCES = new Set(["ucc", "con", "court"]);
+const EARLY_SOURCES = new Set(["ucc", "con", "court", "npi"]);
 const weekSize = (d) => (d.facility_count || 1) * 1000 + (d.deal_value_m || 0);
 // One line per buyer group: a portfolio filed home by home reads as one deal
 function byBuyerGroup(deals) {

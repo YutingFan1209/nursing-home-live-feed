@@ -5,7 +5,7 @@
 
 // Short source labels and their dot colors (always shown with the label)
 export const SOURCE_LABEL = {
-  chow: "CMS", con: "State CON", ucc: "State UCC-1", edgar: "SEC EDGAR", rss: "News", court: "Bankruptcy court",
+  chow: "CMS", con: "State CON", ucc: "State UCC-1", edgar: "SEC EDGAR", rss: "News", court: "Bankruptcy court", npi: "NPI registry",
 };
 // CSS variables from src/tokens.css
 // State licence lists (scraper/licence_lists.py): a new licensee appeared on
@@ -19,6 +19,7 @@ export const sourceLabel = (d) => isLicenceList(d) ? "State licence list" : (SOU
 export const SOURCE_COLOR = {
   chow: "var(--source-chow)", con: "var(--source-con)", ucc: "var(--source-ucc)", edgar: "var(--source-edgar)", rss: "var(--source-rss)",
   court: "var(--source-court)",
+  npi: "var(--source-npi)",
 };
 
 // Text colors on white, all 4.5:1 or better
@@ -62,6 +63,8 @@ function sourceDate(d) {
     case "edgar":
     case "court":
       return { role: "Filed", date: published };
+    case "npi":
+      return { role: "Registered", date: published };
     default:
       if (["expected", "unconfirmed"].includes(d.status) && d.acquisition_date) {
         return { role: "Expected close", date: day(d.acquisition_date) };
@@ -108,6 +111,7 @@ export function statusMeaning(d) {
       : "CMS ownership data shows a new owner at the facility within 6 months of this record.";
   }
   if (s === "expected") {
+    if (d.source_type === "npi") return "A new company registered a provider number (NPI) as this home's nursing facility. A new operator usually does this around closing; it can also be the same owner re-registering, so it is not a confirmed sale.";
     if (d.source_type === "court") return "A sale was filed in a bankruptcy case. It needs the court's approval and may go to auction; it is not a completed ownership transfer.";
     return d.source_type === "con"
       ? "Filed with the state before closing. This is not a completed ownership transfer."
@@ -138,6 +142,7 @@ export function howCollected(d) {
   }
   if (d.source_type === "con") return `${d.source_name}, checked by this tracker`;
   if (d.source_type === "edgar") return "SEC EDGAR full-text search of 8-K filings";
+  if (d.source_type === "npi") return "CMS's weekly file of new NPI registrations (NPPES): a new nursing facility NPI at an existing home's street address, under another company's name";
   if (d.source_type === "court") return "Federal bankruptcy courts' daily RSS feeds (Chapter 11 cases), matched to known nursing home operators and owners";
   if (/google alert/i.test(d.source_name || "")) return "Google Alerts email; extracted automatically from the article";
   return `${d.source_name || "News"} RSS feed; extracted automatically from the article`;

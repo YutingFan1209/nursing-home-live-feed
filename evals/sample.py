@@ -15,7 +15,7 @@ import json
 import random
 
 QUOTA = {"news": 70, "ucc": 35, "con": 25, "chow": 20}
-GROUP = {"rss": "news", "edgar": "news", "ucc": "ucc", "con": "con", "chow": "chow", "court": "court"}
+GROUP = {"rss": "news", "edgar": "news", "ucc": "ucc", "con": "con", "chow": "chow", "court": "court", "npi": "npi"}
 
 
 def month(r: dict) -> str:

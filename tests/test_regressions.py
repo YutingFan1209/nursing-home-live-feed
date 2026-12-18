@@ -3247,3 +3247,43 @@ def test_warn_notices_normalize_filter_and_match():
     visalia = [("555354", "DELTA HEALTHCARE & WELLNESS CENTER, LP", "VISALIA", "514 NORTH BRIDGE STREET")]
     assert match_home({"company": "Silverado Senior Living Managment Inc.", "city": "",
                        "text": "address: 514 North Prospect Avenue  Redondo Beach CA 90277"}, visalia) is None
+
+
+def test_nppes_new_operator_npis():
+    """2026-12-18: a new nursing facility NPI at an existing home's address,
+    under another company's name, is a possible operator change (held card);
+    the home's own name re-registering is not."""
+    from datetime import date
+    from scraper.nppes_npi import (street_key, same_operator, new_nursing_npis, match_homes, card,
+                                   weekly_links, week_of, missed_weeks)
+    from pipeline.deal_labels import status
+    assert street_key("8835 Germantown Ave") == "8835 GERMANTOWN" and street_key("514 North Prospect Ave") == "514 PROSPECT"
+    assert same_operator("LITTLE RIVER NURSING & REHABILITATION INC", "LITTLE RIVER NURSING HOME")
+    assert not same_operator("CLIVEDEN OPCO, LLC", "CL OPERATING, LLC")   # new opco named after the home
+    assert not same_operator("YORK OPCO, LLC", None)                       # no licensee listed: keep
+    base = {"Entity Type Code": "2", "Provider Enumeration Date": "12/09/2026",
+            "Provider Organization Name (Legal Business Name)": "TUCKER OPCO, LLC", "Provider Other Organization Name": "",
+            "Provider First Line Business Practice Location Address": "1001 Wallace St",
+            "Provider Business Practice Location Address City Name": "PHILADELPHIA",
+            "Provider Business Practice Location Address State Name": "PA",
+            "Healthcare Provider Taxonomy Code_1": "314000000X", "NPI": "1022912947"}
+    rows = [base, {**base, "NPI": "1", "Entity Type Code": "1"}, {**base, "NPI": "2", "Provider Enumeration Date": "01/05/2015"},
+            {**base, "NPI": "3", "Healthcare Provider Taxonomy Code_1": "207R00000X"}]
+    npis = new_nursing_npis(rows, date(2026, 12, 7))
+    assert [n["npi"] for n in npis] == ["1022912947"]
+    homes = [("395461", "TUCKER HOUSE NURSING AND REHABILITATION CENTER", "PA", "PHILADELPHIA", "1001 WALLACE STREET", None),
+             ("395999", "OTHER HOME", "PA", "PHILADELPHIA", "77 ELM STREET", "X")]
+    pairs = match_homes(npis, homes)
+    assert [(n["npi"], h[0]) for n, h in pairs] == [("1022912947", "395461")]
+    # two homes at one address: no guess
+    assert match_homes(npis, homes + [("395462", "TUCKER ANNEX", "PA", "PHILADELPHIA", "1001 WALLACE ST", None)]) == []
+    c = card(*pairs[0], (date(2026, 12, 7), date(2026, 12, 13)))
+    assert c["source_type"] == "npi" and c["ccns"] == ["395461"] and c["acquiring_entity"] == "TUCKER OPCO, LLC"
+    assert "not a confirmed sale" in c["raw_text"]
+    html = 'href="./NPPES_Data_Dissemination_120726_121326_Weekly_V2.zip" x NPPES_Data_Dissemination_December_2026_V2.zip'
+    assert weekly_links(html) == ["NPPES_Data_Dissemination_120726_121326_Weekly_V2.zip"]
+    assert week_of(weekly_links(html)[0]) == (date(2026, 12, 7), date(2026, 12, 13))
+    done = {"NPPES_Data_Dissemination_113026_120626_Weekly_V2.zip": {}, "NPPES_Data_Dissemination_121426_122026_Weekly_V2.zip": {}}
+    assert missed_weeks(done) == ["2026-12-07..2026-12-13"]
+    s = status({"source_type": "npi", "deal_type": "ownership_change"}, None, today=date(2026, 12, 18))
+    assert s["status"] == "expected" and "NPI" in s["status_detail"]

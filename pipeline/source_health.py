@@ -71,9 +71,16 @@ def check_bankruptcy_capture(path=None, now: datetime = None) -> list[str]:
     return out
 
 
+def check_nppes_weeks() -> list[str]:
+    """CMS's page has only the current week's NPI file: a week no run read is lost."""
+    from scraper.nppes_npi import missed_weeks
+    gaps = missed_weeks()
+    return [f"NPPES weekly NPI file: weeks never read ({', '.join(gaps)}); new operator NPIs from them are missed"] if gaps else []
+
+
 def log_source_health(conn) -> None:
     try:
-        warnings = check_source_health(conn) + check_bankruptcy_capture()
+        warnings = check_source_health(conn) + check_bankruptcy_capture() + check_nppes_weeks()
     except Exception as e:
         logger.warning(f"Source health check failed: {e}")
         return

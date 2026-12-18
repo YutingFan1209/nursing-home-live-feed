@@ -635,6 +635,21 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
             logger.error(f"Bankruptcy court step failed: {e}")
             health.source_failed("Bankruptcy court RSS", str(e))
 
+        # New operator NPIs at existing homes: CMS's weekly NPPES file
+        # (scraper/nppes_npi.py). Held cards for a person (person's choice
+        # 2026-12-18); only the current week is on CMS's page
+        try:
+            from scraper import nppes_npi
+            npi_source_id = _ensure_source(
+                type("S", (), {"name": nppes_npi.SOURCE_NAME, "url": nppes_npi.SOURCE_URL, "source_type": "npi"})(), conn)
+            for art in nppes_npi.fetch_npi_cards(conn, lambda url: _article_exists(url, conn)):
+                art["source_id"] = npi_source_id
+                new_articles.append(art)
+        except Exception as e:
+            conn.rollback()
+            logger.error(f"NPI registrations step failed: {e}")
+            health.source_failed("NPPES weekly NPI file", str(e))
+
         # Philadelphia's own notices of nursing home ownership changes,
         # filed with the city before the transfer (scraper/con_phl.py)
         con_phl_source_id = _ensure_source(

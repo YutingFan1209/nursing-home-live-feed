@@ -259,6 +259,7 @@ psql "$DATABASE_URL" -f db/migration_add_deal_group_id.sql
 psql "$DATABASE_URL" -f db/migration_add_court_source_type.sql
 psql "$DATABASE_URL" -f db/migration_add_hud_loans.sql
 psql "$DATABASE_URL" -f db/migration_add_cms_chain_history.sql
+psql "$DATABASE_URL" -f db/migration_add_npi_source_type.sql
 
 # Python env (3.11+; runs on 3.14 — Google's API libraries dropped 3.10)
 python3 -m venv venv && source venv/bin/activate

@@ -1078,6 +1078,10 @@ def status(d: dict, event: dict | None, today: date | None = None) -> dict:
         on = max((_day(s.get("acquisition_date")) for s in closed_later if s.get("acquisition_date")), default=None)
         return {"status": "reported", "status_detail": "Reported: a later article says the deal closed"
                 + (f" ({on.isoformat()})" if on else "") + "; not yet confirmed by CMS"}
+    if src == "npi":
+        # a new operator's NPI at the home: around closing, or a re-registration
+        return {"status": "expected", "status_detail":
+                "Expected: a new company registered as the home's nursing facility (NPI); CMS hasn't recorded an ownership change yet"}
     if src == "court":
         # A sale in Chapter 11 needs the court's approval, often after an
         # auction; the feed gives the filing type only (bankruptcy_match.py)
