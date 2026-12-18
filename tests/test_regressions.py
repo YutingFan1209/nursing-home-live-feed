@@ -3174,3 +3174,15 @@ def test_bankruptcy_closed_sale_case_makes_no_new_card():
             "scope": {"ccns": [], "why": [], "check": None}, "events": ["2026-12-17 Motion to Sell"],
             "sale": True, "petition": False}
     assert sale_cards([case], None, lambda u: False) == []
+
+
+def test_no_undefined_names_in_pipeline_code():
+    """2026-12-18: same_sale.merge called merge_facility_names without
+    importing it (6dde709); the news run died after storing 12 cards."""
+    import subprocess, sys
+    pf = __import__("importlib").util.find_spec("pyflakes")
+    if pf is None:
+        import pytest; pytest.skip("pyflakes not installed")
+    out = subprocess.run([sys.executable, "-m", "pyflakes", "main.py", "pipeline", "scraper", "scripts", "evals"],
+                         capture_output=True, text=True).stdout
+    assert [l for l in out.splitlines() if "undefined name" in l] == []

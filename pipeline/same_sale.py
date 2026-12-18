@@ -39,7 +39,7 @@ from datetime import date
 
 from rapidfuzz import fuzz
 
-from pipeline.dedup import _completeness_score, normalize_acquirer
+from pipeline.dedup import _completeness_score, merge_facility_names, normalize_acquirer
 
 logger = logging.getLogger(__name__)
 

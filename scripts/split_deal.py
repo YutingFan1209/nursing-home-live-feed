@@ -89,7 +89,7 @@ def main() -> None:
     tail = (f" Part of a {money(price)} purchase across {', '.join(states)}; split into one card per state."
             if price else f" Split from one announcement covering {', '.join(states)}; one card per state.")
     names = {}
-    for st, _ in parts:
+    for st, n in parts:
         homes = sorted({m[2] for m in matches if m[3] == st and m[2]})
         # one linked home of six would read as the whole deal ("Cooney ..." for PACS's 6 MT homes)
         names[st] = homes if homes and (n is None or len(homes) == n) else None
