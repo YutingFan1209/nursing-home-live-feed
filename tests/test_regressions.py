@@ -3222,3 +3222,28 @@ def test_hud_loans_parse_match_and_attach():
     assert attach_loans(deals, Cur()) == 1
     assert deals[0]["hud_loan"]["amount_m"] == 33.49 and deals[0]["hud_loan"]["lender"] == "GREYSTONE"
     assert "hud_loan" not in deals[1] and "hud_loan" not in deals[2]
+
+
+def test_warn_notices_normalize_filter_and_match():
+    """2026-12-18: WARN watch list: care employers only, homes tied by city +
+    name, no subset match without a city (Newport Healthcare 'Valley Vista',
+    a behavioral health site, is not Valley Vista Post Acute)."""
+    from datetime import date
+    from scraper.warn_notices import normalize, is_care, match_home
+    n = normalize({"Company": "Optalis Professional Services LLC dba Pickaway Manor", "Date Received": "4/29/2026",
+                   "City/County": "Circleville/Pickaway", "Potential Number Affected": "122"})
+    assert n["notice_date"] == date(2026, 4, 29) and "Pickaway Manor" in n["company"]
+    assert is_care("Pickaway Manor Care Center") and is_care("San Vincente de Paul Skilled Nursing and Rehabilitation Center")
+    assert not is_care("Crothall Healthcare-Houston") and not is_care("PetVet Care Centers")
+    homes = [("365556", "PICKAWAY MANOR CARE CENTER", "CIRCLEVILLE"), ("055500", "Valley Vista Post Acute", "ESCONDIDO")]
+    assert match_home({"company": "Optalis dba Pickaway Manor", "city": "Circleville/Pickaway"}, homes) == "365556"
+    assert match_home({"company": "Monroe Operations, LLC, dba Newport Healthcare - Valley Vista", "city": ""}, homes) is None
+    assert match_home({"company": "Valley Vista Post Acute", "city": ""}, homes) == "055500"
+    # the address names the home when CMS spells it differently
+    bronx = [("335763", "St Vincent Depaul Residence", "BRONX", "900 INTERVALE AVENUE")]
+    assert match_home({"company": "San Vincente de Paul Skilled Nursing and Rehabilitation Center",
+                       "city": "900 Intervale Avenue  Bronx, NY, 10459"}, bronx) == "335763"
+    # same house number and "North", different street and town: no match
+    visalia = [("555354", "DELTA HEALTHCARE & WELLNESS CENTER, LP", "VISALIA", "514 NORTH BRIDGE STREET")]
+    assert match_home({"company": "Silverado Senior Living Managment Inc.", "city": "",
+                       "text": "address: 514 North Prospect Avenue  Redondo Beach CA 90277"}, visalia) is None

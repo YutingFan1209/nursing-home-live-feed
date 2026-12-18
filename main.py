@@ -524,6 +524,16 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
             logger.warning(f"HUD loans skipped: {e}")
             health.source_failed("HUD Section 232 loans", e)
 
+        # State WARN layoff notices — weekly, watch list only (WARN WATCH
+        # lines + data/warn_watch.csv), never cards (scraper/warn_notices.py)
+        try:
+            from scraper.warn_notices import run as run_warn_notices
+            run_warn_notices(conn)
+        except Exception as e:
+            conn.rollback()
+            logger.warning(f"WARN notices skipped: {e}")
+            health.source_failed("WARN notices", e)
+
         # Hospice and inpatient rehab hospital owner changes from CMS's
         # hospice / hospital All Owners files (scraper/pac_owner_changes.py)
         try:
