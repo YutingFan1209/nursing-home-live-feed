@@ -1,0 +1,62 @@
+# New sources after bankruptcy: feasibility (2026-12-18)
+
+Three candidates checked on Dec 18: state WARN layoff notices, state health care
+transaction notice laws, and HUD Section 232 insured loans. All free; robots.txt
+checked for every site that would be read by script.
+
+## 1. HUD Section 232 insured loans: build
+
+- **Where:** HUD "Insured Multifamily Mortgages", monthly Excel files
+  (`hud.gov/sites/default/files/Housing/documents/FHA-BF90-RM-A.xlsx` active,
+  `...-T.xlsx` terminated). robots.txt allows `/sites/`.
+- **What it has:** property name, city, state, zip, units, initial and final
+  endorsement dates, original mortgage amount, holder and servicer (the lender),
+  Section of Act code. Section 232 rows are split into nursing homes, assisted
+  living and board and care.
+- **Fresh:** the Dec 18 download runs to Nov 24, 2026.
+- **Volume:** about 390 Section 232 loans a year (2025: 382, 2026: 393); 256 since
+  June 2026.
+- **Value measured:** of the 256 loans since June 2026, 91 matched a CMS home by
+  name and city (score 88+), and 37 of those homes had a card in the two years
+  before the loan. HUD loans mostly refinance a recent purchase, so they confirm
+  sales and add the lender and amount. The other 54 are leads: a refinancing, or a
+  sale we missed (e.g. 5 Civita Care Centers in CT).
+- **Limit:** "Pur/Refin" doesn't say whether the loan financed a purchase. About
+  two-thirds of rows (mostly assisted living) don't match a CMS home by name.
+
+## 2. State WARN layoff notices: watch list, not cards
+
+- **Where:** Stanford Big Local News `warn-scraper` (Apache 2.0, PyPI), 39 states.
+  Virginia's scraper uses a stealth browser, so it's excluded (no bot-wall bypass).
+  Its FL and MI scrapers failed on Dec 18; IL's site disallows only SemrushBot.
+- **Volume measured (7 states, CA NY OH NJ TX IL WA):** of about 4,300 notices
+  since 2025, 55 carry care words in the employer name. Of those, roughly 10 are
+  nursing homes or assisted living. Most are closures, hospitals or home care.
+- **Best example:** Optalis Professional Services, Pickaway Manor (Circleville OH,
+  CCN 365556), filed 2026-04-29 for 122 workers on 2026-06-30: "Pickaway manor
+  has hired a new management company". That's a manager change, which we keep
+  apart from buyers, and it wasn't on the site.
+- **Verdict:** low yield for sales. Worth a cheap weekly read that flags notices
+  naming a CMS home (closures and operator or manager changes) for a person to
+  check, without making cards automatically.
+
+## 3. State health care transaction notice laws: mostly closed
+
+| State | Nursing homes covered | Notices public | Verdict |
+|---|---|---|---|
+| CA (OHCA) | yes, SNF notices kept | yes | already live (`scraper/con_ca.py`) |
+| OR (HCMO) | no: OHA does not review long-term or residential care | yes | skip; SNF operators show up only in wider deals (Pennant/Signature) |
+| NY (PHL 45-A) | unclear; 11 notices total by May 2025 | summaries posted | skip; NY CON apps and PHHPC agendas already cover NY homes |
+| MA (HPC MCN) | providers over the revenue threshold | form posted | low; DPH's own nursing home closure / ownership change page is the better MA source |
+| IN (IC 25-1-8.5) | — | confidential | closed |
+| WA (RCW 19.390) | hospitals and provider organizations | quarterly AG list from 2026 | skip; WA homes come from the licence-number diff |
+| MN (145D) | nursing homes and assisted living excluded | — | closed |
+| CT, IL, NV, NM, CO, RI, ME, VT | hospitals / practices / not stated | not posted | closed for now |
+
+The only follow-up worth a small scraper: Massachusetts DPH "Information about
+nursing home closures", which lists pending nursing home ownership changes (none
+pending on Dec 18).
+
+Sources: McGuireWoods pre-transaction notice tracker; Bass Berry 2026 session
+summary; OHA HCMO FAQ; NY DOH material transactions page; Indiana AG reporting
+FAQ; HUD multifamily insured mortgages page.
