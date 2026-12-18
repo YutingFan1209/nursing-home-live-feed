@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-18T17:35:15.849941+00:00</updated>
+  <updated>2026-12-18T18:09:32.601096+00:00</updated>
   <entry>
     <id>urn:uuid:a0625701-597c-4a5f-9b5d-778650f18dfa</id>
     <title>Welltower acquires Coral Springs Rehabilitation and Healthcare Center (DE)</title>
@@ -349,9 +349,9 @@
     <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
   </entry>
   <entry>
-    <id>urn:uuid:84694018-c5a2-4a1c-862c-a36c8982ca6b</id>
-    <title>PACS Group acquires a facility in UT from Eduro Healthcare (UT)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=84694018-c5a2-4a1c-862c-a36c8982ca6b"/>
+    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
+    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
     <updated>2026-12-10T14:38:59.688469+00:00</updated>
     <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
