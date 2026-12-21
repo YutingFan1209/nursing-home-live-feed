@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA</id>
-  <updated>2026-12-18T18:09:32.601096+00:00</updated>
+  <updated>2026-12-21T17:08:41.971015+00:00</updated>
   <entry>
     <id>urn:uuid:dcc77560-a405-4697-b0da-2969f7f6b911</id>
     <title>CSC FUND V, LP acquires SUNCREST HOME HEALTH IOWA LLC (IA)</title>
@@ -125,18 +125,18 @@
     <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161563-2019-07-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:f9019433-339a-4324-9264-00661643857a</id>
-    <title>Sale of Everystep · Buyer not disclosed (IA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f9019433-339a-4324-9264-00661643857a"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161500-2019-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:ee4df995-c281-4752-8b68-b545ca38b8b5</id>
     <title>Sale of Everystep · Buyer not disclosed (IA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ee4df995-c281-4752-8b68-b545ca38b8b5"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161574-2019-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f9019433-339a-4324-9264-00661643857a</id>
+    <title>Sale of Everystep · Buyer not disclosed (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f9019433-339a-4324-9264-00661643857a"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2019-07-01; Facilities: Everystep; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-161500-2019-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:efa8cbe6-ae77-483e-ad0b-0f51978013f6</id>
@@ -217,10 +217,10 @@
   </entry>
   <entry>
     <id>urn:uuid:e84406d2-991c-4499-b98b-6bac321bdf2d</id>
-    <title>OPCO LENOX IA LLC acquires a facility in IA from PREMIER ESTATES 507, LLC (IA)</title>
+    <title>OPCO LENOX IA LLC acquires Lenox Care Center from PREMIER ESTATES 507, LLC (IA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e84406d2-991c-4499-b98b-6bac321bdf2d"/>
     <updated>2026-10-19T21:19:57.340485+00:00</updated>
-    <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165235&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
+    <summary>Effective 2025-02-01; Facilities: Lenox Care Center; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165235&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:817469b8-f52d-468f-bf00-3caf657a1003</id>

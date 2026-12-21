@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-18T18:09:32.601096+00:00</updated>
+  <updated>2026-12-21T17:08:41.971015+00:00</updated>
+  <entry>
+    <id>urn:uuid:396945f1-b50c-479c-b8c4-0f7f01a230fd</id>
+    <title>MARKLEY REHABILITATION AND HEALTHCARE CENTER — acquisition financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=396945f1-b50c-479c-b8c4-0f7f01a230fd"/>
+    <updated>2026-12-21T15:00:37.111351+00:00</updated>
+    <summary>Effective 2021-01-06; Facilities: MARKLEY REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4e7b7743-7495-47ab-8f10-d4caef25e57d</id>
+    <title>CARE PAVILION OPCO, LLC and 7 related companies to acquire CARE PAVILION NURSING AND REHABILITATION CENTER and 7 more (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4e7b7743-7495-47ab-8f10-d4caef25e57d"/>
+    <updated>2026-12-18T18:06:34.852146+00:00</updated>
+    <summary>Facilities: CARE PAVILION NURSING AND REHABILITATION CENTER, CLIVEDEN NURSING AND REHABILITATION CENTER, MAPLEWOOD NURSING AND REHAB  CENTER, MILTON REHABILITATION AND NURSING CENTER, PARKHOUSE REHABILITATION AND NURSING CENTER; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1022912947#:~:text=CARE%20PAVILION%20NURSING%20AND%20REHABILITATION%20CENTER</summary>
+  </entry>
   <entry>
     <id>urn:uuid:a24dfc77-5d99-45ca-b774-9835d3233c40</id>
     <title>Davion Healthcare PLC to acquire Healthcare Stat Homecare Inc. (PA)</title>
@@ -307,18 +321,18 @@
     <summary>Effective 2018-05-01; Facilities: Crozer Keystone Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391567-2018-05-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
-    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
     <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
+    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7cb148f2-f9e0-40d6-8415-44bcf8b20a19"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2017-12-16; Facilities: Covenant Home Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391591-2017-12-16</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e6ee8121-2ab7-463f-b7c0-d26e6d3a493e</id>
-    <title>Sale of Serenity Hospice to 4 individual owners (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e6ee8121-2ab7-463f-b7c0-d26e6d3a493e"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-12-30; Facilities: Serenity Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391748-2016-12-30</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a02210ad-5f2a-4c82-8fab-80e1bc9ffa20</id>
-    <title>COMPASSUS acquires Arcadia Hospice Llc (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a02210ad-5f2a-4c82-8fab-80e1bc9ffa20"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-12-01; Facilities: Arcadia Hospice Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391740-2016-12-01</summary>
   </entry>
 </feed>

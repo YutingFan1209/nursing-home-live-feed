@@ -4,7 +4,42 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-18T18:09:32.601096+00:00</updated>
+  <updated>2026-12-21T17:08:41.971015+00:00</updated>
+  <entry>
+    <id>urn:uuid:396945f1-b50c-479c-b8c4-0f7f01a230fd</id>
+    <title>MARKLEY REHABILITATION AND HEALTHCARE CENTER — acquisition financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=396945f1-b50c-479c-b8c4-0f7f01a230fd"/>
+    <updated>2026-12-21T15:00:37.111351+00:00</updated>
+    <summary>Effective 2021-01-06; Facilities: MARKLEY REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:4e7b7743-7495-47ab-8f10-d4caef25e57d</id>
+    <title>CARE PAVILION OPCO, LLC and 7 related companies to acquire CARE PAVILION NURSING AND REHABILITATION CENTER and 7 more (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4e7b7743-7495-47ab-8f10-d4caef25e57d"/>
+    <updated>2026-12-18T18:06:34.852146+00:00</updated>
+    <summary>Facilities: CARE PAVILION NURSING AND REHABILITATION CENTER, CLIVEDEN NURSING AND REHABILITATION CENTER, MAPLEWOOD NURSING AND REHAB  CENTER, MILTON REHABILITATION AND NURSING CENTER, PARKHOUSE REHABILITATION AND NURSING CENTER; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1022912947#:~:text=CARE%20PAVILION%20NURSING%20AND%20REHABILITATION%20CENTER</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:516adc23-d617-4b0e-b0df-6c4aaccd932c</id>
+    <title>CAREVIEW TRANSITIONAL CARE OF WESTON LLC to acquire Careview Transitional Care of Weston (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=516adc23-d617-4b0e-b0df-6c4aaccd932c"/>
+    <updated>2026-12-18T18:06:34.767151+00:00</updated>
+    <summary>Facilities: Careview Transitional Care of Weston; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1840194132#:~:text=Careview%20Transitional%20Care%20of%20Weston</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:8679e3bc-893d-49ac-a1c3-fc25be9f485e</id>
+    <title>PARMA REHAB LLC to acquire PARMA CARE CENTER (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8679e3bc-893d-49ac-a1c3-fc25be9f485e"/>
+    <updated>2026-12-18T18:06:34.744791+00:00</updated>
+    <summary>Facilities: PARMA CARE CENTER; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1971406305#:~:text=PARMA%20CARE%20CENTER</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:18490f34-a376-4713-a994-9c869840e4e9</id>
+    <title>HAZEN AR OPCO LLC to acquire MAPLE HEALTHCARE (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=18490f34-a376-4713-a994-9c869840e4e9"/>
+    <updated>2026-12-18T18:06:34.720773+00:00</updated>
+    <summary>Facilities: MAPLE HEALTHCARE; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1527961985#:~:text=MAPLE%20HEALTHCARE</summary>
+  </entry>
   <entry>
     <id>urn:uuid:a0625701-597c-4a5f-9b5d-778650f18dfa</id>
     <title>Welltower acquires Coral Springs Rehabilitation and Healthcare Center (DE)</title>
@@ -319,40 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ec2d6ac2-5142-4307-b841-3c06da723329"/>
     <updated>2026-12-10T17:14:21.162230+00:00</updated>
     <summary>Facilities: Chandler Hall; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.morningstar.com/news/pr-newswire/20261210fl16523/citrine-investment-group-affiliate-acquires-chandler-hall-senior-living-community-in-newtown-pennsylvania</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:75b763cd-117d-4dcd-9636-3a3c7bf9b436</id>
-    <title>UnitedHealth Group, Inc acquires Mt. Sinai at Home (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=75b763cd-117d-4dcd-9636-3a3c7bf9b436"/>
-    <updated>2026-12-10T17:13:35.729911+00:00</updated>
-    <summary>Facilities: Mt. Sinai at Home; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261278</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:45782e31-fabf-4892-b001-c114b109bd40</id>
-    <title>UnitedHealth Group, Inc acquires Tender Loving Care, an Amedisys Company (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=45782e31-fabf-4892-b001-c114b109bd40"/>
-    <updated>2026-12-10T17:13:35.610852+00:00</updated>
-    <summary>Facilities: Tender Loving Care, an Amedisys Company; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261267</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1b693e00-4b31-4381-89f7-f65316333531</id>
-    <title>UnitedHealth Group, Inc acquires Amedisys Home Health Care (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1b693e00-4b31-4381-89f7-f65316333531"/>
-    <updated>2026-12-10T17:13:35.559132+00:00</updated>
-    <summary>Facilities: Amedisys Home Health Care; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261265</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8111d420-b5ca-4742-bf90-a583c698d95a</id>
-    <title>Adoration Home Health Acquisitions, LLC becomes active parent of Willcare (NY)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8111d420-b5ca-4742-bf90-a583c698d95a"/>
-    <updated>2026-12-10T17:13:28.620212+00:00</updated>
-    <summary>Facilities: Willcare; Source: New York DOH Certificate of Need Applications (open data); Source link: https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=261110</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7ca86c13-12ab-40b6-b1f9-4e2307750a53</id>
-    <title>PACS Group acquires 3 facilities in SD from Eduro Healthcare (SD)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7ca86c13-12ab-40b6-b1f9-4e2307750a53"/>
-    <updated>2026-12-10T14:38:59.688469+00:00</updated>
-    <summary>Source: Google Alerts (Gmail); Source link: https://skillednursingnews.com/2026/06/nursing-home-giant-pacs-acquires-34-facilities-from-eduro-healthcare-expands-into-4-new-states/#:~:text=PACS%20Group</summary>
   </entry>
 </feed>

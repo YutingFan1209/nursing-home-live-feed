@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OH"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH</id>
-  <updated>2026-12-18T18:09:32.601096+00:00</updated>
+  <updated>2026-12-21T17:08:41.971015+00:00</updated>
+  <entry>
+    <id>urn:uuid:8679e3bc-893d-49ac-a1c3-fc25be9f485e</id>
+    <title>PARMA REHAB LLC to acquire PARMA CARE CENTER (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8679e3bc-893d-49ac-a1c3-fc25be9f485e"/>
+    <updated>2026-12-18T18:06:34.744791+00:00</updated>
+    <summary>Facilities: PARMA CARE CENTER; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1971406305#:~:text=PARMA%20CARE%20CENTER</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b29cf196-26f3-42d6-8da2-6031a39c441f</id>
     <title>WCAS XIV LP acquires CLEVELAND CLINIC REHABILITATION HOSPITALS, LLC and 7 more from SELECT SPECIALTY HOSPITALS INC (AZ, IN, LA, OH, PA, TX)</title>
@@ -293,18 +300,18 @@
     <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
   </entry>
   <entry>
-    <id>urn:uuid:034fda96-2068-4f5c-9c2e-9d8d8e93b60b</id>
-    <title>ODYSSEY HEALTHCARE LP, LLC acquires HEARTLAND HOSPICE (SYLVANIA) from VISITING NURSE HOSPICE AND HEALTH CARE (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=034fda96-2068-4f5c-9c2e-9d8d8e93b60b"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HEARTLAND HOSPICE (SYLVANIA); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2025-04-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
     <title>EMUNAH HOSPICE LLC acquires a facility in OH from MONTEFIORE HOME (OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=55bec4db-469e-4fe9-b97b-01db703e4750"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: EMUNAH HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-emunah-hospice-llc-2025-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:034fda96-2068-4f5c-9c2e-9d8d8e93b60b</id>
+    <title>ODYSSEY HEALTHCARE LP, LLC acquires HEARTLAND HOSPICE (SYLVANIA) from VISITING NURSE HOSPICE AND HEALTH CARE (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=034fda96-2068-4f5c-9c2e-9d8d8e93b60b"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: HEARTLAND HOSPICE (SYLVANIA); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2025-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=655b0054-050f-4971-99d5-779c4204a128"/>
     <updated>2026-11-30T17:23:27.298393+00:00</updated>
     <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2025/12/17/trilogy-health-services-acquires-kingston-healthcare-14-senior-living-communities/#:~:text=Trilogy%20Health%20Services</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:e70a7e35-b860-45d7-99ea-a1b8e920ab80</id>
-    <title>Sale of 4 facilities in OH to an East Coast capital group partnered (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e70a7e35-b860-45d7-99ea-a1b8e920ab80"/>
-    <updated>2026-11-30T17:20:19.397360+00:00</updated>
-    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/01/skilled-nursing-dealbook-larry-h-miller-senior-health-acquires-kissito-healthcare-4-snf-portfolio-sold/</summary>
   </entry>
 </feed>

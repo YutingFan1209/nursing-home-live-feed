@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AR"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AR.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AR</id>
-  <updated>2026-12-18T18:09:32.601096+00:00</updated>
+  <updated>2026-12-21T17:08:41.971015+00:00</updated>
+  <entry>
+    <id>urn:uuid:18490f34-a376-4713-a994-9c869840e4e9</id>
+    <title>HAZEN AR OPCO LLC to acquire MAPLE HEALTHCARE (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=18490f34-a376-4713-a994-9c869840e4e9"/>
+    <updated>2026-12-18T18:06:34.720773+00:00</updated>
+    <summary>Facilities: MAPLE HEALTHCARE; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1527961985#:~:text=MAPLE%20HEALTHCARE</summary>
+  </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
     <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 32 more from BLUE WOLF CAPITAL FUND III L.P. (AR, IL, IN, LA, MI, MO, OK, TX)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5df9efa2-5d39-4d95-bc56-7c8e4c16794e"/>
     <updated>2026-10-20T18:39:53.347940+00:00</updated>
     <summary>Effective 2026-04-27; Facilities: THE SPRINGS OF EL DORADO; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a93a3195-7191-485f-b136-8dd516c2b5e5</id>
-    <title>THE SPRINGS OF PINNACLE MOUNTAIN — UCC-1 financing (AR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a93a3195-7191-485f-b136-8dd516c2b5e5"/>
-    <updated>2026-10-20T18:39:53.091944+00:00</updated>
-    <summary>Effective 2026-04-27; Facilities: THE SPRINGS OF PINNACLE MOUNTAIN; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
   </entry>
 </feed>

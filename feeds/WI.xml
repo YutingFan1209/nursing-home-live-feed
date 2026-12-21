@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=WI"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WI.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WI</id>
-  <updated>2026-12-18T18:09:32.601096+00:00</updated>
+  <updated>2026-12-21T17:08:41.971015+00:00</updated>
+  <entry>
+    <id>urn:uuid:516adc23-d617-4b0e-b0df-6c4aaccd932c</id>
+    <title>CAREVIEW TRANSITIONAL CARE OF WESTON LLC to acquire Careview Transitional Care of Weston (WI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=516adc23-d617-4b0e-b0df-6c4aaccd932c"/>
+    <updated>2026-12-18T18:06:34.767151+00:00</updated>
+    <summary>Facilities: Careview Transitional Care of Weston; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1840194132#:~:text=Careview%20Transitional%20Care%20of%20Weston</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b7f2f26c-8d41-44e2-9a89-b8119895bc21</id>
     <title>North Shore Health — new owner in WI (WI)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8768b719-e735-44fe-854b-15721477b3d2"/>
     <updated>2026-10-27T20:21:35.200406+00:00</updated>
     <summary>Effective 2017-11-08; Facilities: Sheboygan Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:79acfa5d-5b74-42ef-8be6-105b11973693</id>
-    <title>Evergreen Health Services — acquisition financing (WI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=79acfa5d-5b74-42ef-8be6-105b11973693"/>
-    <updated>2026-10-27T20:21:35.168147+00:00</updated>
-    <summary>Effective 2019-11-08; Facilities: Evergreen Health Services; Source: State UCC-1 Filings; Source link: https://wims.dfi.wi.gov/uccsearch</summary>
   </entry>
 </feed>
