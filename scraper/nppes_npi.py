@@ -55,9 +55,16 @@ _FILLER = re.compile(r"\b(LLC|L L C|INC|CORP|CORPORATION|CO|LP|LTD|PLLC|THE|OF|A
                      r"SNF|FACILITY|SKILLED|LIVING|COMMUNITY|POST|ACUTE)\b")
 
 
+_ORDINALS = {w: f"{i}{'ST' if i == 1 else 'ND' if i == 2 else 'RD' if i == 3 else 'TH'}" for i, w in enumerate(
+    "FIRST SECOND THIRD FOURTH FIFTH SIXTH SEVENTH EIGHTH NINTH TENTH ELEVENTH TWELFTH".split(), 1)}
+
+
 def street_key(addr: str | None) -> str | None:
+    """House number + the street word's first 5 letters, directions skipped,
+    ordinals as numbers: "245 East Eighth Street" = "245 8th St",
+    "125 W Schoolhouse Lane" = "125 School House Ln" (2026-12-21)."""
     m = re.match(rf"\s*(\d{{1,6}})\s+(?:{_DIR_WORDS}\s+)?([A-Z0-9]{{2,}})", (addr or "").upper())
-    return f"{m.group(1)} {m.group(2)}" if m else None
+    return f"{m.group(1)} {_ORDINALS.get(m.group(2), m.group(2))[:5]}" if m else None
 
 
 def name_core(name: str | None) -> str:

@@ -3257,7 +3257,11 @@ def test_nppes_new_operator_npis():
     from scraper.nppes_npi import (street_key, same_operator, new_nursing_npis, match_homes, card,
                                    weekly_links, week_of, missed_weeks)
     from pipeline.deal_labels import status
-    assert street_key("8835 Germantown Ave") == "8835 GERMANTOWN" and street_key("514 North Prospect Ave") == "514 PROSPECT"
+    assert street_key("8835 Germantown Ave") == street_key("8835 GERMANTOWN AVENUE")
+    assert street_key("514 North Prospect Ave") == street_key("514 PROSPECT ST")
+    assert street_key("245 8th St") == street_key("245 EAST EIGHTH STREET")          # Watsontown, 2026-12-21
+    assert street_key("125 School House Ln") == street_key("125 W SCHOOLHOUSE LANE")  # Maplewood
+    assert street_key("125 Main St") != street_key("125 Maple St")
     assert same_operator("LITTLE RIVER NURSING & REHABILITATION INC", "LITTLE RIVER NURSING HOME")
     assert not same_operator("CLIVEDEN OPCO, LLC", "CL OPERATING, LLC")   # new opco named after the home
     assert not same_operator("YORK OPCO, LLC", None)                       # no licensee listed: keep
