@@ -71,8 +71,12 @@ FAQ; HUD multifamily insured mortgages page.
   states read, MI / MS / TN failed in warn-scraper itself (MS needs camelot,
   not installed). 8 care notices in the last 90 days; homes tied by street
   address + city, by name within the city, or an exact name statewide.
-- MA DPH page: mass.gov answers scripts with "Not allowed" (403); to be read
-  in the person's own Chrome when the extension is connected. Not built.
+- MA DPH page: mass.gov answers scripts with "Not allowed" (403). Read in the
+  person's own Chrome on 2026-12-21: "There are no nursing home ownership changes
+  pending at this time"; the newest closure listed is Berkeley Retirement Home
+  (Aug 2025), so the page is rarely updated. No scraper: a one-minute look in the
+  monthly own-Chrome round (https://www.mass.gov/info-details/information-about-nursing-home-closures,
+  section "Pending nursing home change of ownership in Massachusetts").
 
 ## Round 2 (2026-12-18): chain changes and NPI registrations
 

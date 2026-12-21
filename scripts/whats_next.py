@@ -47,7 +47,7 @@ ROUTINES = [
     ("MI licence list (own Chrome)", 14, ("glob", "data/licence/mi_licence_*"), "scripts/licence_browser.py"),
     ("CT roster (own Chrome)", 30, ("glob", "data/licence/ct_roster_*"), "scripts/licence_browser.py"),
     ("UCC own-Chrome round: OH MA MO WI IN", 30, ("folders", ["OH", "MA", "MO", "WI", "IN"]),
-     "scripts/*_ucc_browser.py / lender searches"),
+     "scripts/*_ucc_browser.py / lender searches; also glance at MA DPH pending ownership changes (mass.gov nursing home closures page)"),
     ("Accuracy audit (paid, ~$2)", 30, ("glob", "data/evals/judge_sample_*.jsonl"), "evals.judge sample"),
 ]
 
