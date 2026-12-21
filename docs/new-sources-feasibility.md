@@ -93,3 +93,18 @@ no card for. Others: Hazen AR Opco (Maple Healthcare), Parma Rehab LLC (OH),
 Careview Transitional Care of Weston (WI), Little River (AR), Warrensville
 Rehab (OH). A new NPI can also be an internal re-registration, so each needs a
 check against CMS / state records before it is called a sale.
+
+**State LLC registries: not built (2026-12-21).** Florida's daily filings come only
+over SFTP with a login, so the person would have to download them. New York's
+corporation list (data.ny.gov n9v6-gdp6) is open: buyer LLCs were registered from 3
+weeks (Smithtown Acquisition I) to 10 months (Pawling SNF) to 2+ years (Bay Shore and
+Rockaway OPCO, shells formed together in 2024) before our first signal, and 3 of 10
+weren't in it at all. Of 38 new entities with care words in Sep-Nov 2026, nearly all
+were therapy practices, nurses' PLLCs and animal rescues; a registration has no
+facility address to tie it to a home. The NPI file catches the same companies once
+they register at a home's address.
+
+**NPI grouping (2026-12-21, person's choice).** New operator NPIs in one weekly file
+with the same authorized official and state become one card. On Dec 7-13 the same
+official signed 8 "<Home> OPCO, LLC" NPIs at the 8 "PA 8 Master Tenant" homes (card
+4e7b7743). The official's name is used only for grouping, never shown.
