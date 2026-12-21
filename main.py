@@ -1558,7 +1558,11 @@ def _get_known_operator_names(conn, state: str = None) -> list[str]:
             ) t
         """, {"state": state})
         all_names = [row[0] for row in cur.fetchall() if row[0]]
-    return [n for n in all_names if entity_pattern.search(n) and not _NOT_NURSING_HOME.search(n.upper())]
+    # an NPI group card's buyer label ("X LLC and 7 related companies") isn't a
+    # company name; its companies are in operator_names (2026-12-21)
+    group_label = re.compile(r" and \d+ related compan(y|ies)$", re.IGNORECASE)
+    return [n for n in all_names if entity_pattern.search(n) and not _NOT_NURSING_HOME.search(n.upper())
+            and not group_label.search(n)]
 
 
 def _buyer_names(conn, state: str) -> list[str]:
