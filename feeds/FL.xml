@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-21T17:08:41.971015+00:00</updated>
+  <updated>2026-12-21T17:10:02.240254+00:00</updated>
+  <entry>
+    <id>urn:uuid:05e1ad50-e29d-48f5-ac73-28c92266df24</id>
+    <title>GC SNF OPERATIONS LLC to acquire GUARDIAN CARE NURSING &amp; REHABILITATION CENTER (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=05e1ad50-e29d-48f5-ac73-28c92266df24"/>
+    <updated>2026-12-21T14:12:07.602332+00:00</updated>
+    <summary>Facilities: GUARDIAN CARE NURSING &amp; REHABILITATION CENTER; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1355246590#:~:text=GUARDIAN%20CARE%20NURSING%20%26%20REHABILITATION%20CENTER</summary>
+  </entry>
   <entry>
     <id>urn:uuid:4692dc39-1a66-444a-bfda-8074a74a946d</id>
     <title>LTC Properties acquires a facility in FL (FL)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8faccd0a-8eeb-4e35-8da1-3a3ebaba5af6"/>
     <updated>2026-12-01T16:05:35.567555+00:00</updated>
     <summary>Effective 2025-08-01; Facilities: HCA FLORIDA PASADENA HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-10T126-2025-08-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:30de38b5-70ee-457a-84c3-3fca22b02c52</id>
-    <title>OHI WEST, INC. acquires ORLANDO HEALTH BAYFRONT HOSPITAL from BAYFRONT HMA MEDICAL CENTER LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=30de38b5-70ee-457a-84c3-3fca22b02c52"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2020-10-01; Facilities: ORLANDO HEALTH BAYFRONT HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-10T032-2020-10-01</summary>
   </entry>
 </feed>

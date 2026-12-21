@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TX"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TX</id>
-  <updated>2026-12-21T17:08:41.971015+00:00</updated>
+  <updated>2026-12-21T17:10:02.240254+00:00</updated>
   <entry>
     <id>urn:uuid:ef17b417-85bc-43eb-af69-00a3cc7dd74a</id>
     <title>CRH OF LONGVIEW LLC acquires LONGVIEW REHABILITATION HOSPITAL from CENTERRE HEALTHCARE LLC (TX)</title>
@@ -83,18 +83,18 @@
     <summary>Facilities: HTC HEALTHCARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-htc-healthcare-llc-2026-01-21</summary>
   </entry>
   <entry>
-    <id>urn:uuid:f234cbfa-2404-4446-bcfd-5023421263df</id>
-    <title>ROTHBAUER HOLDINGS LLC acquires REGENCY HOME HEALTH OF SCHULENBURG from GILLAR HOME HEALTH CARE, LP (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f234cbfa-2404-4446-bcfd-5023421263df"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: REGENCY HOME HEALTH OF SCHULENBURG; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-rothbauer-holdings-llc-2026-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:ea5f8267-7dc4-453b-bf10-ff552f35cd6f</id>
     <title>SOUTHWEST POST ACUTE CARE PARTNERSHIP LLC acquires CHRISTUS HOME CARE from JOHNSON &amp; JOHNSON INVESTMENTS, LLC (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ea5f8267-7dc4-453b-bf10-ff552f35cd6f"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: CHRISTUS HOME CARE; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-southwest-post-acute-care-partnership-llc-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f234cbfa-2404-4446-bcfd-5023421263df</id>
+    <title>ROTHBAUER HOLDINGS LLC acquires REGENCY HOME HEALTH OF SCHULENBURG from GILLAR HOME HEALTH CARE, LP (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f234cbfa-2404-4446-bcfd-5023421263df"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: REGENCY HOME HEALTH OF SCHULENBURG; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-rothbauer-holdings-llc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:ebd95a41-2ebc-4359-a051-1e7deed53f5c</id>

@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IA</id>
-  <updated>2026-12-21T17:08:41.971015+00:00</updated>
+  <updated>2026-12-21T17:10:02.240254+00:00</updated>
+  <entry>
+    <id>urn:uuid:35f1661b-3bc2-4335-a12d-cd188b2620e3</id>
+    <title>Strawberry Fields REIT, Inc. to acquire 6 facilities in IA from SNF Union Park Propco, LLC; SNF Winterset Propco, LLC; SNF Mediapolis Propco, LLC; SNF Clarinda Propco, LLC; Woodbine IA Property Holdings, LLC; Longview IA Property Holdings, LLC (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=35f1661b-3bc2-4335-a12d-cd188b2620e3"/>
+    <updated>2026-12-21T14:12:23.133942+00:00</updated>
+    <summary>$85.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/1782430/000149315226057545/ex99-1.htm#:~:text=Strawberry%20Fields%20REIT%2C%20Inc.</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1eb27389-c306-4b75-87f4-4fdae023b018</id>
+    <title>GARDEN VIEW OPCO LLC and 1 related company to acquire Garden View Care Center and 1 more (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1eb27389-c306-4b75-87f4-4fdae023b018"/>
+    <updated>2026-12-21T14:12:07.665033+00:00</updated>
+    <summary>Facilities: Garden View Care Center, Lenox Care Center; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1901701775#:~:text=Garden%20View%20Care%20Center</summary>
+  </entry>
   <entry>
     <id>urn:uuid:dcc77560-a405-4697-b0da-2969f7f6b911</id>
     <title>CSC FUND V, LP acquires SUNCREST HOME HEALTH IOWA LLC (IA)</title>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1639de8e-1a38-4de4-a703-15ed791f8196"/>
     <updated>2026-09-22T15:57:24.825314+00:00</updated>
     <summary>Effective 2025-02-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165578&amp;filter%5BEFFECTIVE+DATE%5D=2025-02-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:2a096b24-7716-4213-b98a-cf7d994af735</id>
-    <title>GRAND MEADOWS SENIOR LIVING &amp; HEALTH CARE LLC acquires a facility in IA from MARTIN LUTHER HOME CORPORATION (IA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2a096b24-7716-4213-b98a-cf7d994af735"/>
-    <updated>2026-09-22T15:57:24.779230+00:00</updated>
-    <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165618&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:2653466c-d56b-4693-9da1-395291f50270</id>
-    <title>HENRY COUNTY SOLDIERS' AND SAILORS' MEMORIAL HOSPITAL acquires a facility in IA from HENRY COUNTY HEALTH CENTER INC (IA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2653466c-d56b-4693-9da1-395291f50270"/>
-    <updated>2026-09-22T15:57:24.725401+00:00</updated>
-    <summary>Effective 2025-01-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=165147&amp;filter%5BEFFECTIVE+DATE%5D=2025-01-01</summary>
   </entry>
 </feed>

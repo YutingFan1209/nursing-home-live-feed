@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IL</id>
-  <updated>2026-12-21T17:08:41.971015+00:00</updated>
+  <updated>2026-12-21T17:10:02.240254+00:00</updated>
+  <entry>
+    <id>urn:uuid:0eb07bcb-d061-47d7-9458-7a5ac92bde8b</id>
+    <title>THE PAVILION OF STICKNEY, LLC and 2 related companies to acquire AHVA CARE OF STICKNEY and 2 more (IL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0eb07bcb-d061-47d7-9458-7a5ac92bde8b"/>
+    <updated>2026-12-21T14:12:03.677573+00:00</updated>
+    <summary>Facilities: AHVA CARE OF STICKNEY, GILMAN HEALTHCARE CENTER, NORRIDGE GARDENS; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1678477062#:~:text=AHVA%20CARE%20OF%20STICKNEY</summary>
+  </entry>
   <entry>
     <id>urn:uuid:339c1d7f-7dd8-47b1-8c0b-f64eea4d6e48</id>
     <title>ADORATION HOME HEALTH CARE LLC acquires ADORATION HOME HEALTH from AMEDISYS ILLINOIS, L.L.C. (IL)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b46ce6fb-e663-4efd-81e3-3aa69fdb75b7"/>
     <updated>2026-11-11T13:40:54.727837+00:00</updated>
     <summary>Effective 2025-03-14; Facilities: JACKSONVILLE SKLD NUR &amp; REHAB, CEDAR RIDGE HEALTH &amp; REHAB CTR; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=145273&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=CREST+CRJS+HOLDCO+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3059955b-7e1a-47b0-981a-0ca641a9f273</id>
-    <title>APERION CARE EXEC HOLDINGS LLC acquires ELEVATE CARE ABINGTON (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3059955b-7e1a-47b0-981a-0ca641a9f273"/>
-    <updated>2026-11-11T13:40:54.648125+00:00</updated>
-    <summary>Effective 2025-01-01; Facilities: ELEVATE CARE ABINGTON; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=145683&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=APERION+CARE+EXEC+HOLDINGS+LLC</summary>
   </entry>
 </feed>

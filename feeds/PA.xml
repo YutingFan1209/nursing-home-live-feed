@@ -4,13 +4,27 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-21T17:08:41.971015+00:00</updated>
+  <updated>2026-12-21T17:10:02.240254+00:00</updated>
   <entry>
     <id>urn:uuid:396945f1-b50c-479c-b8c4-0f7f01a230fd</id>
     <title>MARKLEY REHABILITATION AND HEALTHCARE CENTER — acquisition financing (PA)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=396945f1-b50c-479c-b8c4-0f7f01a230fd"/>
     <updated>2026-12-21T15:00:37.111351+00:00</updated>
     <summary>Effective 2021-01-06; Facilities: MARKLEY REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:faddc50a-79c6-4c18-a2fe-8202e21eb9e5</id>
+    <title>HUNTINGDON REHABILITATION &amp; HEALTHCARE CENTER LLC — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=faddc50a-79c6-4c18-a2fe-8202e21eb9e5"/>
+    <updated>2026-12-21T14:20:54.830247+00:00</updated>
+    <summary>Effective 2026-12-10; Facilities: HUNTINGDON REHABILITATION &amp; HEALTHCARE CENTER LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:9529baf4-dffe-476c-ac66-2d9f0f68f3b6</id>
+    <title>SOUTH FAYETTE NURSING CENTER, LP — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9529baf4-dffe-476c-ac66-2d9f0f68f3b6"/>
+    <updated>2026-12-21T14:20:53.969556+00:00</updated>
+    <summary>Effective 2026-11-24; Facilities: SOUTH FAYETTE NURSING CENTER, LP; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
   </entry>
   <entry>
     <id>urn:uuid:4e7b7743-7495-47ab-8f10-d4caef25e57d</id>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dd545c13-a11d-44e1-959f-628ee41d27cc"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-02-01; Facilities: Three Rivers Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391670-2018-02-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:12e53137-b7a9-4465-9a0d-6878f395bb48</id>
-    <title>Sale of Vna Of Northwest Pa, Llc · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=12e53137-b7a9-4465-9a0d-6878f395bb48"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-01-01; Facilities: Vna Of Northwest Pa, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391510-2018-01-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7cb148f2-f9e0-40d6-8415-44bcf8b20a19</id>
-    <title>Sale of Covenant Home Care · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7cb148f2-f9e0-40d6-8415-44bcf8b20a19"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2017-12-16; Facilities: Covenant Home Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391591-2017-12-16</summary>
   </entry>
 </feed>
