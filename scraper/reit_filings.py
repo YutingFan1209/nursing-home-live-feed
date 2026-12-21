@@ -108,8 +108,13 @@ def fetch_reit_reports(article_exists) -> list[dict]:
                     "title": f"[EDGAR {rep['form']}] {company} — period ending {rep['period']}, filed {rep['filed']}",
                     "published_at": datetime.strptime(rep["filed"], "%Y-%m-%d").replace(tzinfo=timezone.utc),
                     "raw_text": (f"{company} {rep['form']} for the period ending {rep['period']} "
-                                 f"(filed {rep['filed']}). Sentences about facility acquisitions, sales "
-                                 f"and lease transitions, quoted from the report:\n\n{sentences}"),
+                                 f"(filed {rep['filed']}). This is the company's routine quarterly or annual report, so deals "
+                                 f"completed during the period it covers (and after it) are current news for it, not past "
+                                 f"background (exception 2 of the staleness rule). Sentences about facility acquisitions, sales "
+                                 f"and lease transitions, quoted from the report. Each sale or purchase of specific "
+                                 f"facilities is its own deal: list each one separately, including sales where the "
+                                 f"report does not name the buyer (the company is then the seller). Leave out totals "
+                                 f"for a whole quarter or year that don't say which facilities or states.\n\n{sentences}"),
                     "source_type": "edgar",
                 })
                 logger.info(f"REIT reports: {company} {rep['form']} {rep['period']}: "
