@@ -117,6 +117,9 @@ def new_nursing_npis(rows, start: date) -> list[dict]:
             "city": r["Provider Business Practice Location Address City Name"].strip(),
             "state": r["Provider Business Practice Location Address State Name"].strip(),
             "enumerated": enum,
+            # used only to group one buyer's companies, never shown (no person names on the site)
+            "official": " ".join(filter(None, ((r.get("Authorized Official First Name") or "").strip().upper(),
+                                               (r.get("Authorized Official Last Name") or "").strip().upper()))),
         })
     return out
 
@@ -157,6 +160,44 @@ def card(n: dict, home: tuple, week: tuple[date, date]) -> dict:
     }
 
 
+def group_card(items: list[tuple[dict, tuple]], week: tuple[date, date]) -> dict:
+    """One card for a buyer's new companies at several homes in one week
+    (person's choice 2026-12-21: the 8 "PA 8 Master Tenant" homes, each with a
+    new "<Home> OPCO, LLC" signed by the same authorized official)."""
+    items = sorted(items, key=lambda x: x[1][1])
+    first, home0 = items[0]
+    k = len(items)
+    names = [n["name"] for n, _ in items]
+    lines = "; ".join(f"{n['name']} ({n['npi']}, {n['enumerated']:%b %d}) at {h[1]} (CCN {h[0]}, licensee "
+                      f"{h[5] or 'not listed'})" for n, h in items)
+    states = sorted({h[2] for _, h in items})
+    text = (f"{k} new companies registered nursing facility NPIs between {week[0]:%b %d} and {week[1]:%b %d, %Y}, each at "
+            f"the address of an existing home, all signed by the same authorized official: {lines}. A new operator "
+            f"usually gets its own NPI for each home around closing, before CMS records the change of ownership, so "
+            f"this is a possible operator change of {k} homes, not a confirmed sale.")
+    return {
+        "url": f"https://npiregistry.cms.hhs.gov/provider-view/{first['npi']}",
+        "title": f"[NPI] {k} new operator companies at {k} {'/'.join(states)} homes ({first['name']} and others)",
+        "published_at": datetime.combine(max(n["enumerated"] for n, _ in items), datetime.min.time(), tzinfo=timezone.utc),
+        "raw_text": text, "source_type": "npi", "pre_extracted": True, "extraction_model": "nppes_npi",
+        "_con_id": "npi-" + "-".join(sorted(n["npi"] for n, _ in items)),
+        "acquiring_entity": f"{first['name']} and {k - 1} related compan{'y' if k == 2 else 'ies'}", "seller_entity": None,
+        "operator_names": names, "facility_names": [h[1] for _, h in items], "ccns": [h[0] for _, h in items],
+        "ccn": home0[0], "states": states, "facility_count": k, "deal_value_m": None, "acquisition_date": None,
+        "financing_amount_m": None, "lender": None, "rationale": text,
+    }
+
+
+def week_cards(pairs: list[tuple[dict, tuple]], week: tuple[date, date]) -> list[dict]:
+    """One card per home, or one per authorized official + state when the
+    same person signed several new operator companies that week."""
+    groups: dict[tuple, list] = {}
+    for n, h in pairs:
+        key = (h[2], n.get("official")) if n.get("official") else ("npi", n["npi"])
+        groups.setdefault(key, []).append((n, h))
+    return [card(*g[0], week) if len(g) == 1 else group_card(g, week) for g in groups.values()]
+
+
 def _processed() -> dict:
     p = DIR / "processed.json"
     return json.loads(p.read_text()) if p.exists() else {}
@@ -181,6 +222,7 @@ def fetch_npi_cards(conn, is_known) -> list[dict]:
             cur.execute("SELECT ccn, provider_name, provider_state, provider_city, provider_address, legal_business_name FROM cms_facilities")
             pairs = match_homes(npis, cur.fetchall())
             kept = skipped_same = skipped_recent = 0
+            fresh, before = [], len(cards)
             for n, home in pairs:
                 if same_operator(n["name"], home[5]):
                     skipped_same += 1
@@ -192,14 +234,15 @@ def fetch_npi_cards(conn, is_known) -> list[dict]:
                 if cur.fetchone():
                     skipped_recent += 1
                     continue
-                c = card(n, home, week)
+                fresh.append((n, home))
+            for c in week_cards(fresh, week):
                 if not is_known(c["url"]):
                     cards.append(c)
-                    kept += 1
+                    kept += c["facility_count"]
         done[fname] = {"read": date.today().isoformat(), "new_nursing_npis": len(npis), "at_cms_homes": len(pairs),
                        "cards": kept, "same_operator": skipped_same, "recent_card": skipped_recent}
         logger.info(f"NPI week {week[0]}..{week[1]}: {len(npis)} new nursing facility NPIs, {len(pairs)} at a CMS home, "
-                    f"{kept} possible operator changes ({skipped_same} same operator, {skipped_recent} home has a recent card)")
+                    f"{kept} possible operator changes in {len(cards) - before} card(s) ({skipped_same} same operator, {skipped_recent} home has a recent card)")
     (DIR / "processed.json").write_text(json.dumps(done, indent=1))
     return cards
 

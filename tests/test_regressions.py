@@ -3289,5 +3289,18 @@ def test_nppes_new_operator_npis():
     assert week_of(weekly_links(html)[0]) == (date(2026, 12, 7), date(2026, 12, 13))
     done = {"NPPES_Data_Dissemination_113026_120626_Weekly_V2.zip": {}, "NPPES_Data_Dissemination_121426_122026_Weekly_V2.zip": {}}
     assert missed_weeks(done) == ["2026-12-07..2026-12-13"]
+    # one official signing several homes' new companies in a week = one card (2026-12-21)
+    from scraper.nppes_npi import week_cards
+    wk = (date(2026, 12, 7), date(2026, 12, 13))
+    a = dict(npis[0], official="MALKY FRIEDMAN")
+    b = dict(npis[0], npi="1880598788", name="CLIVEDEN OPCO, LLC", official="MALKY FRIEDMAN")
+    c2 = dict(npis[0], npi="1", name="OTHER OPCO LLC", official="SOMEONE ELSE")
+    hb = ("395852", "CLIVEDEN NURSING AND REHABILITATION CENTER", "PA", "PHILADELPHIA", "6400 GREENE STREET", "CL OPERATING, LLC")
+    hc = ("395999", "OTHER HOME", "PA", "PHILADELPHIA", "77 ELM STREET", "X")
+    cards = week_cards([(a, homes[0]), (b, hb), (c2, hc)], wk)
+    assert sorted(c["facility_count"] for c in cards) == [1, 2]
+    g = next(c for c in cards if c["facility_count"] == 2)
+    assert set(g["ccns"]) == {"395461", "395852"} and "FRIEDMAN" not in g["raw_text"] + g["title"] + g["acquiring_entity"]
+    assert g["acquiring_entity"].endswith("and 1 related company")
     s = status({"source_type": "npi", "deal_type": "ownership_change"}, None, today=date(2026, 12, 18))
     assert s["status"] == "expected" and "NPI" in s["status_detail"]
