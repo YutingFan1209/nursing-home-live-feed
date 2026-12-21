@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AZ"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ</id>
-  <updated>2026-12-21T22:06:13.997355+00:00</updated>
+  <updated>2026-12-21T22:07:21.573554+00:00</updated>
+  <entry>
+    <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
+    <title>LTC Properties sells 3 facilities in AZ · Buyer not disclosed (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08a048da-05ec-4a73-9bf9-27d43f56f113"/>
+    <updated>2026-12-21T18:20:10.303707+00:00</updated>
+    <summary>Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b29cf196-26f3-42d6-8da2-6031a39c441f</id>
     <title>WCAS XIV LP acquires CLEVELAND CLINIC REHABILITATION HOSPITALS, LLC and 7 more from SELECT SPECIALTY HOSPITALS INC (AZ, IN, LA, OH, PA, TX)</title>
@@ -111,18 +118,18 @@
     <summary>Effective 2018-02-12; Facilities: Madrona Hospice Az, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031660-2018-02-12</summary>
   </entry>
   <entry>
-    <id>urn:uuid:1aa01f53-2b93-4625-ba55-d825938b4106</id>
-    <title>Sale of Hospice Of Hope, Llc · Buyer not disclosed (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1aa01f53-2b93-4625-ba55-d825938b4106"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-01-01; Facilities: Hospice Of Hope, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031655-2018-01-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:b4968380-0b22-4c87-bf0d-559e9df90f10</id>
     <title>Sale of Billet Hospice Inc- Peoria to 2 individual owners (AZ)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b4968380-0b22-4c87-bf0d-559e9df90f10"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-01-01; Facilities: Billet Hospice Inc- Peoria; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031634-2018-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:1aa01f53-2b93-4625-ba55-d825938b4106</id>
+    <title>Sale of Hospice Of Hope, Llc · Buyer not disclosed (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1aa01f53-2b93-4625-ba55-d825938b4106"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-01-01; Facilities: Hospice Of Hope, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031655-2018-01-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:daa40e9c-bce1-416f-8e32-210d666f9274</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6b61312c-8e8c-4991-8dcc-88b3d9c033f0"/>
     <updated>2026-11-30T18:47:01.864219+00:00</updated>
     <summary>Effective 2023-06-06; Facilities: LUMINOUS HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-001533-2023-06-06</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:567988be-8df2-4190-87eb-eff9c41ca1fa</id>
-    <title>TRI STAR ENTERPRISE INC sells AFFINITY HOSPICE CARE INC to an individual owner (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=567988be-8df2-4190-87eb-eff9c41ca1fa"/>
-    <updated>2026-11-30T18:47:01.864219+00:00</updated>
-    <summary>Effective 2023-04-28; Facilities: AFFINITY HOSPICE CARE INC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#individuals-031741-2023-04-28</summary>
   </entry>
 </feed>

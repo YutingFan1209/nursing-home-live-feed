@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OR"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OR.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OR</id>
-  <updated>2026-12-21T22:06:13.997355+00:00</updated>
+  <updated>2026-12-21T22:07:21.573554+00:00</updated>
+  <entry>
+    <id>urn:uuid:28607621-061c-4292-8bd5-3a845c190bf3</id>
+    <title>LTC Properties sells a facility in OR · Buyer not disclosed (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28607621-061c-4292-8bd5-3a845c190bf3"/>
+    <updated>2026-12-21T18:20:10.303707+00:00</updated>
+    <summary>Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
+  </entry>
   <entry>
     <id>urn:uuid:c5cbd825-58c0-40c6-ab22-97eab75b16fa</id>
     <title>Onelife Senior Living acquires Waverly Place Assisted Living &amp; Memory Care (OR)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=24f76d22-21fe-482e-a562-fd507723f332"/>
     <updated>2026-09-22T15:57:25.748507+00:00</updated>
     <summary>Effective 2024-10-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385145&amp;filter%5BEFFECTIVE+DATE%5D=2024-10-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:da03970f-9f19-4014-8899-6279938cfe5f</id>
-    <title>MT TABOR SNF OPERATIONS LLC acquires a facility in OR from MARQUIS COMPANIES I, INC (OR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=da03970f-9f19-4014-8899-6279938cfe5f"/>
-    <updated>2026-09-22T15:57:25.457558+00:00</updated>
-    <summary>Effective 2025-08-04; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=385141&amp;filter%5BEFFECTIVE+DATE%5D=2025-08-04</summary>
   </entry>
 </feed>
