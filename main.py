@@ -28,6 +28,7 @@ from config import get_config
 from scraper.sources import ALL_SOURCES, get_active_sources
 from scraper.rss import fetch_feed, fetch_article, fetch_article_text, looks_like_snippet
 from scraper.edgar import fetch_edgar_filings, fetch_filing_text
+from scraper.reit_filings import fetch_reit_reports
 from scraper.chow import fetch_chow_deals, get_chow_source_id, get_chow_operator_names
 from scraper.licensee_names import new_licensee_names
 from scraper.cms_owner_changes import (
@@ -493,6 +494,11 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
                 if not _article_exists(filing["url"], conn):
                     filing["source_id"] = edgar_source_id
                     new_articles.append(filing)
+            # REIT / operator 10-Qs and 10-Ks: only their deal sentences,
+            # each report once (scraper/reit_filings.py)
+            for report in fetch_reit_reports(lambda url: _article_exists(url, conn)):
+                report["source_id"] = edgar_source_id
+                new_articles.append(report)
 
         # CHOW — quarterly CMS ownership change feed
         chow_source_id = get_chow_source_id(conn)

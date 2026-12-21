@@ -3317,3 +3317,16 @@ def test_obituaries_skipped_before_extraction():
     assert not is_obituary({"title": "Sale of Maple Healthcare closes", "url": "https://news.example.com/maple-sale"})
     assert not is_obituary({"title": "Nearly one-third of older adults died after unplanned intensive interventions",
                             "url": "https://www.mcknights.com/news/nearly-one-third-of-older-adults-died"})
+
+
+def test_reit_report_deal_sentences():
+    """2026-12-21: 10-Q sales missed by 8-Ks/news; only sentences about
+    buying/selling facilities with a number in them go to Claude."""
+    from scraper.reit_filings import deal_sentences
+    doc = ("<p>Revenue grew.</p><p>During the three months ended September 30, 2026, we sold a portfolio "
+           "of 13 SNFs with 1,750 beds located in Texas operated by HMG Healthcare, LLC.</p>"
+           "<p>We may sell properties in the future.</p><p>Interest expense rose by $3 million.</p>")
+    out = deal_sentences(doc)
+    assert "13 SNFs with 1,750 beds" in out
+    assert "may sell" not in out and "Interest" not in out
+    assert deal_sentences(doc + doc).count("13 SNFs") == 1
