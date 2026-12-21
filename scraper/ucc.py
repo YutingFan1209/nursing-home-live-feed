@@ -5,6 +5,7 @@ from __future__ import annotations
 
 from datetime import date
 
+import json
 import logging
 import os
 from ucc.ny_playwright import search_ny_batch_cdp
@@ -256,6 +257,13 @@ def fetch_ucc_filings(
     # share a search mode.
     if _enabled(ENABLE_NY_PLAYWRIGHT, "NY"):
         ny_terms = _union_names(ny_search_names, known_operator_names)
+        # NY_ONLY_NAMES=<json file of names>: search only those, e.g. a run's
+        # failed searches after its Chrome window was closed (2026-12-21)
+        if os.environ.get("NY_ONLY_NAMES"):
+            only = set(json.load(open(os.environ["NY_ONLY_NAMES"])))
+            ny_terms = [n for n in ny_terms if n in only]
+            ny_individual_names = [n for n in (ny_individual_names or []) if n in only]
+            logger.info(f"NY UCC: NY_ONLY_NAMES keeps {len(ny_terms)} organization + {len(ny_individual_names)} individual names")
         health.attempted("UCC NY searches", len(ny_terms) + len(ny_individual_names or []))
         try:
             filings.extend(search_ny_batch_cdp(
