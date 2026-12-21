@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OH"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH</id>
-  <updated>2026-12-21T17:10:02.240254+00:00</updated>
+  <updated>2026-12-21T22:06:13.997355+00:00</updated>
+  <entry>
+    <id>urn:uuid:7d6905b3-3148-4089-8ae1-01a91a7e2d1d</id>
+    <title>ARC AT TROTWOOD, LLC — UCC-1 financing (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7d6905b3-3148-4089-8ae1-01a91a7e2d1d"/>
+    <updated>2026-12-21T17:23:22.783626+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: ARC AT TROTWOOD, LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7290186</summary>
+  </entry>
   <entry>
     <id>urn:uuid:8679e3bc-893d-49ac-a1c3-fc25be9f485e</id>
     <title>PARMA REHAB LLC to acquire PARMA CARE CENTER (OH)</title>
@@ -293,11 +300,11 @@
     <summary>Effective 2024-04-11; Facilities: CARELINE HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-expect-exceptional-llc-2024-04-11</summary>
   </entry>
   <entry>
-    <id>urn:uuid:6d6a4ce7-4af1-41f6-8c15-23acd170fb75</id>
-    <title>RESIDENTIAL HEALTHCARE GROUP INC acquires RESIDENTIAL HOSPICE OF NW OH from COMFORTBROOK HOSPICE LLC (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6a4ce7-4af1-41f6-8c15-23acd170fb75"/>
+    <id>urn:uuid:034fda96-2068-4f5c-9c2e-9d8d8e93b60b</id>
+    <title>ODYSSEY HEALTHCARE LP, LLC acquires HEARTLAND HOSPICE (SYLVANIA) from VISITING NURSE HOSPICE AND HEALTH CARE (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=034fda96-2068-4f5c-9c2e-9d8d8e93b60b"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
+    <summary>Facilities: HEARTLAND HOSPICE (SYLVANIA); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2025-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:55bec4db-469e-4fe9-b97b-01db703e4750</id>
@@ -307,11 +314,11 @@
     <summary>Facilities: EMUNAH HOSPICE LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-emunah-hospice-llc-2025-04-01</summary>
   </entry>
   <entry>
-    <id>urn:uuid:034fda96-2068-4f5c-9c2e-9d8d8e93b60b</id>
-    <title>ODYSSEY HEALTHCARE LP, LLC acquires HEARTLAND HOSPICE (SYLVANIA) from VISITING NURSE HOSPICE AND HEALTH CARE (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=034fda96-2068-4f5c-9c2e-9d8d8e93b60b"/>
+    <id>urn:uuid:6d6a4ce7-4af1-41f6-8c15-23acd170fb75</id>
+    <title>RESIDENTIAL HEALTHCARE GROUP INC acquires RESIDENTIAL HOSPICE OF NW OH from COMFORTBROOK HOSPICE LLC (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6d6a4ce7-4af1-41f6-8c15-23acd170fb75"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: HEARTLAND HOSPICE (SYLVANIA); Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2025-04-01</summary>
+    <summary>Facilities: RESIDENTIAL HOSPICE OF NW OH; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-residential-healthcare-group-inc-2023-07-17</summary>
   </entry>
   <entry>
     <id>urn:uuid:23724b1f-db7c-4ba8-a1ba-0b5ce0266269</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25257cf0-9abf-47e4-8a4e-c510534147c7"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Effective 2023-11-01; Facilities: HEARTLAND HOSPICE (MONTEREY), HEARTLAND HOSPICE (CINCINNATI), HEARTLAND HOSPICE, HEARTLAND HOSPICE, HEARTLAND HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-odyssey-healthcare-lp-llc-2023-11-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:655b0054-050f-4971-99d5-779c4204a128</id>
-    <title>Trilogy Health Services acquires 14 facilities in IN, OH (IN, OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=655b0054-050f-4971-99d5-779c4204a128"/>
-    <updated>2026-11-30T17:23:27.298393+00:00</updated>
-    <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2025/12/17/trilogy-health-services-acquires-kingston-healthcare-14-senior-living-communities/#:~:text=Trilogy%20Health%20Services</summary>
   </entry>
 </feed>
