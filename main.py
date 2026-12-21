@@ -12,6 +12,7 @@ Usage:
 import argparse
 import asyncio
 import json
+import re
 import logging
 import logging.config
 import signal
@@ -242,6 +243,16 @@ def run(dry_run=False, max_articles=None, no_alerts=False, skip_ucc=False, gmail
         ucc_articles    = [a for a in articles if a.get("ucc_filing")]
         pre_extracted   = [a for a in articles if not a.get("ucc_filing") and a.get("pre_extracted")]
         text_articles   = [a for a in articles if not a.get("ucc_filing") and not a.get("pre_extracted")]
+        # Obituaries reach us through the nursing home Google Alerts (a death
+        # notice names the home); never a deal, so stored as skipped without a
+        # Claude call (person noticed one 2026-12-21)
+        obituaries = [a for a in text_articles if is_obituary(a)]
+        if obituaries and not dry_run:
+            for a in obituaries:
+                _mark_extraction_error(_store_article(a, conn), "obituary, not extracted", conn)
+            conn.commit()
+            logger.info(f"Skipped {len(obituaries)} obituar{'y' if len(obituaries) == 1 else 'ies'} without extraction")
+        text_articles = [a for a in text_articles if not is_obituary(a)]
 
         cap = max_articles or config.max_articles_per_run
         if len(text_articles) > cap:
@@ -2035,6 +2046,15 @@ def _update_article_text(article_id, text: str, conn):
 def _mark_extraction_done(article_id, conn):
     with conn.cursor() as cur:
         cur.execute("UPDATE articles SET extraction_done = TRUE WHERE id = %s", (article_id,))
+
+
+_OBITUARY = re.compile(r"\bobituar(y|ies)\b|legacy\.com/|/obituaries?/|/tributes?/|funeral home", re.I)
+
+
+def is_obituary(article: dict) -> bool:
+    """A death notice: by its title or URL (an article about a home's
+    closing can mention a funeral home in its text, so the text isn't read)."""
+    return bool(_OBITUARY.search(article.get("title") or "") or _OBITUARY.search(article.get("url") or ""))
 
 
 def _mark_extraction_error(article_id, error: str, conn):

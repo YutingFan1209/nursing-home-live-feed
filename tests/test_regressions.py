@@ -3304,3 +3304,16 @@ def test_nppes_new_operator_npis():
     assert g["acquiring_entity"].endswith("and 1 related company")
     s = status({"source_type": "npi", "deal_type": "ownership_change"}, None, today=date(2026, 12, 18))
     assert s["status"] == "expected" and "NPI" in s["status_detail"]
+
+
+def test_obituaries_skipped_before_extraction():
+    """2026-12-21: Google Alerts bring obituaries that name a nursing home;
+    they are stored as skipped, never sent to Claude."""
+    from main import is_obituary
+    assert is_obituary({"title": "Obituary: Lawrence L. Rogers, Sr. (Porto Funeral Homes) | Milford, CT Patch",
+                        "url": "https://patch.com/connecticut/milford/obituary-lawrence-l-rogers-sr-porto-funeral-homes"})
+    assert is_obituary({"title": "Kari Turner | Obituaries | pinecountynews.com", "url": "https://pinecountynews.com/x"})
+    assert is_obituary({"title": "Joann K. Hartley (2026) - Toledo, OH", "url": "https://www.legacy.com/us/obituaries/toledoblade/name/joann-hartley"})
+    assert not is_obituary({"title": "Sale of Maple Healthcare closes", "url": "https://news.example.com/maple-sale"})
+    assert not is_obituary({"title": "Nearly one-third of older adults died after unplanned intensive interventions",
+                            "url": "https://www.mcknights.com/news/nearly-one-third-of-older-adults-died"})
