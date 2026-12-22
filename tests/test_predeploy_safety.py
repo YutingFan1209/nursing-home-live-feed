@@ -42,7 +42,7 @@ def test_person_name_on_person_sale_is_caught():
 def test_company_names_and_other_cards_are_not_flagged():
     # A company buyer on a person-sale card is not a person's name
     assert P.names_on_person_sale(person_card("p", seller="Acme Hospice Holdings LLC")) == []
-    # Cards that aren't person-to-person sales may name people (NY UCC, Tyler's call)
+    # Cards that aren't person-to-person sales may name people (NY UCC, the reviewer's call)
     assert P.names_on_person_sale(card("u", buyer="Jane Q Example")) == []
 
 
