@@ -22,6 +22,7 @@
 const NAMES = window.MO_NAMES || [];
 const KNOWN = new Set(window.MO_KNOWN || []);
 const GAP_MS = window.MO_GAP_MS || 30000;
+const LEFT_KEY = window.MO_LEFT_KEY || 'moLeft';   // a second tab (half the names) sets its own key
 const STEP_MS = 3000, SLOW_MS = 90000, MAX_PAGES = 5, DOC_DAYS = 730, SAVE_EVERY = 25, TRIES = 4;
 const P = 'ctl00_ctl00_ContentPlaceHolderMain_ContentPlaceHolderMainSingle_ppLienSearch_';
 const AJAX = 'ctl00_ctl00_ContentPlaceHolderMain_ContentPlaceHolderMainSingle_LienSearchAjaxManager';
@@ -139,7 +140,7 @@ window.__modRun = (async () => {
     for (const [i, name] of NAMES.entries()) {
       if (window.__mod.stop) { window.__mod.stopped = 'stopped by hand'; break; }
       window.__mod.next = name;
-      localStorage.setItem('moLeft', JSON.stringify(NAMES.slice(i)));
+      localStorage.setItem(LEFT_KEY, JSON.stringify(NAMES.slice(i)));
       // The portal stalls and glitches now and then (slow steps, a form that
       // never appears, null elements: 2026-10-27, 2026-12-21): retry any error
       // but a logout, 2 min apart, before giving up
@@ -162,7 +163,7 @@ window.__modRun = (async () => {
       await sleep(GAP_MS);
     }
     window.__mod.status = 'finished';
-    localStorage.removeItem('moLeft');
+    localStorage.removeItem(LEFT_KEY);
   } catch (e) {
     window.__mod.status = e instanceof Stop ? 'stopped' : 'error: ' + e.message;
     window.__mod.stopped = e.message;
