@@ -15,7 +15,8 @@ Three places publish their deed records as open data, so nothing is scraped:
     bnx9-e6tj -> parties 636b-3b5g).
   - Cook County, IL: the Assessor's parcel sales (wvhk-k5uv), buyer and seller
     named, by PIN; each home's PIN from the Assessor's parcel addresses
-    (3723-97qp). Only homes in Chicago-area ZIPs are looked up.
+    (3723-97qp). Only homes in Cook County ZIPs are looked up; a home not
+    found under its own number takes the nearest number on its street (NEAR).
 
 Each month: documents recorded since the last run (FIRST_RUN_DAYS on the
 first) that are deeds, mortgages or leases and weren't seen before go to
@@ -67,18 +68,55 @@ def _q(s: str) -> str:
 
 def split_address(addr: str | None) -> tuple[str, list[str]] | None:
     """'125 W Schoolhouse Lane' -> ('125', ['W', 'SCHOOLHOUSE', 'LN']): house
-    number and the street's words, abbreviated the way the county files are."""
-    m = re.match(r"\s*(\d+)[A-Z]?\s+(.+)", (addr or "").upper())
-    if not m:
-        return None
-    words = [_DIRS.get(w, _SUFFIX.get(w, w)) for w in re.sub(r"[.,#].*$|[^A-Z0-9 ]", " ", m.group(2)).split()]
-    return m.group(1), words
+    number and the street's words, abbreviated the way the county files are.
+    Queens numbers keep their hyphen ('157-15 19th Ave', '13 11 Virginia St'
+    -> '157-15', '13-11'); a range ('3400 -26 Cannon Pl') keeps its first
+    number; ordinals lose their suffix ('230th' -> '230', as the city files
+    write them)."""
+    a = (addr or "").upper()
+    m = re.match(r"\s*(\d+)\s*-\s*(\d+)\s+(?=[A-Z0-9])", a)          # 157-15 19TH AVE / 3400 -26 CANNON
+    if m and len(m.group(2)) == 2 and len(m.group(1)) >= 2 and not a[m.end():].startswith(("ST ", "ND ", "RD ", "TH ")):
+        num, rest = (f"{m.group(1)}-{m.group(2)}" if len(m.group(1)) <= 3 else m.group(1)), a[m.end():]
+    else:
+        m = re.match(r"\s*(\d{2,3})\s+(\d{2})\s+(?=[A-Z])", a)      # 13 11 VIRGINIA ST, 71 44 YELLOWSTONE
+        if m:
+            num, rest = f"{m.group(1)}-{m.group(2)}", a[m.end():]
+        else:
+            m = re.match(r"\s*(\d+)[A-Z]?\s+(.+)", a)
+            if not m:
+                return None
+            num, rest = m.group(1), m.group(2)
+    words = [_DIRS.get(w, _SUFFIX.get(w, w)) for w in re.sub(r"[.,#].*$|[^A-Z0-9 ]", " ", rest).split()]
+    words = [re.sub(r"^(\d+)(ST|ND|RD|TH)$", r"\1", w) for w in words]
+    return num, words
 
 
 def _street_key(words: list[str]) -> str:
     """The first word that names the street (after a direction)."""
     rest = [w for w in words if w not in ("N", "S", "E", "W")]
     return rest[0] if rest else words[0]
+
+
+NEAR = 30   # a big building is often recorded under a neighbouring number
+
+
+def nearest(rows: list[dict], field: str, num: str) -> list[dict]:
+    """Rows on the right street whose house number is closest to num, within
+    NEAR; for buildings the city or county lists under another number of
+    the same block (Queens hyphen numbers: exact only)."""
+    if not num.isdigit():
+        return []
+    best, out = NEAR + 1, []
+    for r in rows:
+        m = re.match(r"\s*(\d+)\b", r.get(field) or "")
+        if not m:
+            continue
+        d = abs(int(m.group(1)) - int(num))
+        if d < best:
+            best, out = d, [r]
+        elif d == best:
+            out.append(r)
+    return out if best <= NEAR else []
 
 
 # ── Philadelphia ─────────────────────────────────────────────────────────
@@ -127,7 +165,7 @@ def _nyc_borough(zip_code: str | None) -> str | None:
         return "BX"
     if 11200 <= n <= 11299:
         return "BK"
-    if 11000 <= n <= 11199 or 11300 <= n <= 11699:
+    if n in (11004, 11005) or 11100 <= n <= 11199 or 11350 <= n <= 11499 or 11690 <= n <= 11697:
         return "QN"
     return None
 
@@ -137,9 +175,14 @@ def _nyc_lot(addr: str, boro: str, zip_code: str) -> dict | None:
     if not parts:
         return None
     num, words = parts
-    rows = _get(NYC + "64uk-42ks.json", {"$where": f"borough='{boro}' AND zipcode='{zip_code[:5]}' AND address like '{_q(num)} %{_q(_street_key(words))}%'",
+    where = f"borough='{boro}' AND zipcode='{zip_code[:5]}' AND address like "
+    rows = _get(NYC + "64uk-42ks.json", {"$where": where + f"'{_q(num)} %{_q(_street_key(words))}%'",
                                          "$select": "block,lot,address", "$limit": 5})
-    return {"borough": _BORO[boro], "block": str(int(rows[0]["block"])), "lot": str(int(rows[0]["lot"]))} if rows else None
+    if not rows:
+        rows = nearest(_get(NYC + "64uk-42ks.json", {"$where": where + f"'% {_q(_street_key(words))}%'",
+                                                     "$select": "block,lot,address", "$limit": 500}), "address", num)
+    return {"borough": _BORO[boro], "block": str(int(rows[0]["block"])), "lot": str(int(rows[0]["lot"])),
+            "address": rows[0]["address"]} if rows else None
 
 
 def new_york_city(homes: list[tuple], since: date, parcels: dict) -> list[dict]:
@@ -183,23 +226,41 @@ COOK = "https://datacatalog.cookcountyil.gov/resource/"
 def _cook_pin(addr: str, zip_code: str) -> dict | None:
     """The home's parcel(s) in the Assessor's address file: same house number,
     street and ZIP, one year (a whole-file LIKE takes ~20 s and matches the
-    same address in other towns)."""
+    same address in other towns); else the nearest number on that street."""
     parts = split_address(addr)
     if not parts or not (zip_code or "")[:5].isdigit():
         return None
     num, words = parts
     year = str(date.today().year - 1)
-    rows = _get(COOK + "3723-97qp.json", {"$where": f"year='{year}' AND prop_address_zipcode_1='{zip_code[:5]}' "
-                                                    f"AND prop_address_full like '{_q(num)} %{_q(_street_key(words))}%'",
+    where = f"year='{year}' AND prop_address_zipcode_1='{zip_code[:5]}' AND prop_address_full like "
+    rows = _get(COOK + "3723-97qp.json", {"$where": where + f"'{_q(num)} %{_q(_street_key(words))}%'",
                                           "$select": "pin,prop_address_full", "$limit": 20})
+    if not rows:
+        rows = nearest(_get(COOK + "3723-97qp.json", {"$where": where + f"'% {_q(_street_key(words))}%'",
+                                                      "$select": "pin,prop_address_full", "$limit": 2000}),
+                       "prop_address_full", num)
     pins = sorted({r["pin"] for r in rows})
-    return {"pins": pins} if pins else None
+    return {"pins": pins, "address": rows[0]["prop_address_full"]} if pins else None
+
+
+def _cook_zips(parcels: dict) -> set[str]:
+    """ZIP codes in Cook County, from the Assessor's address file (cached a
+    year): suburbs in DuPage, Will or Kane share the 60x prefixes."""
+    hit = parcels.get("_cook_zips")
+    if hit and date.fromisoformat(hit["checked"]) > date.today() - timedelta(days=365):
+        return set(hit["found"])
+    rows = _get(COOK + "3723-97qp.json", {"$where": f"year='{date.today().year - 1}'", "$select": "prop_address_zipcode_1",
+                                          "$group": "prop_address_zipcode_1", "$limit": 1000})
+    zips = sorted({r["prop_address_zipcode_1"] for r in rows if r.get("prop_address_zipcode_1")})
+    parcels["_cook_zips"] = {"found": zips, "checked": date.today().isoformat()}
+    return set(zips)
 
 
 def cook_county(homes: list[tuple], since: date, parcels: dict) -> list[dict]:
     out = []
+    zips = _cook_zips(parcels)
     for ccn, name, addr, zip_code in homes:
-        if not (zip_code or "")[:3] in ("600", "601", "604", "606", "607", "608"):
+        if (zip_code or "")[:5] not in zips:
             continue
         found = _cached(parcels, f"COOK-{ccn}", lambda: _cook_pin(addr, zip_code))
         if not found:
