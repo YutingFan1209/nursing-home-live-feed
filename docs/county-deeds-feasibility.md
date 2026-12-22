@@ -69,5 +69,6 @@ same robots/terms check as the UCC states before anything is built.
    yield before making cards.
 3. **Leave it** and pick up only what UCC filings already catch.
 
-Not decided; a question for the person (and Tyler, on whether building-only
-sales with the same operator belong on the site).
+**Decided 2026-12-22: option 2** (the person chose the watch list). Built as
+`scraper/deed_watch.py`, run monthly from `main.py`. Whether building-only
+sales with the same operator belong on the site is still open (Tyler).

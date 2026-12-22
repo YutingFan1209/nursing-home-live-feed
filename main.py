@@ -557,6 +557,17 @@ def discover_articles(conn, skip_ucc: bool = False, gmail_days_back: int = None,
             logger.warning(f"WARN notices skipped: {e}")
             health.source_failed("WARN notices", e)
 
+        # County deed records (Philadelphia, NYC, Cook County open data) —
+        # monthly, watch list only (DEED WATCH lines + data/deed_watch.csv),
+        # never cards (scraper/deed_watch.py, person's choice 2026-12-22)
+        try:
+            from scraper.deed_watch import run as run_deed_watch
+            run_deed_watch(conn)
+        except Exception as e:
+            conn.rollback()
+            logger.warning(f"Deed watch skipped: {e}")
+            health.source_failed("County deed watch", e)
+
         # Hospice and inpatient rehab hospital owner changes from CMS's
         # hospice / hospital All Owners files (scraper/pac_owner_changes.py)
         try:
