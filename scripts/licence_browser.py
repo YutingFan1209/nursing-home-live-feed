@@ -38,7 +38,10 @@ from scraper.licence_lists import (LISTS, AL_LISTS, licence_list_deals, parse_br
                                    al_licence_deals, parse_tx_al_xlsx)
 
 # Fewer homes than this: a stopped or changed read, not worth diffing
-MIN_ROWS = {"MI": 350, "OH": 700, "CT": 150}
+# OH 550: since ODH's 2026-12-09 release about 30% of detail pages show
+# "Operator: N/A" and are left out (scripts/oh_licence_detail_browser.js);
+# homes missing from a read keep their stored licensee (upsert)
+MIN_ROWS = {"MI": 350, "OH": 550, "CT": 150}
 
 
 def ingest(conn, path: str, dry_run: bool) -> None:
