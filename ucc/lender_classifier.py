@@ -181,6 +181,8 @@ EXCLUDE_PATTERNS = [
     # 2026-12-01: CA filing PDF shows a lease of a gas cogeneration microgrid
     # generator (Granada Post Acute), lessee/lessor designation
     r"\bcfp california\b",
+    # 2026-12-22 MO hospital-system filings: eye surgery equipment, office copiers
+    r"\bamo sales\b", r"\bedwards business systems\b",
 ]
 
 
