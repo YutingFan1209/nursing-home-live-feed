@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MO"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO</id>
-  <updated>2026-12-21T22:07:21.573554+00:00</updated>
+  <updated>2026-12-22T20:14:43.224986+00:00</updated>
+  <entry>
+    <id>urn:uuid:6130bc1d-2400-4efe-928d-74faf2734ff9</id>
+    <title>POTOSI SNF OPERATIONS, LLC — UCC-1 financing (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6130bc1d-2400-4efe-928d-74faf2734ff9"/>
+    <updated>2026-12-22T15:47:20.782915+00:00</updated>
+    <summary>Effective 2026-06-24; Facilities: POTOSI SNF OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:19b8d48b-6a39-4cb0-8e3c-07af0e85ea34</id>
+    <title>HARRISONVILLE SNF OPERATIONS, LLC — UCC-1 financing (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=19b8d48b-6a39-4cb0-8e3c-07af0e85ea34"/>
+    <updated>2026-12-22T14:58:16.276671+00:00</updated>
+    <summary>Effective 2026-06-24; Facilities: HARRISONVILLE SNF OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d668df5c-5fb0-4d1a-bd47-6eb3f8e60b4f</id>
+    <title>RIVER CROSSING OPERATOR LLC — UCC-1 financing (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d668df5c-5fb0-4d1a-bd47-6eb3f8e60b4f"/>
+    <updated>2026-12-22T14:32:31.838013+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: RIVER CROSSING OPERATOR LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
+  </entry>
   <entry>
     <id>urn:uuid:81cc9e38-60f2-4815-8d31-fbb0558555da</id>
     <title>CIBC Bank finances acquisition of a facility in MO (MO)</title>
@@ -34,6 +55,13 @@
     <summary>Facilities: JOY RESIDENTIAL CARE; Source: Missouri DHSS Assisted Living / Residential Care Licence List; Source link: https://data.mo.gov/Health/LTC-Directory/fenu-sipv#alf-licensee-07268-joy-residential-care-opco</summary>
   </entry>
   <entry>
+    <id>urn:uuid:0f3c756f-7f2b-4345-b43a-022027e0f473</id>
+    <title>NKHC HOME HEALTH HOLDINGS LLC acquires a facility in MO from NORTH KANSAS CITY HOSPITAL (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f3c756f-7f2b-4345-b43a-022027e0f473"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: NORTH KANSAS CITY HOSPITAL HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-nkhc-home-health-holdings-llc-2026-01-21</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:647abad8-3c4e-4244-9961-034b92ec8a2f</id>
     <title>NOVUS LIFECARE HOME HEALTH OF CLINTON LLC acquires NOVUS LIFECARE from GOLDEN VALLEY MEMORIAL HOSPITAL DISTRICT (MO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=647abad8-3c4e-4244-9961-034b92ec8a2f"/>
@@ -53,13 +81,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6c65e756-345c-4d55-963b-0d3ec28377ec"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: ANGELS CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-acsk-home-care-inc-2026-01-21</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0f3c756f-7f2b-4345-b43a-022027e0f473</id>
-    <title>NKHC HOME HEALTH HOLDINGS LLC acquires a facility in MO from NORTH KANSAS CITY HOSPITAL (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0f3c756f-7f2b-4345-b43a-022027e0f473"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: NORTH KANSAS CITY HOSPITAL HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-nkhc-home-health-holdings-llc-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
@@ -237,18 +258,18 @@
     <summary>Effective 2023-12-20; Facilities: MERCY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-mercy-health-2023-12-20</summary>
   </entry>
   <entry>
-    <id>urn:uuid:bef26d8a-a621-4ff0-b76f-aab366d9b084</id>
-    <title>CELTIC HEALTHCARE INC &amp; QUALIFIED SUBSIDIARIES acquires RESIDENTIAL HOSPICE OF E MO from COMFORT HOSPICE OF MISSOURI LLC (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bef26d8a-a621-4ff0-b76f-aab366d9b084"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: RESIDENTIAL HOSPICE OF E MO; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-celtic-healthcare-inc-qualified-subsidiaries-2023-10-02</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:2e63a644-6fda-478b-9738-10f06f09890d</id>
     <title>MO HOSPICE INVESTMENTS, LLC acquires a facility in MO from BREEZE HOSPICE OF MISSOURI LLC (MO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2e63a644-6fda-478b-9738-10f06f09890d"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: SERENITY HOSPICE, LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-mo-hospice-investments-llc-2023-07-17</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:bef26d8a-a621-4ff0-b76f-aab366d9b084</id>
+    <title>CELTIC HEALTHCARE INC &amp; QUALIFIED SUBSIDIARIES acquires RESIDENTIAL HOSPICE OF E MO from COMFORT HOSPICE OF MISSOURI LLC (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=bef26d8a-a621-4ff0-b76f-aab366d9b084"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: RESIDENTIAL HOSPICE OF E MO; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-celtic-healthcare-inc-qualified-subsidiaries-2023-10-02</summary>
   </entry>
   <entry>
     <id>urn:uuid:976d462e-8c96-4dda-a8a2-1ac5ffc8d6a8</id>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93581692-a97e-4dca-9d06-323b27c40eee"/>
     <updated>2026-11-11T13:40:54.755914+00:00</updated>
     <summary>Effective 2025-04-01; Facilities: Sunterra Springs Riverview, SUNTERRA SPRINGS INDEPENDENCE, SUNTERRA SPRINGS SPRINGFIELD, SUNTERRA SPRINGS DARDENNE PRAIRIE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=135139&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=RMC+ENTERPRISES+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:199da9dd-a4b5-497a-85fe-e3e2422d1274</id>
-    <title>POKY - 5R LLC acquires RAINTREE VILLAGE (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=199da9dd-a4b5-497a-85fe-e3e2422d1274"/>
-    <updated>2026-11-11T13:40:54.677743+00:00</updated>
-    <summary>Effective 2025-02-01; Facilities: RAINTREE VILLAGE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=265888&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=POKY+-+5R+LLC</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:210cb9b6-ec16-4f1e-ac1d-22509361d49c</id>
-    <title>PARKVIEW HEALTHCARE — UCC-1 financing (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=210cb9b6-ec16-4f1e-ac1d-22509361d49c"/>
-    <updated>2026-11-06T17:51:11.431725+00:00</updated>
-    <summary>Effective 2026-10-30; Facilities: PARKVIEW HEALTHCARE; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:9cc2faf3-acb9-4344-8bce-8a9d0b97429c</id>
-    <title>FRANCIS PLACE OPERATOR LLC acquires FRANCIS PLACE REHAB AND HEALTHCARE CENTER from ST ANDREW'S AT FRANCIS PLACE (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9cc2faf3-acb9-4344-8bce-8a9d0b97429c"/>
-    <updated>2026-11-05T16:29:51.935014+00:00</updated>
-    <summary>Effective 2026-10-15; Facilities: FRANCIS PLACE REHAB AND HEALTHCARE CENTER; Source: Missouri DHSS Long-Term Care Licence List; Source link: https://data.mo.gov/resource/fenu-sipv.json?facility_name=FRANCIS+PLACE+REHAB+AND+HEALTHCARE+CENTER</summary>
   </entry>
 </feed>

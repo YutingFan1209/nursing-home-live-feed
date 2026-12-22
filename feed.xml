@@ -4,7 +4,28 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-21T22:07:21.573554+00:00</updated>
+  <updated>2026-12-22T20:14:43.224986+00:00</updated>
+  <entry>
+    <id>urn:uuid:6130bc1d-2400-4efe-928d-74faf2734ff9</id>
+    <title>POTOSI SNF OPERATIONS, LLC — UCC-1 financing (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6130bc1d-2400-4efe-928d-74faf2734ff9"/>
+    <updated>2026-12-22T15:47:20.782915+00:00</updated>
+    <summary>Effective 2026-06-24; Facilities: POTOSI SNF OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:19b8d48b-6a39-4cb0-8e3c-07af0e85ea34</id>
+    <title>HARRISONVILLE SNF OPERATIONS, LLC — UCC-1 financing (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=19b8d48b-6a39-4cb0-8e3c-07af0e85ea34"/>
+    <updated>2026-12-22T14:58:16.276671+00:00</updated>
+    <summary>Effective 2026-06-24; Facilities: HARRISONVILLE SNF OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d668df5c-5fb0-4d1a-bd47-6eb3f8e60b4f</id>
+    <title>RIVER CROSSING OPERATOR LLC — UCC-1 financing (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d668df5c-5fb0-4d1a-bd47-6eb3f8e60b4f"/>
+    <updated>2026-12-22T14:32:31.838013+00:00</updated>
+    <summary>Effective 2026-12-01; Facilities: RIVER CROSSING OPERATOR LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
+  </entry>
   <entry>
     <id>urn:uuid:41660f12-652a-4c8f-b02a-622a3997ab03</id>
     <title>MERCED SNF ASSOCIATES, LP — UCC-1 financing (CA)</title>
@@ -20,13 +41,6 @@
     <summary>Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
-    <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
-    <title>LTC Properties sells 3 facilities in AZ · Buyer not disclosed (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08a048da-05ec-4a73-9bf9-27d43f56f113"/>
-    <updated>2026-12-21T18:20:10.303707+00:00</updated>
-    <summary>Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:b6362aa8-6925-4b5f-bea3-0fb3156f5887</id>
     <title>LTC Properties sells 2 facilities in TN · Buyer not disclosed (TN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6362aa8-6925-4b5f-bea3-0fb3156f5887"/>
@@ -37,6 +51,13 @@
     <id>urn:uuid:386d06a6-e839-4e82-8754-e10698a6f880</id>
     <title>LTC Properties sells 13 facilities in TX · Buyer not disclosed (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=386d06a6-e839-4e82-8754-e10698a6f880"/>
+    <updated>2026-12-21T18:20:10.303707+00:00</updated>
+    <summary>Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
+    <title>LTC Properties sells 3 facilities in AZ · Buyer not disclosed (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08a048da-05ec-4a73-9bf9-27d43f56f113"/>
     <updated>2026-12-21T18:20:10.303707+00:00</updated>
     <summary>Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
@@ -333,26 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28b84f44-2375-4a2d-9ae7-e6d1d8267208"/>
     <updated>2026-12-14T17:23:58.141655+00:00</updated>
     <summary>Effective 2026-12-07; Facilities: LAKEVIEW HOSPICE CARE, INC.; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:96f2ec5e-edb2-40eb-8681-e2fcad2b00d7</id>
-    <title>215 Richardson Way Opco, LLC acquires Willow Ridge Center from SunBridge Regency-Tennessee, LLC (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=96f2ec5e-edb2-40eb-8681-e2fcad2b00d7"/>
-    <updated>2026-12-14T14:19:50.731572+00:00</updated>
-    <summary>Effective 2026-12-09; Facilities: Willow Ridge Center; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a67a93a7-3899-4cc6-822c-4072fbda7121</id>
-    <title>136 Davis Lane Opco, LLC acquires Cumberland Village Care from SunBridge Regency-Tennessee, LLC (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a67a93a7-3899-4cc6-822c-4072fbda7121"/>
-    <updated>2026-12-14T14:19:50.726528+00:00</updated>
-    <summary>Effective 2026-12-09; Facilities: Cumberland Village Care; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8ec52a07-6cf6-4bfa-a8b4-a9768a86d84b</id>
-    <title>Grace Gardens Living, LLC acquires Grace Gardens Living from Oasis Solutions LLC (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8ec52a07-6cf6-4bfa-a8b4-a9768a86d84b"/>
-    <updated>2026-12-14T14:19:50.721004+00:00</updated>
-    <summary>Effective 2026-12-09; Facilities: Grace Gardens Living; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
   </entry>
 </feed>
