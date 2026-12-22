@@ -58,6 +58,15 @@ Most other counties put deeds behind recorder portals (often with terms that
 forbid automated searches, per-page fees or captchas); those would need the
 same robots/terms check as the UCC states before anything is built.
 
+## Cook County deed parties (checked 2026-12-22)
+
+The Assessor's sales data leaves buyer and seller blank on many sales (3 of
+the first 4). The deeds themselves are on the Clerk's recordings search
+(crs.cookcountyclerkil.gov): its robots.txt allows general access, but the
+Clerk's website disclaimer excludes "use of data mining, use of robots or
+Bots, or use of other data gathering and extraction tools". So no script,
+and no Claude-driven browser either: a person looks up a sale by PIN by hand.
+
 ## Options
 
 1. **Philadelphia + NYC + Cook, monthly, free.** Map each nursing home in those
