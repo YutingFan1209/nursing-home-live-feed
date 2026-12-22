@@ -10,18 +10,23 @@
 // (a scanned PDF; the secured party is only on it). Images run up to ~1 MB,
 // so results go to Downloads in parts, mo_ucc_<timestamp>.json every
 // SAVE_EVERY names and when it finishes or stops. It stops when the session ends
-// (the frame leaves LienSearch.aspx) or a search is slower than SLOW_MS twice.
-// window.__mod.stop = true ends it early. Filings in window.MO_KNOWN (already
+// (the frame leaves LienSearch.aspx) or one name fails TRIES times (any error,
+// 2 min apart). window.__mod.stop = true ends it early. window.__mod.next is the
+// name being searched. The names not yet searched are kept in
+// localStorage.moLeft, which survives a logout and reload: after logging in
+// again, `window.MO_NAMES = JSON.parse(localStorage.moLeft)` and paste this
+// again (2026-12-22: the portal ended sessions ~15 min after login, 2026-12-21
+// it was very slow, so 30 s between names and 90 s before a step counts as slow). Filings in window.MO_KNOWN (already
 // stored) are listed but their images aren't fetched: ~2.5 min a name with
 // them, most of it re-downloading images already read (15 of 17, 2026-11-09).
 const NAMES = window.MO_NAMES || [];
 const KNOWN = new Set(window.MO_KNOWN || []);
-const GAP_MS = window.MO_GAP_MS || 15000;
-const STEP_MS = 3000, SLOW_MS = 60000, MAX_PAGES = 5, DOC_DAYS = 730, SAVE_EVERY = 25;
+const GAP_MS = window.MO_GAP_MS || 30000;
+const STEP_MS = 3000, SLOW_MS = 90000, MAX_PAGES = 5, DOC_DAYS = 730, SAVE_EVERY = 25, TRIES = 4;
 const P = 'ctl00_ctl00_ContentPlaceHolderMain_ContentPlaceHolderMainSingle_ppLienSearch_';
 const AJAX = 'ctl00_ctl00_ContentPlaceHolderMain_ContentPlaceHolderMainSingle_LienSearchAjaxManager';
 const PAGE = '/LienFiling/LienSearch.aspx';
-window.__mod = {status: 'running', done: 0, total: NAMES.length, filings: 0, docs: 0, stopped: null, stop: false};
+window.__mod = {status: 'running', done: 0, total: NAMES.length, next: NAMES[0], filings: 0, docs: 0, retries: 0, stopped: null, stop: false};
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const frame = id => {
   let el = document.getElementById(id);
@@ -120,6 +125,7 @@ const fetchDoc = async row => {
 };
 let unsaved = [];
 const save = () => {
+  if (!unsaved.length && !window.__mod.stopped) return;
   const blob = new Blob([JSON.stringify({results: unsaved, stopped: window.__mod.stopped})], {type: 'application/json'});
   unsaved = [];
   const a = document.createElement('a');
@@ -130,15 +136,20 @@ const save = () => {
 window.__modRun = (async () => {
   const cutoff = Date.now() - DOC_DAYS * 864e5;
   try {
-    for (const name of NAMES) {
+    for (const [i, name] of NAMES.entries()) {
       if (window.__mod.stop) { window.__mod.stopped = 'stopped by hand'; break; }
-      // The portal stalls now and then (stopped 3 times in its first 15
-      // names, 2026-10-27): one retry after a minute before giving up
-      let rows;
-      try { rows = await search(name); } catch (e) {
-        if (!(e instanceof Stop) || !e.message.startsWith('slow')) throw e;
-        await sleep(60000);
-        rows = await search(name);
+      window.__mod.next = name;
+      localStorage.setItem('moLeft', JSON.stringify(NAMES.slice(i)));
+      // The portal stalls and glitches now and then (slow steps, a form that
+      // never appears, null elements: 2026-10-27, 2026-12-21): retry any error
+      // but a logout, 2 min apart, before giving up
+      let rows = null;
+      for (let t = 1; !rows; t++) {
+        try { rows = await search(name); } catch (e) {
+          if ((e instanceof Stop && e.message.startsWith('left')) || t >= TRIES) throw e;
+          window.__mod.retries++;
+          await sleep(120000);
+        }
       }
       for (const row of rows) {
         if (row.chain && new Date(row.date).getTime() >= cutoff && !KNOWN.has(row.fileNo)) { await sleep(STEP_MS); await fetchDoc(row); }
@@ -151,6 +162,7 @@ window.__modRun = (async () => {
       await sleep(GAP_MS);
     }
     window.__mod.status = 'finished';
+    localStorage.removeItem('moLeft');
   } catch (e) {
     window.__mod.status = e instanceof Stop ? 'stopped' : 'error: ' + e.message;
     window.__mod.stopped = e.message;
