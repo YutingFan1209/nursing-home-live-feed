@@ -36,7 +36,51 @@ LIMITS = {
     "facility_changes": 80,       # CCN changes on existing records (60 until 2026-11-11: 73 new links on unlinked cards, reviewed)
     "acquired_headlines": 0,      # never say "acquired" (2026-10-12 rule)
     "consistency_issues": 0,      # scripts/consistency_check.py, whole site (2026-10-21)
+    # Safety rules (2026-12-22), checked on the real export every deploy:
+    "held_exported": 0,           # a card the checker held (evals/holds.py) is on the site
+    "hidden_exported": 0,         # a dismissed or merged-away card is on the site (dedup revived 2026-11-05)
+    "person_sale_names": 0,       # a person-to-person sale card names a person (never stored, 2026-11-30)
 }
+
+# Name fields of a card; on a person-to-person sale card each is empty or
+# says "individual owner(s)" (scraper/pac_owner_changes.individual_sales)
+NAME_FIELDS = ("buyer", "seller", "acquiring_entity", "seller_entity", "possible_buyer", "possible_seller",
+               "buyer_description", "seller_description", "current_licensee")
+_INDIVIDUAL_WORDS = re.compile(r"\bindividual owners?\b|\bnone listed\b", re.I)
+
+
+def person_sale(d: dict) -> bool:
+    return "#individuals-" in (d.get("source_url") or "")
+
+
+def names_on_person_sale(d: dict) -> list[str]:
+    """Name values on a person-to-person sale card that aren't the generic
+    'an individual owner' wording: a person's name would show here."""
+    if not person_sale(d):
+        return []
+    vals = [d.get(k) for k in NAME_FIELDS] + list(d.get("operator_names") or [])
+    vals.append((d.get("cms_event") or {}).get("owner"))
+    return [v for v in vals if isinstance(v, str) and v.strip() and not _INDIVIDUAL_WORDS.search(v) and is_person(v)]
+
+
+def safety_counts(deals: list[dict], held: set[str], hidden: set[str]) -> dict:
+    return {
+        "held_exported": sum(1 for d in deals if d["id"] in held),
+        "hidden_exported": sum(1 for d in deals if d["id"] in hidden),
+        "person_sale_names": sum(1 for d in deals if names_on_person_sale(d)),
+    }
+
+
+def load_held_and_hidden() -> tuple[set[str], set[str]]:
+    """Held ids (evals/holds.py) and ids of dismissed or merged-away cards
+    from the database. Fails loudly: a check that can't run is not a pass."""
+    import psycopg2
+    from config import get_config
+    from evals.holds import held_ids
+    with psycopg2.connect(get_config().database_url) as conn, conn.cursor() as cur:
+        cur.execute("SELECT id::text FROM deals WHERE stage = 'dismissed' OR merged_into IS NOT NULL")
+        hidden = {r[0] for r in cur.fetchall()}
+    return set(held_ids()), hidden
 
 
 def headline(d):
@@ -52,7 +96,7 @@ def load_live():
     return live
 
 
-def check(new: dict, live: dict) -> tuple[dict, list[str]]:
+def check(new: dict, live: dict, held: set[str] | None = None, hidden: set[str] | None = None) -> tuple[dict, list[str]]:
     a = {d["id"]: d for d in new["deals"]}
     b = {d["id"]: d for d in live["deals"]}
     added = [a[i] for i in a.keys() - b.keys()]
@@ -70,6 +114,7 @@ def check(new: dict, live: dict) -> tuple[dict, list[str]]:
     }
     found = unexcused(issues(new), load_exceptions())
     counts["consistency_issues"] = len(found)
+    counts.update(safety_counts(new["deals"], held or set(), hidden or set()))
     lines = [f"{'check':22} {'count':>6} {'limit':>6}"]
     for k, v in counts.items():
         flag = "  <-- over" if v > LIMITS[k] else ""
@@ -91,6 +136,12 @@ def check(new: dict, live: dict) -> tuple[dict, list[str]]:
             lines.append(f"consistency issues {label} ({len(group)}):")
             lines += [f"  {k}: {i[:8]} {headline(a[i])[:60]} | {x}" for k, i, x in group]
     for d in a.values():
+        if d["id"] in (held or set()):
+            lines.append(f"  held card exported: {d['id'][:8]} {headline(d)[:80]}")
+        if d["id"] in (hidden or set()):
+            lines.append(f"  dismissed/merged card exported: {d['id'][:8]} {headline(d)[:80]}")
+        if names_on_person_sale(d):
+            lines.append(f"  name on a person-to-person sale: {d['id'][:8]} ({len(names_on_person_sale(d))} field(s))")
         if re.search(r"\bacquired\b", headline(d)):
             lines.append(f"  'acquired' headline: {d['id'][:8]} {headline(d)[:100]}")
     return counts, lines
@@ -108,7 +159,8 @@ if __name__ == "__main__":
             if k not in LIMITS:
                 sys.exit(f"--allow: unknown check {k!r}")
             LIMITS[k] = max(LIMITS[k], int(n))
-    counts, lines = check(load_export(path), load_live())
+    held, hidden = load_held_and_hidden()
+    counts, lines = check(load_export(path), load_live(), held, hidden)
     print("\n".join(lines))
     over = [k for k, v in counts.items() if v > LIMITS[k]]
     if over:
