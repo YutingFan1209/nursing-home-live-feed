@@ -119,6 +119,21 @@ def nearest(rows: list[dict], field: str, num: str) -> list[dict]:
     return out if best <= NEAR else []
 
 
+def plausible_near(r: dict) -> bool:
+    """A record on a parcel found by nearest number (not the home's own) is
+    kept only if it looks like the home's building, not a neighbouring house:
+    over $1M, or a business on either side (2026-12-22: a $405,000 sale
+    between two people next to Park View, Cook County)."""
+    from pipeline.ucc_category import is_person
+    try:
+        if float(r.get("amount") or 0) >= 1_000_000:
+            return True
+    except ValueError:
+        pass
+    names = [n.strip() for side in ("from", "to") for n in str(r.get(side) or "").split(";") if n.strip()]
+    return any(not is_person(n) for n in names)
+
+
 # ── Philadelphia ─────────────────────────────────────────────────────────
 
 def philadelphia(homes: list[tuple], since: date) -> list[dict]:
@@ -178,11 +193,12 @@ def _nyc_lot(addr: str, boro: str, zip_code: str) -> dict | None:
     where = f"borough='{boro}' AND zipcode='{zip_code[:5]}' AND address like "
     rows = _get(NYC + "64uk-42ks.json", {"$where": where + f"'{_q(num)} %{_q(_street_key(words))}%'",
                                          "$select": "block,lot,address", "$limit": 5})
-    if not rows:
+    near = not rows
+    if near:
         rows = nearest(_get(NYC + "64uk-42ks.json", {"$where": where + f"'% {_q(_street_key(words))}%'",
                                                      "$select": "block,lot,address", "$limit": 500}), "address", num)
     return {"borough": _BORO[boro], "block": str(int(rows[0]["block"])), "lot": str(int(rows[0]["lot"])),
-            "address": rows[0]["address"]} if rows else None
+            "address": rows[0]["address"], "near": near} if rows else None
 
 
 def new_york_city(homes: list[tuple], since: date, parcels: dict) -> list[dict]:
@@ -208,9 +224,11 @@ def new_york_city(homes: list[tuple], since: date, parcels: dict) -> list[dict]:
             for d in docs:
                 parties = _get(NYC + "636b-3b5g.json", {"document_id": d["document_id"], "$select": "party_type,name"})
                 side = lambda t: "; ".join(p["name"] for p in parties if p.get("party_type") == t)
-                out.append({"place": "New York City", "ccn": ccn, "home": name, "doc_id": f"NYC-{d['document_id']}",
-                            "doc_type": NYC_TYPES[d["doc_type"]], "recorded": d["recorded_datetime"][:10],
-                            "amount": d.get("document_amt") or "", "from": side("1"), "to": side("2"), "address": addr})
+                row = {"place": "New York City", "ccn": ccn, "home": name, "doc_id": f"NYC-{d['document_id']}",
+                       "doc_type": NYC_TYPES[d["doc_type"]], "recorded": d["recorded_datetime"][:10],
+                       "amount": d.get("document_amt") or "", "from": side("1"), "to": side("2"), "address": addr}
+                if not lot.get("near") or plausible_near(row):
+                    out.append(row)
                 time.sleep(0.3)
         except Exception as e:
             logger.warning(f"Deed watch: NYC query failed for {name}: {e}")
@@ -235,12 +253,13 @@ def _cook_pin(addr: str, zip_code: str) -> dict | None:
     where = f"year='{year}' AND prop_address_zipcode_1='{zip_code[:5]}' AND prop_address_full like "
     rows = _get(COOK + "3723-97qp.json", {"$where": where + f"'{_q(num)} %{_q(_street_key(words))}%'",
                                           "$select": "pin,prop_address_full", "$limit": 20})
-    if not rows:
+    near = not rows
+    if near:
         rows = nearest(_get(COOK + "3723-97qp.json", {"$where": where + f"'% {_q(_street_key(words))}%'",
                                                       "$select": "pin,prop_address_full", "$limit": 2000}),
                        "prop_address_full", num)
     pins = sorted({r["pin"] for r in rows})
-    return {"pins": pins, "address": rows[0]["prop_address_full"]} if pins else None
+    return {"pins": pins, "address": rows[0]["prop_address_full"], "near": near} if pins else None
 
 
 def _cook_zips(parcels: dict) -> set[str]:
@@ -273,10 +292,12 @@ def cook_county(homes: list[tuple], since: date, parcels: dict) -> list[dict]:
             logger.warning(f"Deed watch: Cook County query failed for {name}: {e}")
             continue
         for r in rows:
-            out.append({"place": "Cook County", "ccn": ccn, "home": name, "doc_id": f"COOK-{r.get('doc_no') or ccn + '-' + r['sale_date'][:10] + '-' + str(r.get('sale_price') or '')}",
-                        "doc_type": f"sale ({(r.get('deed_type') or '').lower()})".replace(" ()", ""),
-                        "recorded": r["sale_date"][:10], "amount": r.get("sale_price") or "",
-                        "from": r.get("seller_name") or "", "to": r.get("buyer_name") or "", "address": addr})
+            row = {"place": "Cook County", "ccn": ccn, "home": name, "doc_id": f"COOK-{r.get('doc_no') or ccn + '-' + r['sale_date'][:10] + '-' + str(r.get('sale_price') or '')}",
+                   "doc_type": f"sale ({(r.get('deed_type') or '').lower()})".replace(" ()", ""),
+                   "recorded": r["sale_date"][:10], "amount": r.get("sale_price") or "",
+                   "from": r.get("seller_name") or "", "to": r.get("buyer_name") or "", "address": addr}
+            if not found.get("near") or plausible_near(row):
+                out.append(row)
         time.sleep(0.3)
     return out
 
