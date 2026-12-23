@@ -44,12 +44,31 @@ OUT = ROOT / "data" / "trace_suggestions.csv"
 OWNERSHIP_TYPES = {"ownership_change", "control_change", "lease", "operations_transfer"}
 NPI_URL = "https://npiregistry.cms.hhs.gov/api/?"
 # owners that are investors or lenders, not the group that runs the homes
-NOT_GROUP = re.compile(r"\b(BANK|TRUST|FUND|CAPITAL|INVEST\w*|EQUITY|PARTNERS|REALTY|PROPERT\w*|PROPCO|REIT|REVOCABLE|"
+NOT_GROUP = re.compile(r"\b(BANK|BANCSHARES|BANCORP|MORTGAGE|LENDING|SERVICING|FINANCIAL|LLP|POINTCLICKCARE|EIDE BAILLY|"
+                       r"ECAPITAL|TRUST|FUND|CAPITAL|INVEST\w*|EQUITY|PARTNERS|REALTY|PROPERT\w*|PROPCO|REIT|REVOCABLE|"
                        r"BLACKROCK|VANGUARD|STATE STREET)\b", re.I)
 # landlords own homes in many chains, so their other homes say nothing about
 # the operator (Welltower OP -> "AVIR", 2026-12-15)
 LANDLORD = re.compile(r"WELLTOWER|OMEGA HEALTHCARE|SABRA|CARETRUST|VENTAS|HEALTHPEAK|LTC PROPERTIES|"
                       r"NATIONAL HEALTH INVESTORS|\bNHI\b|AEDIFICA|STRAWBRIDGE|\bREIT\b", re.I)
+
+
+MAX_CO_OWNER_HOMES = 400
+
+
+def not_a_group(cur, group: str) -> bool:
+    """CMS names some chains after a person (12-23 review: 7 of 49 suggestions,
+    e.g. "DAVID JOHNSON") or after one home ("THE LOFT REHABILITATION AND
+    NURSING CENTER"); the site names groups only."""
+    cur.execute("SELECT 1 FROM cms_facilities WHERE upper(provider_name) = upper(%s) LIMIT 1", (group,))
+    if cur.fetchone():
+        return True
+    words = set(re.findall(r"[A-Z]+", group.upper()))
+    cur.execute("""SELECT 1 FROM cms_ownership_records WHERE owner_type = 'Individual' AND owner_name LIKE '%%, %%'
+                     AND upper(split_part(owner_name, ', ', 1)) = ANY(%s)
+                     AND upper(split_part(split_part(owner_name, ', ', 2), ' ', 1)) = ANY(%s) LIMIT 1""",
+                (list(words), list(words)))
+    return cur.fetchone() is not None
 
 
 def _clear(c: Counter) -> Counter:
@@ -129,7 +148,10 @@ def co_owner_chains(cur, ccns: list[str], sale: str | None) -> tuple[Counter, li
     owners = [o for (o,) in cur.fetchall() if o and not NOT_GROUP.search(o) and not LANDLORD.search(o)]
     out = Counter()
     for o in owners:
-        out += _clear(chains_of_owner(cur, o, set(ccns)))
+        c = chains_of_owner(cur, o, set(ccns))
+        if sum(c.values()) > MAX_CO_OWNER_HOMES:     # a servicer or vendor, not an operator (12-23: 1,313 homes)
+            continue
+        out += _clear(c)
     return _clear(out), owners
 
 
@@ -208,7 +230,7 @@ def main() -> None:
                     if groups and len(groups) == 1:
                         g, n = groups.most_common(1)[0]
                         found.append((g, kind, f"NPI {r['npi']} shares {kind[4:]} with {n} traced buyer(s)"))
-        found = [f for f in found if not _same(f[0], buyer)]
+        found = [f for f in found if not _same(f[0], buyer) and not not_a_group(cur, f[0])]
         if not found:
             continue
         groups = Counter(f[0].upper() for f in found)
