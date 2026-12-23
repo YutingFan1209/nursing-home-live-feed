@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-23T15:08:55.657122+00:00</updated>
+  <updated>2026-12-23T15:35:58.448154+00:00</updated>
+  <entry>
+    <id>urn:uuid:9c103422-7508-42fb-bdd4-369ef4d19094</id>
+    <title>Sale of 5 facilities in IN (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9c103422-7508-42fb-bdd4-369ef4d19094"/>
+    <updated>2026-12-23T15:02:57.839027+00:00</updated>
+    <summary>$63.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-5-nursing-homes-change-hands-for-63-strawberry-fields-adds-indiana-snf/</summary>
+  </entry>
   <entry>
     <id>urn:uuid:ae77a9b6-a940-4800-9167-c461b9bb195b</id>
     <title>Breuer Health of Leigh LLC acquires LEHIGH ACRES AL, LLC from LEHIGH ACRES AL, LLC (FL)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=285f35fe-de08-4703-a06a-fc9341cb7916"/>
     <updated>2026-12-15T22:23:55.647449+00:00</updated>
     <summary>Facilities: Redeemer Lafayette, St. Joseph's Manor; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.inquirer.com/health/redeemer-health-bankruptcy-auction-bidders-20261215.html#:~:text=Redeemer%20Lafayette</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:44243912-7447-4c77-b820-7a0865adaedc</id>
-    <title>OVERLAND PARK OPCO 1 LLC acquires Pegasus Landing Of Overland Park from PSL OVERLAND PARK TENANT LLC (KS)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=44243912-7447-4c77-b820-7a0865adaedc"/>
-    <updated>2026-12-15T22:23:33.063157+00:00</updated>
-    <summary>Facilities: Pegasus Landing Of Overland Park; Source: Kansas KDADS Assisted Living Directory; Source link: https://kdads.ks.gov/licensing-policy/adult-care-home-directory#alf-licensee-N046048-overland-park-opco-1</summary>
   </entry>
 </feed>

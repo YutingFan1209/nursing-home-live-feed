@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=IN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/IN</id>
-  <updated>2026-12-23T15:08:55.657122+00:00</updated>
+  <updated>2026-12-23T15:35:58.448154+00:00</updated>
+  <entry>
+    <id>urn:uuid:9c103422-7508-42fb-bdd4-369ef4d19094</id>
+    <title>Sale of 5 facilities in IN (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9c103422-7508-42fb-bdd4-369ef4d19094"/>
+    <updated>2026-12-23T15:02:57.839027+00:00</updated>
+    <summary>$63.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-5-nursing-homes-change-hands-for-63-strawberry-fields-adds-indiana-snf/</summary>
+  </entry>
   <entry>
     <id>urn:uuid:b29cf196-26f3-42d6-8da2-6031a39c441f</id>
     <title>WCAS XIV LP acquires CLEVELAND CLINIC REHABILITATION HOSPITALS, LLC and 7 more from SELECT SPECIALTY HOSPITALS INC (AZ, IN, LA, OH, PA, TX)</title>
@@ -90,18 +97,18 @@
     <summary>Effective 2017-09-30; Facilities: Alpha Hospice,  Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151619-2017-09-30</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2bae0bee-87c8-46b8-b53f-298355355d87</id>
-    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2bae0bee-87c8-46b8-b53f-298355355d87"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151613-2016-07-30</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:7b7b3315-c847-4c68-864c-a8a939ce5b58</id>
     <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7b7b3315-c847-4c68-864c-a8a939ce5b58"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151618-2016-07-30</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2bae0bee-87c8-46b8-b53f-298355355d87</id>
+    <title>Sale of Intrepid Usa Hospice · Buyer not disclosed (IN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2bae0bee-87c8-46b8-b53f-298355355d87"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2016-07-30; Facilities: Intrepid Usa Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-151613-2016-07-30</summary>
   </entry>
   <entry>
     <id>urn:uuid:2c629dd5-1c92-4450-a66f-adb78a247205</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=64de90b5-7bdb-4003-b0cc-d0a839d23db7"/>
     <updated>2026-10-29T14:47:43.389247+00:00</updated>
     <summary>Effective 2026-08-05; Facilities: ESPECIALLY KIDZ HEALTH &amp; REHAB; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c4e6ab34-15f9-4647-9e17-478f5f52f25f</id>
-    <title>Landmark-Boulders of Indianapolis, LTD., L.P. — UCC-1 financing (IN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c4e6ab34-15f9-4647-9e17-478f5f52f25f"/>
-    <updated>2026-10-29T14:47:41.826677+00:00</updated>
-    <summary>Effective 2026-08-26; Facilities: Landmark-Boulders of Indianapolis, LTD., L.P.; Source: State UCC-1 Filings; Source link: https://bsd.sos.in.gov/PublicUCCSearch</summary>
   </entry>
 </feed>
