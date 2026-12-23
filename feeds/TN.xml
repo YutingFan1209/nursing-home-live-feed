@@ -4,13 +4,13 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=TN"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/TN</id>
-  <updated>2026-12-23T16:10:17.762387+00:00</updated>
+  <updated>2026-12-23T16:26:05.680558+00:00</updated>
   <entry>
     <id>urn:uuid:b6362aa8-6925-4b5f-bea3-0fb3156f5887</id>
     <title>LTC Properties sells 2 facilities in TN · Buyer not disclosed (TN)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6362aa8-6925-4b5f-bea3-0fb3156f5887"/>
     <updated>2026-12-21T18:20:10.303707+00:00</updated>
-    <summary>Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
+    <summary>$9.50M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
     <id>urn:uuid:96f2ec5e-edb2-40eb-8681-e2fcad2b00d7</id>
@@ -41,18 +41,18 @@
     <summary>Effective 2026-12-09; Facilities: Spring Arbor of Clarksville; Source: Tennessee HFC Monthly Meeting Agendas (CHOWs); Source link: https://www.tn.gov/content/dam/tn/hfc/documents/Agenda-December2026.pdf#page=3</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c1fc41fc-ec22-4264-a3ca-5680734639de</id>
-    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 2 more from FC OF TENNESSEE INC; INTREPID OF SOUTHWEST INDIANA, INC.; INTREPID OF TENNESSEE, INC. (IN, TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c1fc41fc-ec22-4264-a3ca-5680734639de"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-01-21</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:3b0ceab3-f4aa-4761-b013-a00f55b98200</id>
     <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 1 more from INTREPID OF EAST TENNESSEE INC.; INTREPID OF SOUTHEAST TEXAS INC (TN, TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3b0ceab3-f4aa-4761-b013-a00f55b98200"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-07-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c1fc41fc-ec22-4264-a3ca-5680734639de</id>
+    <title>CENTERWELL HEALTH SERVICES HOLDING CORP acquires CENTERWELL HOME HEALTH and 2 more from FC OF TENNESSEE INC; INTREPID OF SOUTHWEST INDIANA, INC.; INTREPID OF TENNESSEE, INC. (IN, TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c1fc41fc-ec22-4264-a3ca-5680734639de"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH, CENTERWELL HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-centerwell-health-services-holding-corp-2026-01-21</summary>
   </entry>
   <entry>
     <id>urn:uuid:499096cf-f966-4e8b-bfff-5c33cfe8533b</id>
