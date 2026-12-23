@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AZ"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AZ</id>
-  <updated>2026-12-23T15:47:11.003601+00:00</updated>
+  <updated>2026-12-23T16:10:17.762387+00:00</updated>
   <entry>
     <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
     <title>LTC Properties sells 3 facilities in AZ · Buyer not disclosed (AZ)</title>
@@ -118,18 +118,18 @@
     <summary>Effective 2018-02-12; Facilities: Madrona Hospice Az, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031660-2018-02-12</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b4968380-0b22-4c87-bf0d-559e9df90f10</id>
-    <title>Sale of Billet Hospice Inc- Peoria to 2 individual owners (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b4968380-0b22-4c87-bf0d-559e9df90f10"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-01-01; Facilities: Billet Hospice Inc- Peoria; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031634-2018-01-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:1aa01f53-2b93-4625-ba55-d825938b4106</id>
     <title>Sale of Hospice Of Hope, Llc · Buyer not disclosed (AZ)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1aa01f53-2b93-4625-ba55-d825938b4106"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-01-01; Facilities: Hospice Of Hope, Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031655-2018-01-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:b4968380-0b22-4c87-bf0d-559e9df90f10</id>
+    <title>Sale of Billet Hospice Inc- Peoria to 2 individual owners (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b4968380-0b22-4c87-bf0d-559e9df90f10"/>
+    <updated>2026-12-01T16:17:54.618657+00:00</updated>
+    <summary>Effective 2018-01-01; Facilities: Billet Hospice Inc- Peoria; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-031634-2018-01-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:daa40e9c-bce1-416f-8e32-210d666f9274</id>
