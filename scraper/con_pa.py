@@ -143,6 +143,21 @@ def _parse_application(html: str) -> dict:
     }
 
 
+def _first_json_list(text: str):
+    """The first JSON list in Claude's answer. A greedy [.*] match broke when
+    the answer had a bracket before the list ("[note]" ... [ {...} ])."""
+    decoder = json.JSONDecoder()
+    for i, ch in enumerate(text):
+        if ch == "[":
+            try:
+                value, _ = decoder.raw_decode(text, i)
+            except ValueError:
+                continue
+            if isinstance(value, list):
+                return value
+    return None
+
+
 def _read_owners(content: dict) -> list[dict]:
     """Claude's reading of the 5% owner list; content is a Claude content
     block (the PDF, or the typed answer as text)."""
@@ -154,10 +169,9 @@ def _read_owners(content: dict) -> list[dict]:
         messages=[{"role": "user", "content": [content, {"type": "text", "text": OWNERS_PROMPT}]}],
     )
     text = "".join(b.text for b in response.content if b.type == "text").strip()
-    match = re.search(r"\[.*\]", text, re.S)
-    if not match:
+    owners = _first_json_list(text)
+    if owners is None:
         raise ValueError(f"no JSON list in the answer: {text[:200]!r}")
-    owners = json.loads(match.group(0))
     return [{"name": " ".join(o["name"].split()), "kind": o.get("kind") or "organization"}
             for o in owners if isinstance(o, dict) and (o.get("name") or "").strip()]
 
