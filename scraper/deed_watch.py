@@ -326,6 +326,30 @@ def due(today: date | None = None) -> bool:
     return (today or date.today()) - last >= timedelta(days=EVERY_DAYS)
 
 
+def add_kinds(rows: list[dict]) -> None:
+    """What each record most likely is, for the person reading the list:
+    "sale" (a deed), "lease", or, for mortgages filed with no deed at the same
+    home on the same day, "refinancing" (12-22 review: 4 of 11 events were
+    new loans on buildings that hadn't changed hands)."""
+    deed_days = {(r["ccn"], r["recorded"]) for r in rows
+                 if r["doc_type"].startswith(("sale", "deed"))}
+    for r in rows:
+        t = r["doc_type"]
+        if t.startswith(("sale", "deed")):
+            r["kind"] = "sale"
+        elif "lease" in t and "assignment" not in t:
+            r["kind"] = "lease"
+        elif (r["ccn"], r["recorded"]) in deed_days:
+            r["kind"] = "sale financing"
+        elif "mortgage" in t or "assignment" in t:
+            r["kind"] = "refinancing"
+        else:
+            r["kind"] = "other"
+
+
+FIELDS = ["found", "place", "ccn", "home", "kind", "doc_type", "recorded", "amount", "from", "to", "address", "doc_id"]
+
+
 def run(conn, force: bool = False, places: list[str] | None = None) -> dict:
     if not force and not due():
         return {"skipped": True}
@@ -354,18 +378,20 @@ def run(conn, force: bool = False, places: list[str] | None = None) -> dict:
     seen |= {r["doc_id"] for r in new}
     seen_p.write_text(json.dumps(sorted(seen)))
     last_p.write_text(json.dumps({"date": date.today().isoformat(), "since": since.isoformat()}))
-    new_file = not WATCH_CSV.exists()
-    fields = ["found", "place", "ccn", "home", "doc_type", "recorded", "amount", "from", "to", "address", "doc_id"]
-    with open(WATCH_CSV, "a", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=fields)
-        if new_file:
-            w.writeheader()
+    add_kinds(new)
+    old_rows = list(csv.DictReader(open(WATCH_CSV))) if WATCH_CSV.exists() else []
+    if old_rows and "kind" not in old_rows[0]:
+        add_kinds(old_rows)          # file written before the kind column (12-23)
+    with open(WATCH_CSV, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(old_rows)
         for r in sorted(new, key=lambda r: (r["place"], r["recorded"])):
             w.writerow({"found": date.today().isoformat(), **r})
     logger.info(f"Deed watch: {len(new)} new deeds/mortgages at nursing homes since {since} -> data/deed_watch.csv")
     for r in new:
         amt = f", ${float(r['amount']):,.0f}" if str(r["amount"]).replace(".", "").isdigit() and float(r["amount"]) > 100 else ""
-        logger.info(f"DEED WATCH: {r['home']} ({r['place']}, CMS {r['ccn']}): {r['doc_type']} recorded {r['recorded']}"
+        logger.info(f"DEED WATCH: {r['home']} ({r['place']}, CMS {r['ccn']}): {r['kind']}, {r['doc_type']} recorded {r['recorded']}"
                     f"{amt}, {r['from'][:60]} -> {r['to'][:60]}")
     return {"new": len(new), "since": since.isoformat()}
 
