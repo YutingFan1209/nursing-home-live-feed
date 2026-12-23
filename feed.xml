@@ -4,7 +4,49 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-22T20:14:43.224986+00:00</updated>
+  <updated>2026-12-23T15:08:55.657122+00:00</updated>
+  <entry>
+    <id>urn:uuid:ae77a9b6-a940-4800-9167-c461b9bb195b</id>
+    <title>Breuer Health of Leigh LLC acquires LEHIGH ACRES AL, LLC from LEHIGH ACRES AL, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ae77a9b6-a940-4800-9167-c461b9bb195b"/>
+    <updated>2026-12-23T15:02:12.588280+00:00</updated>
+    <summary>Effective 2026-12-16; Facilities: LEHIGH ACRES AL, LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964586-breuer-health-of-leigh</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:23c8b0c7-9628-43d7-8763-81cf517071aa</id>
+    <title>Pottsville PA Opco LLC to acquire Yorkville Nursing and Rehab from Gardens at York Terrace, The (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23c8b0c7-9628-43d7-8763-81cf517071aa"/>
+    <updated>2026-12-23T15:02:12.537248+00:00</updated>
+    <summary>Effective 2026-12-22; Facilities: Yorkville Nursing and Rehab; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6961224&amp;IPA_PUBLIC=y#:~:text=Yorkville%20Nursing%20and%20Rehab</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c445aedc-c3b8-4aab-b9c2-0c96fc5ce094</id>
+    <title>West Shore PA Opco LLC to acquire West Shore Nursing and Rehab from The Gardens at West Shore (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c445aedc-c3b8-4aab-b9c2-0c96fc5ce094"/>
+    <updated>2026-12-23T15:02:12.512514+00:00</updated>
+    <summary>Effective 2026-12-22; Facilities: West Shore Nursing and Rehab; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6961200&amp;IPA_PUBLIC=y#:~:text=West%20Shore%20Nursing%20and%20Rehab</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c404ba19-f5d5-4952-9e2e-9e2fe1fdc0fd</id>
+    <title>Sunbury PA Opco LLC to acquire Sunbury Hill Nursing and Rehab from Nursing and Rehabilitation at the Mansion (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c404ba19-f5d5-4952-9e2e-9e2fe1fdc0fd"/>
+    <updated>2026-12-23T15:02:12.485700+00:00</updated>
+    <summary>Effective 2026-12-22; Facilities: Sunbury Hill Nursing and Rehab; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6961243&amp;IPA_PUBLIC=y#:~:text=Sunbury%20Hill%20Nursing%20and%20Rehab</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a05fc0c7-932a-4588-9b5f-d0b4c0ad0f80</id>
+    <title>Camp Hill PA Opco LLC to acquire Penn Valley Nursing and Rehab from The Gardens at Camp Hill (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a05fc0c7-932a-4588-9b5f-d0b4c0ad0f80"/>
+    <updated>2026-12-23T15:02:12.450427+00:00</updated>
+    <summary>Effective 2026-12-22; Facilities: Penn Valley Nursing and Rehab; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6960450&amp;IPA_PUBLIC=y#:~:text=Penn%20Valley%20Nursing%20and%20Rehab</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:930f18ed-2d77-4b02-8942-0ea9bc6178f1</id>
+    <title>Gettysburg PA Opco LLC to acquire Gettysburg Nursing and Rehab from The Gardens at Gettysburg (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=930f18ed-2d77-4b02-8942-0ea9bc6178f1"/>
+    <updated>2026-12-23T15:02:09.867000+00:00</updated>
+    <summary>Effective 2026-12-22; Facilities: Gettysburg Nursing and Rehab; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6961201&amp;IPA_PUBLIC=y#:~:text=Gettysburg%20Nursing%20and%20Rehab</summary>
+  </entry>
   <entry>
     <id>urn:uuid:6130bc1d-2400-4efe-928d-74faf2734ff9</id>
     <title>POTOSI SNF OPERATIONS, LLC — UCC-1 financing (MO)</title>
@@ -34,16 +76,16 @@
     <summary>Effective 2026-12-15; Facilities: MERCED SNF ASSOCIATES, LP; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
   </entry>
   <entry>
-    <id>urn:uuid:28607621-061c-4292-8bd5-3a845c190bf3</id>
-    <title>LTC Properties sells a facility in OR · Buyer not disclosed (OR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28607621-061c-4292-8bd5-3a845c190bf3"/>
+    <id>urn:uuid:b6362aa8-6925-4b5f-bea3-0fb3156f5887</id>
+    <title>LTC Properties sells 2 facilities in TN · Buyer not disclosed (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6362aa8-6925-4b5f-bea3-0fb3156f5887"/>
     <updated>2026-12-21T18:20:10.303707+00:00</updated>
     <summary>Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b6362aa8-6925-4b5f-bea3-0fb3156f5887</id>
-    <title>LTC Properties sells 2 facilities in TN · Buyer not disclosed (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6362aa8-6925-4b5f-bea3-0fb3156f5887"/>
+    <id>urn:uuid:28607621-061c-4292-8bd5-3a845c190bf3</id>
+    <title>LTC Properties sells a facility in OR · Buyer not disclosed (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28607621-061c-4292-8bd5-3a845c190bf3"/>
     <updated>2026-12-21T18:20:10.303707+00:00</updated>
     <summary>Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
@@ -312,47 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=44243912-7447-4c77-b820-7a0865adaedc"/>
     <updated>2026-12-15T22:23:33.063157+00:00</updated>
     <summary>Facilities: Pegasus Landing Of Overland Park; Source: Kansas KDADS Assisted Living Directory; Source link: https://kdads.ks.gov/licensing-policy/adult-care-home-directory#alf-licensee-N046048-overland-park-opco-1</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c5cbd825-58c0-40c6-ab22-97eab75b16fa</id>
-    <title>Onelife Senior Living acquires Waverly Place Assisted Living &amp; Memory Care (OR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5cbd825-58c0-40c6-ab22-97eab75b16fa"/>
-    <updated>2026-12-15T14:59:24.972734+00:00</updated>
-    <summary>Facilities: Waverly Place Assisted Living &amp; Memory Care; Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/14/senior-living-dealbook-nhp-completes-56-building-sale-focus-healthcare-partners-closes-850m-fund-raise/#:~:text=Waverly%20Place%20Assisted%20Living%20%26%20Memory%20Care</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:9700116d-e13a-4ae0-9ccd-f85c3730ea2f</id>
-    <title>KCP Advisory Group sells 3 facilities in MA (MA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9700116d-e13a-4ae0-9ccd-f85c3730ea2f"/>
-    <updated>2026-12-15T14:59:24.861401+00:00</updated>
-    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=KCP%20Advisory%20Group</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:241d2cdd-028f-4559-8200-f9cf0ea187dd</id>
-    <title>CommuniCare Family of Companies sells Addison Healthcare Center and 3 more (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=241d2cdd-028f-4559-8200-f9cf0ea187dd"/>
-    <updated>2026-12-15T14:59:24.861401+00:00</updated>
-    <summary>Effective 2026-12-08; Facilities: Addison Healthcare Center, Austintown Healthcare Center, Canfield Healthcare Center, Greenbriar Healthcare Center; $78.20M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/#:~:text=Addison%20Healthcare%20Center</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:3ef3edbb-b7f3-481d-897c-36d51e234244</id>
-    <title>MSLA Pompano Operating, LLC acquires THE PRESERVE AT PALM AIRE from CRP PRESERVE PALM AIRE, LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3ef3edbb-b7f3-481d-897c-36d51e234244"/>
-    <updated>2026-12-15T14:59:06.006204+00:00</updated>
-    <summary>Effective 2026-08-19; Facilities: THE PRESERVE AT PALM AIRE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11911749-msla-pompano-operating</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:9f46eb0c-528b-4585-858b-dfa5555da38d</id>
-    <title>AdviniaCare to acquire Respiratory and Rehabilitation Center of Rhode Island and 2 more from Mayflower Healthcare (RI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9f46eb0c-528b-4585-858b-dfa5555da38d"/>
-    <updated>2026-12-15T14:59:03.006349+00:00</updated>
-    <summary>Effective 2026-12-14; Facilities: Respiratory and Rehabilitation Center of Rhode Island, Greenville Skilled Nursing and Rehabilitation, Warren Center; $30.90M; Source: Rhode Island OHSD Change in Effective Control Applications; Source link: https://docs.google.com/spreadsheets/d/1fdRP2rh34eluTT13k8EIqjJUSnGTH2U5yGD-KwRFi-M/edit#gid=833901994&amp;range=A191</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:28b84f44-2375-4a2d-9ae7-e6d1d8267208</id>
-    <title>LAKEVIEW HOSPICE CARE, INC. — UCC-1 financing (CA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28b84f44-2375-4a2d-9ae7-e6d1d8267208"/>
-    <updated>2026-12-14T17:23:58.141655+00:00</updated>
-    <summary>Effective 2026-12-07; Facilities: LAKEVIEW HOSPICE CARE, INC.; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
   </entry>
 </feed>

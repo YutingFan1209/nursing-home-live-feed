@@ -4,7 +4,42 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-22T20:14:43.224986+00:00</updated>
+  <updated>2026-12-23T15:08:55.657122+00:00</updated>
+  <entry>
+    <id>urn:uuid:23c8b0c7-9628-43d7-8763-81cf517071aa</id>
+    <title>Pottsville PA Opco LLC to acquire Yorkville Nursing and Rehab from Gardens at York Terrace, The (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=23c8b0c7-9628-43d7-8763-81cf517071aa"/>
+    <updated>2026-12-23T15:02:12.537248+00:00</updated>
+    <summary>Effective 2026-12-22; Facilities: Yorkville Nursing and Rehab; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6961224&amp;IPA_PUBLIC=y#:~:text=Yorkville%20Nursing%20and%20Rehab</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c445aedc-c3b8-4aab-b9c2-0c96fc5ce094</id>
+    <title>West Shore PA Opco LLC to acquire West Shore Nursing and Rehab from The Gardens at West Shore (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c445aedc-c3b8-4aab-b9c2-0c96fc5ce094"/>
+    <updated>2026-12-23T15:02:12.512514+00:00</updated>
+    <summary>Effective 2026-12-22; Facilities: West Shore Nursing and Rehab; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6961200&amp;IPA_PUBLIC=y#:~:text=West%20Shore%20Nursing%20and%20Rehab</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c404ba19-f5d5-4952-9e2e-9e2fe1fdc0fd</id>
+    <title>Sunbury PA Opco LLC to acquire Sunbury Hill Nursing and Rehab from Nursing and Rehabilitation at the Mansion (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c404ba19-f5d5-4952-9e2e-9e2fe1fdc0fd"/>
+    <updated>2026-12-23T15:02:12.485700+00:00</updated>
+    <summary>Effective 2026-12-22; Facilities: Sunbury Hill Nursing and Rehab; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6961243&amp;IPA_PUBLIC=y#:~:text=Sunbury%20Hill%20Nursing%20and%20Rehab</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:a05fc0c7-932a-4588-9b5f-d0b4c0ad0f80</id>
+    <title>Camp Hill PA Opco LLC to acquire Penn Valley Nursing and Rehab from The Gardens at Camp Hill (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a05fc0c7-932a-4588-9b5f-d0b4c0ad0f80"/>
+    <updated>2026-12-23T15:02:12.450427+00:00</updated>
+    <summary>Effective 2026-12-22; Facilities: Penn Valley Nursing and Rehab; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6960450&amp;IPA_PUBLIC=y#:~:text=Penn%20Valley%20Nursing%20and%20Rehab</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:930f18ed-2d77-4b02-8942-0ea9bc6178f1</id>
+    <title>Gettysburg PA Opco LLC to acquire Gettysburg Nursing and Rehab from The Gardens at Gettysburg (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=930f18ed-2d77-4b02-8942-0ea9bc6178f1"/>
+    <updated>2026-12-23T15:02:09.867000+00:00</updated>
+    <summary>Effective 2026-12-22; Facilities: Gettysburg Nursing and Rehab; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/InitialApplication.aspx?ipaappid=6961201&amp;IPA_PUBLIC=y#:~:text=Gettysburg%20Nursing%20and%20Rehab</summary>
+  </entry>
   <entry>
     <id>urn:uuid:396945f1-b50c-479c-b8c4-0f7f01a230fd</id>
     <title>MARKLEY REHABILITATION AND HEALTHCARE CENTER — acquisition financing (PA)</title>
@@ -319,40 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=51b7d402-9247-4f75-a4ee-743d6b6e5af1"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-08-01; Facilities: Susquehanna Home Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391513-2018-08-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:302dd4ce-49f4-4533-80e2-8ab887267802</id>
-    <title>Sale of Crozer Keystone Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=302dd4ce-49f4-4533-80e2-8ab887267802"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-05-01; Facilities: Crozer Keystone Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391567-2018-05-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:c763b438-df7a-45c4-beb1-f1dc94d778f8</id>
-    <title>Sale of Lehigh Valley Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c763b438-df7a-45c4-beb1-f1dc94d778f8"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-05-01; Facilities: Lehigh Valley Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391521-2018-05-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:46518479-7c87-452a-858d-3643d72c9143</id>
-    <title>Sale of Great Lakes Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=46518479-7c87-452a-858d-3643d72c9143"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Great Lakes Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391605-2018-02-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:93290e30-e802-4eb4-b99c-69beac0c8479</id>
-    <title>Sale of Asana Hospice And Palliative Care · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93290e30-e802-4eb4-b99c-69beac0c8479"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Asana Hospice And Palliative Care; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391522-2018-02-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:dd545c13-a11d-44e1-959f-628ee41d27cc</id>
-    <title>Sale of Three Rivers Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=dd545c13-a11d-44e1-959f-628ee41d27cc"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-02-01; Facilities: Three Rivers Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391670-2018-02-01</summary>
   </entry>
 </feed>

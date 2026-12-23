@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-22T20:14:43.224986+00:00</updated>
+  <updated>2026-12-23T15:08:55.657122+00:00</updated>
+  <entry>
+    <id>urn:uuid:ae77a9b6-a940-4800-9167-c461b9bb195b</id>
+    <title>Breuer Health of Leigh LLC acquires LEHIGH ACRES AL, LLC from LEHIGH ACRES AL, LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ae77a9b6-a940-4800-9167-c461b9bb195b"/>
+    <updated>2026-12-23T15:02:12.588280+00:00</updated>
+    <summary>Effective 2026-12-16; Facilities: LEHIGH ACRES AL, LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11964586-breuer-health-of-leigh</summary>
+  </entry>
   <entry>
     <id>urn:uuid:05e1ad50-e29d-48f5-ac73-28c92266df24</id>
     <title>GC SNF OPERATIONS LLC to acquire GUARDIAN CARE NURSING &amp; REHABILITATION CENTER (FL)</title>
@@ -146,18 +153,18 @@
     <summary>Effective 2026-11-25; Facilities: NEW ERA; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11966320-new-era-786</summary>
   </entry>
   <entry>
-    <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
-    <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:055eee89-a965-4dce-a97a-94c5bd1b6ca6</id>
     <title>PATIENTS FIRST HOME CARE LLC acquires a facility in FL from COASTAL HOME CARE, INC. (FL)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=055eee89-a965-4dce-a97a-94c5bd1b6ca6"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: PATIENTS FIRST HOME CARE LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-patients-first-home-care-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:25308ac9-9c3b-441a-b91f-903adf8cb98c</id>
+    <title>ADVENTHEALTH HOME HEALTH AND HOSPICE INC acquires ADVENTHEALTH HOME HEALTH from MEMORIAL HOSPITAL FLAGLER INC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=25308ac9-9c3b-441a-b91f-903adf8cb98c"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ADVENTHEALTH HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-adventhealth-home-health-and-hospice-inc-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:00a2c27a-f250-4a06-b779-4108dbc1ea0f</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4c2ffdc0-5732-48df-877b-bf02d657ac25"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2016-01-01; Facilities: Kindred Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-101540-2016-01-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8faccd0a-8eeb-4e35-8da1-3a3ebaba5af6</id>
-    <title>GALEN OF FLORIDA INC acquires HCA FLORIDA PASADENA HOSPITAL from WEST FLORIDA - PPH, LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8faccd0a-8eeb-4e35-8da1-3a3ebaba5af6"/>
-    <updated>2026-12-01T16:05:35.567555+00:00</updated>
-    <summary>Effective 2025-08-01; Facilities: HCA FLORIDA PASADENA HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership#rehab_unit-10T126-2025-08-01</summary>
   </entry>
 </feed>
