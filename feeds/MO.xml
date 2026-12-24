@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MO"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MO</id>
-  <updated>2026-12-23T17:00:17.267769+00:00</updated>
+  <updated>2026-12-24T17:10:59.986943+00:00</updated>
   <entry>
     <id>urn:uuid:6130bc1d-2400-4efe-928d-74faf2734ff9</id>
     <title>POTOSI SNF OPERATIONS, LLC — UCC-1 financing (MO)</title>
@@ -62,6 +62,13 @@
     <summary>Facilities: NORTH KANSAS CITY HOSPITAL HOME HEALTH LLC; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-nkhc-home-health-holdings-llc-2026-01-21</summary>
   </entry>
   <entry>
+    <id>urn:uuid:7264115d-1f80-49d5-84b5-48f278834783</id>
+    <title>LUTHERAN SENIOR SERVICES acquires ST LOUIS HOME HEALTH from ST. LOUIS HOME HEALTH LLC (MO)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7264115d-1f80-49d5-84b5-48f278834783"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: ST LOUIS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lutheran-senior-services-2026-07-01</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:647abad8-3c4e-4244-9961-034b92ec8a2f</id>
     <title>NOVUS LIFECARE HOME HEALTH OF CLINTON LLC acquires NOVUS LIFECARE from GOLDEN VALLEY MEMORIAL HOSPITAL DISTRICT (MO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=647abad8-3c4e-4244-9961-034b92ec8a2f"/>
@@ -74,13 +81,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6c65e756-345c-4d55-963b-0d3ec28377ec"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: ANGELS CARE HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-acsk-home-care-inc-2026-01-21</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:7264115d-1f80-49d5-84b5-48f278834783</id>
-    <title>LUTHERAN SENIOR SERVICES acquires ST LOUIS HOME HEALTH from ST. LOUIS HOME HEALTH LLC (MO)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7264115d-1f80-49d5-84b5-48f278834783"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: ST LOUIS HOME HEALTH; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-lutheran-senior-services-2026-07-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>

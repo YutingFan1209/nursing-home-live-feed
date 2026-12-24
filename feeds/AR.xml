@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=AR"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AR.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/AR</id>
-  <updated>2026-12-23T17:00:17.267769+00:00</updated>
+  <updated>2026-12-24T17:10:59.986943+00:00</updated>
+  <entry>
+    <id>urn:uuid:c5fa24a0-a882-4893-bb39-ec4871e848d7</id>
+    <title>Sale of 2 facilities in AR to a Texas-based buyer (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5fa24a0-a882-4893-bb39-ec4871e848d7"/>
+    <updated>2026-12-24T17:07:03.867581+00:00</updated>
+    <summary>Source: Seniors Housing Business; Source link: https://seniorshousingbusiness.com/blueprint-brokers-sale-of-two-skilled-nursing-facilities-in-arkansas/</summary>
+  </entry>
   <entry>
     <id>urn:uuid:18490f34-a376-4713-a994-9c869840e4e9</id>
     <title>HAZEN AR OPCO LLC to acquire MAPLE HEALTHCARE (AR)</title>
@@ -118,18 +125,18 @@
     <summary>Effective 2026-05-15; Facilities: ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE, ENHABIT HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-kinderhook-capital-fund-8-l-p-2026-05-15</summary>
   </entry>
   <entry>
-    <id>urn:uuid:883a901f-92c0-43fe-9b1c-f2fa8bb6e2d2</id>
-    <title>ARKANSAS HOSPICE, INC. acquires a facility in AR from SHARE FOUNDATION (AR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=883a901f-92c0-43fe-9b1c-f2fa8bb6e2d2"/>
-    <updated>2026-11-30T17:47:29.292782+00:00</updated>
-    <summary>Facilities: ARKANSAS HOSPICE, INC.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-arkansas-hospice-inc-2024-04-01</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:71108781-2b38-48db-9cda-8689f9947b26</id>
     <title>PEARL HOSPICE HOLDCO LLC acquires RIVER VALLEY HOSPICE from UNITY HOSPICE CARE OF ARKANSAS LLC (AR)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=71108781-2b38-48db-9cda-8689f9947b26"/>
     <updated>2026-11-30T17:47:29.292782+00:00</updated>
     <summary>Facilities: RIVER VALLEY HOSPICE; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-pearl-hospice-holdco-llc-2024-04-01</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:883a901f-92c0-43fe-9b1c-f2fa8bb6e2d2</id>
+    <title>ARKANSAS HOSPICE, INC. acquires a facility in AR from SHARE FOUNDATION (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=883a901f-92c0-43fe-9b1c-f2fa8bb6e2d2"/>
+    <updated>2026-11-30T17:47:29.292782+00:00</updated>
+    <summary>Facilities: ARKANSAS HOSPICE, INC.; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-arkansas-hospice-inc-2024-04-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:38478957-a8ae-4727-b35d-dd7594806867</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6bcdfd16-1502-4d2d-9775-42146ae7b7c8"/>
     <updated>2026-10-20T18:39:54.327056+00:00</updated>
     <summary>Effective 2026-05-22; Facilities: THE SPRINGS MAGNOLIA; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:5df9efa2-5d39-4d95-bc56-7c8e4c16794e</id>
-    <title>THE SPRINGS OF EL DORADO — UCC-1 financing (AR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5df9efa2-5d39-4d95-bc56-7c8e4c16794e"/>
-    <updated>2026-10-20T18:39:53.347940+00:00</updated>
-    <summary>Effective 2026-04-27; Facilities: THE SPRINGS OF EL DORADO; Source: State UCC-1 Filings; Source link: https://bcs.sos.arkansas.gov/search/ucc</summary>
   </entry>
 </feed>

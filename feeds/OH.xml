@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OH"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH</id>
-  <updated>2026-12-23T17:00:17.267769+00:00</updated>
+  <updated>2026-12-24T17:10:59.986943+00:00</updated>
+  <entry>
+    <id>urn:uuid:44bcb19f-89b2-4f1d-af28-21032f2e1dd0</id>
+    <title>CommuniCare Family of Companies sells Riverside Nursing and Rehabilitation Center and 1 more to a Brooklyn-based consortium of five LLCs linked (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=44bcb19f-89b2-4f1d-af28-21032f2e1dd0"/>
+    <updated>2026-12-24T16:47:45.291521+00:00</updated>
+    <summary>Facilities: Riverside Nursing and Rehabilitation Center, Wood Glen Alzheimer's Community; $66.10M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-2-communicare-affiliated-nursing-homes-sell-for-66-1m-welltower-acquires-delaware-facility-for-63-2m/#:~:text=Riverside%20Nursing%20and%20Rehabilitation%20Center</summary>
+  </entry>
   <entry>
     <id>urn:uuid:5b035c25-a354-454d-91e9-26d70985e2c5</id>
     <title>TIMBERLAND NURSING LLC — UCC-1 financing (OH)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a79e45b5-8984-4061-b271-74af4374541b"/>
     <updated>2026-12-01T15:03:38.497104+00:00</updated>
     <summary>Effective 2026-06-29; Facilities: ELARA CARING, ELARA CARING XXIV, ELARA CARING I, ELARA CARING XIV, ELARA CARING; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-29</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:73da3f0e-8d41-4183-9dfc-f9da5967c079</id>
-    <title>CSC FUND V, LP acquires SUNCREST HEALTH SERVICES and 34 more (AZ, CA, CO, CT, GA, IA, IL, IN, KS, MA, MI, MN, MO, NE, NJ, OH, OK, OR, PA, TX, UT, VA, WI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=73da3f0e-8d41-4183-9dfc-f9da5967c079"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2026-04-27; Facilities: SUNCREST HEALTH SERVICES, BRIGHTON HOSPICE, SUNCREST HOSPICE SACRAMENTO LLC, SUNCREST HOSPICE PHOENIX LLC, SUNCREST HEALTH SERVICES; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-csc-fund-v-lp-2026-04-27</summary>
   </entry>
 </feed>

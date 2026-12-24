@@ -4,20 +4,20 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OK"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OK</id>
-  <updated>2026-12-23T17:00:17.267769+00:00</updated>
+  <updated>2026-12-24T17:10:59.986943+00:00</updated>
+  <entry>
+    <id>urn:uuid:2b3d3b47-1c46-4573-a80a-97754efb1fc6</id>
+    <title>Sale of a facility in OK (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b3d3b47-1c46-4573-a80a-97754efb1fc6"/>
+    <updated>2026-12-24T17:07:03.867581+00:00</updated>
+    <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/22/senior-living-dealbook-pegasus-expands-texas-footprint-berkadia-closes-four-bridge-loans-for-181-3m/</summary>
+  </entry>
   <entry>
     <id>urn:uuid:5daa72c5-0fa6-4c53-b64d-ac176956d6f9</id>
     <title>STRONG RIVER, LLC acquires CURA-HPC EDMOND from CURA-HPC, LLC (OK)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5daa72c5-0fa6-4c53-b64d-ac176956d6f9"/>
     <updated>2026-12-11T14:50:24.094336+00:00</updated>
     <summary>Effective 2026-05-05; Facilities: CURA-HPC EDMOND; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-strong-river-llc-2026-05-05</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0203b652-37e9-4fae-8ca0-f7041bd6a40a</id>
-    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF PONCA CITY from HEALTHBACK OF CENTRAL OKLAHOMA, INC. (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0203b652-37e9-4fae-8ca0-f7041bd6a40a"/>
-    <updated>2026-12-03T20:58:40.395649+00:00</updated>
-    <summary>Facilities: TRADITIONS HEALTH OF PONCA CITY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:22866fc8-2668-48c3-b8ca-47468ea552b8</id>
@@ -32,6 +32,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6a1c4a7c-9c22-4926-aa55-7d857fd2c06a"/>
     <updated>2026-12-03T20:58:40.395649+00:00</updated>
     <summary>Facilities: TRADITIONS HEALTH OF IDABEL; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-01-21</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:0203b652-37e9-4fae-8ca0-f7041bd6a40a</id>
+    <title>TRADITIONS HEALTH, LLC acquires TRADITIONS HEALTH OF PONCA CITY from HEALTHBACK OF CENTRAL OKLAHOMA, INC. (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0203b652-37e9-4fae-8ca0-f7041bd6a40a"/>
+    <updated>2026-12-03T20:58:40.395649+00:00</updated>
+    <summary>Facilities: TRADITIONS HEALTH OF PONCA CITY; Source: CMS Home Health Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/home-health-agency-all-owners#enrollment-traditions-health-llc-2026-10-01</summary>
   </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b9e46925-b23c-42fe-9c78-ff570298f63d"/>
     <updated>2026-11-30T16:45:48.217140+00:00</updated>
     <summary>Source: Hospice News; Source link: https://hospicenews.com/2026/01/21/heart-to-heart-hospice-acquires-oklahoma-agency/</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0a8f89ff-ab1c-489f-a8e8-5fb99806b42a</id>
-    <title>CENTRIX FUND I LP acquires a facility in OK from GOOD JOURNEY HOSPICE LLC (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0a8f89ff-ab1c-489f-a8e8-5fb99806b42a"/>
-    <updated>2026-11-24T16:47:40.381343+00:00</updated>
-    <summary>Facilities: ANTHEM HOSPICE OF OKLAHOMA CITY LLC; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#enrollment-centrix-fund-i-lp-2026-10-01</summary>
   </entry>
 </feed>
