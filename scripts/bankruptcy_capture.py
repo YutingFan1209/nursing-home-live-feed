@@ -1,7 +1,7 @@
 """
 Daily capture of bankruptcy court RSS feeds (Chapter 11 entries only) into
 data/bankruptcy/. Run by launchd every day (com.nursinghome.bankruptcy), since
-each feed shows only the last 24 hours. No Claude, no DB; about 72 requests.
+each feed shows only the last 24 hours. No Claude, no DB; about 86 requests.
 
     venv/bin/python3 scripts/bankruptcy_capture.py
 """

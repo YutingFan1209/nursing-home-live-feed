@@ -3,7 +3,7 @@ Bankruptcy court RSS feeds: daily capture of Chapter 11 docket entries.
 
 Each federal bankruptcy court that offers one publishes every docket entry of
 the last 24 hours at https://ecf.<court>.uscourts.gov/cgi-bin/rss_outside.pl
-(free, no login, no robots.txt). 71 courts had a usable feed on 2026-12-17;
+(free, no login, no robots.txt). 71 courts had a usable feed on 2026-12-17, 14 more on 2026-12-24;
 see docs/bankruptcy-feasibility.md. Because the window is one day, a small
 daily job (scripts/bankruptcy_capture.py, launchd) saves the Chapter 11
 entries to data/bankruptcy/<YYYY-MM>.jsonl; the pipeline reads them later.
@@ -32,7 +32,9 @@ COURTS = (
     "almb alsb akb azb areb arwb cacb caeb canb casb cob ctb deb dcb flmb flnb flsb gamb gasb hib idb "
     "ilcb innb ianb iasb ksb kyeb kywb laeb lamb meb mdb mieb msnb mssb moeb mowb mtb neb nhb njb nmb "
     "nynb nysb nywb ncmb ncwb ndb ohsb okeb oknb okwb orb paeb pamb rib scb sdb tneb tnmb txeb txnb "
-    "txwb vtb vawb waeb wawb wvnb wvsb wieb wiwb wyb"
+    "txwb vtb vawb waeb wawb wvnb wvsb wieb wiwb wyb "
+    # added 2026-12-24, when a recheck found their feeds working
+    "alnb ganb ilnb ilsb insb lawb mab mnb nvb ohnb pawb tnwb utb vaeb"
 ).split()
 
 HEALTH_WORDS = re.compile(
