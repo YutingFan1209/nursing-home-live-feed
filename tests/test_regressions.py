@@ -3330,3 +3330,28 @@ def test_reit_report_deal_sentences():
     assert "13 SNFs with 1,750 beds" in out
     assert "may sell" not in out and "Interest" not in out
     assert deal_sentences(doc + doc).count("13 SNFs") == 1
+
+
+# ── Sales with no named buyer (2026-12-24) ────────────────────
+
+def test_sales_without_a_buyer_do_not_collide():
+    # A 168-unit Indian Harbour Beach sale was dropped as a duplicate of an
+    # unrelated Daytona Beach nursing home: both only had state + 1 home
+    base = {"acquiring_entity": None, "states": ["FL"], "acquisition_date": None, "facility_count": 1, "deal_value_m": None}
+    daytona = {**base, "rationale": "Closed sale of a 99-bed skilled nursing facility in Daytona Beach."}
+    harbour = {**base, "rationale": "Sale of a 168-unit senior community in Indian Harbour Beach."}
+    assert make_dedup_hash(daytona) != make_dedup_hash(harbour)
+    assert make_dedup_hash(daytona) == make_dedup_hash(dict(daytona))
+    # the homes count first, whatever the wording around them
+    named = {**harbour, "facility_names": ["Harbour Place", "Sea View"]}
+    assert make_dedup_hash(named) == make_dedup_hash({**daytona, "facility_names": ["Sea View", "HARBOUR PLACE "]})
+    # then the seller, then the exact price ($18M and $23M both round to $20M)
+    assert make_dedup_hash({**harbour, "seller_entity": "LTC Properties"}) == make_dedup_hash({**daytona, "seller_entity": "LTC Properties LLC"})
+    assert make_dedup_hash({**base, "deal_value_m": 18}) != make_dedup_hash({**base, "deal_value_m": 23})
+
+
+def test_two_unnamed_sales_in_one_article_both_stay():
+    from pipeline.dedup import deduplicate_batch
+    base = {"acquiring_entity": None, "states": ["OK"], "acquisition_date": None, "facility_count": 1, "deal_value_m": None}
+    a, b = {**base, "rationale": "40-unit memory care in Tulsa"}, {**base, "rationale": "90-bed nursing home in Lawton"}
+    assert len(deduplicate_batch([a, b, dict(a)])) == 2

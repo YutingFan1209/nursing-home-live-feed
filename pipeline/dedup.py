@@ -99,9 +99,33 @@ def make_dedup_hash(deal: dict) -> str:
     if amount and not acquirer and not value:
         parts.append(normalize_acquirer(deal.get("lender") or ""))
         parts.append(f"{float(amount):.1f}")
+    elif not acquirer:
+        # A sale with no named buyer has the same problem: state + month +
+        # count matched a 168-unit Indian Harbour Beach community to an
+        # unrelated Daytona Beach nursing home and dropped it (2026-12-24).
+        # Key on what the source does say: the homes, else the seller, else
+        # the exact price, else its description. Repeats worded differently
+        # are left to the same-sale check, which merges or lists them.
+        parts.append(_sale_identity(deal))
 
     key = "|".join(parts)
     return hashlib.sha256(key.encode()).hexdigest()[:16]
+
+
+def _sale_identity(deal: dict) -> str:
+    """What tells one sale without a named buyer from another."""
+    def key(text):
+        return " ".join(re.sub(r"[^A-Z0-9 ]", " ", (text or "").upper()).split())
+
+    names = sorted({key(n) for n in deal.get("facility_names") or [] if key(n)})
+    if names:
+        return "homes:" + ",".join(names)
+    if key(deal.get("seller_entity")):
+        return "seller:" + key(normalize_acquirer(deal["seller_entity"]))
+    if deal.get("deal_value_m"):
+        return f"price:{float(deal['deal_value_m']):.1f}"
+    text = key(deal.get("summary") or deal.get("rationale"))
+    return "text:" + text if text else ""
 
 
 def is_duplicate(hash_val: str, conn) -> bool:
@@ -111,10 +135,13 @@ def is_duplicate(hash_val: str, conn) -> bool:
     """
     with conn.cursor() as cur:
         cur.execute(
-            "SELECT 1 FROM deals WHERE dedup_hash = %s LIMIT 1",
+            "SELECT id FROM deals WHERE dedup_hash = %s LIMIT 1",
             (hash_val,)
         )
-        return cur.fetchone() is not None
+        row = cur.fetchone()
+    if row:
+        logger.info(f"Exact duplicate of deal {row[0]}, not stored again")
+    return row is not None
 
 
 def deduplicate_batch(deals: list[dict]) -> list[dict]:
