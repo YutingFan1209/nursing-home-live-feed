@@ -21,7 +21,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from pipeline.cms_confirm import entity_key
+from pipeline.cms_confirm import entity_key as _entity_key
 from scraper.bankruptcy_rss import OUT_DIR, is_sale_signal
 
 CARE_WORDS = re.compile(
@@ -29,6 +29,14 @@ CARE_WORDS = re.compile(
     r"care cent(er|re)|convalescent|skilled|post[- ]acute|healthcare (center|centre)|health care center|"
     r"retirement (community|center|home)|life ?care|ccrc)\b", re.I)
 PETITION = re.compile(r"voluntary petition|chapter 11 petition", re.I)
+
+
+def entity_key(name: str) -> str:
+    """cms_confirm's key, also blind to "&" vs. "and": the court's "The Venetian
+    Care & Rehabilitation Center, LLC" is CMS's "VENETIAN CARE AND REHABILITATION
+    CENTER" (missed until 2026-12-26). Kept here because the shared key is also
+    written out in TRACED_GROUPS."""
+    return _entity_key(re.sub(r"\band\b", " ", name or "", flags=re.I))
 
 
 def load_entries(days: int = 30, out_dir: Path = OUT_DIR) -> list[dict]:

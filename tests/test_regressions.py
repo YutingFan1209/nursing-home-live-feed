@@ -3117,6 +3117,16 @@ def test_bankruptcy_match_scope_and_watch_list():
     assert [(r["case"], r["petition"], r["sale"]) for r in rows] == [("26-1", True, True)]
 
 
+def test_bankruptcy_match_ampersand_equals_and():
+    """2026-12-26: the court's "&" hid a New Jersey home CMS spells with "AND"."""
+    from pipeline.bankruptcy_match import entity_key, in_scope
+    names = {entity_key("VENETIAN CARE AND REHABILITATION CENTER"): {
+        "ccns": {"315518"}, "states": {"NJ"}, "why": {"CMS legal name of a nursing home"}}}
+    hit = in_scope("The Venetian Care & Rehabilitation Center, LLC", names, "njb")
+    assert hit["ccns"] == ["315518"] and hit["check"] is None
+    assert entity_key("Anderson Holland LLC") == "ANDERSONHOLLAND"   # only the whole word
+
+
 def test_bankruptcy_sale_cards_and_status():
     """2026-12-17: only sale filings make cards (held, expected); a big owner's
     case links no homes; the debtor is the seller."""
