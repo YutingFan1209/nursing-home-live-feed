@@ -25,6 +25,30 @@ from pipeline.deal_groups import GROUPED_TYPES, STATUS_RANK, name_key
 
 PORTFOLIO_DAYS = 30
 
+# One price paid for a whole group of homes, read by a person from the sale
+# papers. Shown on the group's card only, never as any one home's price.
+# `homes` is how many homes the price covers, which can be more than the
+# group's card lists. Applies when every home on the card is in `ccns` and
+# the card's dates fall in the window (the same homes can be sold again).
+GROUP_PRICES = [
+    {   # Bankr. W.D. Pa. 24-70418, sale order dkt 557 (2025-01-15): $63,000,000
+        # plus assumed liabilities and cure costs, incl. a $10M two-year note
+        "ccns": {"395249", "395397", "395374", "395344", "395364", "395396"},
+        "from": "2025-01-15", "to": "2025-06-30",
+        "price_m": 63.0, "homes": 6, "source": "Bankruptcy court sale order, Jan 15, 2025",
+        "url": "https://cases.stretto.com/pottsville/court-docket/",
+    },
+]
+
+
+def _group_price(run: list[dict]) -> dict | None:
+    ccns = [set(filter(None, d.get("ccns") or [])) for d in run]
+    days = [_day(d).isoformat() for d in run]
+    for g in GROUP_PRICES:
+        if all(c and c <= g["ccns"] for c in ccns) and g["from"] <= min(days) and max(days) <= g["to"]:
+            return {k: g[k] for k in ("price_m", "homes", "source", "url")}
+    return None
+
 
 def _day(d: dict) -> date | None:
     s = d.get("acquisition_date") or (d.get("created_at") or "")[:10]
@@ -75,6 +99,9 @@ def portfolios(deals: list[dict]) -> dict:
                     "states": sorted({s for e in homes for s in e["states"]}),
                     "first": min(days).isoformat(), "last": max(days).isoformat(),
                 }
+                price = _group_price(run)
+                if price:
+                    lead["portfolio"]["price"] = price
                 for x in run:
                     if x is not lead:
                         x["portfolio_of"] = lead["id"]

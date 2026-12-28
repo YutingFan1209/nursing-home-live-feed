@@ -1112,6 +1112,12 @@ function PortfolioBand({ portfolio: p, facilityType, leadStatus }) {
         style={{ ...linkBtn, color: "#23406F", fontSize: 14, padding: "0 4px" }}>
         {open ? "▾" : "▸"} {records} {records === 1 ? "record" : "records"}
       </button>
+      {p.price && (
+        <div style={{ marginTop: 2 }}>
+          <span style={{ fontWeight: 600 }}>{fmtM(p.price.price_m)}</span> for {p.price.homes} {many} together.{" "}
+          <a href={p.price.url} target="_blank" rel="noopener noreferrer" style={lnk}>{p.price.source}</a>
+        </div>
+      )}
       {open && (
         <ul style={{ margin: "6px 0 2px", paddingLeft: 18 }}>
           {p.homes.map(h => (
