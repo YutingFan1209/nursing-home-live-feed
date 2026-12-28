@@ -4,13 +4,69 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-24T17:10:59.986943+00:00</updated>
+  <updated>2026-12-28T16:11:32.305730+00:00</updated>
   <entry>
-    <id>urn:uuid:2b3d3b47-1c46-4573-a80a-97754efb1fc6</id>
-    <title>Sale of a facility in OK (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b3d3b47-1c46-4573-a80a-97754efb1fc6"/>
-    <updated>2026-12-24T17:07:03.867581+00:00</updated>
-    <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/22/senior-living-dealbook-pegasus-expands-texas-footprint-berkadia-closes-four-bridge-loans-for-181-3m/</summary>
+    <id>urn:uuid:8130ff7f-49f2-47b9-90eb-7c5be39540a6</id>
+    <title>GHC Merkel Realty, LLC acquires Merkel Nursing and Rehabilitation from EMI Health Care Center, LLC (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8130ff7f-49f2-47b9-90eb-7c5be39540a6"/>
+    <updated>2026-12-28T16:01:35.709169+00:00</updated>
+    <summary>Facilities: Merkel Nursing and Rehabilitation; Source: Texas HHSC TULIP LTC Provider Search; Source link: https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-search#licensee-676053-ghc-merkel-realty</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e0de7c5e-a073-4eb0-ac36-5301959afe49</id>
+    <title>10350 Montana Ave Opco LLC acquires Avir at Montana from El Paso VI Enterprises, L.L.C. (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e0de7c5e-a073-4eb0-ac36-5301959afe49"/>
+    <updated>2026-12-28T16:01:35.633175+00:00</updated>
+    <summary>Facilities: Avir at Montana; Source: Texas HHSC TULIP LTC Provider Search; Source link: https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-search#licensee-676342-10350-montana-ave-opco</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e4f7f306-4d9c-4b30-b331-577e4454390a</id>
+    <title>ALTSTEIN, LLC to acquire Mountain Manor of Paintsville (KY)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4f7f306-4d9c-4b30-b331-577e4454390a"/>
+    <updated>2026-12-28T16:01:35.186265+00:00</updated>
+    <summary>Facilities: Mountain Manor of Paintsville; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1254237625#:~:text=Mountain%20Manor%20of%20Paintsville</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:27d18147-2699-418a-8afe-ff90e003b976</id>
+    <title>CROW CREEK OPCO LLC to acquire Bettendorf Health Care Center (IA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=27d18147-2699-418a-8afe-ff90e003b976"/>
+    <updated>2026-12-28T16:01:35.153390+00:00</updated>
+    <summary>Facilities: Bettendorf Health Care Center; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1355246947#:~:text=Bettendorf%20Health%20Care%20Center</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d68c9cf7-2aa7-4264-b068-9359e22c0c00</id>
+    <title>Sale of Rolling Fields Nursing and Rehabilitation · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d68c9cf7-2aa7-4264-b068-9359e22c0c00"/>
+    <updated>2026-12-28T16:01:35.145070+00:00</updated>
+    <summary>Effective 2026-12-28; Facilities: Rolling Fields Nursing and Rehabilitation, Rolling Fields, Inc.; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-28-2026-Rolling-Fields-Nursing-and-Rehabilitation</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:fb8b22bc-5cb0-4e90-942c-c3cb6d71b6f0</id>
+    <title>SKILLED RIVERWALK LLC acquires Bayshire Riverwalk Post-Acute from BROOKDALE GARDENS INC (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fb8b22bc-5cb0-4e90-942c-c3cb6d71b6f0"/>
+    <updated>2026-12-28T16:01:35.126994+00:00</updated>
+    <summary>Effective 2026-04-01; Facilities: Bayshire Riverwalk Post-Acute; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=555771&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=SKILLED+RIVERWALK+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:926c8d44-34b1-4981-bc66-14b63a679aed</id>
+    <title>HYATT OPCO HOLDCO LLC acquires Emerson Health &amp; Rehabilitation from Hyatt Family Facilities (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=926c8d44-34b1-4981-bc66-14b63a679aed"/>
+    <updated>2026-12-28T16:01:35.110624+00:00</updated>
+    <summary>Effective 2026-03-27; Facilities: Emerson Health &amp; Rehabilitation; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=505441&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=HYATT+OPCO+HOLDCO+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:94f049f1-52b5-4139-8a67-8692fe68366f</id>
+    <title>WESTMINSTER HEALTHCARE LLC acquires EXTENDED CARE HOSPITAL OF WESTMINSTER from MARK &amp; FRED ENTERPRISES (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=94f049f1-52b5-4139-8a67-8692fe68366f"/>
+    <updated>2026-12-28T16:01:35.094876+00:00</updated>
+    <summary>Effective 2026-03-16; Facilities: EXTENDED CARE HOSPITAL OF WESTMINSTER; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=555211&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=WESTMINSTER+HEALTHCARE+LLC</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:d8954be6-11c0-46f1-a337-4e33d5017a33</id>
+    <title>KALESTA HEALTHCARE GROUP, LLC acquires ANBERRY POST ACUTE (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d8954be6-11c0-46f1-a337-4e33d5017a33"/>
+    <updated>2026-12-28T16:01:26.499619+00:00</updated>
+    <summary>Effective 2026-02-01; Facilities: ANBERRY POST ACUTE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=555901&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=KALESTA+HEALTHCARE+GROUP%2C+LLC</summary>
   </entry>
   <entry>
     <id>urn:uuid:c5fa24a0-a882-4893-bb39-ec4871e848d7</id>
@@ -25,6 +81,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76f4dcfc-1949-4db7-b2cb-775115d7a667"/>
     <updated>2026-12-24T17:07:03.867581+00:00</updated>
     <summary>$47.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-2-communicare-affiliated-nursing-homes-sell-for-66-1m-welltower-acquires-delaware-facility-for-63-2m/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b3d3b47-1c46-4573-a80a-97754efb1fc6</id>
+    <title>Sale of a facility in OK (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b3d3b47-1c46-4573-a80a-97754efb1fc6"/>
+    <updated>2026-12-24T17:07:03.867581+00:00</updated>
+    <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/22/senior-living-dealbook-pegasus-expands-texas-footprint-berkadia-closes-four-bridge-loans-for-181-3m/</summary>
   </entry>
   <entry>
     <id>urn:uuid:fea47994-21e7-4514-a2fb-0b920ac6c87a</id>
@@ -105,7 +168,7 @@
   </entry>
   <entry>
     <id>urn:uuid:19b8d48b-6a39-4cb0-8e3c-07af0e85ea34</id>
-    <title>HARRISONVILLE SNF OPERATIONS, LLC — UCC-1 financing (MO)</title>
+    <title>HARRISONVILLE SNF OPERATIONS, LLC — acquisition financing (MO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=19b8d48b-6a39-4cb0-8e3c-07af0e85ea34"/>
     <updated>2026-12-22T14:58:16.276671+00:00</updated>
     <summary>Effective 2026-06-24; Facilities: HARRISONVILLE SNF OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
@@ -125,6 +188,13 @@
     <summary>Effective 2026-12-15; Facilities: MERCED SNF ASSOCIATES, LP; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
   </entry>
   <entry>
+    <id>urn:uuid:386d06a6-e839-4e82-8754-e10698a6f880</id>
+    <title>LTC Properties sells 13 facilities in TX · Buyer not disclosed (TX)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=386d06a6-e839-4e82-8754-e10698a6f880"/>
+    <updated>2026-12-21T18:20:10.303707+00:00</updated>
+    <summary>$166.90M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:28607621-061c-4292-8bd5-3a845c190bf3</id>
     <title>LTC Properties sells a facility in OR · Buyer not disclosed (OR)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28607621-061c-4292-8bd5-3a845c190bf3"/>
@@ -137,13 +207,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6362aa8-6925-4b5f-bea3-0fb3156f5887"/>
     <updated>2026-12-21T18:20:10.303707+00:00</updated>
     <summary>$9.50M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:386d06a6-e839-4e82-8754-e10698a6f880</id>
-    <title>LTC Properties sells 13 facilities in TX · Buyer not disclosed (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=386d06a6-e839-4e82-8754-e10698a6f880"/>
-    <updated>2026-12-21T18:20:10.303707+00:00</updated>
-    <summary>$166.90M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
     <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
@@ -291,68 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0eb07bcb-d061-47d7-9458-7a5ac92bde8b"/>
     <updated>2026-12-21T14:12:03.677573+00:00</updated>
     <summary>Facilities: AHVA CARE OF STICKNEY, GILMAN HEALTHCARE CENTER, NORRIDGE GARDENS; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1678477062#:~:text=AHVA%20CARE%20OF%20STICKNEY</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4e7b7743-7495-47ab-8f10-d4caef25e57d</id>
-    <title>CARE PAVILION OPCO, LLC and 7 related companies to acquire CARE PAVILION NURSING AND REHABILITATION CENTER and 7 more (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4e7b7743-7495-47ab-8f10-d4caef25e57d"/>
-    <updated>2026-12-18T18:06:34.852146+00:00</updated>
-    <summary>Facilities: CARE PAVILION NURSING AND REHABILITATION CENTER, CLIVEDEN NURSING AND REHABILITATION CENTER, MAPLEWOOD NURSING AND REHAB  CENTER, MILTON REHABILITATION AND NURSING CENTER, PARKHOUSE REHABILITATION AND NURSING CENTER; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1022912947#:~:text=CARE%20PAVILION%20NURSING%20AND%20REHABILITATION%20CENTER</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:516adc23-d617-4b0e-b0df-6c4aaccd932c</id>
-    <title>CAREVIEW TRANSITIONAL CARE OF WESTON LLC to acquire Careview Transitional Care of Weston (WI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=516adc23-d617-4b0e-b0df-6c4aaccd932c"/>
-    <updated>2026-12-18T18:06:34.767151+00:00</updated>
-    <summary>Facilities: Careview Transitional Care of Weston; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1840194132#:~:text=Careview%20Transitional%20Care%20of%20Weston</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8679e3bc-893d-49ac-a1c3-fc25be9f485e</id>
-    <title>PARMA REHAB LLC to acquire PARMA CARE CENTER (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8679e3bc-893d-49ac-a1c3-fc25be9f485e"/>
-    <updated>2026-12-18T18:06:34.744791+00:00</updated>
-    <summary>Facilities: PARMA CARE CENTER; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1971406305#:~:text=PARMA%20CARE%20CENTER</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:18490f34-a376-4713-a994-9c869840e4e9</id>
-    <title>HAZEN AR OPCO LLC to acquire MAPLE HEALTHCARE (AR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=18490f34-a376-4713-a994-9c869840e4e9"/>
-    <updated>2026-12-18T18:06:34.720773+00:00</updated>
-    <summary>Facilities: MAPLE HEALTHCARE; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1527961985#:~:text=MAPLE%20HEALTHCARE</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a0625701-597c-4a5f-9b5d-778650f18dfa</id>
-    <title>Welltower acquires Coral Springs Rehabilitation and Healthcare Center (DE)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a0625701-597c-4a5f-9b5d-778650f18dfa"/>
-    <updated>2026-12-18T15:50:49.549584+00:00</updated>
-    <summary>Effective 2026-10-01; Facilities: Coral Springs Rehabilitation and Healthcare Center; $62.30M; Source: Google Alerts (Gmail); Source link: https://townsquaredelaware.com/welltower-acquires-third-delaware-facility/#:~:text=Coral%20Springs%20Rehabilitation%20and%20Healthcare%20Center</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a24dfc77-5d99-45ca-b774-9835d3233c40</id>
-    <title>Davion Healthcare PLC to acquire Healthcare Stat Homecare Inc. (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a24dfc77-5d99-45ca-b774-9835d3233c40"/>
-    <updated>2026-12-18T15:50:49.304391+00:00</updated>
-    <summary>Facilities: Healthcare Stat Homecare Inc.; $13.50M; Source: Google Alerts — Nursing Home Acquisition; Source link: https://www.stocktitan.net/sec-filings/DAVI/page-2.html#:~:text=Healthcare%20Stat%20Homecare%20Inc.</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4692dc39-1a66-444a-bfda-8074a74a946d</id>
-    <title>LTC Properties acquires a facility in FL (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4692dc39-1a66-444a-bfda-8074a74a946d"/>
-    <updated>2026-12-18T15:50:49.092893+00:00</updated>
-    <summary>$48.00M; Source: Google Alerts — Nursing Home Acquisition; Source link: https://finance.yahoo.com/real-estate/articles/ltc-reaches-1-billion-shop-141500151.html#:~:text=LTC%20Properties</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b7627fe3-a06f-40f6-b513-8cc84546776f</id>
-    <title>Breuer Health of Jacksonville LLC acquires WESTCHESTER OF JACKSONVILLE from JAX ALF OPCO LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b7627fe3-a06f-40f6-b513-8cc84546776f"/>
-    <updated>2026-12-18T15:47:34.142413+00:00</updated>
-    <summary>Effective 2026-11-25; Facilities: WESTCHESTER OF JACKSONVILLE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11942717-breuer-health-of-jacksonville</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:ef17b417-85bc-43eb-af69-00a3cc7dd74a</id>
-    <title>CRH OF LONGVIEW LLC acquires LONGVIEW REHABILITATION HOSPITAL from CENTERRE HEALTHCARE LLC (TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ef17b417-85bc-43eb-af69-00a3cc7dd74a"/>
-    <updated>2026-12-18T15:47:34.118005+00:00</updated>
-    <summary>Effective 2026-07-01; Facilities: LONGVIEW REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#parent-crh-of-longview-llc-2026-07-01</summary>
   </entry>
 </feed>

@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=PA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/PA</id>
-  <updated>2026-12-24T17:10:59.986943+00:00</updated>
+  <updated>2026-12-28T16:11:32.305730+00:00</updated>
+  <entry>
+    <id>urn:uuid:d68c9cf7-2aa7-4264-b068-9359e22c0c00</id>
+    <title>Sale of Rolling Fields Nursing and Rehabilitation · Buyer not disclosed (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d68c9cf7-2aa7-4264-b068-9359e22c0c00"/>
+    <updated>2026-12-28T16:01:35.145070+00:00</updated>
+    <summary>Effective 2026-12-28; Facilities: Rolling Fields Nursing and Rehabilitation, Rolling Fields, Inc.; Source: Pennsylvania DOH Nursing Home Licence Applications; Source link: https://sais.health.pa.gov/CommonPOC/Licensing/IPA-NCF/PublicReviewFacList.aspx#decided-12-28-2026-Rolling-Fields-Nursing-and-Rehabilitation</summary>
+  </entry>
   <entry>
     <id>urn:uuid:23c8b0c7-9628-43d7-8763-81cf517071aa</id>
     <title>Pottsville PA Opco LLC to acquire Yorkville Nursing and Rehab from Gardens at York Terrace, The (PA)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5be071d6-3e48-4ab6-b6be-914313649647"/>
     <updated>2026-12-01T16:17:54.618657+00:00</updated>
     <summary>Effective 2018-08-30; Facilities: Eleanor'S Garden Llc; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391770-2018-08-30</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:51b7d402-9247-4f75-a4ee-743d6b6e5af1</id>
-    <title>Sale of Susquehanna Home Care And Hospice · Buyer not disclosed (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=51b7d402-9247-4f75-a4ee-743d6b6e5af1"/>
-    <updated>2026-12-01T16:17:54.618657+00:00</updated>
-    <summary>Effective 2018-08-01; Facilities: Susquehanna Home Care And Hospice; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system#hospice-391513-2018-08-01</summary>
   </entry>
 </feed>
