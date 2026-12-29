@@ -25,6 +25,10 @@ they also pair on the same seller and the same price (NHI's $560 million
 NHC portfolio sale, from an 8-K and a Skilled Nursing News story,
 audit 2026-10-21).
 
+A story that names no buyer, seller, home or price leaves nothing to pair
+on, so two news sales in the same state with the same home count and close
+dates (and bed count, if both give one), at least one of them that bare, are listed for review, never merged.
+
 A merge keeps the more complete row, fills its blanks from the other,
 takes the earliest date (the first signal), unions states, operators and
 facilities, carries over CMS matches and UCC confirmation, and marks the
@@ -47,11 +51,12 @@ WINDOW_DAYS = 183
 BUYER_MATCH = 85
 AFTER_CLOSING_DAYS = 30
 LICENSEE_PARENT_DAYS = 7
+UNNAMED_DAYS = 45
 DIRECT_METHODS = ("chow_ccn_direct", "cms_ownership_direct")
 
 _FIELDS = """d.id, d.acquiring_entity, d.seller_entity, d.operator_names, d.facility_names, d.states,
              d.facility_count, d.deal_value_m, d.acquisition_date, d.stage, d.ucc_confirmed,
-             d.extraction_model, d.created_at, s.source_type, a.url"""
+             d.extraction_model, d.created_at, d.summary, d.financing_amount_m, s.source_type, a.url"""
 
 _OWNERSHIP = """FROM deals d JOIN articles a ON a.id = d.article_id JOIN sources s ON s.id = a.source_id
                 WHERE d.stage <> 'dismissed' AND COALESCE(d.extraction_model, '') <> 'ucc_filing'"""
@@ -93,6 +98,50 @@ def _licensee_and_parent(x: dict, y: dict) -> bool:
         return False
     dx, dy = x["acquisition_date"], y["acquisition_date"]
     return bool(dx and dy and abs((dx - dy).days) <= LICENSEE_PARENT_DAYS)
+
+
+def _bare(d: dict) -> bool:
+    """A news card with nothing find_pairs can pair on."""
+    return not ((d["acquiring_entity"] or "").strip() or (d["seller_entity"] or "").strip()
+                or any(d["facility_names"] or []) or d["deal_value_m"] or d.get("ccns"))
+
+
+_BEDS = re.compile(r"\b(\d[\d,]*)[- ](?:licensed[- ])?(?:beds?|units?)\b", re.I)
+
+
+def _beds(d: dict) -> set[str]:
+    return set(_BEDS.findall(d.get("summary") or ""))
+
+
+def _unnamed_pairs(deals: dict, only_ids=None) -> list:
+    """News cards that may be one sale told twice without names: neither
+    names a buyer, same states and home count, dates (or, when a story gives
+    none, the days we found them) within UNNAMED_DAYS. Loans don't count, and
+    when both give a bed or unit count it must match. For review only."""
+    groups = {}
+    for d in deals.values():
+        if ((d["extraction_model"] or "").startswith("claude") and not (d["acquiring_entity"] or "").strip()
+                and d["states"] and d["facility_count"] is not None and not d.get("financing_amount_m")):
+            groups.setdefault((tuple(sorted(d["states"])), d["facility_count"]), []).append(d)
+    out = []
+    for (states, count), ds in groups.items():
+        for i, x in enumerate(ds):
+            for y in ds[i + 1:]:
+                if only_ids is not None and x["id"] not in only_ids and y["id"] not in only_ids:
+                    continue
+                if not (_bare(x) or _bare(y)):
+                    continue
+                if _beds(x) and _beds(y) and not _beds(x) & _beds(y):
+                    continue
+                if x["acquisition_date"] and y["acquisition_date"]:
+                    gap = x["acquisition_date"] - y["acquisition_date"]
+                else:
+                    gap = x["created_at"] - y["created_at"]
+                if abs(gap.days) > UNNAMED_DAYS:
+                    continue
+                said = " / ".join(f"{str(d['id'])[:8]} {(d.get('summary') or '')[:90]!r}" for d in (x, y))
+                out.append((x, y, f"no names to compare, same state and home count: {', '.join(states)}, {count}: {said}"))
+    return out
 
 
 def _load(conn) -> dict:
@@ -156,6 +205,8 @@ def find_pairs(conn, only_ids=None) -> tuple[list, list]:
             auto.append((x, y, reason + " (CHOW licensee + CMS ownership parent)"))
         else:
             review.append((x, y, reason))
+    paired = {frozenset(p) for p in candidates}
+    review += [p for p in _unnamed_pairs(deals, only_ids) if frozenset((p[0]["id"], p[1]["id"])) not in paired]
     return auto, review
 
 

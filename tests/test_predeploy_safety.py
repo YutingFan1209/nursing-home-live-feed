@@ -54,3 +54,29 @@ def test_check_reports_violations():
     text = "\n".join(lines)
     assert "held card exported: held1" in text
     assert "Jane" not in text      # the report never prints the name itself
+
+
+def test_person_sharing_a_field_with_a_company_is_caught():
+    for v in ("Jane Q Example; Acme Hospice LLC", "Acme Hospice LLC; Jane Q Example",
+              "Acme Hospice LLC and Jane Q Example", "Jane Q Example and 2 individual owner(s)"):
+        assert P.names_on_person_sale(person_card("p", seller=v)) == [v], v
+
+
+def test_company_lists_and_generic_wording_pass():
+    for v in ("DR RICHARDS PLLC; J&B ASSISTED LIVING INC", "Hope and Joy Hospice LLC", "an individual owner",
+              "Acme Hospice LLC and 2 individual owner(s)", "3 individual owners", "none listed"):
+        assert P.names_on_person_sale(person_card("p", seller=v)) == [], v
+
+
+def test_unreadable_hold_list_stops_the_check(monkeypatch, tmp_path):
+    import pytest
+    import evals.holds as H
+    monkeypatch.setattr(H, "HOLDS", tmp_path / "holds.json")
+    with pytest.raises(SystemExit):
+        P.read_holds()
+    for bad in ('{"a": {', "[]"):
+        H.HOLDS.write_text(bad)
+        with pytest.raises(SystemExit):
+            P.read_holds()
+    H.HOLDS.write_text('{"a": {}}')
+    assert P.read_holds() == {"a"}

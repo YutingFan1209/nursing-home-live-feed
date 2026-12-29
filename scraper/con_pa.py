@@ -144,18 +144,23 @@ def _parse_application(html: str) -> dict:
 
 
 def _first_json_list(text: str):
-    """The first JSON list in Claude's answer. A greedy [.*] match broke when
-    the answer had a bracket before the list ("[note]" ... [ {...} ])."""
+    """The first JSON list of objects in Claude's answer. A greedy [.*] match
+    broke when the answer had a bracket before the list ("[note]" ... [ {...} ]);
+    a footnote like [1] or a stray [] before it is skipped too. [] only when
+    the answer has an empty list and no list of objects; None = no list."""
     decoder = json.JSONDecoder()
+    empty = None
     for i, ch in enumerate(text):
         if ch == "[":
             try:
                 value, _ = decoder.raw_decode(text, i)
             except ValueError:
                 continue
-            if isinstance(value, list):
+            if any(isinstance(v, dict) for v in value):
                 return value
-    return None
+            if not value:
+                empty = value
+    return empty
 
 
 def _read_owners(content: dict) -> list[dict]:

@@ -104,8 +104,8 @@ def make_dedup_hash(deal: dict) -> str:
         # count matched a 168-unit Indian Harbour Beach community to an
         # unrelated Daytona Beach nursing home and dropped it (2026-12-24).
         # Key on what the source does say: the homes, else the seller, else
-        # the exact price, else its description. Repeats worded differently
-        # are left to the same-sale check, which merges or lists them.
+        # the exact price, else its description. A repeat worded differently
+        # is listed for review by the same-sale check (never auto-merged).
         parts.append(_sale_identity(deal))
 
     key = "|".join(parts)
@@ -128,10 +128,46 @@ def _sale_identity(deal: dict) -> str:
     return "text:" + text if text else ""
 
 
-def is_duplicate(hash_val: str, conn) -> bool:
+def _pre_identity_hash(deal: dict) -> str | None:
+    """The key a deal with no named buyer was stored under before 2026-12-24
+    (state + month + count + rounded price); None for every other deal."""
+    if (deal.get("acquiring_entity") or "").strip() or deal.get("_con_id") or deal.get("_cms_change_id") \
+            or deal.get("extraction_model") in ("ucc_filing", "chow_direct"):
+        return None
+    value = deal.get("deal_value_m")
+    count = deal.get("facility_count")
+    parts = ["", ",".join(sorted(s.upper() for s in deal.get("states") or [])),
+             str(deal.get("acquisition_date") or "")[:7], str(count) if count is not None else "",
+             str(round(value / 10) * 10) if value else ""]
+    return hashlib.sha256("|".join(parts).encode()).hexdigest()[:16]
+
+
+def _stored_under_old_key(deal: dict, conn):
+    """Id of a stored no-buyer deal that is this sale but still carries the
+    old key, dismissed ones included. The old key alone matched unrelated
+    sales, so the stored row must also give the same key under today's rules."""
+    old = _pre_identity_hash(deal)
+    if not old:
+        return None
+    with conn.cursor() as cur:
+        cur.execute("""SELECT id, seller_entity, facility_names, states, facility_count, deal_value_m,
+                              acquisition_date, financing_amount_m, lender, summary
+                       FROM deals WHERE dedup_hash = %s AND COALESCE(TRIM(acquiring_entity), '') = ''""", (old,))
+        cols = [c[0] for c in cur.description]
+        rows = [dict(zip(cols, r)) for r in cur.fetchall()]
+    want = make_dedup_hash(deal)
+    for r in rows:
+        r["acquisition_date"] = str(r["acquisition_date"] or "")
+        if make_dedup_hash(r) == want:
+            return r["id"]
+    return None
+
+
+def is_duplicate(hash_val: str, conn, deal: dict | None = None) -> bool:
     """
     Check if a deal with this hash already exists in the database.
-    conn is a psycopg2 connection.
+    conn is a psycopg2 connection. Pass the deal too, so one with no named
+    buyer is also compared with rows stored under the pre-2026-12-24 key.
     """
     with conn.cursor() as cur:
         cur.execute(
@@ -139,6 +175,8 @@ def is_duplicate(hash_val: str, conn) -> bool:
             (hash_val,)
         )
         row = cur.fetchone()
+    if not row and deal and (old_id := _stored_under_old_key(deal, conn)):
+        row = (old_id,)
     if row:
         logger.info(f"Exact duplicate of deal {row[0]}, not stored again")
     return row is not None

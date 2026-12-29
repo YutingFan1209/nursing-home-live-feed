@@ -3365,3 +3365,58 @@ def test_two_unnamed_sales_in_one_article_both_stay():
     base = {"acquiring_entity": None, "states": ["OK"], "acquisition_date": None, "facility_count": 1, "deal_value_m": None}
     a, b = {**base, "rationale": "40-unit memory care in Tulsa"}, {**base, "rationale": "90-bed nursing home in Lawton"}
     assert len(deduplicate_batch([a, b, dict(a)])) == 2
+
+
+# ── Code review fixes (2026-12-29) ────────────────────────────
+
+def test_old_key_rows_still_block_repeats_of_the_same_unnamed_sale():
+    import hashlib
+    from datetime import date
+    from unittest.mock import MagicMock
+    from pipeline.dedup import is_duplicate
+    deal = {"acquiring_entity": None, "states": ["OH"], "acquisition_date": "2026-11-05", "facility_count": 2,
+            "deal_value_m": None, "seller_entity": "Acme Care LLC", "facility_names": []}
+    old_key = hashlib.sha256("|OH|2026-11|2|".encode()).hexdigest()[:16]
+
+    def conn(seller):
+        cur = MagicMock()
+        cur.description = [(c,) for c in ("id", "seller_entity", "facility_names", "states", "facility_count",
+                                          "deal_value_m", "acquisition_date", "financing_amount_m", "lender", "summary")]
+        cur.fetchone.return_value = None        # the new key is not stored
+        cur.fetchall.side_effect = lambda: (
+            [("old1", seller, [], ["OH"], 2, None, date(2026, 11, 20), None, None, "x")]
+            if cur.execute.call_args[0][1] == (old_key,) else [])
+        c = MagicMock()
+        c.cursor.return_value.__enter__.return_value = cur
+        return c
+
+    assert is_duplicate(make_dedup_hash(deal), conn("Acme Care"), deal)
+    assert not is_duplicate(make_dedup_hash(deal), conn("Someone Else"), deal)   # same old key, another sale
+    named = {**deal, "acquiring_entity": "Buyer LLC"}
+    assert not is_duplicate(make_dedup_hash(named), conn("Acme Care"), named)
+
+
+def test_unnamed_sales_told_twice_are_listed_not_merged(monkeypatch):
+    from datetime import datetime
+    import pipeline.same_sale as S
+
+    def card(i, day, **kw):
+        return {"id": i, "acquiring_entity": None, "seller_entity": None, "facility_names": [], "states": ["FL"],
+                "facility_count": 1, "deal_value_m": None, "acquisition_date": None, "extraction_model": "claude-x",
+                "created_at": datetime(2026, 12, day), "summary": i, "source_type": "rss", "stage": "detected", **kw}
+    cards = [card("a", 1), card("b", 3), card("other-count", 3, facility_count=4), card("named", 3, acquiring_entity="Buyer"),
+             card("loan", 3, financing_amount_m=20.0),
+             card("99-bed home", 3, states=["OH"]), card("a 168-unit community", 3, states=["OH"])]
+    monkeypatch.setattr(S, "_load", lambda conn: {c["id"]: c for c in cards})
+    auto, review = S.find_pairs(None)
+    assert auto == [] and [(x["id"], y["id"]) for x, y, _ in review] == [("a", "b")]
+    assert S.find_pairs(None, only_ids={"named"}) == ([], [])
+
+
+def test_pa_owner_list_skips_footnotes_and_stray_brackets():
+    from scraper.con_pa import _first_json_list
+    owners = [{"name": "A LLC"}]
+    assert _first_json_list('Owners [1]: [{"name": "A LLC"}]') == owners
+    assert _first_json_list('[] then [{"name": "A LLC"}]') == owners
+    assert _first_json_list("No owners: []") == []
+    assert _first_json_list("see note [1]") is None

@@ -1267,7 +1267,7 @@ def _store_article_result(article: dict, raw_text: str | None, deals: list[dict]
     for deal in deals:
         deal = normalize_deal(deal)
         hash_val = deal.get("dedup_hash") or make_dedup_hash(deal)
-        if is_duplicate(hash_val, conn):
+        if is_duplicate(hash_val, conn, deal):
             logger.debug(f"Skipping duplicate: {deal.get('acquiring_entity')}")
             continue
         try:
@@ -1332,7 +1332,7 @@ def process_article(article: dict, conn) -> int:
                 _mark_extraction_done(article_id, conn)
                 return 1
             hash_val = d.get("dedup_hash") or make_dedup_hash(d)
-            if is_duplicate(hash_val, conn):
+            if is_duplicate(hash_val, conn, d):
                 continue
             # CON records can name a buyer (MI "... BY X OPCO LLC"), which
             # brings the semantic-dedup unique index into play; a collision
@@ -1393,7 +1393,7 @@ def process_article(article: dict, conn) -> int:
     for deal in deals:
         deal = normalize_deal(deal)
         hash_val = deal.get("dedup_hash") or make_dedup_hash(deal)
-        if is_duplicate(hash_val, conn):
+        if is_duplicate(hash_val, conn, deal):
             logger.debug(f"Skipping duplicate: {deal.get('acquiring_entity')}")
             continue
         try:
@@ -1923,7 +1923,7 @@ def _process_ucc_filing(article: dict, article_id, conn) -> int:
         deal = deals[0]
 
         hash_val = deal.get("dedup_hash") or make_dedup_hash(deal)
-        if is_duplicate(hash_val, conn):
+        if is_duplicate(hash_val, conn, deal):
             logger.debug(f"UCC new-signal skipped as duplicate: {filing.debtor_name}")
             _mark_extraction_done(article_id, conn)
             return 0

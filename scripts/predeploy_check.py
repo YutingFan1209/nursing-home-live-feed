@@ -46,11 +46,23 @@ LIMITS = {
 # says "individual owner(s)" (scraper/pac_owner_changes.individual_sales)
 NAME_FIELDS = ("buyer", "seller", "acquiring_entity", "seller_entity", "possible_buyer", "possible_seller",
                "buyer_description", "seller_description", "current_licensee")
-_INDIVIDUAL_WORDS = re.compile(r"\bindividual owners?\b|\bnone listed\b", re.I)
+_INDIVIDUAL_WORDS = re.compile(r"(\b(and|an|\d+)\s+)*\bindividual owner(s\b|\(s\)|\b)|\bnone listed\b", re.I)
+# Company words is_person doesn't know ("DR RICHARDS PLLC", live 2026-12-29)
+_COMPANY_WORDS = re.compile(r"\b(PLLC|LLP|P\.?C|HOSPICE|HOLDING|FOUNDATION|BANK|LIVING)\b", re.I)
+_AFTER_COMPANY = re.compile(r"\b(LLC|INC|CORP|LTD|LP|PLLC)\b(\.?,?)\s+and\s+", re.I)
 
 
 def person_sale(d: dict) -> bool:
     return "#individuals-" in (d.get("source_url") or "")
+
+
+def _names_a_person(value: str) -> bool:
+    """Whether any one name in the field is a person's. A field can list
+    several ("Jane Q Example; Acme Hospice LLC"), so each is tested alone,
+    after the generic 'individual owner' wording is taken out. "and" only
+    separates names after a company ending: "Hope and Joy Hospice" is one."""
+    parts = _AFTER_COMPANY.sub(r"\1\2;", _INDIVIDUAL_WORDS.sub(";", value)).split(";")
+    return any(re.search(r"[A-Za-z]", p) and is_person(p) and not _COMPANY_WORDS.search(p) for p in parts)
 
 
 def names_on_person_sale(d: dict) -> list[str]:
@@ -60,7 +72,7 @@ def names_on_person_sale(d: dict) -> list[str]:
         return []
     vals = [d.get(k) for k in NAME_FIELDS] + list(d.get("operator_names") or [])
     vals.append((d.get("cms_event") or {}).get("owner"))
-    return [v for v in vals if isinstance(v, str) and v.strip() and not _INDIVIDUAL_WORDS.search(v) and is_person(v)]
+    return [v for v in vals if isinstance(v, str) and _names_a_person(v)]
 
 
 def safety_counts(deals: list[dict], held: set[str], hidden: set[str]) -> dict:
@@ -71,16 +83,31 @@ def safety_counts(deals: list[dict], held: set[str], hidden: set[str]) -> dict:
     }
 
 
+def read_holds() -> set[str]:
+    """Ids on the hold list, or stop. evals.holds.load() reads a missing or
+    broken file as "nothing held", and the export reads it the same way, so
+    held cards would ship with this check passing."""
+    from evals.holds import HOLDS
+    try:
+        holds = json.loads(HOLDS.read_text())
+        if not isinstance(holds, dict):
+            raise ValueError("not a JSON object")
+    except (OSError, ValueError) as e:
+        sys.exit(f"CHECK FAILED: can't read the hold list {HOLDS}: {e}\nHeld cards may be in this export. "
+                 "Restore the file, then export again (write {} to it only if nothing is held).")
+    return set(holds)
+
+
 def load_held_and_hidden() -> tuple[set[str], set[str]]:
     """Held ids (evals/holds.py) and ids of dismissed or merged-away cards
     from the database. Fails loudly: a check that can't run is not a pass."""
     import psycopg2
     from config import get_config
-    from evals.holds import held_ids
+    held = read_holds()
     with psycopg2.connect(get_config().database_url) as conn, conn.cursor() as cur:
         cur.execute("SELECT id::text FROM deals WHERE stage = 'dismissed' OR merged_into IS NOT NULL")
         hidden = {r[0] for r in cur.fetchall()}
-    return set(held_ids()), hidden
+    return held, hidden
 
 
 def headline(d):
