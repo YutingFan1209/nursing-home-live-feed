@@ -4,14 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-29T16:48:01.190638+00:00</updated>
-  <entry>
-    <id>urn:uuid:93d66a3e-64b8-4308-8195-e8da986228ae</id>
-    <title>REX Mandarin SH OpCo LLC acquires MANDARIN GROVE from KRE MANDARIN OPCO LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=93d66a3e-64b8-4308-8195-e8da986228ae"/>
-    <updated>2026-12-29T16:43:36.710433+00:00</updated>
-    <summary>Effective 2026-12-15; Facilities: MANDARIN GROVE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11969316-rex-mandarin-sh-opco</summary>
-  </entry>
+  <updated>2026-12-29T16:57:40.544281+00:00</updated>
   <entry>
     <id>urn:uuid:f58bcd26-d1f2-4259-84a5-b782e3e4bbf7</id>
     <title>B &amp; E CONVALESCENT CENTER, INC — UCC-1 financing (CA)</title>
@@ -39,6 +32,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e0de7c5e-a073-4eb0-ac36-5301959afe49"/>
     <updated>2026-12-28T16:01:35.633175+00:00</updated>
     <summary>Facilities: Avir at Montana; Source: Texas HHSC TULIP LTC Provider Search; Source link: https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-search#licensee-676342-10350-montana-ave-opco</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e9cc7cdc-bb5c-461a-b2d5-c678e3d76ab5</id>
+    <title>OAKSTONE AT BEAVERCREEK LLC and 6 related companies to acquire BEAVERCREEK HEALTH AND REHAB and 6 more (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e9cc7cdc-bb5c-461a-b2d5-c678e3d76ab5"/>
+    <updated>2026-12-28T16:01:35.200521+00:00</updated>
+    <summary>Facilities: BEAVERCREEK HEALTH AND REHAB, BELLBROOK HEALTH AND REHAB, CENTERVILLE HEALTH AND REHAB, ENGLEWOOD HEALTH AND REHAB, JAMESTOWN PLACE HEALTH AND REHAB; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1840196251#:~:text=BEAVERCREEK%20HEALTH%20AND%20REHAB</summary>
   </entry>
   <entry>
     <id>urn:uuid:e4f7f306-4d9c-4b30-b331-577e4454390a</id>
@@ -97,18 +97,18 @@
     <summary>Source: Seniors Housing Business; Source link: https://seniorshousingbusiness.com/blueprint-brokers-sale-of-two-skilled-nursing-facilities-in-arkansas/</summary>
   </entry>
   <entry>
-    <id>urn:uuid:2b3d3b47-1c46-4573-a80a-97754efb1fc6</id>
-    <title>Sale of a facility in OK (OK)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b3d3b47-1c46-4573-a80a-97754efb1fc6"/>
-    <updated>2026-12-24T17:07:03.867581+00:00</updated>
-    <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/22/senior-living-dealbook-pegasus-expands-texas-footprint-berkadia-closes-four-bridge-loans-for-181-3m/</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:76f4dcfc-1949-4db7-b2cb-775115d7a667</id>
     <title>CIBC Bank USA finances acquisition of 2 facilities</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76f4dcfc-1949-4db7-b2cb-775115d7a667"/>
     <updated>2026-12-24T17:07:03.867581+00:00</updated>
     <summary>$47.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-2-communicare-affiliated-nursing-homes-sell-for-66-1m-welltower-acquires-delaware-facility-for-63-2m/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b3d3b47-1c46-4573-a80a-97754efb1fc6</id>
+    <title>Sale of a facility in OK (OK)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b3d3b47-1c46-4573-a80a-97754efb1fc6"/>
+    <updated>2026-12-24T17:07:03.867581+00:00</updated>
+    <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/22/senior-living-dealbook-pegasus-expands-texas-footprint-berkadia-closes-four-bridge-loans-for-181-3m/</summary>
   </entry>
   <entry>
     <id>urn:uuid:fea47994-21e7-4514-a2fb-0b920ac6c87a</id>
@@ -209,18 +209,18 @@
     <summary>Effective 2026-12-15; Facilities: MERCED SNF ASSOCIATES, LP; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
   </entry>
   <entry>
-    <id>urn:uuid:28607621-061c-4292-8bd5-3a845c190bf3</id>
-    <title>LTC Properties sells a facility in OR · Buyer not disclosed (OR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28607621-061c-4292-8bd5-3a845c190bf3"/>
-    <updated>2026-12-21T18:20:10.303707+00:00</updated>
-    <summary>$34.20M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
     <title>LTC Properties sells 3 facilities in AZ · Buyer not disclosed (AZ)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08a048da-05ec-4a73-9bf9-27d43f56f113"/>
     <updated>2026-12-21T18:20:10.303707+00:00</updated>
     <summary>$103.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:28607621-061c-4292-8bd5-3a845c190bf3</id>
+    <title>LTC Properties sells a facility in OR · Buyer not disclosed (OR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=28607621-061c-4292-8bd5-3a845c190bf3"/>
+    <updated>2026-12-21T18:20:10.303707+00:00</updated>
+    <summary>$34.20M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
     <id>urn:uuid:b6362aa8-6925-4b5f-bea3-0fb3156f5887</id>

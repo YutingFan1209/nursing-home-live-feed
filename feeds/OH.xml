@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=OH"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/OH</id>
-  <updated>2026-12-29T16:48:01.190638+00:00</updated>
+  <updated>2026-12-29T16:57:40.544281+00:00</updated>
+  <entry>
+    <id>urn:uuid:e9cc7cdc-bb5c-461a-b2d5-c678e3d76ab5</id>
+    <title>OAKSTONE AT BEAVERCREEK LLC and 6 related companies to acquire BEAVERCREEK HEALTH AND REHAB and 6 more (OH)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e9cc7cdc-bb5c-461a-b2d5-c678e3d76ab5"/>
+    <updated>2026-12-28T16:01:35.200521+00:00</updated>
+    <summary>Facilities: BEAVERCREEK HEALTH AND REHAB, BELLBROOK HEALTH AND REHAB, CENTERVILLE HEALTH AND REHAB, ENGLEWOOD HEALTH AND REHAB, JAMESTOWN PLACE HEALTH AND REHAB; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1840196251#:~:text=BEAVERCREEK%20HEALTH%20AND%20REHAB</summary>
+  </entry>
   <entry>
     <id>urn:uuid:44bcb19f-89b2-4f1d-af28-21032f2e1dd0</id>
     <title>CommuniCare Family of Companies sells Riverside Nursing and Rehabilitation Center and 1 more to a Brooklyn-based consortium of five LLCs linked (OH)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=35b571bc-3c42-4bb7-9cd6-7d2681a8c63a"/>
     <updated>2026-12-01T15:04:47.465484+00:00</updated>
     <summary>Effective 2023-03-01; Facilities: LIBERTY REHABILITATION HOSPITAL, LONGVIEW REHABILITATION HOSPITAL; Source: CMS Inpatient Rehab Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners#enrollment-centerre-healthcare-llc-2023-11-01</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:a79e45b5-8984-4061-b271-74af4374541b</id>
-    <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 17 more from KIA IX (HH) INVESTOR, L.P. (IL, IN, LA, MI, MO, OH, OK, TX)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a79e45b5-8984-4061-b271-74af4374541b"/>
-    <updated>2026-12-01T15:03:38.497104+00:00</updated>
-    <summary>Effective 2026-06-29; Facilities: ELARA CARING, ELARA CARING XXIV, ELARA CARING I, ELARA CARING XIV, ELARA CARING; Source: CMS Hospice Ownership Changes; Source link: https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospice-all-owners#parent-ares-corporate-opportunities-fund-vii-l-p-2026-06-29</summary>
   </entry>
 </feed>
