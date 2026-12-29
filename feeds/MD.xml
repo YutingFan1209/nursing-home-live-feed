@@ -4,7 +4,7 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MD"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MD.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MD</id>
-  <updated>2026-12-28T21:25:54.310158+00:00</updated>
+  <updated>2026-12-29T16:35:05.391243+00:00</updated>
   <entry>
     <id>urn:uuid:d1c197dc-2962-4f94-9e50-c26c1cd9ccd5</id>
     <title>Control change at HOSPICE OF THE CHESAPEAKE, INC. (CHESAPEAKE HEALTH PARTNERS, INC.) (MD)</title>
@@ -56,17 +56,10 @@
   </entry>
   <entry>
     <id>urn:uuid:e299b78c-8668-4453-b014-8a5c3685bf59</id>
-    <title>CommuniCare to sell 18 facilities in MD (MD)</title>
+    <title>CommuniCare sells 18 facilities in MD (MD)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e299b78c-8668-4453-b014-8a5c3685bf59"/>
     <updated>2026-11-30T17:13:26.693275+00:00</updated>
     <summary>$500.00M; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/05/18-communicare-communities-reportedly-change-hands-in-500m-deal/</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:35a76771-f020-4f3e-9bf4-9244e249ae27</id>
-    <title>Sale of 18 facilities in MD (MD)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=35a76771-f020-4f3e-9bf4-9244e249ae27"/>
-    <updated>2026-11-30T17:13:08.028774+00:00</updated>
-    <summary>Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/06/skilled-nursing-dealbook-11-facility-portfolio-sold-in-alabama-18-facility-deal-closes-in-maryland/</summary>
   </entry>
   <entry>
     <id>urn:uuid:64ce679f-d29b-41ff-bc5d-fecdb45586ff</id>
@@ -354,5 +347,12 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e9f15e32-a06d-4fb9-bf03-7bd348dc4db2"/>
     <updated>2026-10-21T21:11:22.872069+00:00</updated>
     <summary>Effective 2011-04-04; Facilities: WALDORF  CENTER; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:04514362-6b23-4620-b2b8-0b2843153eca</id>
+    <title>AUTUMN LAKE HEALTHCARE AT SPA CREEK — UCC-1 financing (MD)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=04514362-6b23-4620-b2b8-0b2843153eca"/>
+    <updated>2026-10-21T21:11:22.463788+00:00</updated>
+    <summary>Effective 2011-04-04; Facilities: AUTUMN LAKE HEALTHCARE AT SPA CREEK; Source: State UCC-1 Filings; Source link: https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx</summary>
   </entry>
 </feed>

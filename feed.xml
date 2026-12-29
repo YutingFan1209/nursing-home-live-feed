@@ -4,7 +4,21 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-28T21:25:54.310158+00:00</updated>
+  <updated>2026-12-29T16:35:05.391243+00:00</updated>
+  <entry>
+    <id>urn:uuid:f58bcd26-d1f2-4259-84a5-b782e3e4bbf7</id>
+    <title>B &amp; E CONVALESCENT CENTER, INC — UCC-1 financing (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f58bcd26-d1f2-4259-84a5-b782e3e4bbf7"/>
+    <updated>2026-12-29T16:13:29.149199+00:00</updated>
+    <summary>Effective 2026-12-23; Facilities: B &amp; E CONVALESCENT CENTER, INC; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:130d127c-e7d1-4946-a598-a20e042affa2</id>
+    <title>DEL AMO GARDENS CONVALESCENT CENTER, LLC — UCC-1 financing (CA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=130d127c-e7d1-4946-a598-a20e042affa2"/>
+    <updated>2026-12-29T16:13:26.789887+00:00</updated>
+    <summary>Effective 2026-12-23; Facilities: DEL AMO GARDENS CONVALESCENT CENTER, LLC; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
+  </entry>
   <entry>
     <id>urn:uuid:8130ff7f-49f2-47b9-90eb-7c5be39540a6</id>
     <title>GHC Merkel Realty, LLC acquires Merkel Nursing and Rehabilitation from EMI Health Care Center, LLC (TX)</title>
@@ -69,13 +83,6 @@
     <summary>Effective 2026-02-01; Facilities: ANBERRY POST ACUTE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=555901&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=KALESTA+HEALTHCARE+GROUP%2C+LLC</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c5fa24a0-a882-4893-bb39-ec4871e848d7</id>
-    <title>Sale of 2 facilities in AR to a Texas-based buyer (AR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5fa24a0-a882-4893-bb39-ec4871e848d7"/>
-    <updated>2026-12-24T17:07:03.867581+00:00</updated>
-    <summary>Source: Seniors Housing Business; Source link: https://seniorshousingbusiness.com/blueprint-brokers-sale-of-two-skilled-nursing-facilities-in-arkansas/</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:76f4dcfc-1949-4db7-b2cb-775115d7a667</id>
     <title>CIBC Bank USA finances acquisition of 2 facilities</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76f4dcfc-1949-4db7-b2cb-775115d7a667"/>
@@ -88,6 +95,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b3d3b47-1c46-4573-a80a-97754efb1fc6"/>
     <updated>2026-12-24T17:07:03.867581+00:00</updated>
     <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/22/senior-living-dealbook-pegasus-expands-texas-footprint-berkadia-closes-four-bridge-loans-for-181-3m/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c5fa24a0-a882-4893-bb39-ec4871e848d7</id>
+    <title>Sale of 2 facilities in AR to a Texas-based buyer (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5fa24a0-a882-4893-bb39-ec4871e848d7"/>
+    <updated>2026-12-24T17:07:03.867581+00:00</updated>
+    <summary>Source: Seniors Housing Business; Source link: https://seniorshousingbusiness.com/blueprint-brokers-sale-of-two-skilled-nursing-facilities-in-arkansas/</summary>
   </entry>
   <entry>
     <id>urn:uuid:fea47994-21e7-4514-a2fb-0b920ac6c87a</id>
@@ -188,6 +202,13 @@
     <summary>Effective 2026-12-15; Facilities: MERCED SNF ASSOCIATES, LP; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
   </entry>
   <entry>
+    <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
+    <title>LTC Properties sells 3 facilities in AZ · Buyer not disclosed (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08a048da-05ec-4a73-9bf9-27d43f56f113"/>
+    <updated>2026-12-21T18:20:10.303707+00:00</updated>
+    <summary>$103.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:386d06a6-e839-4e82-8754-e10698a6f880</id>
     <title>LTC Properties sells 13 facilities in TX · Buyer not disclosed (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=386d06a6-e839-4e82-8754-e10698a6f880"/>
@@ -207,13 +228,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6362aa8-6925-4b5f-bea3-0fb3156f5887"/>
     <updated>2026-12-21T18:20:10.303707+00:00</updated>
     <summary>$9.50M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
-    <title>LTC Properties sells 3 facilities in AZ · Buyer not disclosed (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08a048da-05ec-4a73-9bf9-27d43f56f113"/>
-    <updated>2026-12-21T18:20:10.303707+00:00</updated>
-    <summary>$103.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
     <id>urn:uuid:5b035c25-a354-454d-91e9-26d70985e2c5</id>
@@ -340,19 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1eb27389-c306-4b75-87f4-4fdae023b018"/>
     <updated>2026-12-21T14:12:07.665033+00:00</updated>
     <summary>Facilities: Garden View Care Center, Lenox Care Center; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1901701775#:~:text=Garden%20View%20Care%20Center</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:05e1ad50-e29d-48f5-ac73-28c92266df24</id>
-    <title>GC SNF OPERATIONS LLC to acquire GUARDIAN CARE NURSING &amp; REHABILITATION CENTER (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=05e1ad50-e29d-48f5-ac73-28c92266df24"/>
-    <updated>2026-12-21T14:12:07.602332+00:00</updated>
-    <summary>Facilities: GUARDIAN CARE NURSING &amp; REHABILITATION CENTER; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1355246590#:~:text=GUARDIAN%20CARE%20NURSING%20%26%20REHABILITATION%20CENTER</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:0eb07bcb-d061-47d7-9458-7a5ac92bde8b</id>
-    <title>THE PAVILION OF STICKNEY, LLC and 2 related companies to acquire AHVA CARE OF STICKNEY and 2 more (IL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=0eb07bcb-d061-47d7-9458-7a5ac92bde8b"/>
-    <updated>2026-12-21T14:12:03.677573+00:00</updated>
-    <summary>Facilities: AHVA CARE OF STICKNEY, GILMAN HEALTHCARE CENTER, NORRIDGE GARDENS; Source: NPPES weekly NPI registrations (CMS); Source link: https://npiregistry.cms.hhs.gov/provider-view/1678477062#:~:text=AHVA%20CARE%20OF%20STICKNEY</summary>
   </entry>
 </feed>
