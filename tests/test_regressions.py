@@ -3420,3 +3420,9 @@ def test_pa_owner_list_skips_footnotes_and_stray_brackets():
     assert _first_json_list('[] then [{"name": "A LLC"}]') == owners
     assert _first_json_list("No owners: []") == []
     assert _first_json_list("see note [1]") is None
+
+
+def test_broad_real_estate_feeds_may_be_quiet_longer():
+    from pipeline.source_health import _quiet_limit
+    assert _quiet_limit("https://rebusinessonline.com/category/healthcare/feed/", "rss") == 45
+    assert _quiet_limit("https://skillednursingnews.com/feed/", "rss") == 14

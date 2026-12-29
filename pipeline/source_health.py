@@ -24,6 +24,13 @@ logger = logging.getLogger(__name__)
 # Days without a new stored article before a source counts as quiet. Only
 # acquisition-related items are stored, so keep this loose for trade press.
 MAX_QUIET_DAYS = {"rss": 14, "edgar": 30}
+# Real-estate-wide sites where few items are about care homes: 19 quiet days
+# on a working REBusinessOnline feed was normal (2026-12-29)
+QUIET_DAYS_BY_SITE = {"rebusinessonline.com": 45}
+
+
+def _quiet_limit(url: str, source_type: str) -> int:
+    return next((d for site, d in QUIET_DAYS_BY_SITE.items() if site in url), MAX_QUIET_DAYS[source_type])
 
 
 def check_source_health(conn, now: datetime = None) -> list[str]:
@@ -47,7 +54,7 @@ def check_source_health(conn, now: datetime = None) -> list[str]:
             warnings.append(f"{name}: has never stored an article")
             continue
         quiet_days = (now - last_article).days
-        if quiet_days > MAX_QUIET_DAYS[source_type]:
+        if quiet_days > _quiet_limit(url, source_type):
             warnings.append(f"{name}: no new article in {quiet_days} days (last {last_article:%Y-%m-%d})")
     return warnings
 

@@ -64,6 +64,13 @@ RSS_SOURCES = [
         url="https://rebusinessonline.com/category/healthcare/feed/",
         source_type="rss",
     ),
+    # Its senior housing sales are filed apart from healthcare (2026-12-29:
+    # the healthcare feed is mostly hospitals and medical offices)
+    Source(
+        name="REBusinessOnline — Senior Housing",
+        url="https://rebusinessonline.com/category/property-type/multifamily/senior-housing/feed/",
+        source_type="rss",
+    ),
     # Hospice scope (2026-11-23); Cloudflare-fronted like McKnight's, read
     # through the browser-impersonating retry in scraper/rss._http_get
     Source(

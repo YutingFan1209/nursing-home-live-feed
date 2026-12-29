@@ -343,6 +343,7 @@ PAC_FACILITY_TYPES = ("hospice", "home_health", "rehab", "outpatient_rehab")
 # homes that are assisted living / memory care (hand review 2026-11-12, from
 # the operator's known focus or the article's own details)
 FACILITY_TYPE_OVERRIDES = {
+    "ccead255-563a-4126-b293-f19ed3d45035": "assisted_living",  # Clarion Partners, Mandarin Grove (FL) + Traditions of Smyrna (TN): FL licenses the first as AL, listings show AL / memory care at the second (2026-12-29)
     "630d6fd6-c5ec-44ac-8e13-6e8abec96110": "assisted_living",  # Murray Drive ALF OpCo LLC (NM UCC, Capital Funding): ALF by its name (judge, person 2026-12-07)
     "3ad8210a-aa3b-4f28-b78e-2287d31010d1": "assisted_living",  # Fleming Farms (AL SHPDA CO2027-005): SCALF memory care (judge 2026-12-03)
     "f15adfa8-b7e8-4cb6-8ae0-79a47748f7b6": "home_health",  # Choice Arkansas Home Health (AR UCC, Oxford Finance); paired with its hospice card 6c41fb05 (person 2026-12-04)
