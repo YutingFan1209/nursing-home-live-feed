@@ -458,6 +458,7 @@ POSSIBLE_PARTIES = {
 # Traced 2026-12-02: 1,128 untraced buyers by name, 530 by the home's address;
 # kept when the group covers >=2 sister homes and >=3x any other group (99 buyers).
 TRACED_GROUPS = {
+    "REXMANDARINSHOPCO": {"group": "CLARION PARTNERS", "evidence": "Senior Housing News 2026-12-04: Clarion Partners acquired Mandarin Grove (Jacksonville) and Traditions of Smyrna, operated by Vitality Senior Living; Florida's assisted living list names the same home and manager. Checked by hand, person approved 2026-12-29."},  # REX Mandarin SH OpCo LLC (FL)
     "SSLEEICOMMUNITYHC": {"group": "PACS GROUP", "evidence": "scripts/trace_buyers.py 2026-12-23 (npi_phone): npi_phone: NPI 1164331476 shares phone with 7 traced buyer(s). Checked by hand, person approved 2026-12-23."},  # SS LEE I COMMUNITY HC, LLC (FL)
     "GREENVILLEOPERATIONSRI": {"group": "ADVINIACARE", "evidence": "scripts/trace_buyers.py 2026-12-23 (npi_phone): npi_phone: NPI 1942082300 shares phone with 2 traced buyer(s). Checked by hand, person approved 2026-12-23."},  # Greenville Operations RI, LLC (RI)
     "SANFORD": {"group": "GOOD SAMARITAN SOCIETY", "evidence": "scripts/trace_buyers.py 2026-12-23 (cms_by_name): cms_by_name: buyer owns 85 other homes in this chain. Checked by hand, person approved 2026-12-23."},  # SANFORD (NE)
