@@ -404,18 +404,25 @@ def parse_response(response, article_url: str = "", batch: bool = False) -> list
             raise
     if not isinstance(deals, list):
         deals = [deals]
+    if any(not isinstance(d, dict) for d in deals):
+        # a list of names quoted in the reasoning, not the deals: read on past it
+        # ("Top Skilled Nursing Deals of 2026" crashed the extraction, 2026-12-30)
+        deals = _first_json(raw) or []
+        deals = deals if isinstance(deals, list) else [deals]
     return deals
 
 
 def _first_json(text: str):
-    """The first JSON array or object in `text`, or None."""
+    """The first JSON object or array of objects in `text`, or None."""
     decoder = json.JSONDecoder()
     for i, ch in enumerate(text):
         if ch in "[{":
             try:
-                return decoder.raw_decode(text[i:])[0]
+                found = decoder.raw_decode(text[i:])[0]
             except json.JSONDecodeError:
                 continue
+            if isinstance(found, dict) or all(isinstance(d, dict) for d in found):
+                return found
     return None
 
 

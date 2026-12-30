@@ -3426,3 +3426,26 @@ def test_broad_real_estate_feeds_may_be_quiet_longer():
     from pipeline.source_health import _quiet_limit
     assert _quiet_limit("https://rebusinessonline.com/category/healthcare/feed/", "rss") == 45
     assert _quiet_limit("https://skillednursingnews.com/feed/", "rss") == 14
+
+
+def test_story_in_feed_and_alert_is_read_once():
+    """2026-12-30: Senior Housing News dealbook came by RSS and Gmail; both copies were extracted"""
+    from main import one_per_url
+    arts = [{"url": "a", "title": "feed"}, {"url": "b"}, {"url": "a", "title": "alert"}]
+    assert one_per_url(arts) == [{"url": "a", "title": "feed"}, {"url": "b"}]
+
+
+def test_list_of_names_in_the_reasoning_is_not_the_deals():
+    """2026-12-30: 'str' object has no attribute 'get'"""
+    from types import SimpleNamespace as NS
+    from pipeline import extractor
+    def read(text, before=dict(extractor.USAGE)):
+        usage = NS(input_tokens=0, output_tokens=0, cache_read_input_tokens=0, cache_creation_input_tokens=0)
+        try:
+            return extractor.parse_response(NS(usage=usage, stop_reason="end_turn", content=[NS(type="text", text=text)]))
+        finally:
+            extractor.USAGE.clear()
+            extractor.USAGE.update(before)
+    assert read('Companies: ["NHI", "Saber"]. Deals: [{"states": ["OH"]}]') == [{"states": ["OH"]}]
+    assert read('["NHI", "Saber"]') == []
+    assert read('Nothing new here. []') == []

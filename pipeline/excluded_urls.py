@@ -31,6 +31,7 @@ EXCLUDED_DOMAINS = {
     "homehealthcarenews.com",   # home health, not skilled nursing
     "multibagg.ai",             # Indian market-news aggregator, not US SNF
     "hklaw.com",                # law firm deal-announcement press releases
+    "quantisnow.com",           # stock notes by AI personas with invented life stories (page footer, 2026-12-30)
     # The three below carry in-scope news since assisted living, hospice and home health
     # joined (2026-11/12), but answer scripts with 403 and robots.txt Disallow: / (checked
     # 2026-12-10), so their pages can't be read. seniorshousingbusiness.com was here too

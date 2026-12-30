@@ -253,7 +253,7 @@ def run(dry_run=False, max_articles=None, no_alerts=False, skip_ucc=False, gmail
                 _mark_extraction_error(_store_article(a, conn), "obituary, not extracted", conn)
             conn.commit()
             logger.info(f"Skipped {len(obituaries)} obituar{'y' if len(obituaries) == 1 else 'ies'} without extraction")
-        text_articles = [a for a in text_articles if not is_obituary(a)]
+        text_articles = one_per_url([a for a in text_articles if not is_obituary(a)])
 
         cap = max_articles or config.max_articles_per_run
         if len(text_articles) > cap:
@@ -2066,6 +2066,17 @@ def _mark_extraction_done(article_id, conn):
 
 
 _OBITUARY = re.compile(r"\bobituar(y|ies)\b|legacy\.com/|/obituaries?/|/tributes?/|funeral home", re.I)
+
+
+def one_per_url(articles: list[dict]) -> list[dict]:
+    """A story in both a feed and a Google Alert email was read by Claude twice
+    in one run, since neither copy was in the DB yet, and two reads worded
+    differently became two cards (181-bed PA CCRC, 2026-12-30). Keeps the first:
+    feeds come before Gmail and carry the real headline."""
+    first = {}
+    for a in articles:
+        first.setdefault(a["url"], a)
+    return list(first.values())
 
 
 def is_obituary(article: dict) -> bool:
