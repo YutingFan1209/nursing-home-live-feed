@@ -84,7 +84,54 @@ def key(state: str, n: dict) -> str:
     return hashlib.sha1(f"{state}|{n['company'].upper()}|{n['notice_date']}|{n['city'].upper()}".encode()).hexdigest()[:16]
 
 
+MI_URL = ("https://www.michigan.gov/leo/sxa/search/results/?s={8E97AB1D-D2D4-47F8-8CC4-3F1039C8854F}"
+          "&itemid={BE81F7C2-36A8-4FDE-853C-B05B6E090055}&sig=&autoFireSearch=true"
+          "&v={1FFFCC21-5151-4A2B-ABFC-F7FE4E5C9783}&p=54321&o=Created%20Date%20sort%2CDescending")
+
+
+def mi_rows(results: list[dict]) -> list[dict]:
+    """Michigan's search results -> rows. warn-scraper stops on any field label
+    it doesn't know ("First layoff date", 2026-12-30), losing the whole state;
+    here every label is kept as text. The date is the day the notice was
+    posted, from its path (.../SearchData/2026/12/16/21/46/HealthEdge)."""
+    from bs4 import BeautifulSoup
+    out = []
+    for e in results:
+        body = BeautifulSoup(e.get("Html") or "", "html.parser").select_one("div.search-results__section-content")
+        lines = [t for t in (re.sub(r"\s+", " ", x).strip() for x in body.get_text("\n").split("\n")) if t] if body else []
+        if not lines:
+            continue
+        text = " ".join(lines[1:])
+        posted = re.search(r"/(\d{4})/(\d{2})/(\d{2})/", e.get("Path") or "")
+        out.append({"company": lines[0], "city": text, "notice_date": "-".join(posted.groups()) if posted else ""})
+    return out
+
+
+def scrape_mi(out_dir: Path) -> Path | None:
+    import requests
+    try:
+        # the default python-requests name gets a 403; a named client doesn't
+        r = requests.get(MI_URL, timeout=60,
+                         headers={"User-Agent": "NursingHomeAcquisitionTracker/1.0 (health policy research)"})
+        r.raise_for_status()
+        rows = mi_rows(r.json()["Results"])
+    except (requests.RequestException, ValueError, KeyError) as e:
+        logger.warning(f"WARN MI: read failed ({e})")
+        return None
+    if not rows:
+        logger.warning("WARN MI: no notices on the page")
+        return None
+    path = out_dir / "mi.csv"
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["company", "city", "notice_date"])
+        w.writeheader()
+        w.writerows(rows)
+    return path
+
+
 def scrape(state: str, out_dir: Path) -> Path | None:
+    if state == "MI":
+        return scrape_mi(out_dir)
     exe = Path(sys.executable).with_name("warn-scraper")
     try:
         r = subprocess.run([str(exe), state, "--data-dir", str(out_dir), "--cache-dir", str(out_dir / "cache"),

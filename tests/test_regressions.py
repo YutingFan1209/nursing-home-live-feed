@@ -3449,3 +3449,15 @@ def test_list_of_names_in_the_reasoning_is_not_the_deals():
     assert read('Companies: ["NHI", "Saber"]. Deals: [{"states": ["OH"]}]') == [{"states": ["OH"]}]
     assert read('["NHI", "Saber"]') == []
     assert read('Nothing new here. []') == []
+
+
+def test_michigan_layoff_notice_with_an_unknown_field():
+    """2026-12-30: warn-scraper dropped the whole state over "First layoff date\""""
+    from scraper.warn_notices import mi_rows, normalize
+    html = ('<div class="search-results__section-content"><h3>Example Care Center</h3><ul>'
+            '<li><strong>Site address: </strong>1 Main St., Livonia, MI 48152</li>'
+            '<li><strong>First layoff date:</strong>&nbsp;1/4/2027</li></ul></div>')
+    rows = mi_rows([{"Path": "/x/SearchData/2026/12/16/21/46/Example", "Html": html}, {"Path": "", "Html": ""}])
+    assert len(rows) == 1
+    n = normalize(rows[0])
+    assert n["company"] == "Example Care Center" and str(n["notice_date"]) == "2026-12-16" and "Livonia" in n["city"]
