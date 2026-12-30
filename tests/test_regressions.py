@@ -1780,6 +1780,7 @@ def test_ucc_backfill_never_makes_the_buyer_its_own_lender():
     assert backfill_lender("South County Health Care Center, L.L.C.", "SOUTH COUNTY HEALTH CARE CENTER, L.L.C.") is None
     assert backfill_lender("HIDDEN LAKE OPCO LLC", "Some Other Buyer LLC") is None   # an opco isn't a lender
     assert backfill_lender("", "X") is None
+    assert backfill_lender("NEW PORT RICHEY PROPCO LLC", "OSL NPR OPERATING LLC") is None   # landlord
     assert backfill_lender("Capital Finance, LLC, as Administrative Agent", "MILAN SNF OPCO LLC")
     assert backfill_lender("SECRETARY OF HOUSING AND URBAN DEVELOPMENT, ORCF", "X")
 
@@ -3461,3 +3462,12 @@ def test_michigan_layoff_notice_with_an_unknown_field():
     assert len(rows) == 1
     n = normalize(rows[0])
     assert n["company"] == "Example Care Center" and str(n["notice_date"]) == "2026-12-16" and "Livonia" in n["city"]
+
+
+def test_consolidated_alone_does_not_name_a_home():
+    """CHS Consolidated Group -> Mayfair Village, whose legal name is Consolidated Resources (2026-12-30)"""
+    from scripts.enrich_ucc_facility_names import _distinct_word_match
+    homes = {"OH": [("365410", "MAYFAIR VILLAGE NURSING CARE CENTER",
+                     "MAYFAIR VILLAGE NURSING CARE CENTER CONSOLIDATED RESOURCES HEALTH CARE COLUMBUS", "3000 BETHEL RD")]}
+    assert _distinct_word_match("CHS CONSOLIDATED GROUP, LLC", "OH", homes) is None
+    assert _distinct_word_match("MAYFAIR REALTY LLC", "OH", homes)

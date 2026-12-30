@@ -106,6 +106,10 @@ def backfill_lender(secured_party: str | None, buyer: str | None) -> str | None:
     l = secured_party.upper()
     if _OPERATOR.search(l) and not _NOT_OPERATOR.search(l):
         return None
+    # the landlord's lien on its tenant's assets, not a loan (New Port Richey
+    # PropCo LLC on four Florida cards, 2026-12-30)
+    if re.search(r"\bPROPCO\b", l):
+        return None
     return secured_party
 
 
