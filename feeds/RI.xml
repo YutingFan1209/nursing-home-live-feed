@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=RI"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/RI.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/RI</id>
-  <updated>2026-12-30T15:00:50.806021+00:00</updated>
+  <updated>2026-12-30T15:42:29.324919+00:00</updated>
+  <entry>
+    <id>urn:uuid:a6dd0f48-ef08-4304-b672-edaa363572a3</id>
+    <title>Holiday Operator, LLC DBA Holiday Rehabilitation a — acquisition financing (RI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a6dd0f48-ef08-4304-b672-edaa363572a3"/>
+    <updated>2026-12-30T15:21:33.361588+00:00</updated>
+    <summary>Effective 2026-06-15; Facilities: Holiday Operator, LLC DBA Holiday Rehabilitation a; Source: State UCC-1 Filings; Source link: https://business.sos.ri.gov/CorpWeb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
   <entry>
     <id>urn:uuid:9f46eb0c-528b-4585-858b-dfa5555da38d</id>
     <title>AdviniaCare to acquire Respiratory and Rehabilitation Center of Rhode Island and 2 more from Mayflower Healthcare (RI)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=09298c03-9612-4f82-b7d2-a8792140f7fd"/>
     <updated>2026-10-21T15:27:13.855518+00:00</updated>
     <summary>Effective 2026-07-27; Facilities: HEALTH CONCEPTS MASTER REALTY, LLC; Source: State UCC-1 Filings; Source link: https://business.sos.ri.gov/CorpWeb/UCCSearch/UCCSearch.aspx</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:4dec0200-8266-45c2-8953-6fab0386d966</id>
-    <title>CEDAR HAVEN OPERATIONS HOLDINGS LLC acquires a facility in RI from ASLC OPCO RI I, LLC (RI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=4dec0200-8266-45c2-8953-6fab0386d966"/>
-    <updated>2026-10-19T21:19:56.928232+00:00</updated>
-    <summary>Effective 2025-06-01; Source: CMS SNF Change of Ownership; Source link: https://data.cms.gov/data-api/v1/dataset/1e1afa09-5699-46a5-ae9e-47017397c55c/data?filter%5BCCN+-+BUYER%5D=415079&amp;filter%5BEFFECTIVE+DATE%5D=2025-06-01</summary>
   </entry>
 </feed>

@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-30T15:00:50.806021+00:00</updated>
+  <updated>2026-12-30T15:42:29.324919+00:00</updated>
+  <entry>
+    <id>urn:uuid:a6dd0f48-ef08-4304-b672-edaa363572a3</id>
+    <title>Holiday Operator, LLC DBA Holiday Rehabilitation a — acquisition financing (RI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a6dd0f48-ef08-4304-b672-edaa363572a3"/>
+    <updated>2026-12-30T15:21:33.361588+00:00</updated>
+    <summary>Effective 2026-06-15; Facilities: Holiday Operator, LLC DBA Holiday Rehabilitation a; Source: State UCC-1 Filings; Source link: https://business.sos.ri.gov/CorpWeb/UCCSearch/UCCSearch.aspx</summary>
+  </entry>
   <entry>
     <id>urn:uuid:c7d70090-5cc8-4a0e-8ee9-85e4c7c5e50a</id>
     <title>Oppidan sells The Pillars of Hermantown · Buyer not disclosed (MN)</title>
@@ -118,13 +125,6 @@
     <summary>Effective 2026-02-01; Facilities: ANBERRY POST ACUTE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=555901&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=KALESTA+HEALTHCARE+GROUP%2C+LLC</summary>
   </entry>
   <entry>
-    <id>urn:uuid:76f4dcfc-1949-4db7-b2cb-775115d7a667</id>
-    <title>CIBC Bank USA finances acquisition of 2 facilities</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76f4dcfc-1949-4db7-b2cb-775115d7a667"/>
-    <updated>2026-12-24T17:07:03.867581+00:00</updated>
-    <summary>$47.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-2-communicare-affiliated-nursing-homes-sell-for-66-1m-welltower-acquires-delaware-facility-for-63-2m/</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:2b3d3b47-1c46-4573-a80a-97754efb1fc6</id>
     <title>Sale of a facility in OK (OK)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b3d3b47-1c46-4573-a80a-97754efb1fc6"/>
@@ -137,6 +137,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5fa24a0-a882-4893-bb39-ec4871e848d7"/>
     <updated>2026-12-24T17:07:03.867581+00:00</updated>
     <summary>Source: Seniors Housing Business; Source link: https://seniorshousingbusiness.com/blueprint-brokers-sale-of-two-skilled-nursing-facilities-in-arkansas/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:76f4dcfc-1949-4db7-b2cb-775115d7a667</id>
+    <title>CIBC Bank USA finances acquisition of 2 facilities</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76f4dcfc-1949-4db7-b2cb-775115d7a667"/>
+    <updated>2026-12-24T17:07:03.867581+00:00</updated>
+    <summary>$47.00M financing; Source: Skilled Nursing News; Source link: https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-2-communicare-affiliated-nursing-homes-sell-for-66-1m-welltower-acquires-delaware-facility-for-63-2m/</summary>
   </entry>
   <entry>
     <id>urn:uuid:fea47994-21e7-4514-a2fb-0b920ac6c87a</id>
@@ -217,17 +224,17 @@
   </entry>
   <entry>
     <id>urn:uuid:19b8d48b-6a39-4cb0-8e3c-07af0e85ea34</id>
-    <title>HARRISONVILLE SNF OPERATIONS, LLC — acquisition financing (MO)</title>
+    <title>GOLDEN YEARS CENTER FOR REHAB AND HEALTHCARE — acquisition financing (MO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=19b8d48b-6a39-4cb0-8e3c-07af0e85ea34"/>
     <updated>2026-12-22T14:58:16.276671+00:00</updated>
-    <summary>Effective 2026-06-24; Facilities: HARRISONVILLE SNF OPERATIONS, LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
+    <summary>Effective 2026-06-24; Facilities: GOLDEN YEARS CENTER FOR REHAB AND HEALTHCARE; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
   </entry>
   <entry>
     <id>urn:uuid:d668df5c-5fb0-4d1a-bd47-6eb3f8e60b4f</id>
-    <title>RIVER CROSSING OPERATOR LLC — UCC-1 financing (MO)</title>
+    <title>RIVER CROSSING REHAB AND HEALTHCARE CENTER — UCC-1 financing (MO)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=d668df5c-5fb0-4d1a-bd47-6eb3f8e60b4f"/>
     <updated>2026-12-22T14:32:31.838013+00:00</updated>
-    <summary>Effective 2026-12-01; Facilities: RIVER CROSSING OPERATOR LLC; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
+    <summary>Effective 2026-12-01; Facilities: RIVER CROSSING REHAB AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://bsd.sos.mo.gov/LienFiling/LienSearch.aspx</summary>
   </entry>
   <entry>
     <id>urn:uuid:41660f12-652a-4c8f-b02a-622a3997ab03</id>
@@ -235,13 +242,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=41660f12-652a-4c8f-b02a-622a3997ab03"/>
     <updated>2026-12-21T18:51:10.989016+00:00</updated>
     <summary>Effective 2026-12-15; Facilities: MERCED SNF ASSOCIATES, LP; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:b6362aa8-6925-4b5f-bea3-0fb3156f5887</id>
-    <title>LTC Properties sells 2 facilities in TN · Buyer not disclosed (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6362aa8-6925-4b5f-bea3-0fb3156f5887"/>
-    <updated>2026-12-21T18:20:10.303707+00:00</updated>
-    <summary>$9.50M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
     <id>urn:uuid:28607621-061c-4292-8bd5-3a845c190bf3</id>
@@ -258,6 +258,13 @@
     <summary>$166.90M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
+    <id>urn:uuid:b6362aa8-6925-4b5f-bea3-0fb3156f5887</id>
+    <title>LTC Properties sells 2 facilities in TN · Buyer not disclosed (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6362aa8-6925-4b5f-bea3-0fb3156f5887"/>
+    <updated>2026-12-21T18:20:10.303707+00:00</updated>
+    <summary>$9.50M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
+  </entry>
+  <entry>
     <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
     <title>LTC Properties sells 3 facilities in AZ · Buyer not disclosed (AZ)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08a048da-05ec-4a73-9bf9-27d43f56f113"/>
@@ -266,17 +273,10 @@
   </entry>
   <entry>
     <id>urn:uuid:5b035c25-a354-454d-91e9-26d70985e2c5</id>
-    <title>TIMBERLAND NURSING LLC — UCC-1 financing (OH)</title>
+    <title>TIMBERLAND RIDGE NURSING &amp; REHABILITATION — UCC-1 financing (OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=5b035c25-a354-454d-91e9-26d70985e2c5"/>
     <updated>2026-12-21T17:23:31.993309+00:00</updated>
-    <summary>Effective 2026-12-15; Facilities: TIMBERLAND NURSING LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7300739</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:6c0791e0-ff2a-4beb-99e4-99ad8126f5c0</id>
-    <title>TIMBERLAND ASSETS LLC — UCC-1 financing (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=6c0791e0-ff2a-4beb-99e4-99ad8126f5c0"/>
-    <updated>2026-12-21T17:23:30.679517+00:00</updated>
-    <summary>Effective 2026-12-15; Facilities: TIMBERLAND ASSETS LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7300724</summary>
+    <summary>Effective 2026-12-15; Facilities: TIMBERLAND RIDGE NURSING &amp; REHABILITATION; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7300739</summary>
   </entry>
   <entry>
     <id>urn:uuid:821dc858-5a18-413f-99a2-57ebf8e63a38</id>
@@ -294,10 +294,10 @@
   </entry>
   <entry>
     <id>urn:uuid:43c3e323-2abd-4146-aa13-cc93fec9aa23</id>
-    <title>SCENIC POINTE LLC — UCC-1 financing (OH)</title>
+    <title>SCENIC POINTE NURSING AND REHAB CTR — UCC-1 financing (OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=43c3e323-2abd-4146-aa13-cc93fec9aa23"/>
     <updated>2026-12-21T17:23:26.227222+00:00</updated>
-    <summary>Effective 2026-12-14; Facilities: SCENIC POINTE LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7299720</summary>
+    <summary>Effective 2026-12-14; Facilities: SCENIC POINTE NURSING AND REHAB CTR; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7299720</summary>
   </entry>
   <entry>
     <id>urn:uuid:9f4e72a8-e7a8-4c39-a54b-8a88471bef10</id>
@@ -308,24 +308,17 @@
   </entry>
   <entry>
     <id>urn:uuid:3a5ed386-cc66-451b-b173-48701b3729c8</id>
-    <title>HICKORY RIDGE NURSING LLC — UCC-1 financing (OH)</title>
+    <title>HICKORY RIDGE NURSING &amp; REHABILITATION  CENTER — UCC-1 financing (OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3a5ed386-cc66-451b-b173-48701b3729c8"/>
     <updated>2026-12-21T17:23:24.235500+00:00</updated>
-    <summary>Effective 2026-12-14; Facilities: HICKORY RIDGE NURSING LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7299680</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:fe33fc1e-cd85-4bb1-914e-73e000cd4df6</id>
-    <title>HICKORY RIDGE ASSETS LLC — UCC-1 financing (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fe33fc1e-cd85-4bb1-914e-73e000cd4df6"/>
-    <updated>2026-12-21T17:23:22.799636+00:00</updated>
-    <summary>Effective 2026-12-14; Facilities: HICKORY RIDGE ASSETS LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7299644</summary>
+    <summary>Effective 2026-12-14; Facilities: HICKORY RIDGE NURSING &amp; REHABILITATION  CENTER; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7299680</summary>
   </entry>
   <entry>
     <id>urn:uuid:7d6905b3-3148-4089-8ae1-01a91a7e2d1d</id>
-    <title>ARC AT TROTWOOD, LLC — UCC-1 financing (OH)</title>
+    <title>ARC AT TROTWOOD LLC — UCC-1 financing (OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=7d6905b3-3148-4089-8ae1-01a91a7e2d1d"/>
     <updated>2026-12-21T17:23:22.783626+00:00</updated>
-    <summary>Effective 2026-12-01; Facilities: ARC AT TROTWOOD, LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7290186</summary>
+    <summary>Effective 2026-12-01; Facilities: ARC AT TROTWOOD LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7290186</summary>
   </entry>
   <entry>
     <id>urn:uuid:ba14b081-43b6-42a6-b88e-a44a9ab505fb</id>
@@ -333,13 +326,6 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ba14b081-43b6-42a6-b88e-a44a9ab505fb"/>
     <updated>2026-12-21T17:23:21.587226+00:00</updated>
     <summary>Effective 2026-12-01; Facilities: VILLAS OF TROTWOOD, LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7290219</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:54923654-a7f8-4d2f-9c02-0d4f24bdbaae</id>
-    <title>5790 DENLINGER ROAD, LLC — UCC-1 financing (OH)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=54923654-a7f8-4d2f-9c02-0d4f24bdbaae"/>
-    <updated>2026-12-21T17:23:20.274646+00:00</updated>
-    <summary>Effective 2026-12-01; Facilities: 5790 DENLINGER ROAD, LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7290204</summary>
   </entry>
   <entry>
     <id>urn:uuid:0edde236-7fa2-4862-b444-8628b7e7f717</id>
@@ -350,9 +336,23 @@
   </entry>
   <entry>
     <id>urn:uuid:a46b7a4c-cfe3-4c5e-a12e-420db00c22d2</id>
-    <title>LISBON SKILLED NURSING AND RESIDENTIAL CARE REALTY, LLC — UCC-1 financing (OH)</title>
+    <title>VISTA CENTER, THE — UCC-1 financing (OH)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a46b7a4c-cfe3-4c5e-a12e-420db00c22d2"/>
     <updated>2026-12-21T17:23:17.095256+00:00</updated>
-    <summary>Effective 2026-12-11; Facilities: LISBON SKILLED NURSING AND RESIDENTIAL CARE REALTY, LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7298317</summary>
+    <summary>Effective 2026-12-11; Facilities: VISTA CENTER, THE; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7298317</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:396945f1-b50c-479c-b8c4-0f7f01a230fd</id>
+    <title>MARKLEY REHABILITATION AND HEALTHCARE CENTER — acquisition financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=396945f1-b50c-479c-b8c4-0f7f01a230fd"/>
+    <updated>2026-12-21T15:00:37.111351+00:00</updated>
+    <summary>Effective 2021-01-06; Facilities: MARKLEY REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:faddc50a-79c6-4c18-a2fe-8202e21eb9e5</id>
+    <title>HUNTINGDON REHABILITATION &amp; HEALTHCARE CENTER LLC — UCC-1 financing (PA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=faddc50a-79c6-4c18-a2fe-8202e21eb9e5"/>
+    <updated>2026-12-21T14:20:54.830247+00:00</updated>
+    <summary>Effective 2026-12-10; Facilities: HUNTINGDON REHABILITATION &amp; HEALTHCARE CENTER LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
   </entry>
 </feed>
