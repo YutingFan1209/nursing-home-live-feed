@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=MI"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MI.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/MI</id>
-  <updated>2026-12-29T16:57:40.544281+00:00</updated>
+  <updated>2026-12-30T15:00:50.806021+00:00</updated>
+  <entry>
+    <id>urn:uuid:e4327f8d-2c0f-4cfa-82f3-29d94bcfa79a</id>
+    <title>Sale of a facility in MI (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4327f8d-2c0f-4cfa-82f3-29d94bcfa79a"/>
+    <updated>2026-12-30T14:54:18.816020+00:00</updated>
+    <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/29/senior-living-dealbook-90-unit-community-sells-for-22m-zigler-closes-three-financings/</summary>
+  </entry>
   <entry>
     <id>urn:uuid:6f8e5db7-8dc4-415a-adc6-3dcebd62fe4e</id>
     <title>ARES CORPORATE OPPORTUNITIES FUND VII, L.P. acquires ELARA CARING and 32 more from BLUE WOLF CAPITAL FUND III L.P. (AR, IL, IN, LA, MI, MO, OK, TX)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=fbe58326-a003-4103-8785-9580d809e964"/>
     <updated>2026-09-30T15:29:33.276150+00:00</updated>
     <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehabilitation Of Allen Park; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:1e0db6f2-0235-4eb3-a7fa-317199ad478f</id>
-    <title>New lease: Optalis Health And Rehabilitation Of Canton (MI)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=1e0db6f2-0235-4eb3-a7fa-317199ad478f"/>
-    <updated>2026-09-30T15:29:33.227711+00:00</updated>
-    <summary>Effective 2025-12-16; Facilities: Optalis Health And Rehabilitation Of Canton; Source: Michigan MDHHS Certificate of Need Activity Reports; Source link: https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Media-Archive/Certificate-of-Need/EVAL/Archive-Activity-Reports/2025/Dec-2025/December-2025-LOIs.pdf?rev=f72aa7606a5741d28b4f4980bffc037b&amp;hash=FCF0A2C935839B241D6F581FED1FE45E#page=2</summary>
   </entry>
 </feed>

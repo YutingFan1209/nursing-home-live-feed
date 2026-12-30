@@ -4,7 +4,35 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feed.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/</id>
-  <updated>2026-12-29T16:57:40.544281+00:00</updated>
+  <updated>2026-12-30T15:00:50.806021+00:00</updated>
+  <entry>
+    <id>urn:uuid:c7d70090-5cc8-4a0e-8ee9-85e4c7c5e50a</id>
+    <title>Oppidan sells The Pillars of Hermantown · Buyer not disclosed (MN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c7d70090-5cc8-4a0e-8ee9-85e4c7c5e50a"/>
+    <updated>2026-12-30T14:56:59.243116+00:00</updated>
+    <summary>Facilities: The Pillars of Hermantown; Source: REBusinessOnline — Senior Housing; Source link: https://rebusinessonline.com/jll-negotiates-sale-of-126-unit-senior-living-community-in-hermantown-minnesota/#:~:text=The%20Pillars%20of%20Hermantown</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:e4327f8d-2c0f-4cfa-82f3-29d94bcfa79a</id>
+    <title>Sale of a facility in MI (MI)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=e4327f8d-2c0f-4cfa-82f3-29d94bcfa79a"/>
+    <updated>2026-12-30T14:54:18.816020+00:00</updated>
+    <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/29/senior-living-dealbook-90-unit-community-sells-for-22m-zigler-closes-three-financings/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:f6b9c593-741d-4f6f-af08-b1ca324417f7</id>
+    <title>MNM ALF LLC acquires a facility in FL from SUNFLOWER'S VILLAGE ALF LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f6b9c593-741d-4f6f-af08-b1ca324417f7"/>
+    <updated>2026-12-30T14:53:57.371605+00:00</updated>
+    <summary>Effective 2027-01-22; Facilities: MNM ALF LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965045-mnm-alf</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:3ba868b5-f2e1-493e-a942-ca3ad746087d</id>
+    <title>SUNBRIDGE HEALTHCARE LLC sells Lake Ridge Post Acute · Buyer not disclosed (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3ba868b5-f2e1-493e-a942-ca3ad746087d"/>
+    <updated>2026-12-30T14:53:53.644238+00:00</updated>
+    <summary>Facilities: Lake Ridge Post Acute; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/NHPubLookup.aspx#licensee-505261-licence-1768</summary>
+  </entry>
   <entry>
     <id>urn:uuid:f58bcd26-d1f2-4259-84a5-b782e3e4bbf7</id>
     <title>B &amp; E CONVALESCENT CENTER, INC — UCC-1 financing (CA)</title>
@@ -90,13 +118,6 @@
     <summary>Effective 2026-02-01; Facilities: ANBERRY POST ACUTE; Source: CMS Nursing Home Ownership Changes; Source link: https://data.cms.gov/provider-data/api/1/datastore/query/y2hd-n93e/0?conditions%5B0%5D%5Bproperty%5D=cms_certification_number_ccn&amp;conditions%5B0%5D%5Bvalue%5D=555901&amp;conditions%5B1%5D%5Bproperty%5D=owner_name&amp;conditions%5B1%5D%5Bvalue%5D=KALESTA+HEALTHCARE+GROUP%2C+LLC</summary>
   </entry>
   <entry>
-    <id>urn:uuid:c5fa24a0-a882-4893-bb39-ec4871e848d7</id>
-    <title>Sale of 2 facilities in AR to a Texas-based buyer (AR)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5fa24a0-a882-4893-bb39-ec4871e848d7"/>
-    <updated>2026-12-24T17:07:03.867581+00:00</updated>
-    <summary>Source: Seniors Housing Business; Source link: https://seniorshousingbusiness.com/blueprint-brokers-sale-of-two-skilled-nursing-facilities-in-arkansas/</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:76f4dcfc-1949-4db7-b2cb-775115d7a667</id>
     <title>CIBC Bank USA finances acquisition of 2 facilities</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=76f4dcfc-1949-4db7-b2cb-775115d7a667"/>
@@ -109,6 +130,13 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=2b3d3b47-1c46-4573-a80a-97754efb1fc6"/>
     <updated>2026-12-24T17:07:03.867581+00:00</updated>
     <summary>Source: Senior Housing News; Source link: https://seniorhousingnews.com/2026/12/22/senior-living-dealbook-pegasus-expands-texas-footprint-berkadia-closes-four-bridge-loans-for-181-3m/</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:c5fa24a0-a882-4893-bb39-ec4871e848d7</id>
+    <title>Sale of 2 facilities in AR to a Texas-based buyer (AR)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=c5fa24a0-a882-4893-bb39-ec4871e848d7"/>
+    <updated>2026-12-24T17:07:03.867581+00:00</updated>
+    <summary>Source: Seniors Housing Business; Source link: https://seniorshousingbusiness.com/blueprint-brokers-sale-of-two-skilled-nursing-facilities-in-arkansas/</summary>
   </entry>
   <entry>
     <id>urn:uuid:fea47994-21e7-4514-a2fb-0b920ac6c87a</id>
@@ -209,11 +237,11 @@
     <summary>Effective 2026-12-15; Facilities: MERCED SNF ASSOCIATES, LP; Source: State UCC-1 Filings; Source link: https://bizfileonline.sos.ca.gov/search/ucc</summary>
   </entry>
   <entry>
-    <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
-    <title>LTC Properties sells 3 facilities in AZ · Buyer not disclosed (AZ)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08a048da-05ec-4a73-9bf9-27d43f56f113"/>
+    <id>urn:uuid:b6362aa8-6925-4b5f-bea3-0fb3156f5887</id>
+    <title>LTC Properties sells 2 facilities in TN · Buyer not disclosed (TN)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6362aa8-6925-4b5f-bea3-0fb3156f5887"/>
     <updated>2026-12-21T18:20:10.303707+00:00</updated>
-    <summary>$103.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
+    <summary>$9.50M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
     <id>urn:uuid:28607621-061c-4292-8bd5-3a845c190bf3</id>
@@ -223,18 +251,18 @@
     <summary>$34.20M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
-    <id>urn:uuid:b6362aa8-6925-4b5f-bea3-0fb3156f5887</id>
-    <title>LTC Properties sells 2 facilities in TN · Buyer not disclosed (TN)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=b6362aa8-6925-4b5f-bea3-0fb3156f5887"/>
-    <updated>2026-12-21T18:20:10.303707+00:00</updated>
-    <summary>$9.50M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
-  </entry>
-  <entry>
     <id>urn:uuid:386d06a6-e839-4e82-8754-e10698a6f880</id>
     <title>LTC Properties sells 13 facilities in TX · Buyer not disclosed (TX)</title>
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=386d06a6-e839-4e82-8754-e10698a6f880"/>
     <updated>2026-12-21T18:20:10.303707+00:00</updated>
     <summary>$166.90M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
+  </entry>
+  <entry>
+    <id>urn:uuid:08a048da-05ec-4a73-9bf9-27d43f56f113</id>
+    <title>LTC Properties sells 3 facilities in AZ · Buyer not disclosed (AZ)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=08a048da-05ec-4a73-9bf9-27d43f56f113"/>
+    <updated>2026-12-21T18:20:10.303707+00:00</updated>
+    <summary>$103.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/887905/000110465926122146/ltc-20260930x10q.htm</summary>
   </entry>
   <entry>
     <id>urn:uuid:5b035c25-a354-454d-91e9-26d70985e2c5</id>
@@ -326,33 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=a46b7a4c-cfe3-4c5e-a12e-420db00c22d2"/>
     <updated>2026-12-21T17:23:17.095256+00:00</updated>
     <summary>Effective 2026-12-11; Facilities: LISBON SKILLED NURSING AND RESIDENTIAL CARE REALTY, LLC; Source: State UCC-1 Filings; Source link: https://ucc.ohiosos.gov/company-profile/search/7298317</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:396945f1-b50c-479c-b8c4-0f7f01a230fd</id>
-    <title>MARKLEY REHABILITATION AND HEALTHCARE CENTER — acquisition financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=396945f1-b50c-479c-b8c4-0f7f01a230fd"/>
-    <updated>2026-12-21T15:00:37.111351+00:00</updated>
-    <summary>Effective 2021-01-06; Facilities: MARKLEY REHABILITATION AND HEALTHCARE CENTER; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:faddc50a-79c6-4c18-a2fe-8202e21eb9e5</id>
-    <title>HUNTINGDON REHABILITATION &amp; HEALTHCARE CENTER LLC — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=faddc50a-79c6-4c18-a2fe-8202e21eb9e5"/>
-    <updated>2026-12-21T14:20:54.830247+00:00</updated>
-    <summary>Effective 2026-12-10; Facilities: HUNTINGDON REHABILITATION &amp; HEALTHCARE CENTER LLC; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:9529baf4-dffe-476c-ac66-2d9f0f68f3b6</id>
-    <title>SOUTH FAYETTE NURSING CENTER, LP — UCC-1 financing (PA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=9529baf4-dffe-476c-ac66-2d9f0f68f3b6"/>
-    <updated>2026-12-21T14:20:53.969556+00:00</updated>
-    <summary>Effective 2026-11-24; Facilities: SOUTH FAYETTE NURSING CENTER, LP; Source: State UCC-1 Filings; Source link: https://file.dos.pa.gov/search/ucc</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:35f1661b-3bc2-4335-a12d-cd188b2620e3</id>
-    <title>Strawberry Fields REIT, Inc. to acquire 6 facilities in IA from SNF Union Park Propco, LLC; SNF Winterset Propco, LLC; SNF Mediapolis Propco, LLC; SNF Clarinda Propco, LLC; Woodbine IA Property Holdings, LLC; Longview IA Property Holdings, LLC (IA)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=35f1661b-3bc2-4335-a12d-cd188b2620e3"/>
-    <updated>2026-12-21T14:12:23.133942+00:00</updated>
-    <summary>$85.00M; Source: SEC EDGAR Full-Text Search; Source link: https://www.sec.gov/Archives/edgar/data/1782430/000149315226057545/ex99-1.htm#:~:text=Strawberry%20Fields%20REIT%2C%20Inc.</summary>
   </entry>
 </feed>

@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=WA"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WA.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/WA</id>
-  <updated>2026-12-29T16:57:40.544281+00:00</updated>
+  <updated>2026-12-30T15:00:50.806021+00:00</updated>
+  <entry>
+    <id>urn:uuid:3ba868b5-f2e1-493e-a942-ca3ad746087d</id>
+    <title>SUNBRIDGE HEALTHCARE LLC sells Lake Ridge Post Acute · Buyer not disclosed (WA)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=3ba868b5-f2e1-493e-a942-ca3ad746087d"/>
+    <updated>2026-12-30T14:53:53.644238+00:00</updated>
+    <summary>Facilities: Lake Ridge Post Acute; Source: Washington DSHS Nursing Home Locator; Source link: https://fortress.wa.gov/dshs/adsaapps/lookup/NHPubLookup.aspx#licensee-505261-licence-1768</summary>
+  </entry>
   <entry>
     <id>urn:uuid:926c8d44-34b1-4981-bc66-14b63a679aed</id>
     <title>HYATT OPCO HOLDCO LLC acquires Emerson Health &amp; Rehabilitation from Hyatt Family Facilities (WA)</title>

@@ -4,7 +4,14 @@
   <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?state=FL"/>
   <link rel="self" href="https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL.xml"/>
   <id>https://yutingfan1209.github.io/nursing-home-live-feed/feeds/FL</id>
-  <updated>2026-12-29T16:57:40.544281+00:00</updated>
+  <updated>2026-12-30T15:00:50.806021+00:00</updated>
+  <entry>
+    <id>urn:uuid:f6b9c593-741d-4f6f-af08-b1ca324417f7</id>
+    <title>MNM ALF LLC acquires a facility in FL from SUNFLOWER'S VILLAGE ALF LLC (FL)</title>
+    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=f6b9c593-741d-4f6f-af08-b1ca324417f7"/>
+    <updated>2026-12-30T14:53:57.371605+00:00</updated>
+    <summary>Effective 2027-01-22; Facilities: MNM ALF LLC; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965045-mnm-alf</summary>
+  </entry>
   <entry>
     <id>urn:uuid:fea47994-21e7-4514-a2fb-0b920ac6c87a</id>
     <title>Sale of The Harrison of Wildwood (FL)</title>
@@ -347,12 +354,5 @@
     <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=ca927f98-cb80-4c4b-983e-ec8738db36e7"/>
     <updated>2026-12-02T16:11:23.613147+00:00</updated>
     <summary>Effective 2026-11-29; Facilities: DISCOVERY VILLAGE TALLAHASSEE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11965421-tallahassee-opco-1</summary>
-  </entry>
-  <entry>
-    <id>urn:uuid:8a4c084e-b6ee-464d-9def-4427ce8ec3f8</id>
-    <title>St. Augustine OpCo 1, LLC acquires DISCOVERY VILLAGE ST. AUGUSTINE from KAPG ST. AUGUSTINE SENIOR HOUSING OPCO, LLC (FL)</title>
-    <link href="https://yutingfan1209.github.io/nursing-home-live-feed/?id=8a4c084e-b6ee-464d-9def-4427ce8ec3f8"/>
-    <updated>2026-12-02T16:11:23.586487+00:00</updated>
-    <summary>Effective 2026-11-29; Facilities: DISCOVERY VILLAGE ST. AUGUSTINE; Source: Florida AHCA FloridaHealthFinder Assisted Living List; Source link: https://quality.healthfinder.fl.gov/Facility-Search/FacilityLocateSearch#alf-licensee-11967230-st-augustine-opco-1</summary>
   </entry>
 </feed>
